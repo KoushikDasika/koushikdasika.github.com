@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-04T17:37:01Z",
@@ -7,8 +7,8 @@
   "id": "site-m4g",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Add a stylish KD monogram favicon",
   "type": "task",
-  "updated_at": "2026-12-04T17:37:01Z"
+  "updated_at": "2026-12-04T17:37:12Z"
 }
