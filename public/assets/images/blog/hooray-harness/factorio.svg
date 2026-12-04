@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>A turning gear over a running belt with plates on it</title>
+  <defs><clipPath id="factorio-disc"><circle cx="32" cy="32" r="30"/></clipPath></defs>
+  <style>
+    .gear { transform-origin: 32px 26px; animation: turn 6s linear infinite; }
+    .belt { animation: run 0.8s linear infinite; }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    @keyframes run { to { transform: translateX(8px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .gear, .belt { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#factorio-disc)">
+    <rect width="64" height="64" fill="#1b1c1e"/>
+    <g class="gear">
+      <path d="M42.20 23.50 L45.82 23.77 L45.82 28.23 L42.20 28.50 L40.98 31.45 L43.35 34.20 L40.20 37.35 L37.45 34.98 L34.50 36.20 L34.23 39.82 L29.77 39.82 L29.50 36.20 L26.55 34.98 L23.80 37.35 L20.65 34.20 L23.02 31.45 L21.80 28.50 L18.18 28.23 L18.18 23.77 L21.80 23.50 L23.02 20.55 L20.65 17.80 L23.80 14.65 L26.55 17.02 L29.50 15.80 L29.77 12.18 L34.23 12.18 L34.50 15.80 L37.45 17.02 L40.20 14.65 L43.35 17.80 L40.98 20.55Z" fill="#ff9f1b"/>
+      <circle cx="32" cy="26" r="4" fill="#1b1c1e"/>
+    </g>
+    <rect x="0" y="45" width="64" height="11" fill="#2e2f33"/>
+    <path class="belt" d="M-8 47l3.5 3-3.5 3M0 47l3.5 3-3.5 3M8 47l3.5 3-3.5 3M16 47l3.5 3-3.5 3M24 47l3.5 3-3.5 3M32 47l3.5 3-3.5 3M40 47l3.5 3-3.5 3M48 47l3.5 3-3.5 3M56 47l3.5 3-3.5 3M64 47l3.5 3-3.5 3" fill="none" stroke="#f2c21b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="12" y="40" width="9" height="5" rx="0.8" fill="#a8a498"/>
+    <rect x="40" y="40" width="9" height="5" rx="0.8" fill="#d97a3a"/>
+  </g>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#ff9f1b" stroke-width="2"/>
+</svg>

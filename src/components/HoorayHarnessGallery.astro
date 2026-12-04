@@ -1,0 +1,75 @@
+---
+import factorio from '../../public/assets/images/blog/hooray-harness/factorio.svg?raw';
+import cyberpunk from '../../public/assets/images/blog/hooray-harness/cyberpunk.svg?raw';
+
+const previews = [
+  {
+    name: 'Factorio',
+    art: factorio,
+    description: 'An orange gear above a yellow conveyor belt carrying metal plates.',
+    caption: 'The factory has followed you into your coding assistant.',
+  },
+  {
+    name: 'Cyberpunk',
+    art: cyberpunk,
+    description: 'A dark city skyline with cyan windows, a yellow band, and glitch effects.',
+    caption: 'For when a normal amount of neon would be insufficient.',
+  },
+];
+---
+
+<section aria-label="Animated HoorayHarness theme icons">
+  <p>Actual theme icons from the app, not UI screenshots or recordings of the full-screen effects. Animation starts only when you press Play.</p>
+  <div class="previews">
+    {previews.map((preview) => (
+      <figure data-theme-preview data-playing="false">
+        <div class="art" role="img" aria-label={preview.description}>
+          <Fragment set:html={preview.art} />
+        </div>
+        <figcaption><strong>{preview.name}</strong><br />{preview.caption}</figcaption>
+        <button type="button" aria-pressed="false" data-name={preview.name} hidden>
+          Play {preview.name} animation
+        </button>
+      </figure>
+    ))}
+  </div>
+  <p class="reduced-motion">Animations are disabled to respect your reduced-motion preference.</p>
+  <p class="credit">Theme artwork: Koushik Dasika / HoorayHarness, <a href="/assets/images/blog/hooray-harness/LICENSE.txt">MIT license and sources</a>.</p>
+</section>
+
+<script>
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll<HTMLElement>('[data-theme-preview]').forEach((preview) => {
+    const button = preview.querySelector<HTMLButtonElement>('button');
+    if (!button) return;
+    const setPlaying = (playing: boolean) => {
+      preview.dataset.playing = String(playing);
+      button.setAttribute('aria-pressed', String(playing));
+      button.textContent = `${playing ? 'Pause' : 'Play'} ${button.dataset.name} animation`;
+    };
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      if (!reducedMotion.matches) setPlaying(preview.dataset.playing !== 'true');
+    });
+    reducedMotion.addEventListener('change', () => {
+      if (reducedMotion.matches) setPlaying(false);
+    });
+  });
+</script>
+
+<style>
+  .previews { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+  figure { margin: 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: 0.75rem; }
+  .art :global(svg) { display: block; width: 7rem; height: 7rem; margin: 0 auto 1rem; }
+  figure[data-playing="false"] :global(svg *) { animation-play-state: paused !important; }
+  figcaption { margin-bottom: 1rem; }
+  button { padding: 0.5rem 0.75rem; border: 1px solid currentColor; border-radius: 0.375rem; font: inherit; color: var(--foreground); background: var(--background); cursor: pointer; }
+  button:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+  .credit { font-size: 0.875rem; }
+  .reduced-motion { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .art :global(svg *) { animation: none !important; }
+    button { display: none; }
+    .reduced-motion { display: block; }
+  }
+</style>
