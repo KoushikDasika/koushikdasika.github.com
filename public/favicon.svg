@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Koushik Dasika — KD</title>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#0b1020" stroke="#64748b" stroke-width="2" />
+  <path d="M10 17h6v12l9-12h7L21 31l12 16h-8l-9-13v13h-6Z" fill="#f8fafc" />
+  <path d="M36 17h6c8 0 12 5 12 15s-4 15-12 15h-6Zm6 6v18c4 0 6-3 6-9s-2-9-6-9Z" fill="#38bdf8" fill-rule="evenodd" />
+</svg>
