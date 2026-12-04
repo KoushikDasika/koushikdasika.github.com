@@ -1,0 +1,78 @@
+---
+title: "HoorayHarness: Pure Vibes, Actual Guardrails"
+date: 2026-12-03
+categories: ["AI", "Side Projects", "Software Engineering"]
+description: "My pure vibe coded AI coding harness: local or hosted models, browser and terminal chats, ticket-to-PR workflows, and a completely necessary Factorio theme."
+---
+
+import HoorayHarnessGallery from '@/components/HoorayHarnessGallery.astro';
+
+I built an AI coding harness. It has tickets, persistent memory, a terminal UI, a web UI, and a theme that sends little factory parts across the screen.
+
+The factory parts are important. Please respect the architecture.
+
+It's called [HoorayHarness](https://github.com/KoushikDasika/hooray-harness), and it's **pure vibe coded**. An AI coding tool, built with AI. Somewhere in there is a snake eating its own tail, except the snake also wants permission to run a shell command.
+
+If you've read [my post about coding not being the hard part](/blog/coding-was-never-the-hard-part), this is a fairly literal companion project. Having a model write code is useful. Figuring out what it should do, keeping it on task, checking the result, and getting that result into a pull request is where things get interesting.
+
+That's the bit I want the harness to help with.
+
+## What is this thing?
+
+HoorayHarness is a self-hosted workspace for working with coding agents. It's built in Elixir, using Jido.AI for the agent runtime and Phoenix LiveView for the browser interface. There's a terminal UI too, plus a command-line mode for scripts.
+
+The harness isn't the model. You bring that part: a local model through something like llama.cpp, an OpenAI-compatible endpoint, Anthropic's API, or a ChatGPT subscription through the supported sign-in flow. The tradeoffs still come with you. A local model can be slow. A hosted model can hit limits. No dropdown makes those problems disappear.
+
+Here's the short tour, before this becomes a README with jokes:
+
+- **Chat in the browser or terminal.** Connected terminal clients and the web UI can share a conversation. You can inspect tool calls rather than just getting a confident paragraph about what supposedly happened.
+- **Keep project knowledge around.** Sessions persist, and the mempalace integration can retain workspace-specific knowledge for later tasks. Context compaction helps with long conversations, but it is lossy. Memory is not a promise that the agent will remember absolutely everything.
+- **Give work different roles.** Planning, research, implementation, and review have different personas and permissions. You can also delegate focused questions to separate-context specialists. More agents don't automatically mean more throughput, especially with one model slot.
+- **Move a ticket toward a PR.** The work loop prepares an isolated worktree, implements the task, runs configured checks, and can hand the change to a fresh reviewer before publishing a pull request. You can watch the stages and intervene.
+- **Bring extra tools.** Skills, supported Claude-format plugins, and MCP connections extend what the agent can do without replacing the whole setup.
+
+There is also a project board and a persistent notepad. Sometimes the right first step is to write the thought down before asking a robot to turn it into twelve files.
+
+The [feature tour](https://github.com/KoushikDasika/hooray-harness/blob/main/docs/features.md) goes deeper, including the optional integrations and their limits. This is the version you can read without provisioning a second cup of coffee.
+
+## Pure vibe coded. Still has to pass the checks.
+
+I'm happy to call it vibe coded. I don't think that gets the code out of being reviewed.
+
+The useful part of the development process is the feedback loop: make the request concrete, let an agent implement it, run the checks, inspect what changed, and send it back when it misses. Repeat as needed. A cheerful “done!” is not a test result, however much I'd like it to be.
+
+The repository makes that process fairly explicit. A task can become a ticket, the ticket gets its own worktree, and failed verification feeds back into a bounded repair attempt. A separate reviewer can ask for changes. Publication is permission-controlled, and opening a PR does not merge it.
+
+There's an important catch here: **the checks have to exist and be configured.** If a project has no verification plan, the work loop can report verification as skipped. It hasn't somehow proved the code correct by looking busy. Review is configurable too. These are tools for enforcing a process, not a replacement for deciding what the process should be.
+
+For the harness itself, the development setup pins the toolchain with mise, runs Mix on the host, and uses Docker Compose for supporting services. The web tests have a particularly useful arrangement: Playwright drives a separate app with a scripted fake model, a throwaway workspace, and isolated database state. Testing whether a button works should not require buying another round of tokens or hoping a model gives the same answer twice.
+
+That's the part of agentic development I find compelling. You can spend less time producing the first attempt and more time tightening the loop around it. You still need judgment about scope, permissions, failure cases, and whether the thing actually does what you wanted.
+
+The command sandbox matters here too. In the standard host setup, commands run with project and toolchain access, an allowed set of network hosts, and without the user's logins. That is a useful boundary, not a license to stop reading commands. Plugins can run executable hooks, and other deployment profiles have different security properties. I want those boundaries visible, not buried under an “autonomous” sticker.
+
+## And then there are the themes
+
+You could have a sensible coding workspace with a light theme and a dark theme.
+
+HoorayHarness also has Factorio, Cyberpunk, Death Note, seasonal themes, and a GTA6 theme. Make of that what you will.
+
+<HoorayHarnessGallery />
+
+These aren't just palette swaps. On supported desktop screens, the chat page can play a short theme-specific flourish when you arrive or start a new chat. Factorio sends plates, gears, and circuits along a conveyor-like path. The GTA6 flourish sends a car across the screen with police cruisers, a helicopter, and a wanted level climbing to five stars.
+
+A coding assistant with a wanted level. Finally, a UI that understands the emotional texture of a dependency upgrade.
+
+Those full-screen flourishes run once and clean up after themselves. They're disabled for reduced-motion preferences, touch or narrow screens, and hidden tabs. The little icon previews above are separate: they stay still until you press Play, and you can pause them whenever you like. I enjoy a completely unnecessary flourish. I don't think it should follow you around forever while you're trying to read a diff.
+
+The theme implementation is in [the flourish source](https://github.com/KoushikDasika/hooray-harness/blob/main/assets/js/theme_flourish.js), if you're curious about the small fleet of SVG vehicles involved.
+
+## A personal project, not a victory lap
+
+HoorayHarness is the sort of thing I like about side projects: useful infrastructure, opinions about how work should happen, and room for something deeply unserious in the margins.
+
+I don't take “an agent produced a patch” as evidence that engineering is solved. I do think there's a lot of room to make working with agents less fragmented, more inspectable, and easier to pick back up tomorrow.
+
+That's what I'm building here. With vibes. And checks. And, apparently, a police helicopter.
+
+[The repository is on GitHub](https://github.com/KoushikDasika/hooray-harness). Start with the [README](https://github.com/KoushikDasika/hooray-harness#readme) for setup, or the feature tour if you just want to poke around before committing your afternoon to another side project.
