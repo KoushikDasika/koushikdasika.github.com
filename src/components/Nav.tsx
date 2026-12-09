@@ -13,6 +13,7 @@ const links = [
   { href: '/', label: 'Home' },
   { href: '/blog', label: 'Blog' },
   { href: '/blog/archives', label: 'Archives' },
+  { href: '/games', label: 'Games' },
   { href: 'https://github.com/KoushikDasika', label: 'GitHub', external: true },
 ];
 

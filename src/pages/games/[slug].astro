@@ -1,0 +1,68 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/Header.astro';
+import { games, playUrl, type Game } from '@/lib/games';
+
+export function getStaticPaths() {
+  return games.map((game) => ({ params: { slug: game.slug }, props: { game } }));
+}
+
+const { game } = Astro.props as { game: Game };
+const src = playUrl(game);
+---
+
+<BaseLayout title={`${game.name} — Koushik Dasika`} description={game.description}>
+  <Header />
+  <main>
+    <div class="flex justify-center" style={`background:${game.background}`}>
+      <iframe
+        src={src}
+        title={game.name}
+        class:list={['game-frame block border-0', game.orientation]}
+        allow="autoplay; fullscreen; gamepad"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+    <section class="max-w-5xl mx-auto px-4 py-8 grid gap-6 md:grid-cols-[2fr_1fr]">
+      <div>
+        <a href="/games" class="text-sm text-muted-foreground hover:text-primary">← All games</a>
+        <h1 class="text-2xl font-bold tracking-tight mt-2">{game.name}</h1>
+        <p class="text-muted-foreground mt-2 leading-relaxed">{game.description}</p>
+        <a
+          href={src}
+          class="inline-block mt-4 rounded-md border border-border px-3 py-1.5 text-sm font-medium hover:bg-accent transition-colors"
+        >
+          Play full screen ↗
+        </a>
+      </div>
+      <div>
+        <h2 class="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-2">
+          How to play
+        </h2>
+        <ul class="text-sm text-muted-foreground space-y-1.5 list-disc pl-4">
+          {game.controls.map((line) => <li>{line}</li>)}
+        </ul>
+        <p class="text-xs text-muted-foreground mt-3">Click the game first so it gets your keys.</p>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  /* The frame fills the screen under the 4rem header. A portrait game keeps a
+     9:16 phone shape; a landscape one is 16:9 on wide screens and fills a phone,
+     where the game lays itself out for the narrow window. */
+  .game-frame {
+    width: 100%;
+    height: calc(100dvh - 4rem);
+  }
+  .game-frame.portrait {
+    width: min(100%, calc((100dvh - 4rem) * 9 / 16));
+  }
+  @media (min-width: 768px) {
+    .game-frame.landscape {
+      height: min(calc(100dvh - 4rem), 56.25vw);
+    }
+  }
+</style>

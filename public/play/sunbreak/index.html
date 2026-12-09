@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbf7ed">
+<meta name="description" content="A cheerful one-thumb roguelite. Little sun. Big possibilities.">
+<title>Hooray! Sunbreak</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#fbf7ed;color:#354c4c;font-family:system-ui,sans-serif}body{display:flex;justify-content:center}#game{position:relative;width:100%;max-width:560px;height:100%;height:100dvh}#canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}#loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:32px;background:#fbf7ed;pointer-events:none}#loading strong{font-size:38px;color:#756336}#loading p{line-height:1.6}#progress{accent-color:#e8b84f;width:240px;height:12px}.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}#error{max-width:340px;white-space:pre-wrap}
+</style>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body>
+<main id="game" aria-label="Hooray Sunbreak game">
+<canvas id="canvas" tabindex="0" aria-label="Sunbreak. Automatic attacks. Drag to aim, release to relax. Use the on-screen speed, Sunburst and pause buttons.">Your browser needs WebGL 2 to play Sunbreak.</canvas>
+<div id="sunbreak-status" class="sr-only" role="status" aria-live="polite">Loading sunshine</div>
+<div id="loading"><strong>Sunbreak ☀</strong><p>A little sunshine is on its way.</p><progress id="progress"></progress><p id="error"></p></div>
+</main>
+<script id="sunbreak-storage">
+// Web Locks serialize the snapshot check AND both localStorage writes across tabs.
+window.sunbreakStorage = (() => {
+  const key = 'hooray.sunbreak.v1';
+  let expected = null;
+  let status = 'ready';
+  let queue = Promise.resolve();
+  const readPair = () => [localStorage.getItem(key) || '', localStorage.getItem(key + '.backup') || ''];
+  return {
+    get status() { return status; },
+    read() {
+      try {
+        if (expected === null) expected = readPair();
+        return JSON.stringify(expected);
+      } catch {
+        status = 'error';
+        return JSON.stringify(['', '']);
+      }
+    },
+    save(text, lastGood) {
+      if (status === 'stale' || status === 'error') return false;
+      if (expected === null || typeof text !== 'string' || typeof lastGood !== 'string' || !navigator.locks) {
+        status = 'error';
+        return false;
+      }
+      status = 'pending';
+      queue = queue.then(() => navigator.locks.request(key, { mode: 'exclusive' }, () => {
+        if (status === 'stale' || status === 'error') return;
+        const actual = readPair();
+        if (actual[0] !== expected[0] || actual[1] !== expected[1]) {
+          status = 'stale';
+          return; // Do not touch primary OR backup when another tab has saved.
+        }
+        if (text === actual[0]) {
+          status = 'saved';
+          return; // Focus loss with unchanged state must not rotate the backup.
+        }
+        localStorage.setItem(key, text);
+        if (lastGood) localStorage.setItem(key + '.backup', lastGood);
+        expected = readPair();
+        status = 'saved';
+      })).catch(() => { if (status !== 'stale') status = 'error'; });
+      return true; // Queued, not yet durable. The game polls completion/failure.
+    },
+  };
+})();
+</script>
+<script src="index.js"></script>
+<script>
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":207144,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const canvas = document.getElementById('canvas');
+const engine = new Engine(config);
+engine.startGame({canvas,onProgress(current,total){const p=document.getElementById('progress');if(total>0){p.max=total;p.value=current}}}).then(()=>{document.getElementById('loading').style.display='none';canvas.focus()}).catch(error=>{document.getElementById('error').textContent='Could not load sunshine. Try a recent Safari or Chrome over HTTPS.\n'+String(error);console.error(error)});
+</script>
+</body>
+</html>
+
