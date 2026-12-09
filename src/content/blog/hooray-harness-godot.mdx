@@ -1,0 +1,255 @@
+---
+title: "Teaching HoorayHarness to Make Games (and Check Its Own Homework)"
+date: 2026-12-09
+categories: ["AI", "Side Projects", "Game Development"]
+description: "How I gave HoorayHarness a Godot persona and tools so it can build a game on a headless box, then prove it works in a real browser, with the prompts that got it there."
+---
+
+A few days ago I wrote about [HoorayHarness](/blog/hooray-harness), my vibe coded AI
+coding harness with actual guardrails. This week I pointed it at a new problem: making
+video games. Both games on my new [Games page](/games) were built by HoorayHarness
+end to end, on a machine with no monitor attached, and tested in a browser that
+nobody watched.
+
+This post is about how that works, and since a lot of it came out of me talking to
+my computer, I've included the prompts that made it happen. Typos are mine and
+were left in for authenticity.
+
+## The idea
+
+I've had a game idea rattling around for years. What I didn't have was the time to
+learn Godot properly, or the patience to babysit an agent that says "done!" while the
+game crashes on launch. So the pitch to HoorayHarness was ambitious and a little lazy:
+
+> Lets add Godot functionality to HoorayHarness. The idea is that I can down the line
+> have HoorayHarness running with Qwen to build games for me in a headless state. I want
+> it to be able to interact with the godot cli. We want it to setup projects with mcp
+> connections too [NPGameDev's godot-mcp-server and godot-mcp-toolkit]. keep an eye on
+> [the toolkit's] known-limitations.
+
+"Headless" is the important word. HoorayHarness runs on a DGX Spark in my house with no
+desktop session. If it was going to build games, it had to do it without ever seeing a
+window open, and ideally with a local model instead of an API bill.
+
+The harness's plan persona turned that into a plan and an epic of tickets. Then I kept
+poking at it:
+
+> lets also make sure the verification steps for godot app is specified as part of this
+> persona
+
+> as part of this project, how do you plan to do e2e tests with godot to test that
+> everything is working as expected?
+
+> while we shouldn't have too many e2e tests and should rely on unit and integration
+> tests mostly, we need some. how about godot runs the game in web mode and we use
+> playwrite to write e2e tests
+
+> we can use the web browser for taking screenshots to make sure its visually appealing
+> too
+
+> lets use gdUnit4 for unit testing and integration testing
+
+That's basically the whole architecture, in five messages.
+
+## The pieces
+
+HoorayHarness organizes behavior into **personas**, **skills**, **iron laws**, and
+**tools**. Godot got one of each.
+
+**The Godot persona** is a "staff game developer working in Godot 4 and GDScript, on a
+machine with no display." It reads first, writes the test first, makes the change, runs
+the gates, reviews the screenshots, and hands off with the gates' real output. It also
+has a section titled *Judgment the tools cannot make*, because a passing test suite can
+still ship a game that feels terrible.
+
+**The iron law** is the part I care about most. It's always loaded, so it doesn't depend
+on the model remembering to read a doc. A few of its rules:
+
+- Nothing is done until `check`, `test`, `smoke` and `web` pass on the final state.
+- Report the gates' own output. Never invent counts or claim a gate you did not run.
+- A test that asserts nothing, a skipped test or an empty suite is not a test.
+- *Passing pixel checks are not a look.* Open the screenshots and review them. If you
+  can't see images, say the visual review is pending for a person. Never claim one.
+
+That last one exists because models love to tell you something "looks great" when they
+have never looked at it.
+
+**The `godot` tool** wraps the Godot CLI with a handful of actions: `doctor`, `new`,
+`import`, `check`, `test`, `smoke`, `export`, `web` and `mcp`. Everything runs behind the
+harness's sandbox, with a pinned toolchain: Godot 4.7.2, its export templates, GdUnit4,
+the MCP toolkit, Playwright and a headless Chromium, all checksummed and installed by one
+setup command. `godot new` scaffolds a project that already has unit tests, integration
+tests, three browser journeys, and export presets that keep test code out of the build.
+
+**The MCP bridge** starts a headless Godot editor so the agent can create nodes and edit
+scenes through real editor tools instead of hand-writing `.tscn` files. It can't play the
+game or take screenshots, though, which is where the browser comes in.
+
+## How it checks its own work
+
+Each gate answers a different question.
+
+1. **`check`**: does it parse? Godot imports the project, then every script gets a
+   `--check-only` pass.
+2. **`test`**: does the logic work? GdUnit4 runs the unit and integration suites. Old
+   reports are deleted first, so a run that crashes before writing results can't pass on
+   yesterday's XML. A run with zero tests, only skipped tests, or test functions without a
+   single `assert_` fails.
+3. **`smoke`**: does the game boot? The main scene runs for 120 frames and must print
+   `HOORAY_READY` with no errors. That one line at the end of `_ready` is a surprisingly
+   good canary.
+4. **`export`**: does the shipped build boot? The `.pck` is scanned to make sure no
+   test or addon code shipped, then the exported binary has to print `HOORAY_READY` too.
+5. **`web`**: does it work for a player? A fresh web export, served locally, driven by
+   Playwright in headless Chromium.
+
+Godot isn't the friendliest thing to run on a server. My first attempt hit this:
+
+> Btw: The test gate failed before running tests because Godot could not open an
+> X11/Wayland display, despite doctor finding the pinned Xvfb toolchain.: HoorayHarness
+> is currently running On a headless dgx spark. There's no desktop environment running
+> right now if that changes things
+
+So the harness now runs GdUnit4 on a virtual X display (Xvfb) inside its sandbox, and
+installs one if the machine doesn't have it. Godot also exits 0 on most failures, so
+every gate reads its verdict from the log instead of trusting the exit code.
+
+### Testing a game that has no DOM
+
+The `web` gate is my favorite part. Godot draws everything to one WebGL canvas, so
+there are no buttons for Playwright to find. Instead, the journeys read pixels:
+
+```js
+async function until(page, seen) {
+  await expect.poll(
+    async () => seen(decode(await page.locator("canvas").screenshot())),
+    { timeout: 10_000 }
+  ).toBe(true);
+}
+
+test("the keyboard plays to a win and restarts", async ({ page }) => {
+  const errors = await open(page);
+  for (const hits of [1, 2, 3]) {
+    await page.keyboard.press("Enter");
+    const colour = hits === 3 ? WON : PLAYING;
+    await until(page, (shot) => near(shot.pixel(hits * STEP + 32, 32), colour));
+  }
+  // ...
+  expect(errors).toEqual([]);
+});
+```
+
+It presses real keys, then polls canvas screenshots until a pixel at a known spot turns
+the expected colour. Tests wait on game state, never on a timer. Console errors, page
+errors and failed requests all fail the test. And the first journey downloads the
+`.pck` and checks its hash against the build that was just exported, so the test can't
+accidentally pass against a stale copy.
+
+There are exactly three journeys: boot and render, play to a win and restart, and
+survive a resize and lost focus. Everything else belongs in GdUnit4. That rule is in the
+iron law too, because otherwise an agent will happily write forty slow browser tests.
+
+### Looking at the screenshots
+
+Pixel checks prove the game answers input. They don't prove it looks good. So every
+journey saves screenshots into a gallery. Then I asked for one more thing:
+
+> The visual reviewer: in the e2e suite, playwrite could take screenshots that the
+> reviewer could look at and critique
+
+Now, when HoorayHarness reviews a branch, the reviewer model gets the screenshots
+attached and is asked to critique layout, overlap, clipping, text size, contrast and
+touch targets. Text a player can't read counts as at least a major finding. Some models
+only accept a few images per request, so the gallery is also tiled into labelled
+contact sheets, nine screenshots to a page.
+
+## Proof: a fully local run
+
+The first real test was the one from the original pitch: Qwen, locally, no API. I ran
+the Godot persona on Qwen 4 35B-A3B through llama.cpp on the Spark. It edited the scene
+only through the MCP editor tools. Its first `check` failed honestly, with
+`Function assert_false() not found`, and it fixed that. It finished with six GdUnit4
+tests passing, three browser journeys passing on the exact build it had exported, and a
+Linux export that booted.
+
+Qwen can't see images, so it did the right thing and said the visual review was pending
+for a person. (Claude did the looking.)
+
+## Hooray Racing
+
+Next was a real game. I told my Claude Code session to drive HoorayHarness instead of
+writing the game itself:
+
+> Then drive HoorayHarness to prototype a mario kart inspired racing game. Only 1 map is
+> fine. Lets only have 4 characters. You dont have to have AI controlled characters in the
+> initial mvp. Have a racer startz then they do 3 laps around the course. And there's
+> obstacles and powerups on the course. [...] Test end to end and make fixes to
+> HoorayHarness if issues come up.
+>
+> See if we can build it as headlessly as possible for as long as we can. You want e2e
+> tests in the browser to mark it done.
+
+Followed quickly by:
+
+> Make it be a programmer humor themed racing game
+
+> Yes inspired but nothing taken from mario kart or nintendo. We dont wanna get in trouble
+
+Building a real game shook out a pile of harness bugs: Xvfb inside the sandbox, the
+verify loop running the Godot gates, the screenshot reviewer, and editors left running
+after a work run ended. That was the point. Then I asked for mobile:
+
+> Part 3 of the racing game is that it should work in mobile web as well as desktop.
+> Dimensions should shift. Mobile will need controls on screen. Desktop can use keyboard
+
+And after I actually played it:
+
+> I played the game. Its good. I was expecting it to be 3d.
+
+So it's 3D now.
+
+![A teal kart rounding a curve in Hooray Racing, with lap time and standings](/assets/images/blog/hooray-harness-godot/racing-lap.png)
+
+## Sunbreak
+
+For the second game I skipped Claude Code entirely and asked the harness directly, from
+my phone:
+
+![The Sunbreak prompt in the HoorayHarness chat on my phone](/assets/images/blog/hooray-harness-godot/sunbreak-prompt.png)
+
+The sun it mentions is HoorayHarness's own app icon:
+
+<img src="/assets/images/blog/hooray-harness-godot/hooray-harness-icon.jpg" alt="HoorayHarness's smiling sun app icon" width="180" style="display:block;margin:1.5rem auto;border-radius:1.5rem" />
+
+After reviewing the plan, I added two rules and left:
+
+> Lets shift left. Lets do as much headless fast testing as possible. Lets do e2e tests
+> when we add major features
+
+> Ok build it. Make pragmatic staff engineer level decisions. I'm leaving so you should
+> build on your own. [...] I want the finished product. You wont be able to Test an ios
+> app so it's the web build that is imperative
+
+About twelve and a half hours of wall-clock time later, there was a finished game: fifteen
+stages across three worlds, four weapons that unlock as you level, a boss every fifth
+stage, and a speed toggle for when you're feeling impatient. It's all playable with one
+thumb.
+
+![Sunbreak's first wave: a smiling sun in the middle of its garden](/assets/images/blog/hooray-harness-godot/sunbreak-wave.png)
+
+## What I learned
+
+- **Make "done" mean something a machine can check.** The persona isn't smart because it
+  knows Godot. It's useful because it can't call anything finished until four gates say
+  so, and it has to quote them.
+- **Test the build, not the project.** The web gate runs the exported game in a real
+  browser, hash-checked. A lot of "it works on my machine" lives in the gap between the
+  editor and the export.
+- **Be honest about what tests can't see.** Pixels and asserts don't know if a game is
+  fun. The harness screenshots everything, critiques what it can, and says plainly when
+  a person still needs to look.
+- **Real projects find real bugs.** Every fix that made the Godot tooling solid came from
+  asking the harness to build an actual game and watching where it tripped.
+
+Both games are on the [Games page](/games). Go race some AI karts or grow a garden. The
+harness tested them, but I'd still like to hear what it missed.
