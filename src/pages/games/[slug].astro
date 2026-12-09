@@ -107,7 +107,11 @@ const sections = [
     if (!frame || !intro) return;
     frame.src = frame.dataset.src ?? '';
     intro.remove();
-    frame.focus();
+    // On a touch screen a drag in the game also scrolls the page, sliding the game
+    // under the sticky header: pin the page at the top while the game runs.
+    window.scrollTo(0, 0);
+    if (coarse) document.documentElement.classList.add('playing');
+    frame.focus({ preventScroll: true });
   });
 </script>
 
@@ -121,6 +125,14 @@ const sections = [
   }
   .game-frame.portrait {
     width: min(100%, calc((100dvh - 4rem) * 9 / 16));
+  }
+  :global(html.playing),
+  :global(html.playing body) {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  .game-frame {
+    touch-action: none;
   }
   @media (min-width: 768px) {
     .game-frame.landscape {
