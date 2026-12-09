@@ -10,6 +10,7 @@
 <style>
 :root{--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#fbf7ed;color:#354c4c;font-family:system-ui,sans-serif}body{display:flex;justify-content:center}#game{position:relative;width:100%;max-width:560px;height:100%;height:100dvh}#canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}#loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:32px;background:#fbf7ed;pointer-events:none}#loading strong{font-size:38px;color:#756336}#loading p{line-height:1.6}#progress{accent-color:#e8b84f;width:240px;height:12px}.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}#error{max-width:340px;white-space:pre-wrap}
+@media (orientation:landscape){#game{max-width:none}}
 </style>
 <link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
@@ -70,7 +71,7 @@ window.sunbreakStorage = (() => {
 </script>
 <script src="/play/engine/godot.js"></script>
 <script>
-const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"/play/engine/godot","mainPack":"index.pck","experimentalVK":false,"fileSizes":{"index.pck":207144,"/play/engine/godot.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const config = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"/play/engine/godot","mainPack":"index.pck","experimentalVK":false,"fileSizes":{"index.pck":208392,"/play/engine/godot.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const canvas = document.getElementById('canvas');
 const engine = new Engine(config);
 engine.startGame({canvas,onProgress(current,total){const p=document.getElementById('progress');if(total>0){p.max=total;p.value=current}}}).then(()=>{document.getElementById('loading').style.display='none';canvas.focus()}).catch(error=>{document.getElementById('error').textContent='Could not load sunshine. Try a recent Safari or Chrome over HTTPS.\n'+String(error);console.error(error)});
