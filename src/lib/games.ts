@@ -43,7 +43,7 @@ export const games: Game[] = [
       'Pick one of three gifts between waves',
     ],
     image: '/assets/images/games/sunbreak.png',
-    imageAlt: 'Sunbreak title screen: a smiling sun above a Let’s shine button',
+    imageAlt: 'Two Sunbreak screens: the title screen and the first wave, a smiling sun ringed by its garden',
     orientation: 'portrait',
     background: '#faf6ec',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
