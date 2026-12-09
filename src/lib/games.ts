@@ -3,7 +3,12 @@ export interface Game {
   name: string;
   tagline: string;
   description: string;
-  controls: string[];
+  /** What a round asks of the player, in one sentence. */
+  goal: string;
+  /** Controls on a phone or tablet. */
+  touch: string[];
+  /** Controls with a keyboard and mouse. */
+  keyboard: string[];
   image: string;
   imageAlt: string;
   /** Portrait games play in a phone-shaped frame on wide screens. */
@@ -20,10 +25,20 @@ export const games: Game[] = [
     tagline: 'Three tracks. One team.',
     description:
       'A low-poly 3D kart racer: pick one of six racers, choose a circuit and race five AI karts over three laps, with office-themed items along the way.',
-    controls: [
-      'W / Up to accelerate, S / Down to brake or reverse',
-      'A / D or Left / Right to steer, Space to use your item',
-      'On a phone, touch pedals appear on screen',
+    goal: 'Race three laps against five AI karts. Drive through the numbered gates 1, 2, 3 in order, then cross the start line to finish a lap.',
+    touch: [
+      'Tap a racer, then a track',
+      'Hold LEFT or RIGHT with one thumb to steer',
+      'Hold GAS or BRAKE with the other thumb',
+      'Tap ITEM to use the power-up you picked up',
+      'Turn the phone sideways for a wider view',
+    ],
+    keyboard: [
+      'W or Up to accelerate',
+      'S or Down to brake, and to reverse when stopped',
+      'A / D or Left / Right to steer',
+      'Space to use your item',
+      'R after the finish to race again',
     ],
     image: '/assets/images/games/hooray-racing.png',
     imageAlt: 'A teal kart racing around a curve, with lap time and standings beside it',
@@ -37,10 +52,19 @@ export const games: Game[] = [
     tagline: 'Little sun. Big possibilities.',
     description:
       'A one-thumb roguelite: you are a smiling sun in the middle of a garden, with automatic weapons holding back waves of colorful clouds. Fifteen stages across three worlds.',
-    controls: [
-      'Aiming is automatic; drag to aim by hand',
-      'Sunburst pushes back nearby clouds',
+    goal: 'You are the sun. Your weapons fire on their own; keep the clouds away for twelve waves to clear a stage.',
+    touch: [
+      'Weapons aim themselves; drag on the garden to aim by hand',
+      'Tap Sunburst to push nearby clouds back',
+      'Tap 1× to speed up to 2× or 3×',
       'Pick one of three gifts between waves',
+    ],
+    keyboard: [
+      'Weapons aim themselves; drag with the mouse to aim by hand',
+      'Click Sunburst to push nearby clouds back',
+      'Click 1× to speed up to 2× or 3×',
+      'Click one of three gifts between waves',
+      'Escape to pause',
     ],
     image: '/assets/images/games/sunbreak.png',
     imageAlt: 'Two Sunbreak screens: the title screen and the first wave, a smiling sun ringed by its garden',
