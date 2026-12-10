@@ -24,14 +24,14 @@ export const games: Game[] = [
     name: 'Hooray Racing',
     tagline: 'Three tracks. One team.',
     description:
-      'A low-poly 3D kart racer: pick one of six racers, choose a circuit and race five AI karts over three laps, with office-themed items along the way.',
-    goal: 'Race three laps against five AI karts. Drive through the numbered gates 1, 2, 3 in order, then cross the start line to finish a lap.',
+      'A low-poly 3D kart racer: pick one of six racers, choose a circuit and race five AI karts over three laps, about a minute and a half per race, with office-themed items and obstacles along the way.',
+    goal: 'Race three laps against five AI karts. Drive through the numbered gates 1, 2, 3 in order, then cross the start line to finish a lap. Hitting the edge of the road slows you a little. On Cloud Region us-east the road floats above the clouds: drive off and you are put back at your last gate, held for 3 seconds.',
     touch: [
       'Tap a racer, then a track',
-      'Hold LEFT or RIGHT with one thumb to steer',
-      'Hold GAS or BRAKE with the other thumb',
-      'Tap ITEM to use the power-up you picked up',
-      'Turn the phone sideways for a wider view',
+      'Hold LEFT or RIGHT with your left thumb to steer',
+      'Hold GAS with your right thumb; BRAKE slows you, then reverses',
+      'Tap ITEM, above the pedals, to use the power-up you picked up',
+      'Turn the phone sideways for a wider view: the buttons move into one row along the bottom',
     ],
     keyboard: [
       'W or Up to accelerate',
