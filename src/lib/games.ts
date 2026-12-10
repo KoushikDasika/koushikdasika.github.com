@@ -22,9 +22,9 @@ export const games: Game[] = [
   {
     slug: 'hooray-racing',
     name: 'Hooray Racing',
-    tagline: 'Three tracks. One team.',
+    tagline: 'Four tracks. One team.',
     description:
-      'A low-poly 3D kart racer: pick one of six racers, choose a circuit and race five AI karts over three laps, about a minute and a half per race, with office-themed items and obstacles along the way.',
+      'A low-poly 3D kart racer: pick one of six racers, choose a circuit and race five AI karts over three laps, about a minute and a half per race, with office-themed items and obstacles along the way. The fourth circuit, Mount Compile, is a volcanic switchback climb: obsidian rocks stop you, lava pools spin you out, and ash vents slow you down.',
     goal: 'Race three laps against five AI karts. Drive through the numbered gates 1, 2, 3 in order, then cross the start line to finish a lap. Hitting the edge of the road slows you a little. On Cloud Region us-east the road floats above the clouds: drive off and you are put back at your last gate, held for 3 seconds.',
     touch: [
       'Tap a racer, then a track',
