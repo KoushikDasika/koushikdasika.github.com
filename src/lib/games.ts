@@ -72,6 +72,21 @@ export const games: Game[] = [
     background: '#faf6ec',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
   },
+  {
+    slug: 'catch-the-coin',
+    name: 'Catch the Coin',
+    tagline: 'A tiny game built by a local model.',
+    description:
+      'The smallest possible game: step right and catch the coin. HoorayHarness built it end to end with Qwen running on my own machine, as a proof that the Godot persona works without a frontier model.',
+    goal: 'Step right until you reach the gold coin. Each catch scores a point and sends the coin three steps further on.',
+    touch: ['Tap anywhere to take one step'],
+    keyboard: ['Space or Enter to take one step', 'Or click anywhere'],
+    image: '/assets/images/games/catch-the-coin.png',
+    imageAlt: 'A blue square and a gold coin on a gray lane, with the score in the corner',
+    orientation: 'landscape',
+    background: '#4d4d4d',
+    stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
+  },
 ];
 
 /** Where a game's web build is served from (public/play/<dir>/). */
