@@ -123,5 +123,9 @@ export const gamePrompts: Record<string, GamePrompt[]> = {
       model: "GPT-6.1 Sol, default effort",
       text: "The HUD text covers a large part of the screen so it's hard to see. Fix the HUD. The mountains pop up every few frames, which is jarring; make them scroll past smoothly. Add 2 more levels. Make enemies more frequent. Add stationary guns on the sides of the road that force you to dodge. The boss is too easy. Lean into bullet hell and contra style themes",
     },
+    {
+      model: "GPT-6.1 Sol, default effort",
+      text: "The overdrive should be the normal speed and overdrive should be even faster",
+    },
   ],
 };
