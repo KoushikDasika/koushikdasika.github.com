@@ -87,6 +87,30 @@ export const games: Game[] = [
     background: '#4d4d4d',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
   },
+  {
+    slug: 'overdrive',
+    name: 'Hooray Overdrive',
+    tagline: 'One highway. Four guns. Build your ride.',
+    description:
+      'A low-poly 3D motorbike rail shooter: choose one of five bikers with different stats and any of four weapons, then shoot and dodge down Cinder Pass through bursts of overdrive to the Warden boss. Pick random upgrades during each run and spend earned credits on permanent garage ranks. One level, keyboard-first, and silent for this MVP.',
+    goal: 'Survive a three-minute canyon highway, dodge orange barriers, collect repair and shield pickups, and destroy the Warden. Your bike travels forward automatically; you steer and shoot.',
+    touch: ['Keyboard required for this MVP. There are no touch riding controls yet.'],
+    keyboard: [
+      'Q / E or the garage dropdown to choose a biker; all five are free',
+      '1–4 or the weapon dropdown to choose your starting gun; all four are free',
+      'Enter to launch, or return to the garage after results',
+      'A / D or Left / Right to steer; forward travel is automatic',
+      'Hold Space to fire; 1–4 switches weapons during the ride',
+      'Shift to dodge in your steering direction (last direction when neutral)',
+      'Escape to pause or resume; leaving the tab or window pauses the run',
+      '1–3 or click to choose salvage upgrades between waves',
+    ],
+    image: '/assets/images/games/overdrive.png',
+    imageAlt: 'The Hooray Overdrive garage, with biker and starting weapon selectors over the low-poly canyon highway',
+    orientation: 'landscape',
+    background: '#172c46',
+    stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
+  },
 ];
 
 /** Where a game's web build is served from (public/play/<dir>/). */
