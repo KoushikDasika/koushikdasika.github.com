@@ -105,5 +105,10 @@ export const gamePrompts: Record<string, GamePrompt[]> = {
       via: 'claude-code',
       text: "I added hooray overdrive game. Make the controls more ergonomic for the phone. My fingers and hands are big. I'm using the iphone 18 pro max",
     },
+    { via: 'claude-code', text: 'Make sure the controls are ergonomic' },
+    {
+      via: 'claude-code',
+      text: "The text is covering a large part of the screen so it's hard to see. Lets fix the HUD. Also, the mountains in the env need a longer animation to look like were going past them. They are popping up every few frames so is jarring. [...]",
+    },
   ],
 };
