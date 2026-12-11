@@ -15,6 +15,13 @@ before(() => {
 const read = (file) => fs.readFileSync(file, 'utf8');
 const digest = (bytes, algorithm = 'sha256') => createHash(algorithm).update(bytes).digest('hex');
 const playDir = 'public/play/overdrive';
+const sourceCommit = '7f076011143174a4c0ab2d8b0f5f66535e22b817';
+const engineHashes = {
+  '.js': '33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba',
+  '.wasm': 'fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0',
+  '.audio.worklet.js': '5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3',
+  '.audio.position.worklet.js': 'be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8',
+};
 
 // Inspect the Godot 4.7 PCK directory and each indexed file's MD5. Searching
 // tokenized script bytes for words is not a reliable pack-content check.
@@ -59,8 +66,12 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.match(game.description, /five bikers/i);
   assert.match(game.description, /four weapons/i);
   assert.match(game.description, /Warden/);
-  assert.match(game.touch.join(' '), /keyboard required/i);
-  assert.match(game.touch.join(' '), /no touch riding controls/i);
+  assert.match(game.description, /wheeled road drones/i);
+  assert.match(game.description, /aircraft/i);
+  for (const control of [/garage/i, /swipe.*up/i, /left.*right.*pad/i, /hold.*fire/i, /dodge/i, /weapon/i, /pause/i, /salvage/i, /retry/i]) {
+    assert.match(game.touch.join(' '), control);
+  }
+  assert.doesNotMatch(game.touch.join(' '), /keyboard required|no touch riding controls/i);
   for (const control of ['Q / E', '1–4', 'Enter', 'A / D', 'Space', 'Shift', 'Escape', '1–3']) {
     assert.ok(game.keyboard.join(' ').includes(control), control);
   }
@@ -80,15 +91,24 @@ test('new Web shell uses unchanged shared-engine paths and accurate byte sizes',
   assert.deepEqual(config.gdextensionLibs, []);
   for (const ext of ['.js', '.wasm', '.audio.worklet.js', '.audio.position.worklet.js']) {
     assert.ok(fs.statSync(`public/play/engine/godot${ext}`).size > 0);
+    assert.equal(digest(fs.readFileSync(`public/play/engine/godot${ext}`)), engineHashes[ext], `shared engine unchanged: ${ext}`);
     assert.equal(fs.existsSync(`${playDir}/index${ext}`), false, 'no duplicate engine');
   }
 });
 
 test('PCK has valid resource integrity and excludes addons, test fixtures and reports', () => {
-  const entries = readPack(fs.readFileSync(`${playDir}/index.pck`));
+  const pack = fs.readFileSync(`${playDir}/index.pck`);
+  const html = read(`${playDir}/index.html`);
+  assert.ok(html.includes(`<meta name="overdrive-source" content="${sourceCommit}">`), 'exact source revision is recorded');
+  const recordedHash = html.match(/<meta name="overdrive-pack-sha256" content="([a-f0-9]{64})">/)?.[1];
+  assert.equal(recordedHash, digest(pack), 'staged pack matches its source-verified export receipt');
+  assert.notEqual(recordedHash, '905e59766ba40f50fd3cfc9f7435ff8756fb5a1eb92837b0744c760831823ead', 'not the obsolete keyboard-only pack');
+  const entries = readPack(pack);
   assert.ok(entries.includes('project.binary'));
   assert.ok(entries.includes('main.tscn.remap'));
   assert.ok(entries.some(name => name.startsWith('scripts/core/ride.')));
+  assert.ok(entries.some(name => name.startsWith('scripts/core/control_state.')), 'input ownership shipped');
+  assert.ok(entries.some(name => name.startsWith('scripts/presentation/touch_controls.')), 'phone controls shipped');
   for (const name of entries) {
     assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
   }
@@ -104,7 +124,9 @@ test('fresh Astro output lists Overdrive and preserves lazy instructions-first p
   assert.ok(!detail.includes(' src="/play/overdrive/"'), 'iframe only loads after Play');
   assert.ok(detail.includes('href="/play/overdrive/"'), 'full-screen link');
   assert.ok(detail.includes('data-play'));
-  assert.match(detail, /keyboard required/i);
+  assert.match(detail, /left.*right.*pad/i);
+  assert.match(detail, /hold.*fire/i);
+  assert.doesNotMatch(detail, /keyboard required|no touch riding controls/i);
   assert.ok(detail.includes('landscape'));
   assert.equal(digest(fs.readFileSync('dist/play/overdrive/index.pck')), digest(fs.readFileSync(`${playDir}/index.pck`)));
   const png = fs.readFileSync('public/assets/images/games/overdrive.png');

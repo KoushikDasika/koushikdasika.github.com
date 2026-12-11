@@ -92,9 +92,17 @@ export const games: Game[] = [
     name: 'Hooray Overdrive',
     tagline: 'One highway. Four guns. Build your ride.',
     description:
-      'A low-poly 3D motorbike rail shooter: choose one of five bikers with different stats and any of four weapons, then shoot and dodge down Cinder Pass through bursts of overdrive to the Warden boss. Pick random upgrades during each run and spend earned credits on permanent garage ranks. One level, keyboard-first, and silent for this MVP.',
+      'A low-poly 3D motorbike rail shooter: choose one of five bikers and any of four weapons, then fight wheeled road drones and elevated aircraft down Cinder Pass to the Warden boss. Steer with transparent phone controls or a keyboard, collect random run upgrades, and spend earned credits on permanent garage ranks. One highway level, and silent for this MVP.',
     goal: 'Survive a three-minute canyon highway, dodge orange barriers, collect repair and shield pickups, and destroy the Warden. Your bike travels forward automatically; you steer and shoot.',
-    touch: ['Keyboard required for this MVP. There are no touch riding controls yet.'],
+    touch: [
+      'Tap a biker and starting gun in the garage; all five bikers and four guns are free',
+      'Swipe the menu up to reach Launch Run or garage purchases',
+      'Hold the left/right D-pad at the bottom left to steer; forward travel is automatic',
+      'Hold FIRE with another finger while steering; tap DODGE when its cooldown is ready',
+      'Tap the numbered weapon buttons to switch guns, or PAUSE then Resume for a break',
+      'Tap salvage cards between waves; tap Garage after results to upgrade or retry',
+      'Use a recent WebGL 2 browser; physical-phone comfort and performance are not yet verified',
+    ],
     keyboard: [
       'Q / E or the garage dropdown to choose a biker; all five are free',
       '1–4 or the weapon dropdown to choose your starting gun; all four are free',
@@ -106,7 +114,7 @@ export const games: Game[] = [
       '1–3 or click to choose salvage upgrades between waves',
     ],
     image: '/assets/images/games/overdrive.png',
-    imageAlt: 'The Hooray Overdrive garage, with biker and starting weapon selectors over the low-poly canyon highway',
+    imageAlt: 'An Overdrive bike on the canyon highway with transparent left/right steering, Fire, Dodge and weapon controls',
     orientation: 'landscape',
     background: '#172c46',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
