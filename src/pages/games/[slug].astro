@@ -96,7 +96,7 @@ const sections = [
         </h2>
         <p class="text-sm text-muted-foreground mb-3">{game.goal}</p>
         {sections.map((section) => (
-          <div class="mb-3">
+          <div class="mb-3" data-kind={section.id}>
             <h3 class="text-xs font-semibold text-muted-foreground mb-1">{section.title}</h3>
             <ul class="text-sm text-muted-foreground space-y-1 list-disc pl-4">
               {section.lines.map((line) => <li>{line}</li>)}
@@ -132,13 +132,21 @@ const sections = [
   </main>
 </BaseLayout>
 
-<script>
-  // The device's own controls come first.
-  const coarse = window.matchMedia('(pointer: coarse)').matches;
-  const controls = document.querySelector('[data-controls]');
-  const keyboard = controls?.querySelector('[data-kind="keyboard"]');
-  if (controls && keyboard && !coarse) controls.prepend(keyboard);
+<style>
+  /* Show only the controls for this device: touch on a phone or tablet, keyboard otherwise. */
+  @media (pointer: coarse) {
+    [data-kind='keyboard'] {
+      display: none;
+    }
+  }
+  @media (pointer: fine) {
+    [data-kind='touch'] {
+      display: none;
+    }
+  }
+</style>
 
+<script>
   document.querySelector('[data-play]')?.addEventListener('click', () => {
     const frame = document.querySelector<HTMLIFrameElement>('iframe[data-src]');
     const intro = document.querySelector<HTMLElement>('[data-intro]');
