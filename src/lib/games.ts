@@ -93,7 +93,7 @@ export const games: Game[] = [
     tagline: 'One highway. Four guns. Build your ride.',
     description:
       'A low-poly 3D motorbike rail shooter: choose one of five bikers and any of four weapons, then fight wheeled road drones, elevated aircraft and roadside turrets across three highways, each ending in a multi-phase boss. Steer with transparent phone controls or a keyboard, collect random run upgrades, and spend earned credits on permanent garage ranks. Silent for now.',
-    goal: 'Ride three highways in order: Cinder Pass, Lumen Viaduct and Tempest Span. Each is a three-minute ride ending in its own boss, whose attacks change as its hull drops. Dodge each road's hazards and the bullets of the turrets beside the road, or shoot the turrets down. Collect green repair and blue shield pickups. Your bike travels forward automatically; you steer and shoot. The strip at the top shows H hull, +S shield, G gun, DOK when dodge is ready, and $ credits.',
+    goal: 'Ride three highways in order: Cinder Pass, Lumen Viaduct and Tempest Span. Each is a three-minute ride ending in its own boss, whose attacks change as its hull drops. Dodge each road\'s hazards and the bullets of the turrets beside the road, or shoot the turrets down. Collect green repair and blue shield pickups. Your bike travels forward automatically; you steer and shoot. The strip at the top shows H hull, +S shield, G gun, DOK when dodge is ready, and $ credits.',
     touch: [
       'Tap a biker and starting gun in the garage; all five bikers and four guns are free',
       'Swipe the menu up to reach Launch Run or garage purchases',
