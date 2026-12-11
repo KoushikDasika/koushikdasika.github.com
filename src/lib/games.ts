@@ -93,7 +93,7 @@ export const games: Game[] = [
     tagline: 'One highway. Four guns. Build your ride.',
     description:
       'A low-poly 3D motorbike rail shooter: choose one of five bikers and any of four weapons, then fight wheeled road drones and elevated aircraft down Cinder Pass to the Warden boss. Steer with transparent phone controls or a keyboard, collect random run upgrades, and spend earned credits on permanent garage ranks. One highway level, and silent for this MVP.',
-    goal: 'Survive a three-minute canyon highway, dodge orange barriers, collect repair and shield pickups, and destroy the Warden. Your bike travels forward automatically; you steer and shoot.',
+    goal: 'Survive a three-minute canyon highway, dodge orange barriers, collect green repair and blue shield pickups, and destroy the Warden. Your bike travels forward automatically; you steer and shoot. The strip at the top shows H hull, +S shield, G gun, DOK when dodge is ready, and $ credits.',
     touch: [
       'Tap a biker and starting gun in the garage; all five bikers and four guns are free',
       'Swipe the menu up to reach Launch Run or garage purchases',
