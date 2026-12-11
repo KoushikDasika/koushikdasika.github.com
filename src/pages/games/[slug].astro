@@ -2,7 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import { games, playUrl, type Game } from '@/lib/games';
-import { blogPost, gamePrompts, promptSources } from '@/lib/game-prompts';
+import { blogPost, gamePrompts } from '@/lib/game-prompts';
 
 export function getStaticPaths() {
   return games.map((game) => ({ params: { slug: game.slug }, props: { game } }));
@@ -111,14 +111,14 @@ const sections = [
         <h2 id="made-heading" class="text-xl font-bold tracking-tight">How it was made</h2>
         <p class="text-muted-foreground mt-2 leading-relaxed">
           HoorayHarness built this game with its Godot persona, testing it end to end on a
-          headless machine. These are the prompts that made it, oldest first, typos and all.
+          headless machine. These are the prompts I typed into HoorayHarness, oldest first, typos and all.
           <a href={blogPost} class="text-primary hover:underline">Read how the Godot persona works →</a>
         </p>
         <ol class="mt-6 space-y-4">
-          {prompts.map((prompt, index) => (
+          {prompts.map((prompt) => (
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                {index === 0 ? 'First prompt' : 'Follow-up'} · {promptSources[prompt.via]}
+                {prompt.first ? 'First prompt' : 'Follow-up'}
               </p>
               <blockquote class="mt-1 border-l-2 border-primary/60 pl-4 text-sm leading-relaxed whitespace-pre-line">
                 {prompt.text}
