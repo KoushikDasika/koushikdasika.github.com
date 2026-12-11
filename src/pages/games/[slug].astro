@@ -112,8 +112,6 @@ const sections = [
         <p class="text-muted-foreground mt-2 leading-relaxed">
           HoorayHarness built this game with its Godot persona, testing it end to end on a
           headless machine. These are the prompts I typed into HoorayHarness, oldest first, typos and all.
-          {prompts.some((prompt) => prompt.claudeCode) &&
-            ' The ones marked Claude Code I gave to Claude Code, which drove HoorayHarness for me.'}
           <a href={blogPost} class="text-primary hover:underline">Read how the Godot persona works →</a>
         </p>
         <ol class="mt-6 space-y-4">
@@ -121,7 +119,6 @@ const sections = [
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                 {prompt.first ? 'First prompt' : 'Follow-up'}
-                {prompt.claudeCode && ' · Claude Code'}
               </p>
               <blockquote class="mt-1 border-l-2 border-primary/60 pl-4 text-sm leading-relaxed whitespace-pre-line">
                 {prompt.text}
