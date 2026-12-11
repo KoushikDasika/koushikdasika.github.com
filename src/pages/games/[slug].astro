@@ -37,6 +37,12 @@ const sections = [
         <div class="w-full max-w-md my-auto rounded-2xl border border-border bg-card text-card-foreground shadow-xl p-5 sm:p-6">
           <h1 class="text-2xl font-bold tracking-tight">{game.name}</h1>
           <p class="text-sm text-muted-foreground mt-1">{game.tagline}</p>
+          <p class="text-sm mt-2 flex flex-wrap gap-x-4 gap-y-1">
+            {prompts.length > 0 && (
+              <a href="#how-it-was-made" class="text-primary hover:underline">The prompts that made it ↓</a>
+            )}
+            <a href={blogPost} class="text-primary hover:underline">How HoorayHarness built it →</a>
+          </p>
           <p class="mt-4 leading-relaxed">{game.goal}</p>
 
           <div class="mt-4 flex flex-col gap-4" data-controls>
@@ -101,7 +107,7 @@ const sections = [
     </section>
 
     {prompts.length > 0 && (
-      <section class="max-w-3xl mx-auto px-4 pb-12" aria-labelledby="made-heading">
+      <section id="how-it-was-made" class="max-w-3xl mx-auto px-4 pb-12 scroll-mt-20" aria-labelledby="made-heading">
         <h2 id="made-heading" class="text-xl font-bold tracking-tight">How it was made</h2>
         <p class="text-muted-foreground mt-2 leading-relaxed">
           HoorayHarness built this game with its Godot persona, testing it end to end on a
