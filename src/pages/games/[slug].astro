@@ -119,6 +119,7 @@ const sections = [
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                 {prompt.first ? 'First prompt' : 'Follow-up'}
+                <span class="font-normal normal-case tracking-normal"> · {prompt.model}</span>
               </p>
               <blockquote class="mt-1 border-l-2 border-primary/60 pl-4 text-sm leading-relaxed whitespace-pre-line">
                 {prompt.text}
