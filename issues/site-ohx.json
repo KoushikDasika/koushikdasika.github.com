@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-12T21:55:50Z",
   "created": "2026-12-12T21:46:04Z",
   "description": "### Why\nUser requests: \"Rebuild and publish the pixel fill game\". Previous catalog integration PR #42 is confirmed merged; this request is a fresh game rebuild/publication, not a redesign.\n\n### Files\n- public/play/pixel-fill/ and export-receipt.md\n- scripts/add-godot-game.mjs and scripts/overdrive.test.mjs\n- Source repository KoushikDasika/hooray_racing, games/pixel-fill/game\n- Read package.json, tsconfig.json, astro.config.mjs, deployment workflow and catalog integration before changes.\n\n### Action items\n1. In isolated worktree based on latest default branch, resolve current authoritative Pixel Fill source commit. Acquire source through permitted GitHub access; do not silently reuse stale ignored sources.\n2. Rebuild Web export with pinned Godot toolchain and stage using existing script. Preserve shared engine compatibility and other games; do not redesign gameplay.\n3. Update provenance receipt with actual source, toolchain, asset hashes and gate results. Prior waiver is historical, not a waiver for this run. Update regression tests to prove fresh assets and catalog/detail/play integration without fabricating prompt history.\n4. Deliver verified build in regular PR against default branch. Check publication/deployment evidence separately; do not claim live availability from PR creation. Report if merge/deployment needs operator action.\n\n### Verification\nRun appropriate Godot checks and available tests, then project gates via verify: TypeScript, npm test, fresh npm build. Verify catalog, detail and playable route separately during verification phase, including browser smoke where permitted.\n\n### Acceptance\n- Fresh Pixel Fill Web build from identified current source is staged with accurate provenance.\n- Catalog/detail routes still expose working play link and other games are preserved.\n- Required gates pass and verified changes are committed, pushed and linked in a regular PR by orchestrator.\n- Deployment/live status is evidenced independently or explicitly reported unconfirmed; no permission bypass.",
   "id": "site-ohx",
@@ -13,8 +14,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Rebuild and publish Pixel Fill from current game source",
   "type": "task",
-  "updated_at": "2026-12-12T21:55:49Z"
+  "updated_at": "2026-12-12T21:55:50Z"
 }
