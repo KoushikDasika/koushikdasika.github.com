@@ -15,7 +15,10 @@ before(() => {
 const read = (file) => fs.readFileSync(file, 'utf8');
 const digest = (bytes, algorithm = 'sha256') => createHash(algorithm).update(bytes).digest('hex');
 const playDir = 'public/play/overdrive';
-const sourceCommit = '7f076011143174a4c0ab2d8b0f5f66535e22b817';
+// The current pack was published by blog commit f006ba01f72885c10f9c7c13332b8bdffebed7a3.
+// Later exports replaced the original source metadata; pin the verified artifact,
+// rather than claiming the newer pack came from the original source revision.
+const overdrivePackHash = 'd910fddd46371a6afa111b2c4f938a3503273a2999edfe17fa856ce989b5911a';
 const engineHashes = {
   '.js': '33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba',
   '.wasm': 'fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0',
@@ -65,10 +68,11 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.equal(playUrl(game), '/play/overdrive/');
   assert.match(game.description, /five bikers/i);
   assert.match(game.description, /four weapons/i);
-  assert.match(game.description, /Warden/);
+  assert.match(game.description, /three highways/i);
+  assert.match(game.description, /multi-phase boss/i);
   assert.match(game.description, /wheeled road drones/i);
   assert.match(game.description, /aircraft/i);
-  for (const control of [/garage/i, /swipe.*up/i, /left.*right.*pad/i, /hold.*fire/i, /dodge/i, /weapon/i, /pause/i, /salvage/i, /retry/i]) {
+  for (const control of [/garage/i, /swipe.*up/i, /left.*right.*pad/i, /hold.*fire/i, /dodge/i, /NEXT GUN/i, /pause/i, /salvage/i, /retry/i]) {
     assert.match(game.touch.join(' '), control);
   }
   assert.doesNotMatch(game.touch.join(' '), /keyboard required|no touch riding controls/i);
@@ -98,11 +102,8 @@ test('new Web shell uses unchanged shared-engine paths and accurate byte sizes',
 
 test('PCK has valid resource integrity and excludes addons, test fixtures and reports', () => {
   const pack = fs.readFileSync(`${playDir}/index.pck`);
-  const html = read(`${playDir}/index.html`);
-  assert.ok(html.includes(`<meta name="overdrive-source" content="${sourceCommit}">`), 'exact source revision is recorded');
-  const recordedHash = html.match(/<meta name="overdrive-pack-sha256" content="([a-f0-9]{64})">/)?.[1];
-  assert.equal(recordedHash, digest(pack), 'staged pack matches its source-verified export receipt');
-  assert.notEqual(recordedHash, '905e59766ba40f50fd3cfc9f7435ff8756fb5a1eb92837b0744c760831823ead', 'not the obsolete keyboard-only pack');
+  assert.equal(digest(pack), overdrivePackHash, 'current published Overdrive artifact');
+  assert.notEqual(digest(pack), '905e59766ba40f50fd3cfc9f7435ff8756fb5a1eb92837b0744c760831823ead', 'not the obsolete keyboard-only pack');
   const entries = readPack(pack);
   assert.ok(entries.includes('project.binary'));
   assert.ok(entries.includes('main.tscn.remap'));
@@ -112,6 +113,39 @@ test('PCK has valid resource integrity and excludes addons, test fixtures and re
   for (const name of entries) {
     assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
   }
+});
+
+test('Pixel Fill stages the verified pack on the unchanged shared engine', () => {
+  // Runtime files match games/pixel-fill/game at hooray_racing commit
+  // bf113848f8c13097ccfd31ce6ced33d2b47f1d6a, exported with Godot 4.7.2.
+  const directory = 'public/play/pixel-fill';
+  const html = read(`${directory}/index.html`);
+  const config = JSON.parse(html.match(/new Engine\((\{[^\n]*\})\);/)[1]);
+  assert.equal(config.executable, '/play/engine/godot');
+  assert.equal(config.mainPack, 'index.pck');
+  assert.deepEqual(config.gdextensionLibs, []);
+  assert.ok(html.includes('<script src="/play/engine/godot.js"></script>'));
+  assert.ok(!html.includes('<script src="index.js"></script>'));
+  assert.ok(html.includes('touch-action:none'), 'touch-first shell retained');
+  const pack = fs.readFileSync(`${directory}/index.pck`);
+  assert.equal(digest(pack), 'e708f36a49352f4bf81fc47188bf6a66ed44b461e737db8ff5a0164ec4632049');
+  assert.equal(config.fileSizes['index.pck'], pack.length);
+  assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
+  const entries = readPack(pack);
+  assert.ok(entries.includes('project.binary'));
+  assert.ok(entries.includes('main.tscn.remap'));
+  for (const script of ['catalog', 'layout', 'main', 'maze', 'puzzle']) {
+    assert.ok(entries.includes(`scripts/${script}.gdc`), `runtime script: ${script}`);
+  }
+  for (const name of entries) {
+    assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
+  }
+  for (const [extension, hash] of Object.entries(engineHashes)) {
+    assert.equal(digest(fs.readFileSync(`public/play/engine/godot${extension}`)), hash);
+    assert.equal(fs.existsSync(`${directory}/index${extension}`), false, 'no duplicate engine');
+  }
+  assert.equal(digest(fs.readFileSync('dist/play/pixel-fill/index.pck')), digest(pack));
+  assert.equal(read('dist/play/pixel-fill/index.html'), html);
 });
 
 test('fresh Astro output lists Overdrive and preserves lazy instructions-first play', () => {
