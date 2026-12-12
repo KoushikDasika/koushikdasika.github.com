@@ -61,7 +61,7 @@ function readPack(bytes) {
 }
 
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
-  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive']);
+  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill']);
   const game = games.find(game => game.slug === 'overdrive');
   assert.equal(game.name, 'Hooray Overdrive');
   assert.equal(game.orientation, 'landscape');
@@ -146,6 +146,52 @@ test('Pixel Fill stages the verified pack on the unchanged shared engine', () =>
   }
   assert.equal(digest(fs.readFileSync('dist/play/pixel-fill/index.pck')), digest(pack));
   assert.equal(read('dist/play/pixel-fill/index.html'), html);
+});
+
+test('Pixel Fill is discoverable with accurate controls and lazy detail-page play', () => {
+  const game = games.find(game => game.slug === 'pixel-fill');
+  assert.ok(game);
+  assert.equal(game.name, 'Hooray! Pixel Fill');
+  assert.equal(game.orientation, 'portrait');
+  assert.equal(game.background, '#142b40');
+  assert.equal(playUrl(game), '/play/pixel-fill/');
+  assert.match(game.description, /ten pictures and four difficulties/i);
+  assert.match(game.description, /randomly generated/i);
+  assert.match(game.goal, /one matching pixel/i);
+  for (const control of [/drag/i, /arrow/i, /tap.*repeatedly/i, /Restart/, /Menu/]) {
+    assert.match(game.touch.join(' '), control);
+  }
+  for (const control of [/click and drag/i, /click.*repeatedly/i, /Escape/, /not the keyboard/i]) {
+    assert.match(game.keyboard.join(' '), control);
+  }
+
+  const listing = read('dist/games/index.html');
+  for (const entry of games) {
+    assert.ok(listing.includes(`href="/games/${entry.slug}"`), `listed: ${entry.slug}`);
+    assert.ok(fs.existsSync(`dist/games/${entry.slug}/index.html`), `detail route: ${entry.slug}`);
+  }
+  assert.ok(listing.includes(`src="${game.image}"`));
+  assert.ok(listing.includes(game.imageAlt));
+  const cover = read(`public${game.image}`);
+  assert.match(cover, /<svg[^>]+viewBox="0 0 800 450"/);
+  assert.match(cover, /[Cc]over illustration/);
+  assert.equal(read(`dist${game.image}`), cover, 'cover ships with the catalog');
+
+  const detail = read('dist/games/pixel-fill/index.html');
+  assert.ok(detail.includes(game.name));
+  assert.match(detail, /class="[^"]*portrait/);
+  assert.ok(detail.includes('data-src="/play/pixel-fill/"'));
+  assert.ok(!detail.includes(' src="/play/pixel-fill/"'), 'no engine download before Play');
+  assert.ok(detail.includes('href="/play/pixel-fill/"'), 'full-screen play link');
+  assert.ok(detail.includes('data-play'));
+  assert.ok(detail.includes('data-kind="touch"'));
+  assert.ok(detail.includes('data-kind="keyboard"'));
+  assert.match(detail, /tap.*repeatedly/i);
+  assert.match(detail, /not the keyboard/i);
+  assert.ok(!detail.includes('id="how-it-was-made"'), 'no invented prompt history');
+  assert.ok(!detail.includes('href="#how-it-was-made"'), 'no dead prompt-history link');
+  assert.ok(detail.includes('href="/blog/hooray-harness-godot/"'), 'general harness article stays available');
+  assert.ok(fs.existsSync('dist/play/pixel-fill/index.html'), 'play link has a shipped target');
 });
 
 test('fresh Astro output lists Overdrive and preserves lazy instructions-first play', () => {

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Pixel Fill</title>
+  <desc id="desc">Cover illustration of a pixel heart and colored pieces in a maze, using the game's colors.</desc>
+  <rect width="800" height="450" fill="#142b40"/>
+  <text x="56" y="65" fill="#79dfbd" font-family="sans-serif" font-size="30" font-weight="bold">PIXEL / FILL</text>
+  <rect x="56" y="100" width="288" height="288" rx="12" fill="#fff0d5"/>
+  <g transform="translate(68 112) scale(22)" shape-rendering="crispEdges">
+    <rect width="12" height="12" fill="#273d59"/>
+    <path fill="#c83d61" d="M2 1h2v1H2z M8 1h2v1H8z M1 2h4v1H1z M7 2h4v1H7z M0 3h12v3H0z M1 6h10v1H1z M2 7h8v1H2z M3 8h6v1H3z M4 9h4v1H4z M5 10h2v1H5z"/>
+    <path fill="#ff8caa" d="M2 2h2v1H2z M8 2h2v1H8z M1 3h4v1H1z M7 3h4v1H7z M1 4h10v2H1z M2 6h8v1H2z M3 7h6v1H3z M4 8h4v1H4z M5 9h2v1H5z"/>
+  </g>
+  <rect x="420" y="100" width="324" height="288" rx="12" fill="#f5deb4" stroke="#e0bf8e" stroke-width="8"/>
+  <rect x="428" y="108" width="96" height="80" rx="8" fill="#bed8ba"/>
+  <path d="m460 143 16-16 16 16m-16-16v42" fill="none" stroke="#447065" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M528 104v92h108m-108 0v92H424m212-92v92h104m-212 0v96" fill="none" stroke="#a8805e" stroke-width="5"/>
+  <rect x="438" y="212" width="76" height="60" rx="12" fill="#ff8caa"/>
+  <rect x="546" y="308" width="72" height="60" rx="12" fill="#273d59"/>
+  <rect x="654" y="212" width="72" height="60" rx="12" fill="#c83d61"/>
+  <path d="M452 224h48m60 96h44m64-96h44" stroke="#fff1d8" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+</svg>

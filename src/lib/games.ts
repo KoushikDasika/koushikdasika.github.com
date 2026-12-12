@@ -123,6 +123,33 @@ export const games: Game[] = [
     background: '#172c46',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
   },
+  {
+    slug: 'pixel-fill',
+    name: 'Hooray! Pixel Fill',
+    tagline: 'Slide a color. Fill a picture.',
+    description:
+      'A colorful maze-and-pixel-art puzzle: guide colored pieces through a maze to fill a picture one pixel at a time. Choose from ten pictures and four difficulties, from Easy to Expert, or try a randomly generated picture.',
+    goal: 'Fill every pixel of the picture. Drag a colored piece through the maze to an arrow at the top to fill one matching pixel, then tap the piece there to keep filling. A piece disappears when its color supply is used up.',
+    touch: [
+      'Tap < or > to choose a picture, then choose Easy, Medium, Hard or Expert',
+      'Tap Play picture for the selected picture, or Play random for a generated one',
+      'Drag a colored piece along the maze passages to a top arrow; walls block movement',
+      'Tap the piece at the arrow repeatedly to fill matching pixels until it disappears',
+      'Tap Restart to reset the same puzzle, or Menu to change picture or difficulty',
+    ],
+    keyboard: [
+      'Use the mouse to click < or > and choose a difficulty, then click Play picture or Play random',
+      'Click and drag a colored piece through the maze to a top arrow',
+      'Click the piece at the arrow repeatedly to fill matching pixels until it disappears',
+      'Click Restart to reset the same puzzle; click Menu or press Escape to return to the menu',
+      'Pieces move with the mouse, not the keyboard',
+    ],
+    image: '/assets/images/games/pixel-fill.svg',
+    imageAlt: 'Pixel Fill cover illustration: a pink pixel heart beside colored maze pieces and an exit arrow',
+    orientation: 'portrait',
+    background: '#142b40',
+    stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
+  },
 ];
 
 /** Where a game's web build is served from (public/play/<dir>/). */
