@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-12T14:45:01Z",
@@ -7,8 +7,8 @@
   "id": "site-zkh",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Publish Pixel Fill game to blog and deploy",
   "type": "task",
-  "updated_at": "2026-12-12T14:45:01Z"
+  "updated_at": "2026-12-12T14:45:08Z"
 }
