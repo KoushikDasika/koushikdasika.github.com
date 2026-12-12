@@ -128,7 +128,7 @@ test('Pixel Fill stages the verified pack on the unchanged shared engine', () =>
   assert.ok(!html.includes('<script src="index.js"></script>'));
   assert.ok(html.includes('touch-action:none'), 'touch-first shell retained');
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), '9799ebcb66e7c4f1ba290c3552e13000ce474ef24dbe44cd2d32f4dd924a01f1');
+  assert.equal(digest(pack), '2748f115d49e98eb2f8dbd9dd3926ebd2d1ca58d3ce36571eee388f25bbd7e0f');
   assert.equal(config.fileSizes['index.pck'], pack.length);
   assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
   const entries = readPack(pack);
