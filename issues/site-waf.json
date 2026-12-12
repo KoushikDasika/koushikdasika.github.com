@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-12T22:42:00Z",
@@ -7,8 +7,8 @@
   "id": "site-waf",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Add varied containers and flowing sand physics to Pixel Fill",
   "type": "feature",
-  "updated_at": "2026-12-12T22:42:00Z"
+  "updated_at": "2026-12-12T22:42:10Z"
 }
