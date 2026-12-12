@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-12T14:45:01Z",
+  "description": "Publish games/pixel-fill/game from KoushikDasika/hooray_racing main in isolated worktree branch add-pixel-fill. Obtain genuine Godot 4.7.2 single-threaded Web export; stop if unavailable. Preserve layout and controls. Run required Godot check/test/smoke/web/export gates and report actual results plus source/export provenance. Confirm index.html,index.js,index.wasm,index.pck and exclude tests/e2e/addons/gdUnit4 from pack. From blog root run node scripts/add-godot-game.mjs \u003cexport-dir\u003e pixel-fill. Verify staged HTML loads /play/engine/godot.js with executable /play/engine/godot and mainPack index.pck. Compare engine bytes; stage engine only if genuinely different. Commit only public/play/pixel-fill and necessary engine differences, no source build output or development files. Verify blog. Push add-pixel-fill, open regular PR against master. Never direct-push master or force-push. User requests deployment: use authorized merge workflow without bypassing protections, verify deploy.yml success and live /play/pixel-fill; otherwise report awaiting merge/deployment honestly. Deliver PR, gate receipts, engine comparison and deployment status.",
+  "id": "site-zkh",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Publish Pixel Fill game to blog and deploy",
+  "type": "task",
+  "updated_at": "2026-12-12T14:45:01Z"
+}
