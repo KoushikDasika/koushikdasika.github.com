@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#142b40">
+<meta name="description" content="A colorful sliding maze puzzle. Ten tiny pictures and endless solvable random puzzles.">
+<title>Hooray! Pixel Fill</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#142b40;color:#fff1d8;font-family:system-ui,sans-serif}#canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}#loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#142b40;padding:24px}strong{font-size:36px;color:#79dfbd}progress{accent-color:#ff917e;width:240px}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style><link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+</head><body>
+<canvas id="canvas" tabindex="0" aria-label="Pixel Fill. Drag colored blocks along maze corridors to the arrows. Entering an arrow collects one pixel. Tap the parked block for each additional pixel. Blocks disappear at 100 percent.">WebGL 2 is needed to play.</canvas>
+<div id="pixel-status" class="sr-only" role="status" aria-live="polite">Loading</div>
+<div id="loading"><strong>PIXEL / FILL</strong><p>A little color is on its way.</p><progress id="progress"></progress><p id="error"></p></div>
+<script src="/play/engine/godot.js"></script><script>
+const engine = new Engine({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"/play/engine/godot","mainPack":"index.pck","experimentalVK":false,"fileSizes":{"index.pck":27924,"/play/engine/godot.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});
+const canvas = document.getElementById('canvas');
+engine.startGame({canvas,onProgress(current,total){const p=document.getElementById('progress');if(total>0){p.max=total;p.value=current}}}).then(()=>{document.getElementById('loading').style.display='none';canvas.focus()}).catch(error=>{document.getElementById('error').textContent='Could not load. Try a recent Safari or Chrome over HTTPS. '+String(error);console.error(error)});
+</script></body></html>
+
