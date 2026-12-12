@@ -117,7 +117,7 @@ test('PCK has valid resource integrity and excludes addons, test fixtures and re
 
 test('Pixel Fill stages the verified pack on the unchanged shared engine', () => {
   // Runtime files match games/pixel-fill/game at hooray_racing commit
-  // bf113848f8c13097ccfd31ce6ced33d2b47f1d6a, exported with Godot 4.7.2.
+  // a9f2e1c31207c747edb6567fbffaaa3b5d340b3f, exported with Godot 4.7.2.
   const directory = 'public/play/pixel-fill';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/new Engine\((\{[^\n]*\})\);/)[1]);
@@ -128,13 +128,20 @@ test('Pixel Fill stages the verified pack on the unchanged shared engine', () =>
   assert.ok(!html.includes('<script src="index.js"></script>'));
   assert.ok(html.includes('touch-action:none'), 'touch-first shell retained');
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), 'e708f36a49352f4bf81fc47188bf6a66ed44b461e737db8ff5a0164ec4632049');
+  assert.equal(digest(pack), '1d000dd9809c81de713ee4337d5bac62ef8f3d2ed8ce558d2207fe314f1a75c3');
+  assert.notEqual(digest(pack), 'e708f36a49352f4bf81fc47188bf6a66ed44b461e737db8ff5a0164ec4632049', 'not the obsolete maze/tapping pack');
+  const receipt = read(`${directory}/export-receipt.md`);
+  assert.ok(receipt.includes('a9f2e1c31207c747edb6567fbffaaa3b5d340b3f'), 'pinned source provenance');
+  assert.ok(receipt.includes(digest(pack)), 'receipt identifies this rebuilt artifact');
+  assert.match(html, /top edge automatically absorb matching picture pixels/);
+  assert.match(html, /Full tiles pop at 100 percent/);
   assert.equal(config.fileSizes['index.pck'], pack.length);
   assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
   const entries = readPack(pack);
   assert.ok(entries.includes('project.binary'));
   assert.ok(entries.includes('main.tscn.remap'));
-  for (const script of ['catalog', 'layout', 'main', 'maze', 'puzzle']) {
+  assert.ok(!entries.some(name => name.startsWith('scripts/maze.')), 'obsolete maze generator is not shipped');
+  for (const script of ['catalog', 'layout', 'main', 'puzzle']) {
     assert.ok(entries.includes(`scripts/${script}.gdc`), `runtime script: ${script}`);
   }
   for (const name of entries) {
@@ -157,11 +164,13 @@ test('Pixel Fill is discoverable with accurate controls and lazy detail-page pla
   assert.equal(playUrl(game), '/play/pixel-fill/');
   assert.match(game.description, /ten pictures and four difficulties/i);
   assert.match(game.description, /randomly generated/i);
-  assert.match(game.goal, /one matching pixel/i);
-  for (const control of [/drag/i, /arrow/i, /tap.*repeatedly/i, /Restart/, /Menu/]) {
+  assert.match(game.goal, /[Ee]mpty the picture/);
+  assert.match(game.goal, /automatically absorb matching pixels/);
+  assert.match(game.goal, /pops at 100%/);
+  for (const control of [/drag/i, /adjacent empty spaces/i, /top edge/i, /automatically absorb/i, /Restart/, /Menu/]) {
     assert.match(game.touch.join(' '), control);
   }
-  for (const control of [/click and drag/i, /click.*repeatedly/i, /Escape/, /not the keyboard/i]) {
+  for (const control of [/click and drag/i, /automatically absorb/i, /Escape/, /not the keyboard/i]) {
     assert.match(game.keyboard.join(' '), control);
   }
 
@@ -186,7 +195,9 @@ test('Pixel Fill is discoverable with accurate controls and lazy detail-page pla
   assert.ok(detail.includes('data-play'));
   assert.ok(detail.includes('data-kind="touch"'));
   assert.ok(detail.includes('data-kind="keyboard"'));
-  assert.match(detail, /tap.*repeatedly/i);
+  assert.match(detail, /automatically absorb matching picture pixels/i);
+  assert.match(detail, /pop at 100%/);
+  assert.doesNotMatch(detail, /maze passages|walls block|top arrow|tap.*repeatedly|click.*repeatedly/i);
   assert.match(detail, /not the keyboard/i);
   assert.ok(!detail.includes('id="how-it-was-made"'), 'no invented prompt history');
   assert.ok(!detail.includes('href="#how-it-was-made"'), 'no dead prompt-history link');
