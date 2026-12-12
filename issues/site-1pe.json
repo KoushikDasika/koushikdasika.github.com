@@ -6,9 +6,15 @@
   "description": "### Why\nUser cannot find Pixel Fill after merged PR #41. The playable export exists under public/play/pixel-fill/, but src/lib/games.ts has no Pixel Fill entry, so the normal catalog and detail flow omit it.\n\n### Files\n- src/lib/games.ts\n- scripts/overdrive.test.mjs\n- Read src/lib/game-prompts.ts and existing game listing/detail components; modify only if needed for missing-history handling.\n- Add an appropriate cover under public/assets/images/games/ only if needed; inspect existing published assets first.\n- Read package.json, tsconfig.json, astro.config.mjs and public/play/pixel-fill/export-receipt.md.\n\n### Action items\n1. Inspect the latest default branch and actual Pixel Fill game/source for accurate description, controls and orientation.\n2. Add Pixel Fill to the catalog using existing conventions so the listing and normal detail route expose /play/pixel-fill/.\n3. Handle absent prompt history honestly; never fabricate prompts or model/effort metadata.\n4. Add regression tests proving catalog inclusion, generated detail route and correct play link. Preserve other games.\n\n### Verification\nRun verify with changed files and tests, including project gates: npx tsc --noEmit, npm run build, npm test.\n\n### Acceptance\n- [ ] Pixel Fill appears alongside the other games.\n- [ ] Its normal detail route builds and links to the existing playable export.\n- [ ] Metadata and controls match the actual game and prompt history is not invented.\n- [ ] Regression tests and project checks pass; a regular PR is delivered against the default branch.",
   "id": "site-1pe",
   "labels": [],
+  "comments": [
+    {
+      "text": "Published https://github.com/KoushikDasika/koushikdasika.github.com/pull/42\ngit branch --show-current: {:ok, \"hh/site-1pe\"}\ngit rev-parse HEAD: {:ok, \"3cc7a3c0c57502b3e9694c504d9537fd89916a50\"}\ngit status --short: {:ok, \"\"}\nWorktree: /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/site-1pe",
+      "timestamp": "2026-12-12T17:31:43Z"
+    }
+  ],
   "priority": 1,
   "status": "in_progress",
   "title": "Make published Pixel Fill discoverable in the games catalog",
   "type": "bug",
-  "updated_at": "2026-12-12T17:28:59Z"
+  "updated_at": "2026-12-12T17:31:43Z"
 }
