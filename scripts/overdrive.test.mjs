@@ -117,7 +117,7 @@ test('PCK has valid resource integrity and excludes addons, test fixtures and re
 
 test('Pixel Fill stages the verified pack on the unchanged shared engine', () => {
   // Runtime files match games/pixel-fill/game at hooray_racing commit
-  // a9f2e1c31207c747edb6567fbffaaa3b5d340b3f, exported with Godot 4.7.2.
+  // e5201014927834bba812a021b1db53a608a0cf79, exported with Godot 4.7.2.
   const directory = 'public/play/pixel-fill';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/new Engine\((\{[^\n]*\})\);/)[1]);
@@ -128,20 +128,24 @@ test('Pixel Fill stages the verified pack on the unchanged shared engine', () =>
   assert.ok(!html.includes('<script src="index.js"></script>'));
   assert.ok(html.includes('touch-action:none'), 'touch-first shell retained');
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), '1d000dd9809c81de713ee4337d5bac62ef8f3d2ed8ce558d2207fe314f1a75c3');
+  assert.equal(digest(pack), '534f697fc21e1436ce37dad69d31895d9c9b93e0e906e3df9fbd1a4a638641cb');
+  assert.notEqual(digest(pack), '1d000dd9809c81de713ee4337d5bac62ef8f3d2ed8ce558d2207fe314f1a75c3', 'not the obsolete equal-tile pack');
   assert.notEqual(digest(pack), 'e708f36a49352f4bf81fc47188bf6a66ed44b461e737db8ff5a0164ec4632049', 'not the obsolete maze/tapping pack');
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('a9f2e1c31207c747edb6567fbffaaa3b5d340b3f'), 'pinned source provenance');
+  assert.ok(receipt.includes('e5201014927834bba812a021b1db53a608a0cf79'), 'pinned source provenance');
   assert.ok(receipt.includes(digest(pack)), 'receipt identifies this rebuilt artifact');
-  assert.match(html, /top edge automatically absorb matching picture pixels/);
-  assert.match(html, /Full tiles pop at 100 percent/);
+  assert.match(html, /Slide differently shaped containers through empty space/);
+  assert.match(html, /Matching sand drains only where a container touches the picture/);
+  assert.match(html, /Grains fall and settle; wrong colors block the mouth/);
+  assert.match(html, /Full containers pop and free their whole footprint/);
+  assert.match(html, /In landscape, gravity points right/);
   assert.equal(config.fileSizes['index.pck'], pack.length);
   assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
   const entries = readPack(pack);
   assert.ok(entries.includes('project.binary'));
   assert.ok(entries.includes('main.tscn.remap'));
   assert.ok(!entries.some(name => name.startsWith('scripts/maze.')), 'obsolete maze generator is not shipped');
-  for (const script of ['catalog', 'layout', 'main', 'puzzle']) {
+  for (const script of ['catalog', 'layout', 'main', 'puzzle', 'solution']) {
     assert.ok(entries.includes(`scripts/${script}.gdc`), `runtime script: ${script}`);
   }
   for (const name of entries) {
@@ -165,12 +169,14 @@ test('Pixel Fill is discoverable with accurate controls and lazy detail-page pla
   assert.match(game.description, /ten pictures and four difficulties/i);
   assert.match(game.description, /randomly generated/i);
   assert.match(game.goal, /[Ee]mpty the picture/);
-  assert.match(game.goal, /automatically absorb matching pixels/);
+  assert.match(game.description, /horizontal, vertical and large square containers/);
+  assert.match(game.goal, /automatically collect matching sand/);
+  assert.match(game.goal, /[Ww]rong colors block the mouth/);
   assert.match(game.goal, /pops at 100%/);
-  for (const control of [/drag/i, /adjacent empty spaces/i, /top edge/i, /automatically absorb/i, /Restart/, /Menu/]) {
+  for (const control of [/drag/i, /adjacent empty spaces/i, /whole shape/i, /sand falls and settles/i, /gravity points right/i, /Restart/, /Menu/]) {
     assert.match(game.touch.join(' '), control);
   }
-  for (const control of [/click and drag/i, /automatically absorb/i, /Escape/, /not the keyboard/i]) {
+  for (const control of [/click and drag/i, /whole shape/i, /sand falls and settles/i, /gravity points right/i, /Escape/, /not the keyboard/i]) {
     assert.match(game.keyboard.join(' '), control);
   }
 
@@ -195,7 +201,9 @@ test('Pixel Fill is discoverable with accurate controls and lazy detail-page pla
   assert.ok(detail.includes('data-play'));
   assert.ok(detail.includes('data-kind="touch"'));
   assert.ok(detail.includes('data-kind="keyboard"'));
-  assert.match(detail, /automatically absorb matching picture pixels/i);
+  assert.match(detail, /Matching sand falls and settles into the container automatically/i);
+  assert.match(detail, /whole shape must fit/);
+  assert.match(detail, /gravity points right/);
   assert.match(detail, /pop at 100%/);
   assert.doesNotMatch(detail, /maze passages|walls block|top arrow|tap.*repeatedly|click.*repeatedly/i);
   assert.match(detail, /not the keyboard/i);
