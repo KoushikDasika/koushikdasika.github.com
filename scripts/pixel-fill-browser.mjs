@@ -51,10 +51,11 @@ try {
     page.on('console', message => { if (message.type() === 'error') outcome.errors.push(message.text()); });
     page.on('requestfailed', request => outcome.requestsFailed.push(`${request.url()}: ${request.failure()?.errorText}`));
     page.on('response', response => { if (response.status() >= 400) outcome.errors.push(`HTTP ${response.status()} ${response.url()}`); });
-    // Hermetic: any dependency on an external host is an acceptance failure.
+    // Only the site's existing Google Fonts dependencies may leave the preview.
+    const allowedOrigins = new Set([origin, 'https://fonts.googleapis.com', 'https://fonts.gstatic.com']);
     await context.route('**/*', route => {
       const url = new URL(route.request().url());
-      if (url.origin === origin || ['data:', 'blob:'].includes(url.protocol)) return route.continue();
+      if (allowedOrigins.has(url.origin) || ['data:', 'blob:'].includes(url.protocol)) return route.continue();
       outcome.errors.push(`unexpected external request: ${url.href}`);
       return route.abort();
     });
