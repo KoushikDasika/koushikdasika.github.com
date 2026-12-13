@@ -75,10 +75,24 @@ The unchanged helper rewrites shared-engine URLs and accurate byte sizes. Staged
 | Godot smoke, same path | Passed: main scene printed HOORAY_READY, no error |
 | Godot export, same path, Web preset | Passed: fresh release output above |
 | Focused website verify on the newly staged assets, receipt, catalog and `scripts/overdrive.test.mjs` | Passed: `npx --no-install tsc --noEmit`; 7/7 Node regression tests, including a fresh Astro production build in test setup |
-| Upstream gameplay suites and browser acceptance | Deferred to loop verification; not run during execute and not waived |
+| Upstream gameplay suites | Not run during execute; not waived |
+| Required desktop/touch browser acceptance for pack `9d88bba5103746db881604ec9850da5950a064e4e041dc05c5586c931cbb46aa` | **INCOMPLETE — required before closure.** No browser results have been collected for this pack; see prerequisites below. |
 
 Node 26.14.0 and locked dependencies were prepared with `npm ci`; `npm run astro -- sync` supplied generated content types. No manifest/lockfile changes. Installation reported 19 existing vulnerabilities (3 low, 3 moderate, 12 high, 1 critical); dependency upgrades are outside this release. There is no standalone formatter/linter configured in package.json.
 
-Website regression checks cover artifact integrity, metadata, listing/detail/play targets and lazy loading, not sand simulation correctness or physical-phone performance. Remaining browser gates must launch from `/games/pixel-fill/` at desktop and touch viewports, interact via real input, test restart/reload, and inspect console/network errors. Upstream development suites and prerequisites live under `games/pixel-fill/game/tests/`, `addons/` and `e2e/` at the pinned commit. No prior release waiver applies.
+Website regression checks cover artifact integrity, metadata, listing/detail/play targets and lazy loading, not sand simulation correctness or physical-phone performance. **Browser acceptance remains incomplete and is a release/closure gate, not an optional follow-up.** No prior release waiver applies.
+
+### Browser acceptance prerequisites and required evidence
+
+The execute-run policy prohibits running any e2e tests, including those requested by this ticket; the loop's verification phase must run this gate. Tool discovery in this run exposed no browser-driving tool (`browser`, `playwright`, `browser_run_code` and `browser_navigate` were unavailable). `/usr/bin/google-chrome` is installed, but this site's package.json contains no Playwright dependency or browser-test script. Chrome's presence alone is not evidence of an exercised browser journey. No browser launch, input, restart/reload, console or network outcome is claimed here.
+
+The verification phase needs an enabled browser driver or a configured Playwright/CDP runner with access to the local production preview and mouse/touch input. Build the site, serve it with `npm run preview -- --host 127.0.0.1 --port 15432`, then collect the following evidence for the exact staged pack above:
+
+1. At desktop and touch-enabled phone viewports, visit `/games/`, follow Pixel Fill to `/games/pixel-fill/`, press Play, and wait for the actual runtime to become ready. Confirm the downloaded pack SHA-256 is `9d88bba5103746db881604ec9850da5950a064e4e041dc05c5586c931cbb46aa`.
+2. Start a picture; use real mouse drag and real touch input respectively to move a container legally. Observe the resulting game state rather than mutating the runtime through JavaScript. Exercise collection where possible and verify the game remains responsive.
+3. Use Restart, verify the puzzle resets, reload the page and launch again. Exercise the direct `/play/pixel-fill/` route as well as the embedded route.
+4. Record viewport/input settings, actions and observed results, plus console errors and failed network responses. Save screenshots/logs and update this receipt with actual outcomes. Do not substitute Node integrity tests or a native Godot smoke test for this gate.
+
+Upstream development suites and prerequisites live under `games/pixel-fill/game/tests/`, `addons/` and `e2e/` at the pinned commit. They were not materialized for this export. Physical-device comfort/performance remains unverified even if an emulated touch journey passes.
 
 Branch `hh/site-wou` starts from site `06649b99` (merged PR #46), confirmed equal to fetched `origin/master` before work. Commit/push, review and a regular PR against `master` are orchestrator-owned. An authorized merge must be followed by successful `.github/workflows/deploy.yml` for that merge SHA and observation of live `/games/`, `/games/pixel-fill/`, `/play/pixel-fill/` plus served pack identity. Neither PR publication nor live deployment is claimed by this receipt.
