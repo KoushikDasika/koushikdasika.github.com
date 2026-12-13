@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-13T08:18:47Z",
+  "description": "### Why\nLatest user request: \"Do a build again and make a pr. Do it quickly\". Scope is a fresh upstream game export and regular website PR, not another gameplay redesign or merge/deployment operation.\n\n### Files\n- public/play/pixel-fill/ and export-receipt.md\n- scripts/overdrive.test.mjs\n- src/lib/games.ts only if current upstream controls require changes\n- Read package.json, tsconfig.json, astro.config.mjs and scripts/add-godot-game.mjs before edits; leave staging script/shared engine unchanged if compatible and explicitly explain unchanged listed files.\n\n### Action items\n1. Use isolated worktree from latest origin/master. Resolve current KoushikDasika/hooray_racing main and Pixel Fill source under games/pixel-fill/game. Reuse existing authenticated source material only after checking its runtime blob hashes against that current commit; otherwise acquire pinned source through permitted tools.\n2. Rebuild genuine single-threaded Web release using pinned Godot 4.7.2 toolchain. Compare engine bytes before staging; preserve other games. Do not redesign source gameplay.\n3. Stage with existing script, update actual source/toolchain/artifact provenance and pinned regression hashes. Update controls only for actual source behavior changes. Never fabricate history or claim tests/deployment passed without evidence.\n4. Run focused checks and hand off promptly for orchestrator commit/push and regular PR against master. User specifically requests a PR, not merge/deployment. Existing work/PRs must be checked to avoid duplicate or conflicting publication. Leave original checkout untouched.\n\n### Verification\nGodot doctor/check/smoke/Web export; focused verify with changed files and scripts/overdrive.test.mjs (TypeScript, regression suite including fresh Astro build). Browser/gameplay gates deferred to loop verification where execute policy requires it; record incomplete gates honestly, no historical waiver assumed.\n\n### Acceptance\nFresh export from identified current authoritative source; shared engine and other games preserved; accurate provenance and passing focused regressions; verified changes committed/pushed by orchestrator and linked in a regular open PR against master. Report PR creation separately from live deployment.",
+  "id": "site-5nn",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Quickly rebuild latest Pixel Fill and deliver a PR",
+  "type": "task",
+  "updated_at": "2026-12-13T08:18:47Z"
+}
