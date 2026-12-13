@@ -26,12 +26,14 @@ let browser;
 try {
   for (let attempt = 0; attempt < 100; attempt++) {
     assert.equal(preview.exitCode, null, `preview exited: ${serverOutput}`);
-    // Fail rather than silently test an unrelated server if Astro changes ports.
-    assert.ok(!/localhost:1543[3-9]|127\.0\.0\.1:1543[3-9]/.test(serverOutput), 'port 15432 must be available');
-    if (serverOutput.includes('15432')) break;
+    // A port-collision diagnostic can arrive before the replacement URL.
+    assert.ok(!/Port 15432 is in use/i.test(serverOutput), 'port 15432 must be available');
+    assert.ok(!/http:\/\/(?:localhost|127\.0\.0\.1):(?!15432\b)\d+\//.test(serverOutput), 'preview must not switch ports');
+    if (/http:\/\/127\.0\.0\.1:15432\/(?:\s|\x1b|$)/.test(serverOutput)) break;
     await delay(100);
   }
-  assert.ok(serverOutput.includes('15432'), `preview did not start: ${serverOutput}`);
+  assert.ok(!/Port 15432 is in use/i.test(serverOutput), 'port 15432 must be available');
+  assert.ok(/http:\/\/127\.0\.0\.1:15432\/(?:\s|\x1b|$)/.test(serverOutput), `preview did not report its ready URL: ${serverOutput}`);
   browser = await chromium.launch({
     executablePath: process.env.CHROME_PATH ?? '/usr/bin/google-chrome',
     headless: true,
