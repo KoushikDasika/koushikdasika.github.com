@@ -128,7 +128,7 @@ export const games: Game[] = [
     name: 'Hooray! Pixel Fill',
     tagline: 'Slide a container. Catch falling sand.',
     description:
-      'A colorful sand-and-sliding-block puzzle: move horizontal, vertical and large square containers through empty spaces to catch matching grains as the picture falls and settles. Choose from ten pictures and four difficulties, from Easy to Expert, or try a randomly generated picture.',
+      'A colorful sand-and-sliding-block puzzle: move horizontal, vertical and large square containers through empty spaces to catch matching grains as the picture falls and settles. Choose from eleven detailed pictures and four difficulties, from Easy to Expert, or try a randomly generated picture.',
     goal: 'Empty the picture. Drag differently shaped containers into contact with it to automatically collect matching sand. Wrong colors block the mouth. Each container shows its fill percentage and pops at 100%, freeing its whole footprint.',
     touch: [
       'Tap < or > to choose a picture, then choose Easy, Medium, Hard or Expert',
@@ -149,7 +149,7 @@ export const games: Game[] = [
     image: '/assets/images/games/pixel-fill.svg',
     imageAlt: 'Pixel Fill cover illustration: a pink pixel heart beside colored maze pieces and an exit arrow',
     orientation: 'portrait',
-    background: '#142b40',
+    background: '#101012',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
   },
 ];
