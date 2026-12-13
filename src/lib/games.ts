@@ -128,11 +128,11 @@ export const games: Game[] = [
     name: 'Hooray! Pixel Fill',
     tagline: 'Slide a container. Catch falling sand.',
     description:
-      'A colorful sand-and-sliding-block puzzle: move horizontal, vertical and large square containers through empty spaces to catch matching grains as the picture falls and settles. Choose from eleven detailed pictures and four difficulties, from Easy to Expert, or try a randomly generated picture.',
+      'A colorful sand-and-sliding-block puzzle: move horizontal, vertical and large square containers through empty spaces to catch matching grains as the picture falls and settles. Choose from fourteen detailed pictures and four difficulties, from Easy to Expert, or let random mode choose a picture and generate its board.',
     goal: 'Empty the picture. Drag differently shaped containers into contact with it to automatically collect matching sand. Wrong colors block the mouth. Each container shows its fill percentage and pops at 100%, freeing its whole footprint.',
     touch: [
       'Tap < or > to choose a picture, then choose Easy, Medium, Hard or Expert',
-      'Tap Play picture for the selected picture, or Play random for a generated one',
+      'Tap Play picture for the selected picture, or Play random for a randomly chosen picture and board',
       'Drag a colored container through adjacent empty spaces until its mouth touches the picture; the whole shape must fit without overlapping other containers',
       'Matching sand falls and settles into the container automatically; wrong colors block the mouth, and full containers pop at 100%',
       'In portrait, collect at the top edge of the board; in landscape, gravity points right and containers collect at the left edge',
