@@ -6,9 +6,15 @@
   "description": "Rebuild latest upstream Pixel Fill and publish a regular PR. Start from current origin/master in isolated worktree. Upstream main now 65d528d2c1dda5347472dd00e288bfdbfabab297, PR 34; resolve latest again and pin. Previous website PR 47 merged. Preserve shared engine and other games. Compare exported engine bytes before staging. Update artifact, receipt and regression assertions; metadata and cover only when required. Require actual mouse and touch browser acceptance of production preview, restart/reload and console/network checks for exact new pack before claiming completion. Prepare runnable browser verification gate instead of indefinite deferral. Record source identity, hashes and real gate evidence. No invented history. Follow existing release plan. Live publication requires authorized merge, successful Pages deployment and live-route/artifact verification.",
   "id": "site-1sa",
   "labels": [],
+  "comments": [
+    {
+      "text": "Work loop stopped: {:error, {:publish, \"exit=1\\nTo https://github.com/KoushikDasika/koushikdasika.github.com.git\\n ! [remote rejected]   80c06cb4b7b118e08e9f044aef749aa1594cca8c^{commit} -\u003e hh/site-1sa (refusing to allow an OAuth App to create or update workflow `.github/workflows/pixel-fill-browser.yml` without `workflow` scope)\\nerror: failed to push some refs to 'https://github.com/KoushikDasika/koushikdasika.github.com.git'\\n\"}}\ngit branch --show-current: {:ok, \"hh/site-1sa\"}\ngit rev-parse HEAD: {:ok, \"80c06cb4b7b118e08e9f044aef749aa1594cca8c\"}\ngit status --short: {:ok, \"\"}\nWorktree: /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/site-1sa",
+      "timestamp": "2026-12-13T23:14:00Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Rebuild latest Pixel Fill",
   "type": "epic",
-  "updated_at": "2026-12-13T22:50:40Z"
+  "updated_at": "2026-12-13T23:14:00Z"
 }
