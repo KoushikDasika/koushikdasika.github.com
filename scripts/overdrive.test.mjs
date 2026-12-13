@@ -147,7 +147,7 @@ test('PCK has valid resource integrity and excludes addons, test fixtures and re
 
 test('Pixel Fill stages the verified pack on the unchanged shared engine', () => {
   // Runtime files match games/pixel-fill/game at hooray_racing commit
-  // 21bcc4c84591c88370ef6eb775fb2eb753801fff, exported with Godot 4.7.2.
+  // 1f5337a9da4022ae68f282bad159832ff88dac16, exported with Godot 4.7.2.
   const directory = 'public/play/pixel-fill';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/new Engine\((\{[^\n]*\})\);/)[1]);
@@ -157,15 +157,17 @@ test('Pixel Fill stages the verified pack on the unchanged shared engine', () =>
   assert.ok(html.includes('<script src="/play/engine/godot.js"></script>'));
   assert.ok(!html.includes('<script src="index.js"></script>'));
   assert.ok(html.includes('touch-action:none'), 'touch-first shell retained');
+  // Upstream's unchanged shell metadata lags the fourteen-picture runtime catalog.
   assert.match(html, /Eleven detailed pictures and certified random puzzles/);
   assert.match(html, /name="theme-color" content="#101012"/);
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), '0e24d8ee8da429fa87b3d005c04c82876309494409a10e5421294630bbfa9ecb');
+  assert.equal(digest(pack), '9d88bba5103746db881604ec9850da5950a064e4e041dc05c5586c931cbb46aa');
+  assert.notEqual(digest(pack), '0e24d8ee8da429fa87b3d005c04c82876309494409a10e5421294630bbfa9ecb', 'not the previous eleven-picture build');
   assert.notEqual(digest(pack), '534f697fc21e1436ce37dad69d31895d9c9b93e0e906e3df9fbd1a4a638641cb', 'not the previous ten-picture build');
   assert.notEqual(digest(pack), '1d000dd9809c81de713ee4337d5bac62ef8f3d2ed8ce558d2207fe314f1a75c3', 'not the obsolete equal-tile pack');
   assert.notEqual(digest(pack), 'e708f36a49352f4bf81fc47188bf6a66ed44b461e737db8ff5a0164ec4632049', 'not the obsolete maze/tapping pack');
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('21bcc4c84591c88370ef6eb775fb2eb753801fff'), 'pinned source provenance');
+  assert.ok(receipt.includes('1f5337a9da4022ae68f282bad159832ff88dac16'), 'pinned source provenance');
   assert.ok(receipt.includes(digest(pack)), 'receipt identifies this rebuilt artifact');
   assert.match(html, /Slide differently shaped containers through empty space/);
   assert.match(html, /Matching sand drains only where a container touches the picture/);
@@ -199,8 +201,10 @@ test('Pixel Fill is discoverable with accurate controls and lazy detail-page pla
   assert.equal(game.orientation, 'portrait');
   assert.equal(game.background, '#101012');
   assert.equal(playUrl(game), '/play/pixel-fill/');
-  assert.match(game.description, /eleven detailed pictures and four difficulties/i);
-  assert.match(game.description, /randomly generated/i);
+  assert.match(game.description, /fourteen detailed pictures and four difficulties/i);
+  assert.match(game.description, /random mode choose a picture and generate its board/i);
+  assert.match(game.touch.join(' '), /randomly chosen picture and board/i);
+  assert.doesNotMatch(game.description, /randomly generated picture/i);
   assert.match(game.goal, /[Ee]mpty the picture/);
   assert.match(game.description, /horizontal, vertical and large square containers/);
   assert.match(game.goal, /automatically collect matching sand/);
