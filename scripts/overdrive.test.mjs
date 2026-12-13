@@ -4,6 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import { games, playUrl } from '../src/lib/games.ts';
+import { gamePrompts } from '../src/lib/game-prompts.ts';
 
 // Test a fresh production build, not stale files left by a previous preview.
 before(() => {
@@ -59,6 +60,35 @@ function readPack(bytes) {
   }
   return entries;
 }
+
+test('blog preserves recorded prompt wording and distinguishes missing history from PR summaries', () => {
+  const source = read('src/content/blog/hooray-harness-godot.mdx');
+  const blog = read('dist/blog/hooray-harness-godot/index.html');
+  for (const prompt of [
+    ...gamePrompts['hooray-racing'].slice(-2),
+    gamePrompts.overdrive[0],
+    ...gamePrompts.overdrive.slice(-2),
+  ]) {
+    assert.ok(source.includes(`> ${prompt.text}\n`), 'excerpt matches existing prompt record exactly');
+  }
+  assert.ok(source.includes('> ours should have varied shapes and sand physics\n'));
+  assert.match(source, /not all verbatim chat\ntranscripts/);
+  assert.match(source, /not a complete prompt history/);
+  assert.match(source, /haven't located an\nauthentic Qwen prompt for a fourth Overdrive level/);
+  for (const path of [
+    '/games/hooray-racing/#how-it-was-made',
+    '/games/overdrive/#how-it-was-made',
+    '/games/pixel-fill/',
+  ]) {
+    assert.ok(blog.includes(`href="${path}"`), `rendered game-history link: ${path}`);
+  }
+  for (const number of [17, 18, 29, 30, 31, 32]) {
+    assert.ok(blog.includes(`href="https://github.com/KoushikDasika/hooray_racing/pull/${number}"`));
+  }
+  assert.ok(blog.includes('href="https://github.com/KoushikDasika/koushikdasika.github.com/blob/beadwork/issues/site-waf.json"'));
+  assert.ok(blog.includes('Which game got a fourth level?'));
+  assert.ok(blog.includes('not a complete prompt history'));
+});
 
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
   assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill']);
