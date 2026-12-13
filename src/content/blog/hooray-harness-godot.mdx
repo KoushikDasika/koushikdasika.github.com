@@ -7,7 +7,7 @@ description: "How I gave HoorayHarness a Godot persona and tools so it can build
 
 A few days ago I wrote about [HoorayHarness](/blog/hooray-harness), my vibe coded AI
 coding harness with actual guardrails. This week I pointed it at a new problem: making
-video games. Both games on my new [Games page](/games) were built by HoorayHarness
+video games. The first two games on my [Games page](/games) were built by HoorayHarness
 end to end, on a machine with no monitor attached, and tested in a browser that
 nobody watched.
 
@@ -237,6 +237,100 @@ thumb.
 
 ![Sunbreak's first wave: a smiling sun in the middle of its garden](/assets/images/blog/hooray-harness-godot/sunbreak-wave.png)
 
+## Following the prompt trail: Racing, Overdrive and Pixel Fill
+
+The games kept growing after this post. Racing and Overdrive now have a **How it was
+made** section on their detail pages with the recorded initial prompts and follow-ups,
+oldest first. There
+is an important provenance caveat: [the prompt-history update] more generally included
+both messages typed into HoorayHarness and requests given to Claude Code while it drove
+HoorayHarness, rewritten as equivalent prompts. Those entries are not all verbatim chat
+transcripts. The [model-label update] records the model and effort labels separately.
+
+[the prompt-history update]: https://github.com/KoushikDasika/koushikdasika.github.com/pull/37
+[model-label update]: https://github.com/KoushikDasika/koushikdasika.github.com/pull/38
+
+### Which game got a fourth level?
+
+The fourth-course work I can trace belongs to **Hooray Racing**: [Mount Compile], a
+volcano course with ROCK, LAVA and ASH obstacles. The existing
+[Racing prompt history](/games/hooray-racing/#how-it-was-made) labels these two
+follow-ups **Qwen4 35B-A3B, run locally**:
+
+> Lets make a new race course level in hooray racing. Pick a fun interesting theme. Lets make obstacles that reflect that theme.
+
+> Also make the other Racers slightly faster. I can usually finish a lap in 22-25 seconds and the course in a bit over 1 minute
+
+The [faster-racers PR] is a separate change after the new course. This is evidence for
+a fourth Racing course, not for a fourth Overdrive level; it doesn't resolve whether a
+newer Overdrive request exists outside the published record.
+
+[Mount Compile]: https://github.com/KoushikDasika/hooray_racing/pull/17
+[faster-racers PR]: https://github.com/KoushikDasika/hooray_racing/pull/18
+
+### Hooray Overdrive
+
+[Overdrive's recorded prompt history](/games/overdrive/#how-it-was-made) starts with
+this request, labelled **GPT-6.1 Sol, extra-high effort** in the existing record:
+
+> Lets make a 3d motorbike game. Unlike the hooray racing game, this one is more inspired by starfox or panzer dragon. You're riding a bike and shooting a gun at enemies and bosses approaching. You have dodge obstacles, collect power ups, have intermittent speedups. Should have a roguelite element where you get random powerups per run and you can buy permanent level ups. Let's have 3-5 different weapons. Let's only make 1 level now for the mvp
+
+A later follow-up, labelled **GPT-6.1 Sol, default effort**, expanded the scope:
+
+> The HUD text covers a large part of the screen so it's hard to see. Fix the HUD. The mountains pop up every few frames, which is jarring; make them scroll past smoothly. Add 2 more levels. Make enemies more frequent. Add stationary guns on the sides of the road that force you to dodge. The boss is too easy. Lean into bullet hell and contra style themes
+
+Those excerpts preserve the wording in the site's prompt record, subject to the
+provenance caveat above. The [three-highway update] documents Cinder Pass, Lumen Viaduct
+and Tempest Span; the later [speed update] adds the final recorded follow-up:
+
+> The overdrive should be the normal speed and overdrive should be even faster
+
+That follow-up is also labelled **GPT-6.1 Sol, default effort**. I haven't located an
+authentic Qwen prompt for a fourth Overdrive level. To add one here, I still need the
+original message and its follow-ups, plus the session's model record; the Racing
+prompts above are not a substitute.
+
+[three-highway update]: https://github.com/KoushikDasika/koushikdasika.github.com/pull/36
+[speed update]: https://github.com/KoushikDasika/koushikdasika.github.com/pull/40
+
+### Hooray! Pixel Fill
+
+[Pixel Fill](/games/pixel-fill/) has a traceable development history and one recovered
+prompt fragment. [Ticket site-waf] explicitly quotes this user request:
+
+> ours should have varied shapes and sand physics
+
+The ticket associates it with two reference screenshots. This is a quotation preserved
+in a ticket, not a recovered full chat transcript, and the ticket doesn't identify the
+model or reasoning effort. I haven't filled those in by guessing.
+
+These are development summaries from upstream PRs, not quotations of what I typed:
+
+1. [Initial game]: a mobile-first color-fill puzzle, with a pixel picture, draggable
+   blocks, curated pictures and difficulty levels.
+2. [Sliding and absorption correction]: revised the sliding and picture-absorption
+   mechanics. The initial PR's description is not a description of the current game.
+3. [Shaped containers and settling sand]: added shaped sliding containers and sand physics.
+4. [Visual polish]: added detailed, denser sand art, vivid containers and distinct gaps.
+
+The [website export receipt] pins the published artifact's source revision to the merge
+of that visual-polish PR. It establishes build provenance, not prompt provenance.
+
+Still missing are the initial Pixel Fill message (including its reference screenshots),
+the full follow-up messages behind the mechanics corrections, shaped containers/sand
+physics and visual polish, and the model/effort record for each. The fragment above is
+not a complete prompt history. Until those chat messages or an export are available, I
+won't turn PR descriptions into supposed prompts or attribute Pixel Fill to Qwen or
+another model.
+
+[Ticket site-waf]: https://github.com/KoushikDasika/koushikdasika.github.com/blob/beadwork/issues/site-waf.json
+
+[Initial game]: https://github.com/KoushikDasika/hooray_racing/pull/29
+[Sliding and absorption correction]: https://github.com/KoushikDasika/hooray_racing/pull/30
+[Shaped containers and settling sand]: https://github.com/KoushikDasika/hooray_racing/pull/31
+[Visual polish]: https://github.com/KoushikDasika/hooray_racing/pull/32
+[website export receipt]: https://github.com/KoushikDasika/koushikdasika.github.com/blob/fb1e49f2/public/play/pixel-fill/export-receipt.md
+
 ## What I learned
 
 - **Make "done" mean something a machine can check.** The persona isn't smart because it
@@ -251,5 +345,5 @@ thumb.
 - **Real projects find real bugs.** Every fix that made the Godot tooling solid came from
   asking the harness to build an actual game and watching where it tripped.
 
-Both games are on the [Games page](/games). Go race some AI karts or grow a garden. The
-harness tested them, but I'd still like to hear what it missed.
+The games are on the [Games page](/games). Go race some AI karts, grow a garden or try
+Pixel Fill. The harness tested them, but I'd still like to hear what it missed.
