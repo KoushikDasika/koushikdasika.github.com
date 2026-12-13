@@ -1,6 +1,11 @@
 ## Goal
 Rebuild the latest Pixel Fill from `KoushikDasika/hooray_racing` without redesigning gameplay, preserve the website catalog and other games, and hand verified changes to the publication orchestrator.
 
+## site-1sa continuation
+Worktree `hh/site-1sa` starts at site `323c797a` (merged PR #47). Upstream `main` resolved again to `65d528d2c1dda5347472dd00e288bfdbfabab297` (PR #34). All 14 runtime/configuration Git blob hashes were verified; only main.gd differs from the prior release. Godot doctor/check/smoke/Web export and all four engine comparisons passed. The sandbox refused artifact staging before execution; no alternate replacement was attempted. The new export remains ignored under `.hooray/pixel-fill-source/build/web`, while committed public assets remain the previous pack. Catalog, input instructions and cover illustration require no change because this revision changes rendering/cache performance, not gameplay or picture inventory.
+
+A concrete browser gate is now available as `npm run test:browser -- <expected-pack-sha256>`, using pinned Playwright Core and installed Chrome, with no external browser download. For this export use `54c68e808afcf93f2f7c1b85a0f4a8028e93a524fd350f6f92c781829b1b4591`; the gate fails until that exact release is staged. It builds production output, owns its preview process, verifies served bytes and real mouse/touch drags, restart, reload and direct play, and records JSON/screenshots. Run it in the loop's verification phase, not execute. Do not mark browser acceptance complete without its passing results and screenshot review. The receipt records the staging refusal and unfinished acceptance explicitly. The approach below is the previous completed export's historical plan, not proof that the new export is staged.
+
 ## Approach
 - Use owned isolated worktree `hh/site-wou`, based on site `06649b99`, confirmed equal to fetched `origin/master`.
 - Resolve upstream default branch `main`, pin `1f5337a9da4022ae68f282bad159832ff88dac16`, and materialize `games/pixel-fill/game` through authenticated API reads. Validate all 14 runtime/configuration Git blob hashes before import.

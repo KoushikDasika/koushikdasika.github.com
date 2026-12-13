@@ -270,3 +270,17 @@ test('fresh Astro output lists Overdrive and preserves lazy instructions-first p
   assert.ok(png.readUInt32BE(16) >= 320 && png.readUInt32BE(20) >= 200, 'real screenshot dimensions');
   assert.equal(digest(fs.readFileSync('dist/assets/images/games/overdrive.png')), digest(png));
 });
+
+test('the separate browser acceptance entry point is parseable and requires an explicit release hash', () => {
+  const manifest = JSON.parse(read('package.json'));
+  assert.equal(manifest.scripts['test:browser'], 'node scripts/pixel-fill-browser.mjs');
+  assert.match(manifest.devDependencies['playwright-core'], /^\d+\.\d+\.\d+$/);
+  execFileSync(process.execPath, ['--check', 'scripts/pixel-fill-browser.mjs']);
+  // This preflight exits before building/launching: no browser journey runs in focused tests.
+  assert.throws(() => execFileSync(process.execPath, ['scripts/pixel-fill-browser.mjs'], {
+    stdio: 'pipe', timeout: 10_000,
+  }), error => {
+    assert.match(String(error.stderr), /supply the intended release pack SHA-256/);
+    return true;
+  });
+});

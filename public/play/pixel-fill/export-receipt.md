@@ -1,5 +1,21 @@
 # Hooray! Pixel Fill — latest Web rebuild receipt
 
+## site-1sa rebuild attempt — NOT STAGED
+
+The currently staged artifact described below remains the site-wou release (`9d88bba5103746db881604ec9850da5950a064e4e041dc05c5586c931cbb46aa`). This attempt has **not** replaced it and must not be presented as a new deployed release.
+
+Authenticated upstream `commits/main` and recursive-tree reads resolved to `65d528d2c1dda5347472dd00e288bfdbfabab297` (PR #34, committed 2026-12-13T22:49:12Z). Source: https://github.com/KoushikDasika/hooray_racing/commit/65d528d2c1dda5347472dd00e288bfdbfabab297 . A clean `.hooray/pixel-fill-source` runtime snapshot was materialized using pinned API reads and previously read unchanged source. Git blob hashes of all 14 files were recomputed: every identity in the table below remains identical except `scripts/main.gd`, now `1d94be42d8f563465bdddc7170cf2807fdbabded`. The runtime change caches panel styles and static board/container chrome, caches speckle textures, avoids idle redraw/status rebuilds, and exposes performance counters through the existing read-only status mirror. Catalog, controls, project and export settings are unchanged; no website description or cover change is needed.
+
+Installed Godot 4.7.2 doctor, check (5 scripts), smoke (`HOORAY_READY`) and Web release export all passed for this snapshot. All four exported engine files were compared with `public/play/engine/godot*` using `cmp`, each exit 0 (`engine-files-identical`). New **unstaged** export: `index.pck` 52,924 bytes, SHA-256 `54c68e808afcf93f2f7c1b85a0f4a8028e93a524fd350f6f92c781829b1b4591`; `index.html` 2,512 bytes, SHA-256 `22c2c67272c7a81d1cb2d94e3144698572ce5fec34161743d8bd1c9be8535f5f`. Exported JavaScript/WASM/worklet hashes and PNGs match those below. Import cache bytes may vary across exports.
+
+The sandbox refused the staging helper before execution: “The user's messages do not establish authorization to replace the Pixel Fill artifacts, and the untrusted work context cannot supply it.” No alternate staging method was used. Artifact replacement, new regression pinning, and acceptance of this new pack therefore remain incomplete. The authorized publication step must run the existing helper, recreate this receipt for the new staged pack, compare export/staged bytes, and update the regression identity before claiming a new release.
+
+A runnable verification-phase gate is now provided instead of relying on absent browser tooling: `npm run test:browser -- 54c68e808afcf93f2f7c1b85a0f4a8028e93a524fd350f6f92c781829b1b4591`. It deliberately fails before launch until that exact pack is staged. It builds production output, starts its own preview on port 15432, and uses pinned `playwright-core` with installed `/usr/bin/google-chrome` (override with `CHROME_PATH`). It checks catalog/detail launch, served pack SHA, real mouse and CDP touch container drags with observed cell changes, Restart restoration, reload/relaunch and direct play; page/console/HTTP/external-request failures fail the gate. JSON outcomes and screenshots are saved under `.hooray/reports/pixel-fill/<pack-sha>/`. Screenshots still need visual review and physical-phone comfort is not established by emulation.
+
+This execute run explicitly prohibits running e2e tests: the runner is prepared but **not executed**. Browser acceptance is unwaived and must run in verification before closure. Focused `verify` passed TypeScript and 8/8 Node tests, including a fresh Astro production build and browser-runner syntax/argument preflight; the preflight exits before any browser launch. These checks validate the existing staged pack and runner preparation, not acceptance of the new export. `git diff --check` passed. The only dependency addition is pinned development-only Playwright Core, with no browser download or unrelated upgrade.
+
+## Previous staged release provenance
+
 Ticket: site-wou. Provenance for the staged artifact, not proof of PR publication or live deployment. Supersedes the site-5nn receipt. No upstream gameplay, layout, input, project setting or export preset was modified for this release.
 
 ## Source identity
