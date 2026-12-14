@@ -22,14 +22,15 @@ export const games: Game[] = [
   {
     slug: 'hooray-racing',
     name: 'Hooray Racing',
-    tagline: 'Four tracks. One team.',
+    tagline: 'Five tracks. One team.',
     description:
-      'A low-poly 3D kart racer: pick one of six racers, choose a circuit and race five AI karts over three laps, about a minute and a half per race, with office-themed items and obstacles along the way. The fourth circuit, Mount Compile, is a volcanic switchback climb: obsidian rocks stop you, lava pools spin you out, and ash vents slow you down.',
-    goal: 'Race three laps against five AI karts. Drive through the numbered gates 1, 2, 3 in order, then cross the start line to finish a lap. Hitting the edge of the road slows you a little. On Cloud Region us-east the road floats above the clouds: drive off and you are put back at your last gate, held for 3 seconds.',
+      'A low-poly 3D kart racer: pick one of six racers, each with its own speed, acceleration, handling and weight, then race five AI karts over two laps of about three minutes. Roads widen into passing stretches and squeeze into narrow gaps, and office-themed items come in rows of five gold boxes. Five circuits, from the volcanic switchbacks of Mount Compile to Elevator Pitch, a spiral up a glass skyscraper that ends in a hang-glide off the roof.',
+    goal: 'Race two laps against five AI karts. Drive through the numbered gates in order, then cross the start line to finish a lap. Hitting the edge of the road slows you a little. On Cloud Region us-east the road floats above the clouds: drive off and you are put back at your last gate, held for 3 seconds. On Elevator Pitch, hit the roof ramp fast to launch a hang-glider; hold brake to dive.',
     touch: [
       'Tap a racer, then a track',
       'Hold LEFT or RIGHT with your left thumb to steer',
       'Hold GAS with your right thumb; BRAKE slows you, then reverses',
+      'At speed, let go of GAS and hold BRAKE while steering to drift; let go of BRAKE for a Ship It boost',
       'Tap ITEM, above the pedals, to use the power-up you picked up',
       'Turn the phone sideways for a wider view: the buttons move into one row along the bottom',
     ],
@@ -37,6 +38,7 @@ export const games: Game[] = [
       'W or Up to accelerate',
       'S or Down to brake, and to reverse when stopped',
       'A / D or Left / Right to steer',
+      'At speed, hold S while steering to drift; let go of S for a Ship It boost',
       'Space to use your item',
       'R after the finish to race again',
     ],
