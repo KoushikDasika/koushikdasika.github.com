@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-14T20:44:48Z",
   "created": "2026-12-14T20:10:38Z",
   "description": "### Why\nThe user requests the latest kart game build on the website and a PR. Hooray Racing is the existing kart entry; its game repo already has e2e coverage. Scope is export and website integration, not gameplay verification.\n\n### Files\n- Update public/play/hooray-racing/ export assets and add an export receipt recording source SHA/toolchain and checks.\n- Read scripts/add-godot-game.mjs and public/play/engine/; shared engine may remain untouched unless compatibility requires a coordinated safe change.\n- Read src/lib/games.ts and src/pages/games/; change metadata/presentation only if the latest source requires it.\n- Read scripts/overdrive.test.mjs; add or update a focused website integration test in scripts/ only if needed to prove changed integration behavior.\n- Read package.json, tsconfig.json and astro.config.mjs before edits.\n\n### Action items\n1. Work in the assigned isolated website worktree. Locate ../hooray-racing (or its authoritative remote), inspect its build/export instructions, resolve latest intended source and record exact SHA. Do not alter the source checkout or mix uncommitted changes into the export.\n2. Build its web export using the required Godot toolchain without running gameplay tests or game e2e. Stage the export at the existing hooray-racing route using the website conventions. Preserve other games and shared-engine compatibility; if incompatible, diagnose and report rather than silently break other exports or expand scope.\n3. Inspect the site player/card/controls and responsive presentation in code; ensure current metadata matches the exported game. No gameplay acceptance or browser e2e is required by the user. Add focused integration coverage where warranted, without speculative UI changes.\n4. Record provenance and actual checks, clearly distinguishing code inspection from any browser testing. Hand off for verified commit, push and a regular PR targeting the website default branch.\n\n### Verification\nRun verify for changed website files and relevant integration tests, including the project's TypeScript check, npm test and npm run build where supported. Check staged pack/config paths, file sizes and shared-engine compatibility. Do not run game tests, game e2e or website e2e. Record any unavailable check accurately.\n\n### Acceptance\n- [ ] Latest intended kart source SHA is recorded and web export staged for Hooray Racing.\n- [ ] Website presentation/integration code inspected; existing other games remain compatible.\n- [ ] Website checks pass, without claiming gameplay or browser visual verification.\n- [ ] Verified changes committed and pushed, with an open regular PR linked in the handoff.",
   "id": "site-hyf",
@@ -13,7 +14,7 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Build latest Hooray Racing kart export and publish website PR",
   "type": "task",
   "updated_at": "2026-12-14T20:44:48Z"
