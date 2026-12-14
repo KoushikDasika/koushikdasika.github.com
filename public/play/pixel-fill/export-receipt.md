@@ -73,7 +73,7 @@ Import cache bytes can vary between exports. Whole-pack SHA identifies this exac
 | Focused TypeScript/Node checks after new staging | Passed: `npx --no-install tsc --noEmit`; 8/8 Node tests including fresh Astro production build and runner syntax/argument preflight |
 | Website desktop/touch browser journey | Not run here; waived for this build-and-PR delivery by the operator, who reports testing in the game repository |
 
-The verification-phase command is also wired into `.github/workflows/pixel-fill-browser.yml` for affected pull requests and manual dispatch. CI runs the artifact regression pins first, derives the intended pack hash from those checked public bytes, then runs the browser gate and retains `.hooray/reports/pixel-fill/` as `pixel-fill-browser-evidence`, including on failure. This makes the gate executable in verification rather than relying on focused-test discovery. A configured workflow is not a passing run; its outcomes must still be observed.
+The browser command remains available as an optional manual verification gate. The optional PR workflow was omitted from this build-and-PR delivery because the GitHub OAuth token lacks `workflow` scope. No CI browser run is claimed or required by the operator's narrowed scope.
 
 The verification-phase command is:
 
