@@ -58,6 +58,22 @@ export const gamePrompts: Record<string, GamePrompt[]> = {
       model: "Qwen4 35B-A3B, run locally",
       text: "Also make the other Racers slightly faster. I can usually finish a lap in 22-25 seconds and the course in a bit over 1 minute",
     },
+    {
+      model: "Claude Opus 5.5, high effort",
+      text: "Lets add 5 more levels to HoorayRacing. Lets add 5 more types of powerup and traps. Make the race courses far more imaginative. We can have large jumps you hangglide over. The powerups show up 5pack blocks on the map. Have the racers have different attributes like soeed, acceleration, turning speed etc. make the game slightly higher poly count",
+    },
+    {
+      model: "Claude Opus 5.5, high effort",
+      text: "Don't change the controls. They're perfect. We dont need drift",
+    },
+    {
+      model: "Claude Opus 5.5, high effort",
+      text: "I change my mind brake to drift is ok",
+    },
+    {
+      model: "Claude Opus 5.5, high effort",
+      text: "Make the courses wider sometimes. Make the courses 3-5x bigger too",
+    },
   ],
   sunbreak: [
     {
