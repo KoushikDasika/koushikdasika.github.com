@@ -147,7 +147,7 @@ test('PCK has valid resource integrity and excludes addons, test fixtures and re
 
 test('Pixel Fill stages the verified pack on the unchanged shared engine', () => {
   // Runtime files match games/pixel-fill/game at hooray_racing commit
-  // 1f5337a9da4022ae68f282bad159832ff88dac16, exported with Godot 4.7.2.
+  // 65d528d2c1dda5347472dd00e288bfdbfabab297, exported with Godot 4.7.2.
   const directory = 'public/play/pixel-fill';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/new Engine\((\{[^\n]*\})\);/)[1]);
@@ -161,13 +161,14 @@ test('Pixel Fill stages the verified pack on the unchanged shared engine', () =>
   assert.match(html, /Eleven detailed pictures and certified random puzzles/);
   assert.match(html, /name="theme-color" content="#101012"/);
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), '9d88bba5103746db881604ec9850da5950a064e4e041dc05c5586c931cbb46aa');
+  assert.equal(digest(pack), '54c68e808afcf93f2f7c1b85a0f4a8028e93a524fd350f6f92c781829b1b4591');
+  assert.notEqual(digest(pack), '9d88bba5103746db881604ec9850da5950a064e4e041dc05c5586c931cbb46aa', 'not the previous uncached rendering build');
   assert.notEqual(digest(pack), '0e24d8ee8da429fa87b3d005c04c82876309494409a10e5421294630bbfa9ecb', 'not the previous eleven-picture build');
   assert.notEqual(digest(pack), '534f697fc21e1436ce37dad69d31895d9c9b93e0e906e3df9fbd1a4a638641cb', 'not the previous ten-picture build');
   assert.notEqual(digest(pack), '1d000dd9809c81de713ee4337d5bac62ef8f3d2ed8ce558d2207fe314f1a75c3', 'not the obsolete equal-tile pack');
   assert.notEqual(digest(pack), 'e708f36a49352f4bf81fc47188bf6a66ed44b461e737db8ff5a0164ec4632049', 'not the obsolete maze/tapping pack');
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('1f5337a9da4022ae68f282bad159832ff88dac16'), 'pinned source provenance');
+  assert.ok(receipt.includes('65d528d2c1dda5347472dd00e288bfdbfabab297'), 'pinned source provenance');
   assert.ok(receipt.includes(digest(pack)), 'receipt identifies this rebuilt artifact');
   assert.match(html, /Slide differently shaped containers through empty space/);
   assert.match(html, /Matching sand drains only where a container touches the picture/);
@@ -269,4 +270,18 @@ test('fresh Astro output lists Overdrive and preserves lazy instructions-first p
   assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
   assert.ok(png.readUInt32BE(16) >= 320 && png.readUInt32BE(20) >= 200, 'real screenshot dimensions');
   assert.equal(digest(fs.readFileSync('dist/assets/images/games/overdrive.png')), digest(png));
+});
+
+test('the separate browser acceptance entry point is parseable and requires an explicit release hash', () => {
+  const manifest = JSON.parse(read('package.json'));
+  assert.equal(manifest.scripts['test:browser'], 'node scripts/pixel-fill-browser.mjs');
+  assert.match(manifest.devDependencies['playwright-core'], /^\d+\.\d+\.\d+$/);
+  execFileSync(process.execPath, ['--check', 'scripts/pixel-fill-browser.mjs']);
+  // This preflight exits before building/launching: no browser journey runs in focused tests.
+  assert.throws(() => execFileSync(process.execPath, ['scripts/pixel-fill-browser.mjs'], {
+    stdio: 'pipe', timeout: 10_000,
+  }), error => {
+    assert.match(String(error.stderr), /supply the intended release pack SHA-256/);
+    return true;
+  });
 });
