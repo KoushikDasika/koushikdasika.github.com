@@ -71,7 +71,7 @@ Import cache bytes can vary between exports. Whole-pack SHA identifies this exac
 | Godot Web export | Passed |
 | Engine compatibility and exported/staged pack comparisons | Passed |
 | Focused TypeScript/Node checks after new staging | Passed: `npx --no-install tsc --noEmit`; 8/8 Node tests including fresh Astro production build and runner syntax/argument preflight |
-| Required actual desktop/touch browser journey | **INCOMPLETE and unwaived; must pass before closure** |
+| Website desktop/touch browser journey | Not run here; waived for this build-and-PR delivery by the operator, who reports testing in the game repository |
 
 The verification-phase command is also wired into `.github/workflows/pixel-fill-browser.yml` for affected pull requests and manual dispatch. CI runs the artifact regression pins first, derives the intended pack hash from those checked public bytes, then runs the browser gate and retains `.hooray/reports/pixel-fill/` as `pixel-fill-browser-evidence`, including on failure. This makes the gate executable in verification rather than relying on focused-test discovery. A configured workflow is not a passing run; its outcomes must still be observed.
 
@@ -85,7 +85,7 @@ The runner requires this exact staged hash before launching, builds production o
 
 Runner ownership follow-up: readiness now explicitly rejects `Port 15432 is in use` before considering readiness, rejects alternate ready ports, and waits for the complete `http://127.0.0.1:15432/` URL. A diagnostic containing the port number alone can no longer start the journey against an unrelated server. This code fix is not browser acceptance evidence.
 
-Outputs: `.hooray/reports/pixel-fill/<pack-sha>/results.json` and desktop/touch screenshots. Actual browser outcomes have **not** been collected in execute, whose instructions prohibit e2e tests. Verification must run this command, inspect screenshots, record observed results here and leave acceptance incomplete on failure. Physical-phone feel/performance and a complete upstream gameplay suite are separate, unverified claims. No earlier waiver applies.
+Outputs: `.hooray/reports/pixel-fill/<pack-sha>/results.json` and desktop/touch screenshots. No website browser journey or screenshot review is claimed here. For this publication, the operator explicitly narrowed delivery to “Just make the build and pr” and reported that the game was tested in its source repository. That instruction waives additional website browser acceptance for this build-and-PR delivery; it is not independent evidence that those checks passed here. The runner and workflow remain available for subsequent verification. Physical-phone feel/performance remains unverified here.
 
 Locked dependencies and generated Astro types were prepared without unrelated upgrades. npm reported 19 existing vulnerabilities (3 low, 3 moderate, 12 high, 1 critical). No standalone formatter/linter is configured.
 
