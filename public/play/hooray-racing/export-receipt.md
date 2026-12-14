@@ -3,7 +3,7 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `ed45ecf03ab05f0aeaf350882e0cf6273f34ba94` (hooray_racing PR #51, branch `fix/racing-glide-depth-hazard-signs`, on `main` at `211971a`, which includes merged PRs #49 and #50).
+- Source commit: `ed45ecf03ab05f0aeaf350882e0cf6273f34ba94` (hooray_racing PR #51, now merged; `main` merge commit `b9b9891` has the identical tree).
 - Project: `games/racing/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: unchanged upstream `Web`, release export, `variant/thread_support=false`, GL Compatibility, no GDExtensions or service worker.
@@ -37,7 +37,7 @@ The staging script only rewrites engine/pack URLs and byte sizes in the upstream
 ## Verification and scope
 
 - Godot import and Web release export: passed. All four exported engine files compared byte-for-byte equal to the site's shared engine before staging.
-- Game tests at the pinned commit: GdUnit4 **162 tests, 4 failures**. The same four `scene_3d_test` cases also fail on unmodified `main`.
+- Game tests at the pinned tree: GdUnit4 on Xvfb (Mesa llvmpipe), as the harness runs them: **162 tests, 0 failures**, no script errors.
 - Browser capture of the pinned build (Chromium, 390×844 portrait) checked:
   - the Inbox Zero Falls climb;
   - the lip, where the GLIDE / LAND sign has faded;
