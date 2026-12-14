@@ -64,8 +64,10 @@ function readPack(bytes) {
 test('blog preserves recorded prompt wording and distinguishes missing history from PR summaries', () => {
   const source = read('src/content/blog/hooray-harness-godot.mdx');
   const blog = read('dist/blog/hooray-harness-godot/index.html');
+  const qwenRacingPrompts = gamePrompts['hooray-racing'].filter(prompt => prompt.model === 'Qwen4 35B-A3B, run locally');
+  assert.equal(qwenRacingPrompts.length, 2, 'both recorded Qwen follow-ups');
   for (const prompt of [
-    ...gamePrompts['hooray-racing'].slice(-2),
+    ...qwenRacingPrompts,
     gamePrompts.overdrive[0],
     ...gamePrompts.overdrive.slice(-2),
   ]) {
@@ -270,6 +272,70 @@ test('fresh Astro output lists Overdrive and preserves lazy instructions-first p
   assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
   assert.ok(png.readUInt32BE(16) >= 320 && png.readUInt32BE(20) >= 200, 'real screenshot dimensions');
   assert.equal(digest(fs.readFileSync('dist/assets/images/games/overdrive.png')), digest(png));
+});
+
+test('Hooray Racing ships the pinned six-track export on the unchanged shared engine', () => {
+  const directory = 'public/play/hooray-racing';
+  const html = read(`${directory}/index.html`);
+  const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
+  const pack = fs.readFileSync(`${directory}/index.pck`);
+  const hash = '26691a17f7ce5cdc58022318e3a3fa665b762266ca14d974fb1b33c64253d0b4';
+  assert.equal(digest(pack), hash);
+  assert.equal(config.executable, '/play/engine/godot');
+  assert.equal(config.mainPack, 'index.pck');
+  assert.equal(config.fileSizes['index.pck'], pack.length);
+  assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
+  assert.deepEqual(config.gdextensionLibs, []);
+  assert.ok(html.includes('<script src="/play/engine/godot.js"></script>'));
+  assert.ok(html.includes('const GODOT_THREADS_ENABLED = false;'));
+  for (const [extension, engineHash] of Object.entries(engineHashes)) {
+    assert.equal(digest(fs.readFileSync(`public/play/engine/godot${extension}`)), engineHash);
+    assert.equal(fs.existsSync(`${directory}/index${extension}`), false, 'no duplicate engine');
+  }
+  const entries = readPack(pack);
+  for (const resource of [
+    'project.binary', 'main.tscn.remap', 'scripts/main.gdc',
+    'scripts/world/track_data.gdc', 'scripts/world/racer_stats.gdc',
+    'scripts/tracks/elevator_pitch.gdc', 'scripts/tracks/inbox_zero_falls.gdc',
+    'scripts/presentation/track/glide_guide.gdc',
+    'scripts/presentation/track/obstacle_models.gdc',
+  ]) {
+    assert.ok(entries.includes(resource), `shipped runtime resource: ${resource}`);
+  }
+  for (const name of entries) {
+    assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
+  }
+  const receipt = read(`${directory}/export-receipt.md`);
+  assert.ok(receipt.includes('ce71eb817f1ce8ebce1b07ed009cc764bf175781'));
+  assert.ok(receipt.includes(hash));
+  assert.equal(digest(fs.readFileSync('dist/play/hooray-racing/index.pck')), hash);
+  assert.equal(read('dist/play/hooray-racing/index.html'), html);
+});
+
+test('Hooray Racing remains discoverable with instructions-first landscape play', () => {
+  const game = games.find(game => game.slug === 'hooray-racing');
+  assert.equal(game.orientation, 'landscape');
+  assert.equal(playUrl(game), '/play/hooray-racing/');
+  assert.equal(game.tagline, 'Six tracks. One team.');
+  assert.match(game.description, /six racers/i);
+  assert.match(game.description, /two laps/i);
+  assert.match(game.description, /Inbox Zero Falls/);
+  assert.match(game.touch.join(' '), /BRAKE.*drift/);
+  assert.match(game.keyboard.join(' '), /hold S.*drift/);
+  const listing = read('dist/games/index.html');
+  assert.ok(listing.includes('href="/games/hooray-racing"'));
+  assert.ok(listing.includes(`src="${game.image}"`));
+  assert.ok(listing.includes(game.imageAlt));
+  assert.ok(fs.statSync(`public${game.image}`).size > 0);
+  const detail = read('dist/games/hooray-racing/index.html');
+  assert.ok(detail.includes('data-src="/play/hooray-racing/"'));
+  assert.ok(!detail.includes(' src="/play/hooray-racing/"'), 'no engine download before Play');
+  assert.ok(detail.includes('href="/play/hooray-racing/"'));
+  assert.match(detail, /class="[^"]*game-frame[^\"]*landscape/);
+  for (const attribute of ['data-play', 'data-kind="touch"', 'data-kind="keyboard"']) {
+    assert.ok(detail.includes(attribute), attribute);
+  }
+  assert.ok(detail.includes('Inbox Zero Falls'));
 });
 
 test('the separate browser acceptance entry point is parseable and requires an explicit release hash', () => {
