@@ -279,7 +279,7 @@ test('Hooray Racing ships the pinned nine-track export on the unchanged shared e
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  const hash = '403f02f71ef67152123feb96acdb333d296c673d3e24a79942de55a947dd2a3a';
+  const hash = 'ff0b04c298d7bd2b5996656e1e9f5e96f67946eb8332d641eb2fa1383ba790b9';
   assert.equal(digest(pack), hash);
   assert.equal(config.executable, '/play/engine/godot');
   assert.equal(config.mainPack, 'index.pck');
@@ -298,7 +298,7 @@ test('Hooray Racing ships the pinned nine-track export on the unchanged shared e
     'scripts/world/track_data.gdc', 'scripts/world/racer_stats.gdc',
     'scripts/tracks/elevator_pitch.gdc', 'scripts/tracks/inbox_zero_falls.gdc',
     'scripts/tracks/quarterly_peaks.gdc', 'scripts/tracks/data_lake.gdc',
-    'scripts/tracks/moonshot_base.gdc',
+    'scripts/tracks/moonshot_base.gdc', 'scripts/hazards/meteor_storm.gdc',
     'scripts/presentation/track/glide_guide.gdc',
     'scripts/presentation/track/obstacle_models.gdc',
   ]) {
@@ -308,7 +308,7 @@ test('Hooray Racing ships the pinned nine-track export on the unchanged shared e
     assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
   }
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('ad605cb625f9dca36f2cae331ba32a844e65d608'));
+  assert.ok(receipt.includes('d134b4d0e6812f32a83afdf24420cfa8e93e1a0f'));
   assert.ok(receipt.includes(hash));
   assert.equal(digest(fs.readFileSync('dist/play/hooray-racing/index.pck')), hash);
   assert.equal(read('dist/play/hooray-racing/index.html'), html);

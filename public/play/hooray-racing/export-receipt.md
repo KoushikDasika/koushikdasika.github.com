@@ -3,7 +3,7 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `ad605cb625f9dca36f2cae331ba32a844e65d608`, from hooray_racing PR #55 (branch `fix/racing-t08.9-moonshot-base`, Moonshot Base). It sits on `main` at `a696056`, which already includes the merged PRs #53 (Quarterly Peaks) and #54 (Data Lake Archipelago). This build has nine tracks.
+- Source commit: `d134b4d0e6812f32a83afdf24420cfa8e93e1a0f`, from hooray_racing PR #56 (branch `fix/racing-arrows-meteors`). It sits on `main` at `b0f3970` (the merge of PR #55, Moonshot Base). This build has nine tracks. The glide landing pad is replaced by runway arrows shown only while gliding, there are 6 glide hoops instead of 8, and Hotfix Meteors now hunt the player through Moonshot Base's crater field.
 - Project: `games/racing/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the unchanged upstream `Web` preset, as a release export:
@@ -34,8 +34,8 @@ The staging script does two things:
 
 ## Artifact
 
-- Pack: `index.pck`, **188,192 bytes**.
-- SHA-256: `403f02f71ef67152123feb96acdb333d296c673d3e24a79942de55a947dd2a3a`.
+- Pack: `index.pck`, **192,568 bytes**.
+- SHA-256: `ff0b04c298d7bd2b5996656e1e9f5e96f67946eb8332d641eb2fa1383ba790b9`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/hooray-racing/`.
 - The existing cover and icons are kept. The cover is an older screenshot, not a capture of this build.
@@ -43,12 +43,9 @@ The staging script does two things:
 ## Verification and scope
 
 - **Godot import and Web release export:** passed. The import warned only that the removed gdUnit4 addon is no longer present. All four exported engine files were byte-identical to the site's shared engine.
-- **Game tests:** GdUnit4 on Xvfb (the harness's runner) gave **196 tests, 0 failures**. The run used `fix/racing-t08.9-moonshot-base` before it was rebased onto the merge of PR #54. The rebase changed no files (`git diff` between the two commits is empty), so the tree is identical to the pinned commit.
-- **Game e2e:** the keyboard journey, limited locally to Moonshot Base, passed 3/3 journeys (2.8 minutes), including starting the track with key 9 and passing CP1 in portrait and landscape.
-- **Browser capture:** the staged site build was served from `dist/` and captured in Chromium at 390×844 portrait.
-  - Quarterly Peaks: driving, and a glide through the hoops to the pad.
-  - Data Lake Archipelago: driving, and the glide over the lake gap.
-  - Moonshot Base: the start grid beside the dome, a low-gravity glide, and a Hotfix Meteor ring around a kart in the crater field.
-  - Every track started on the shared engine and drove normally.
+- **Game tests:** GdUnit4 on Xvfb (the harness's runner) gave **202 tests, 0 failures** on the pinned commit. Moonshot Base AI first laps are 116–124 s. The keyboard bot does not dodge; its two-lap Moonshot race took 281 s, inside the 150–330 s band.
+- **Browser capture:** a Web export of the pinned commit was captured in Chromium at 390×844 portrait on Moonshot Base.
+  - A glide shows the white runway arrows and no striped pad.
+  - The crater field shows hunting meteor rings landing on the kart's path; the non-dodging bot was hit 10 times crossing it.
 - **Website:** `node --test scripts/overdrive.test.mjs` passes 10/10 on a fresh `npm ci`.
 - **Not verified:** phone driving feel.
