@@ -274,12 +274,12 @@ test('fresh Astro output lists Overdrive and preserves lazy instructions-first p
   assert.equal(digest(fs.readFileSync('dist/assets/images/games/overdrive.png')), digest(png));
 });
 
-test('Hooray Racing ships the pinned six-track export on the unchanged shared engine', () => {
+test('Hooray Racing ships the pinned nine-track export on the unchanged shared engine', () => {
   const directory = 'public/play/hooray-racing';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  const hash = '3deb2f818a1239ccc98de9357f8531ac4c8881e89051965784f5cccdf9770796';
+  const hash = '403f02f71ef67152123feb96acdb333d296c673d3e24a79942de55a947dd2a3a';
   assert.equal(digest(pack), hash);
   assert.equal(config.executable, '/play/engine/godot');
   assert.equal(config.mainPack, 'index.pck');
@@ -297,6 +297,8 @@ test('Hooray Racing ships the pinned six-track export on the unchanged shared en
     'project.binary', 'main.tscn.remap', 'scripts/main.gdc',
     'scripts/world/track_data.gdc', 'scripts/world/racer_stats.gdc',
     'scripts/tracks/elevator_pitch.gdc', 'scripts/tracks/inbox_zero_falls.gdc',
+    'scripts/tracks/quarterly_peaks.gdc', 'scripts/tracks/data_lake.gdc',
+    'scripts/tracks/moonshot_base.gdc',
     'scripts/presentation/track/glide_guide.gdc',
     'scripts/presentation/track/obstacle_models.gdc',
   ]) {
@@ -306,7 +308,7 @@ test('Hooray Racing ships the pinned six-track export on the unchanged shared en
     assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
   }
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('ed45ecf03ab05f0aeaf350882e0cf6273f34ba94'));
+  assert.ok(receipt.includes('ad605cb625f9dca36f2cae331ba32a844e65d608'));
   assert.ok(receipt.includes(hash));
   assert.equal(digest(fs.readFileSync('dist/play/hooray-racing/index.pck')), hash);
   assert.equal(read('dist/play/hooray-racing/index.html'), html);
@@ -316,10 +318,13 @@ test('Hooray Racing remains discoverable with instructions-first landscape play'
   const game = games.find(game => game.slug === 'hooray-racing');
   assert.equal(game.orientation, 'landscape');
   assert.equal(playUrl(game), '/play/hooray-racing/');
-  assert.equal(game.tagline, 'Six tracks. One team.');
+  assert.equal(game.tagline, 'Nine tracks. One team.');
   assert.match(game.description, /six racers/i);
+  assert.match(game.description, /nine circuits/i);
   assert.match(game.description, /two laps/i);
-  assert.match(game.description, /Inbox Zero Falls/);
+  for (const track of ['Inbox Zero Falls', 'Quarterly Peaks', 'Data Lake Archipelago', 'Moonshot Base']) {
+    assert.match(game.description, new RegExp(track));
+  }
   assert.match(game.touch.join(' '), /BRAKE.*drift/);
   assert.match(game.keyboard.join(' '), /hold S.*drift/);
   const listing = read('dist/games/index.html');
