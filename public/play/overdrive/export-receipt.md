@@ -3,12 +3,12 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `f41ef6134fb90d1c182a04f81869603b2deba311`, the tip of branch `overdrive/hooray-r-us2.9`. It contains hooray_racing PRs #75–#78, which are all merged. `games/overdrive` at this commit is identical to `main` at `363c88259edc0273b09ada99d3ea9e2221f2b101`; since then `main` has changed only other games.
-  - Three highways (Cinder Pass, Lumen Viaduct, Tempest Span), each ending in a three-phase boss.
-  - The 45 m/s ride, with 67.5 m/s OVERDRIVE.
-  - An AI partner rider with distress calls and rescues.
-  - Hit count, multi-kill bonus and stage medals; the lock-on salvo; closing lock rings and cut-offs.
-  - Repair gate chains (#75), destructible boss cannons (#76), Raiders from behind with DODGE shoulder checks (#77), and stolen gun pods with the ARC weapon (#78).
+- Source commit: `b942c32edfd1c94ade4967da09e0f84513e086ae`, the tip of branch `overdrive/hooray-r-us2.11`.
+  - It contains hooray-r-us2.10, the campaign graph refactor: stages become data, with no behaviour change (hooray_racing PR #79, merged).
+  - It contains hooray-r-us2.11, the new Keelshadow Run stage and the forked road after Cinder Pass (PR #80, merged as `8c3d67c`). `games/overdrive` at this commit is identical to `main` at `8c3d67cf4a9712fd8d63b1210a418771a494eaea`.
+  - It builds on the previous export (`f41ef61`, PRs #75–#78).
+  - It does **not** include hooray-r-us2.26, the enemy and boss HP rebalance, which is still in progress. Enemy and boss hull are as before; Keel Battery has 840 hull, like Prism Hauler.
+  - Four highways: Cinder Pass, then a five-second fork where the bike's side of the road picks Lumen Viaduct (left or centre) or Keelshadow Run (right), then Tempest Span. Clearing Cinder Pass unlocks both tier-1 roads in the garage.
   - Still silent: the game has no audio.
 - Project: `games/overdrive/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
@@ -38,18 +38,19 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 ## Artifact
 
-- Pack: `index.pck`, **139,056 bytes** (previously 71,256).
-- SHA-256: `c0cb434203f4cb050100edbfd65cb9314071f8d81a65b83b96e4cd4b0aae179c`.
+- Pack: `index.pck`, **153,876 bytes** (previously 139,056).
+- SHA-256: `86af92d9a4255b623d9f920557276e7c84912efdac8014b42db12b7a04f4f990`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/overdrive/`.
 - Icons and splash (`index.icon.png`, `index.apple-touch-icon.png`, `index.png`) are byte-identical to the previous export.
-- The catalogue cover, `/assets/images/games/overdrive.png`, is the game's own `partner-landscape` web-journey capture of this build (Lumen Viaduct, 2868×1320), scaled to 1000×460.
+- The catalogue cover, `/assets/images/games/overdrive.png`, is the game's own `route-keelshadow-run` web-journey capture of this build, unmodified at 800×600. It shows Keelshadow Run with the carrier hull, a dropped crate and the partner rider.
 
 ## Verification and scope
 
-- **Godot import and Web release export:** both exited 0. All four exported engine files matched the site's pinned shared-engine SHA-256s.
-- **Game web journey:** the game's own Playwright suite (`e2e/playwright.config.js`) against this export in Chromium passed **3/3** in 1.4 min. It covers the garage and loadout, phone touch controls, rotation, resize and focus loss, and a banked campaign through both later highways and their bosses.
+- **Godot import and Web release export:** both exited 0. All four exported engine files matched the site's pinned shared-engine SHA-256s. Icons and splash are byte-identical to the previous export.
+- **Game web journey:** the game's own Playwright suite (`e2e/playwright.config.js`) against this export in Chromium passed **3/3** in 1.5 min. It covers the garage and loadout, phone touch controls, rotation, resize and focus loss, a banked campaign through the later highways and their bosses, and the `route-keelshadow-run` ride.
 - **Website:** `npm test` (`node --test scripts/overdrive.test.mjs`, which rebuilds the site first) passed **10/10** on a fresh `npm ci`. `npm run build` built 18 pages.
 - **Built site in a browser:** `dist/` served with `Cross-Origin-Opener-Policy: same-origin` and `Cross-Origin-Embedder-Policy: require-corp`. In Chromium at 956×440 and at 440×956 (device scale 1, touch), `/play/overdrive/` booted to the Cinder Pass garage, `#overdrive-status` reported `Ride: garage.` and `Save: OK`, and the console showed no errors.
 - **Not run here:** the GdUnit4 unit and integration suites.
+- **Not in this build:** hooray-r-us2.26, the enemy and boss HP rebalance, which is still in progress.
 - **Not verified:** feel, thumb comfort and frame rate on a physical phone.
