@@ -6,9 +6,15 @@
   "description": "### Why\nA short post in the author's voice about testing whether a local model can make 3D models, ahead of the HoorayHarness Blender persona (epic hooray-harness-4r5).\n\n### Files\n- Create src/content/blog/hooray-harness-blender.mdx\n- Add four images under public/assets/images/blog/hooray-harness-blender/\n\n### Action items\n1. Add the post and its images on a branch from origin/master.\n2. Open a pull request.\n\n### Verification\n- Fresh npm ci, then npm run build and npm test in the worktree.\n- Rendered /blog/hooray-harness-blender/ checked in Chromium: four images load, no failed requests.\n\n### Acceptance\n- [ ] The post builds and is listed on /blog.\n- [ ] It does not claim the Blender persona exists.",
   "id": "site-szm",
   "labels": [],
+  "comments": [
+    {
+      "text": "PR https://github.com/KoushikDasika/koushikdasika.github.com/pull/59 opened from branch site-szm/blender-blog-post (commit da5ec65e). Not merged yet.",
+      "timestamp": "2026-12-15T15:07:30Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Blog post: Can a Local Model Make a Barrel?",
   "type": "task",
-  "updated_at": "2026-12-15T15:07:01Z"
+  "updated_at": "2026-12-15T15:07:30Z"
 }
