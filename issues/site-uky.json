@@ -26,11 +26,15 @@
     {
       "text": "LATEST USER REQUIREMENT supersedes earlier instructions to link canonical upstream: HoorayHarness repo is PRIVATE. Public readers cannot access any repo/README/feature-tour/flourish-source links. User says the post must 'show, not tell'. Remove all reader-facing links to private HoorayHarness repo from the article and gallery/attribution, while retaining copyright and MIT notice. Keep upstream source private and use it only for research and approved media sourcing. Make article self-contained through genuine privacy-reviewed UI screenshots embedded beside concise feature explanations and actual theme-motion previews where available; two animated icons alone do not demonstrate the app. Cut descriptions that defer to docs or tell readers to inspect source, and replace closing GitHub/setup call to action with a self-contained conclusion. Preserve fun direct voice, pure vibe coded framing, dev-process discussion, and prior removal of 'not X, Y' constructions. No invented demo conversations, claims, mock UI labeled screenshots, private chat data, tokens, local paths or credentials in exported visuals. Actual upstream screenshot candidates are already recorded in prior comments; use safe test fixture captures only after review. A simple locally rendered workflow illustration may supplement dev-process explanation if clearly labeled, but does not replace screenshots. Do not add Apps page/dependencies/unrelated tooling. PR #19 is now MERGED (confirmed by git pr view), so any additional changes require a new regular follow-up PR based on current origin/master, not an update to #19. Reuse this ticket; isolated worktree only. Correct deferred tool names, if available in a run, are browser_navigate, browser_snapshot, browser_get_text, browser_end (not 'browser'); ordinary permission-checked asset-copy/build commands can be requested where permitted, never bypass denied calls. Verification skips and media-access restrictions must remain explicit; do not claim show-not-tell acceptance with icons only.",
       "timestamp": "2026-12-04T17:22:06Z"
+    },
+    {
+      "text": "Merged: https://github.com/KoushikDasika/koushikdasika.github.com/pull/19 (243f7ef, 2026-12-04). Closed by the harness.",
+      "timestamp": "2026-12-15T19:49:43Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Write a fun, visual HoorayHarness blog post",
   "type": "feature",
-  "updated_at": "2026-12-04T17:22:06Z"
+  "updated_at": "2026-12-15T19:49:43Z"
 }
