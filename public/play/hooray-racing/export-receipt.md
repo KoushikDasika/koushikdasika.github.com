@@ -3,7 +3,7 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `d134b4d0e6812f32a83afdf24420cfa8e93e1a0f`, from hooray_racing PR #56 (branch `fix/racing-arrows-meteors`). PR #56 was merged into `main` as `87219d7`; `games/racing/game` there is identical to the pinned commit (empty `git diff`). This build has nine tracks. The glide landing pad is replaced by runway arrows shown only while gliding, there are 6 glide hoops instead of 8, and Hotfix Meteors now hunt the player through Moonshot Base's crater field.
+- Source commit: `1b3ee0d3a72a9d53909b05d39f56eadd3ef02ae3`, from hooray_racing PR #60 (branch `hooray-r-gc6/faster-ai`), on `main` at `b7891f7`. This build has nine tracks. AI racers are 16–21 s faster per lap on every track (cruise 1.3x, gentler bend braking, a 6% top-speed allowance), and a kart held still by a solid wall now backs out. It keeps PR #56's runway arrows and hunting Hotfix Meteors.
 - Project: `games/racing/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the unchanged upstream `Web` preset, as a release export:
@@ -34,8 +34,8 @@ The staging script does two things:
 
 ## Artifact
 
-- Pack: `index.pck`, **192,568 bytes**.
-- SHA-256: `ff0b04c298d7bd2b5996656e1e9f5e96f67946eb8332d641eb2fa1383ba790b9`.
+- Pack: `index.pck`, **193,528 bytes**.
+- SHA-256: `5dd67040137e1d2f19a3ed3d8793f5a8907fddd6e216105d573ffd1d8ceae0ae`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/hooray-racing/`.
 - The existing cover and icons are kept. The cover is an older screenshot, not a capture of this build.
@@ -43,9 +43,12 @@ The staging script does two things:
 ## Verification and scope
 
 - **Godot import and Web release export:** passed. The import warned only that the removed gdUnit4 addon is no longer present. All four exported engine files were byte-identical to the site's shared engine.
-- **Game tests:** GdUnit4 on Xvfb (the harness's runner) gave **202 tests, 0 failures** on the pinned commit. Moonshot Base AI first laps are 116–124 s. The keyboard bot does not dodge; its two-lap Moonshot race took 281 s, inside the 150–330 s band.
-- **Browser capture:** a Web export of the pinned commit was captured in Chromium at 390×844 portrait on Moonshot Base.
-  - A glide shows the white runway arrows and no striped pad.
-  - The crater field shows hunting meteor rings landing on the kart's path; the non-dodging bot was hit 10 times crossing it.
+- **Game tests:** GdUnit4 on Xvfb (the harness's runner) gave **203 tests, 0 failures** on the pinned commit.
+- **AI pace:** mean AI first laps (60 Hz, seed 42), main → this build:
+  - The Build Circuit 90.0 → 70.9 s; Legacy Codebase 82.8 → 64.9 s; Cloud Region us-east 90.2 → 71.7 s.
+  - Mount Compile 89.0 → 68.6 s; Elevator Pitch 96.9 → 80.9 s; Inbox Zero Falls 84.0 → 67.5 s.
+  - Quarterly Peaks 107.1 → 85.8 s; Data Lake Archipelago 96.1 → 77.5 s; Moonshot Base 118.8 → 98.1 s.
+  - The keyboard test driver keeps the original pace; its two-lap race times are unchanged.
+- **Browser smoke:** this exact export ran a keyboard-driven Moonshot Base race in Chromium at 390×844 portrait through the crater field (start, glide and meteor field all rendered).
 - **Website:** `node --test scripts/overdrive.test.mjs` passes 10/10 on a fresh `npm ci`.
 - **Not verified:** phone driving feel.
