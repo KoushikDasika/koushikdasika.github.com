@@ -1,0 +1,100 @@
+---
+title: "Can a Local Model Make a Barrel?"
+date: 2026-12-15
+categories: ["AI", "Side Projects", "Game Development"]
+description: "Before giving HoorayHarness a Blender persona, I tested whether a local model can make 3D models at all. Qwen 4 can, slowly, as long as it writes code instead of vertices. The sword has a problem."
+---
+
+Last week [HoorayHarness learned to make games](/blog/hooray-harness-godot). The next
+thing I want is for it to make the things that go in them. I saw
+[this demo](https://x.com/xikhar/status/2131710174582960467) and asked the obvious
+question:
+
+> What do we need to do to add a Blender persona and tools to HoorayHarness? Id like it
+> to make models and maybe animations. I want to be able to pass those models to the
+> godot persona to build games around.
+
+Then I added the constraint that makes it hard:
+
+> We want to run local models on llamacpp for 3D generation
+
+I want the whole thing on the DGX Spark in my house. So before building any Blender
+tooling, I had Claude Code test the part I was
+least sure about: can a local model make a 3D model at all? Same three prompts every
+time: a table, a wooden barrel, a sword. Prompts in this post are verbatim, typos
+included.
+
+## Attempt 1: a model that speaks OBJ
+
+[LLaMA-Mesh](https://research.nvidia.com/labs/toronto-ai/LLaMA-Mesh/) is a Llama 3.1
+fine-tune that writes meshes as plain text, one vertex per line. It runs on llama.cpp
+and it's quick: 15 seconds for the table.
+
+![LLaMA-Mesh results: a table with two legs, a lumpy barrel and a small sword](/assets/images/blog/hooray-harness-blender/llama-mesh.png)
+
+The table has two legs. It's a perfectly valid mesh of a table that would fall over.
+The sword isn't a valid mesh at all, and the license is non-commercial. Next.
+
+## Attempt 2: just ask Qwen
+
+> I'm very curious to see qwen4s performance
+
+Qwen 4 35B-A3B is the model that already runs the harness. With reasoning switched
+off, it wrote each mesh file by hand in about a minute:
+
+![Qwen 4 with reasoning off: a solid box for a table, a spray of shards for a barrel, and a broken sword](/assets/images/blog/hooray-harness-blender/qwen4-reasoning-off.png)
+
+The one in the middle is a wooden barrel. 76 of its faces point at vertices that don't
+exist.
+
+## Attempt 3: let it think, and let it code
+
+> We want the models done in qwen xhigh
+
+Two changes. Reasoning went all the way up, and instead of typing out vertices, Qwen
+wrote a Python script that builds each mesh from parts. All three scripts ran on the
+first try:
+
+![A four-legged table, a barrel with hoops and a long sword, each rendered from three angles in Blender](/assets/images/blog/hooray-harness-blender/qwen4-xhigh-blender.jpg)
+
+Real dimensions (a 1.6 m table, a 0.92 m barrel), closed meshes, every automated check
+green. Those are rendered in Blender, headless, on the same machine.
+
+It is not fast. The table and barrel took 15 minutes each and the sword took 30, at
+19,000 to 48,000 tokens apiece, nearly all of it thinking. The first time around I
+capped output at 24,000 tokens, and half the runs thought right up to the limit and
+returned nothing at all.
+
+## About that sword
+
+The sword passed every check: closed, manifold, consistent normals, 1.1 m long. Then
+came the render.
+
+![Close-up of the sword's hilt: the crossguard sticks out on one side only](/assets/images/blog/hooray-harness-blender/sword-guard.jpg)
+
+The crossguard only exists on one side. It's the same lesson as the Godot post, where
+the rule was "passing pixel checks are not a look." A valid mesh is not a correct one,
+and something has to actually look at the picture.
+
+## So, is it good enough?
+
+> Ok if qwen4 generates image meshes well enough that's good enough for me
+
+For clean low-poly props at real scale, yes. For characters, textures, or anything that
+looks like that demo, no. I'm fine with that for now.
+
+One more surprise: Blender doesn't ship a Linux ARM build, and the Spark is ARM.
+Ubuntu's own Blender 4.0.2 packages turned out to work when unpacked into a plain
+folder with no root. It imported a mesh, rendered it in 0.7 seconds and exported a
+`.glb`.
+
+None of the Blender persona exists yet. What exists is an epic of twelve tickets:
+
+- Tool results that can carry images, so a model can see its own renders.
+- A `blender` tool where the script is the model: no `.blend` files, every action
+  rebuilds from the script.
+- Gates in the Godot style: `run`, `check`, `render`, `export`.
+- A manifest next to every exported model, which the Godot side verifies after import.
+
+Next post, hopefully: a game with furniture in it. And a sword with both halves of
+its guard.
