@@ -3,7 +3,7 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `d134b4d0e6812f32a83afdf24420cfa8e93e1a0f`, from hooray_racing PR #56 (branch `fix/racing-arrows-meteors`). It sits on `main` at `b0f3970` (the merge of PR #55, Moonshot Base). This build has nine tracks. The glide landing pad is replaced by runway arrows shown only while gliding, there are 6 glide hoops instead of 8, and Hotfix Meteors now hunt the player through Moonshot Base's crater field.
+- Source commit: `d134b4d0e6812f32a83afdf24420cfa8e93e1a0f`, from hooray_racing PR #56 (branch `fix/racing-arrows-meteors`). PR #56 was merged into `main` as `87219d7`; `games/racing/game` there is identical to the pinned commit (empty `git diff`). This build has nine tracks. The glide landing pad is replaced by runway arrows shown only while gliding, there are 6 glide hoops instead of 8, and Hotfix Meteors now hunt the player through Moonshot Base's crater field.
 - Project: `games/racing/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the unchanged upstream `Web` preset, as a release export:
