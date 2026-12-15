@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-15T15:06:57Z",
@@ -7,8 +7,8 @@
   "id": "site-szm",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Blog post: Can a Local Model Make a Barrel?",
   "type": "task",
-  "updated_at": "2026-12-15T15:06:57Z"
+  "updated_at": "2026-12-15T15:07:01Z"
 }
