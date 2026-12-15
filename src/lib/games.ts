@@ -22,9 +22,9 @@ export const games: Game[] = [
   {
     slug: 'hooray-racing',
     name: 'Hooray Racing',
-    tagline: 'Six tracks. One team.',
+    tagline: 'Nine tracks. One team.',
     description:
-      'A low-poly 3D kart racer: pick one of six racers, each with its own speed, acceleration, handling and weight, then race five AI karts over two laps of about three minutes. Roads widen into passing stretches and squeeze into narrow gaps, and office-themed items come in rows of five gold boxes. Six circuits, from the volcanic switchbacks of Mount Compile to Elevator Pitch, a spiral up a glass skyscraper that ends in a hang-glide off the roof, and Inbox Zero Falls, a canyon road that launches you over a waterfall of envelopes.',
+      'A low-poly 3D kart racer: pick one of six racers, each with its own speed, acceleration, handling and weight, then race five AI karts over two laps of about three minutes. Roads widen into passing stretches and squeeze into narrow gaps, and office-themed items come in rows of five gold boxes. Nine circuits, among them the volcanic switchbacks of Mount Compile; Elevator Pitch, a spiral up a glass skyscraper that ends in a hang-glide off the roof; Inbox Zero Falls, a canyon road that launches you over a waterfall of envelopes; Quarterly Peaks, bar-chart mountains split by Budget Cut crevasses; Data Lake Archipelago, floating islands where you glide the gap or take the long cable bridge past creeping slime; and Moonshot Base, a low-gravity lunar loop where Hotfix Meteors ring the road before they land.',
     goal: 'Race two laps against five AI karts. Drive through the numbered gates in order, then cross the start line to finish a lap. Hitting the edge of the road slows you a little. On Cloud Region us-east the road floats above the clouds: drive off and you are put back at your last gate, held for 3 seconds. On Elevator Pitch and Inbox Zero Falls, hit the ramp fast to launch a hang-glider, then follow the yellow rings to the magenta-and-white LAND pad; hold brake to dive. On Inbox Zero Falls, violet Spam Slick puddles cut your grip for a moment.',
     touch: [
       'Tap a racer, then a track',
