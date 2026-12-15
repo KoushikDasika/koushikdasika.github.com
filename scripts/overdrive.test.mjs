@@ -279,7 +279,7 @@ test('Hooray Racing ships the pinned nine-track export on the unchanged shared e
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  const hash = '5dd67040137e1d2f19a3ed3d8793f5a8907fddd6e216105d573ffd1d8ceae0ae';
+  const hash = 'b32a0bd8bde53dd4225b3e35c9be7689b9cd00e8f001813f6a2fa71d68881c89';
   assert.equal(digest(pack), hash);
   assert.equal(config.executable, '/play/engine/godot');
   assert.equal(config.mainPack, 'index.pck');
@@ -308,7 +308,7 @@ test('Hooray Racing ships the pinned nine-track export on the unchanged shared e
     assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
   }
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('1b3ee0d3a72a9d53909b05d39f56eadd3ef02ae3'));
+  assert.ok(receipt.includes('256f0be3f714134d249bf9125d4a12a2173c8a76'));
   assert.ok(receipt.includes(hash));
   assert.equal(digest(fs.readFileSync('dist/play/hooray-racing/index.pck')), hash);
   assert.equal(read('dist/play/hooray-racing/index.html'), html);
