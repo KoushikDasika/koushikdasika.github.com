@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-15T19:49:46Z",
   "created": "2026-12-13T22:50:34Z",
   "description": "Rebuild latest upstream Pixel Fill and publish a regular PR. Start from current origin/master in isolated worktree. Upstream main now 65d528d2c1dda5347472dd00e288bfdbfabab297, PR 34; resolve latest again and pin. Previous website PR 47 merged. Preserve shared engine and other games. Compare exported engine bytes before staging. Update artifact, receipt and regression assertions; metadata and cover only when required. Require actual mouse and touch browser acceptance of production preview, restart/reload and console/network checks for exact new pack before claiming completion. Prepare runnable browser verification gate instead of indefinite deferral. Record source identity, hashes and real gate evidence. No invented history. Follow existing release plan. Live publication requires authorized merge, successful Pages deployment and live-route/artifact verification.",
   "id": "site-1sa",
@@ -17,7 +18,7 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Rebuild latest Pixel Fill",
   "type": "epic",
   "updated_at": "2026-12-15T19:49:46Z"
