@@ -18,8 +18,8 @@ const digest = (bytes, algorithm = 'sha256') => createHash(algorithm).update(byt
 const playDir = 'public/play/overdrive';
 // Exported from games/overdrive/game at hooray_racing commit sourceCommit with
 // Godot 4.7.2; public/play/overdrive/export-receipt.md records how.
-const sourceCommit = 'b942c32edfd1c94ade4967da09e0f84513e086ae';
-const overdrivePackHash = '86af92d9a4255b623d9f920557276e7c84912efdac8014b42db12b7a04f4f990';
+const sourceCommit = 'f45b87d7f1fe26d00311ecab768c6baf929a1074';
+const overdrivePackHash = '40223b3f2b662c43572951bf716cf6023b76339455a4c7b6dc24374e9643eba9';
 const engineHashes = {
   '.js': '33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba',
   '.wasm': 'fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0',
@@ -113,6 +113,12 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.doesNotMatch(game.tagline, /one highway|three highways/i, 'four highways ship');
   assert.match(game.description, /Keelshadow Run/);
   assert.match(game.description, /road forks/i);
+  // us2.26 HP rebalance: tougher enemies, two-minute bosses, pods from any elite kill.
+  assert.match(game.description, /about two minutes/);
+  assert.match(game.description, /gold needs combos/);
+  assert.match(game.goal, /a fight of about two minutes/);
+  assert.match(game.goal, /any elite you destroy drops a gun pod/);
+  assert.doesNotMatch(game.goal, /cut-off elite drops/, 'pods no longer need a cut-off');
   for (const control of [/garage/i, /swipe.*up/i, /left.*right.*pad/i, /hold.*fire/i, /dodge/i, /NEXT GUN/i, /pause/i, /salvage/i, /retry/i]) {
     assert.match(game.touch.join(' '), control);
   }
@@ -150,6 +156,7 @@ test('new Web shell uses unchanged shared-engine paths and accurate byte sizes',
 test('PCK has valid resource integrity and excludes addons, test fixtures and reports', () => {
   const pack = fs.readFileSync(`${playDir}/index.pck`);
   assert.equal(digest(pack), overdrivePackHash, 'current published Overdrive artifact');
+  assert.notEqual(digest(pack), '86af92d9a4255b623d9f920557276e7c84912efdac8014b42db12b7a04f4f990', 'not the pre-rebalance four-highway pack');
   assert.notEqual(digest(pack), 'c0cb434203f4cb050100edbfd65cb9314071f8d81a65b83b96e4cd4b0aae179c', 'not the previous three-highway pack');
   assert.notEqual(digest(pack), 'd910fddd46371a6afa111b2c4f938a3503273a2999edfe17fa856ce989b5911a', 'not the previous faster-cruise pack');
   assert.notEqual(digest(pack), '905e59766ba40f50fd3cfc9f7435ff8756fb5a1eb92837b0744c760831823ead', 'not the obsolete keyboard-only pack');
