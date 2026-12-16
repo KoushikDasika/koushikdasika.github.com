@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-16T20:26:25Z",
+  "description": "### Why\nThe TRELLIS post shows pictures of a real .glb model. Readers should be able to spin the model in the browser.\n\n### Files\n- Create src/components/ModelViewer.astro\n- Add public/assets/models/blog/hooray-harness-trellis/chest.glb\n- Edit src/content/blog/hooray-harness-trellis.mdx\n- Edit package.json, package-lock.json (@google/model-viewer)\n\n### Action items\n1. Add a click-to-load viewer component: the render is the poster, the library and the model load only when the reader asks.\n2. Put the chest model in the post.\n3. Open a pull request.\n\n### Verification\n- Fresh npm ci, then npm run build and npm test in the worktree.\n- In Chromium: the page loads no model or viewer script before the click; after the click the model loads and draws.\n\n### Acceptance\n- [ ] The chest can be rotated in the post.\n- [ ] The page weight before the click does not grow by the model or the viewer library.",
+  "id": "site-0v5",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: interactive 3D viewer in the treasure chest post",
+  "type": "task",
+  "updated_at": "2026-12-16T20:26:25Z"
+}
