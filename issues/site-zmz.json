@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-16T20:54:37Z",
   "created": "2026-12-16T20:52:22Z",
   "description": "### Why\nA link to a blog post pasted into Slack or a text message shows no preview image. The pages have no Open Graph tags at all.\n\n### Files\n- Edit src/layouts/BaseLayout.astro (og:* and twitter:* tags, canonical link)\n- Edit src/content/config.ts (optional image, imageAlt in post frontmatter)\n- Edit src/pages/blog/[slug].astro, src/pages/games/[slug].astro (pass the image)\n- Add public/assets/images/social/*.jpg (1200x630 cards, one default)\n- Edit the posts that have a good picture\n\n### Action items\n1. Emit title, description, url, type, site name and an absolute image URL on every page.\n2. Give each post with a picture its own 1200x630 card; everything else gets a default card.\n3. Fail the build when a page names an image that is not in public/.\n4. Open a pull request.\n\n### Verification\n- Fresh npm ci, npm run build, npm test.\n- Every built page has og:image with an absolute https URL whose file exists in dist.\n\n### Acceptance\n- [ ] Every page carries an og:image that resolves.\n- [ ] The treasure chest post previews with the chest.",
   "id": "site-zmz",
@@ -13,7 +14,7 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Link previews: Open Graph and Twitter card tags with an image on every page",
   "type": "task",
   "updated_at": "2026-12-16T20:54:37Z"
