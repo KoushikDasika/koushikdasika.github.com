@@ -5,6 +5,8 @@ categories: ["AI", "Side Projects", "Game Development"]
 description: "Yesterday I said local models were good for low-poly props and nothing fancier. Then TRELLIS.2 turned a sentence into a textured treasure chest in nine minutes, on the same machine. It has problems."
 ---
 
+import ModelViewer from '@/components/ModelViewer.astro';
+
 [Yesterday's post](/blog/hooray-harness-blender) ended with a verdict: a local model
 writing Blender scripts is good enough for clean low-poly props, and not for anything
 with textures. Along the way I had asked about the fancier route and then parked it:
@@ -45,6 +47,19 @@ About 194,000 triangles with real textures, viewable from every side. The third 
 the back, which the picture never showed, so the model made one up: it gave the chest a
 second lock plate. The pale disc underneath is the shadow from before, faithfully
 modelled as a floor.
+
+Those are renders, and renders are easy to flatter. This is the file itself, exactly as
+it came out, with nothing cleaned up:
+
+<ModelViewer
+  src="/assets/models/blog/hooray-harness-trellis/chest.glb"
+  poster="/assets/images/blog/hooray-harness-trellis/trellis-chest-poster.jpg"
+  alt="The treasure chest as a 3D model: dark wood planks, iron bands and a brass padlock"
+  size="8 MB"
+  orbit="-160deg 72deg auto"
+>
+  Turn it around and find the second lock plate.
+</ModelViewer>
 
 For scale, yesterday's barrel took Qwen 4 fifteen minutes and has 1,088 triangles.
 
