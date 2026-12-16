@@ -26,7 +26,13 @@ const words = post.body?.split(/\s+/).length ?? 0;
 const readingTime = Math.max(1, Math.ceil(words / 230));
 ---
 
-<BaseLayout title={`${post.data.title} — Koushik Dasika`} description={post.data.description}>
+<BaseLayout
+  title={`${post.data.title} — Koushik Dasika`}
+  description={post.data.description}
+  image={post.data.image}
+  imageAlt={post.data.imageAlt}
+  type="article"
+>
   <Header />
   <main class="max-w-3xl mx-auto px-4 py-12">
     <article>

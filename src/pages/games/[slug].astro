@@ -19,7 +19,12 @@ const sections = [
 ];
 ---
 
-<BaseLayout title={`${game.name} — Koushik Dasika`} description={game.description}>
+<BaseLayout
+  title={`${game.name} — Koushik Dasika`}
+  description={game.description}
+  image={game.image}
+  imageAlt={game.imageAlt}
+>
   <Header />
   <main>
     <div class="relative flex justify-center" style={`background:${game.background}`}>
