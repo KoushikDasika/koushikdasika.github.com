@@ -357,6 +357,7 @@ test('Hooray Racing remains discoverable with instructions-first landscape play'
   assert.equal(game.orientation, 'landscape');
   assert.equal(playUrl(game), '/play/hooray-racing/');
   assert.equal(game.tagline, 'Nine tracks. One team.');
+  assert.ok(game.description.length <= 360, `catchy description, got ${game.description.length} chars`);
   assert.match(game.description, /six racers/i);
   assert.match(game.description, /nine circuits/i);
   assert.match(game.description, /two laps/i);
