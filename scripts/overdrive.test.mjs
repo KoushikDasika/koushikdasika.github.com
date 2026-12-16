@@ -69,7 +69,7 @@ test('blog preserves recorded prompt wording and distinguishes missing history f
   for (const prompt of [
     ...qwenRacingPrompts,
     gamePrompts.overdrive[0],
-    ...gamePrompts.overdrive.slice(-2),
+    ...gamePrompts.overdrive.filter(prompt => /^The HUD text covers|^The overdrive should be the normal speed/.test(prompt.text)),
   ]) {
     assert.ok(source.includes(`> ${prompt.text}\n`), 'excerpt matches existing prompt record exactly');
   }
@@ -90,6 +90,28 @@ test('blog preserves recorded prompt wording and distinguishes missing history f
   assert.ok(blog.includes('href="https://github.com/KoushikDasika/koushikdasika.github.com/blob/beadwork/issues/site-waf.json"'));
   assert.ok(blog.includes('Which game got a fourth level?'));
   assert.ok(blog.includes('not a complete prompt history'));
+});
+
+test('Overdrive prompt history is grouped into rounds of iteration', () => {
+  const prompts = gamePrompts.overdrive;
+  const rounds = prompts.filter(prompt => prompt.session).map(prompt => prompt.session.title);
+  assert.deepEqual(rounds, [
+    'Round 1: the MVP',
+    'Round 2: phone controls, HUD and bullet hell',
+    'Rounds 3 and 4: planning',
+    'Rounds 3 and 4: building',
+  ]);
+  assert.ok(prompts[0].session && prompts[0].first, 'history opens with round 1');
+  assert.equal(prompts.filter(prompt => /^The HUD text covers|^The overdrive should be the normal speed/.test(prompt.text)).length, 2);
+  const detail = read('dist/games/overdrive/index.html');
+  assert.equal((detail.match(/data-prompt-session/g) ?? []).length, rounds.length, 'one heading per round');
+  for (const title of rounds) assert.ok(detail.includes(title), `rendered round: ${title}`);
+  assert.ok(detail.includes('grouped by round'));
+  assert.ok(detail.includes('Claude Code planned and built rounds 3 and 4'));
+  assert.ok(detail.includes('Boss fights should take like 2 minutes'));
+  const racing = read('dist/games/hooray-racing/index.html');
+  assert.ok(!racing.includes('data-prompt-session'), 'games without rounds keep a flat list');
+  assert.ok(racing.includes('HoorayHarness built this game with its Godot persona'));
 });
 
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
