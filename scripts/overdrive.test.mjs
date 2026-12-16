@@ -98,24 +98,31 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.equal(game.name, 'Hooray Overdrive');
   assert.equal(game.orientation, 'landscape');
   assert.equal(playUrl(game), '/play/overdrive/');
+  // The description is a short arcade pitch; the full feature facts live in the
+  // whole listing (description, goal and controls) and are all still checked.
+  assert.ok(game.description.length <= 360, `catchy description, got ${game.description.length} chars`);
+  const listing = [game.description, game.goal, ...game.touch].join(' ');
   assert.match(game.description, /five bikers/i);
   assert.match(game.description, /four weapons/i);
   assert.match(game.description, /four highways/i);
-  assert.match(game.description, /multi-phase boss/i);
   assert.match(game.description, /wheeled road drones/i);
   assert.match(game.description, /aircraft/i);
-  for (const feature of [/partner/i, /Raiders/, /cannons/i, /lock-on salvo/i, /lock rings/i, /gun pod/i, /ARC/, /medal/i, /silent/i]) {
+  assert.match(game.description, /boss at the end of every road/i);
+  for (const feature of [/partner/i, /Raiders/, /lock-on salvo/i, /silent/i]) {
     assert.match(game.description, feature);
+  }
+  for (const feature of [/attacks change as its hull drops/, /cannons?/i, /lock rings?|orange ring closing/i, /gun pod/i, /ARC/, /medal/i]) {
+    assert.match(listing, feature);
   }
   for (const feature of [/Cinder Pass/, /Lumen Viaduct/, /Keelshadow Run/, /Tempest Span/, /forks/i, /left of centre/i, /right of centre/i, /repair gates/i, /shoulder check/i, /K hit count/]) {
     assert.match(game.goal, feature);
   }
   assert.doesNotMatch(game.tagline, /one highway|three highways/i, 'four highways ship');
-  assert.match(game.description, /Keelshadow Run/);
+  assert.match(listing, /Keelshadow Run/);
   assert.match(game.description, /road forks/i);
   // us2.26 HP rebalance: tougher enemies, two-minute bosses, pods from any elite kill.
-  assert.match(game.description, /about two minutes/);
-  assert.match(game.description, /gold needs combos/);
+  assert.match(listing, /about two minutes/);
+  assert.match(listing, /gold needs (?:combos|multi-kills or salvos)/);
   assert.match(game.goal, /a fight of about two minutes/);
   assert.match(game.goal, /any elite you destroy drops a gun pod/);
   assert.doesNotMatch(game.goal, /cut-off elite drops/, 'pods no longer need a cut-off');
@@ -350,6 +357,7 @@ test('Hooray Racing remains discoverable with instructions-first landscape play'
   assert.equal(game.orientation, 'landscape');
   assert.equal(playUrl(game), '/play/hooray-racing/');
   assert.equal(game.tagline, 'Nine tracks. One team.');
+  assert.ok(game.description.length <= 360, `catchy description, got ${game.description.length} chars`);
   assert.match(game.description, /six racers/i);
   assert.match(game.description, /nine circuits/i);
   assert.match(game.description, /two laps/i);
