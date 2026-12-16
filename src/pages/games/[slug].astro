@@ -2,7 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import { games, playUrl, type Game } from '@/lib/games';
-import { blogPost, gamePrompts } from '@/lib/game-prompts';
+import { blogPost, gamePrompts, promptIntros } from '@/lib/game-prompts';
 
 export function getStaticPaths() {
   return games.map((game) => ({ params: { slug: game.slug }, props: { game } }));
@@ -11,6 +11,8 @@ export function getStaticPaths() {
 const { game } = Astro.props as { game: Game };
 const src = playUrl(game);
 const prompts = gamePrompts[game.slug] ?? [];
+const promptIntro = promptIntros[game.slug];
+const hasSessions = prompts.some((prompt) => prompt.session);
 const sections = [
   { id: 'touch', title: 'On a phone', lines: game.touch },
   { id: 'keyboard', title: 'With a keyboard', lines: game.keyboard },
@@ -110,15 +112,23 @@ const sections = [
       <section id="how-it-was-made" class="max-w-3xl mx-auto px-4 pb-12 scroll-mt-20" aria-labelledby="made-heading">
         <h2 id="made-heading" class="text-xl font-bold tracking-tight">How it was made</h2>
         <p class="text-muted-foreground mt-2 leading-relaxed">
-          HoorayHarness built this game with its Godot persona, testing it end to end on a
-          headless machine. These are the prompts behind it, oldest first.
+          {promptIntro ?? 'HoorayHarness built this game with its Godot persona, testing it end to end on a headless machine.'}
+          {hasSessions
+            ? ' These are the prompts behind it, oldest first, grouped by round: each round was a new session of iteration.'
+            : ' These are the prompts behind it, oldest first.'}
           <a href={blogPost} class="text-primary hover:underline">Read how the Godot persona works →</a>
         </p>
         <ol class="mt-6 space-y-4">
           {prompts.map((prompt) => (
             <li>
+              {prompt.session && (
+                <div class="pt-4 first:pt-0" data-prompt-session>
+                  <h3 class="text-base font-semibold tracking-tight">{prompt.session.title}</h3>
+                  <p class="text-sm text-muted-foreground mb-3">{prompt.session.detail}</p>
+                </div>
+              )}
               <p class="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                {prompt.first ? 'First prompt' : 'Follow-up'}
+                {prompt.first ? 'First prompt' : prompt.session ? 'Opening prompt' : 'Follow-up'}
                 <span class="font-normal normal-case tracking-normal"> · {prompt.model}</span>
               </p>
               <blockquote class="mt-1 border-l-2 border-primary/60 pl-4 text-sm leading-relaxed whitespace-pre-line">

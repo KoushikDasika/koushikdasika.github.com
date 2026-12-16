@@ -1,13 +1,28 @@
 /**
- * The prompts behind each game, oldest first, with the model HoorayHarness ran
- * each on. `first` marks the prompt that started the game.
+ * The prompts behind each game, oldest first, with the model each ran on.
+ * `first` marks the prompt that started the game. `session` marks the first
+ * prompt of a new round of iteration; the prompts after it belong to that
+ * round until the next `session`.
  */
+export interface PromptSession {
+  title: string;
+  /** Who ran the round, and when. */
+  detail: string;
+}
+
 export interface GamePrompt {
   text: string;
-  /** The model HoorayHarness ran the prompt on, and its reasoning effort. */
+  /** The model the prompt ran on, and its reasoning effort when known. */
   model: string;
   first?: boolean;
+  session?: PromptSession;
 }
+
+/** Replaces the default "HoorayHarness built this game" line for games that left it. */
+export const promptIntros: Record<string, string> = {
+  overdrive:
+    "HoorayHarness built the first two rounds with its Godot persona. Claude Code planned and built rounds 3 and 4, one pull request per ticket, each tested end to end on a headless machine.",
+};
 
 export const blogPost = "/blog/hooray-harness-godot/";
 
@@ -115,6 +130,7 @@ export const gamePrompts: Record<string, GamePrompt[]> = {
   ],
   overdrive: [
     {
+      session: { title: "Round 1: the MVP", detail: "HoorayHarness, Godot persona" },
       model: "GPT-6.1 Sol, extra-high effort",
       text: "Lets make a 3d motorbike game. Unlike the hooray racing game, this one is more inspired by starfox or panzer dragon. You're riding a bike and shooting a gun at enemies and bosses approaching. You have dodge obstacles, collect power ups, have intermittent speedups. Should have a roguelite element where you get random powerups per run and you can buy permanent level ups. Let's have 3-5 different weapons. Let's only make 1 level now for the mvp",
       first: true,
@@ -132,6 +148,7 @@ export const gamePrompts: Record<string, GamePrompt[]> = {
       text: "Some enemies should be on the ground, some should be flying",
     },
     {
+      session: { title: "Round 2: phone controls, HUD and bullet hell", detail: "HoorayHarness, Godot persona · 11 Dec 2026" },
       model: "GPT-6.1 Sol, default effort",
       text: "Make the controls more ergonomic for the phone. My fingers and hands are big. I'm using the iphone 18 pro max. Make sure they're actually ergonomic",
     },
@@ -142,6 +159,56 @@ export const gamePrompts: Record<string, GamePrompt[]> = {
     {
       model: "GPT-6.1 Sol, default effort",
       text: "The overdrive should be the normal speed and overdrive should be even faster",
+    },
+    {
+      session: { title: "Rounds 3 and 4: planning", detail: "Claude Code wrote 27 tickets for a partner rider, a 90s arcade pack and an eight-stage story campaign · 14–15 Dec 2026" },
+      model: "Claude Fable 5.2",
+      text: "Think of some really fun mechanics and levels we can add to the hooray override game in the hooraygaming repo",
+    },
+    {
+      model: "Claude Fable 5.2",
+      text: "Ok what are other fun things we can add? Lets draw inspiration from star fox or panzer dragoon or other 90s games",
+    },
+    {
+      model: "Claude Fable 5.2",
+      text: "I love those ideas. Lets only add one partner rider.  Make sure it's mobile friendly. Write verbose pragmatic staff engineer level tickets so that an agent with no context can execute this end to end",
+    },
+    {
+      model: "Claude Fable 5.2",
+      text: "Lets also think about 5 additional stages to add so it's an 8 stage game like classic games with a storyline and a big boss. I also love streets of rage so we should use that for inspiration\nWe should increase the poly count a bit\nBut still be mobile friendly\nWhen you're done making tickets, give me the prompt i can pass claude code session to build this\nGame should save game in checkpoints in sessionstore with new games or restarts clearing old ones\nSo you have option to pick up where you were",
+    },
+    {
+      session: { title: "Rounds 3 and 4: building", detail: "Claude Code worked the tickets one pull request at a time; these are the changes I asked for after playing builds · 15–16 Dec 2026" },
+      model: "Claude Opus 5.5",
+      text: "Games state shouldnt be tied to rendering state/fps, it should be tied to the games tick",
+    },
+    {
+      model: "Claude Opus 5.5",
+      text: "The game can be about 50% faster. Make the track correspondingly longer. I want it to feel fast and it doesn't",
+    },
+    {
+      model: "Claude Opus 5.5",
+      text: "Keep steering speed same. Keep enemy size as is",
+    },
+    {
+      model: "Claude Opus 5.5",
+      text: "Enemies need way more hp. They die too quickly before they pose a threat. I can beat a boss in under 10 seconds. We need to increase hp a lot. Boss fights should take like 2 minutes",
+    },
+    {
+      model: "Claude Opus 5.5",
+      text: "Health and shields should be separate bars. Red and blue. We should have health and shield picks on the ground like money pickups every so often. The boss foghts shouldnt show the mint safe lane",
+    },
+    {
+      model: "Claude Opus 5.5",
+      text: "There needs to be more powerups in the garage. They're all purchasable after 1 level",
+    },
+    {
+      model: "Claude Opus 5.5",
+      text: "What do the g3 rail, k1, dok, and p ok mean in the HUD? Is confusing. Fix it to be human understandable",
+    },
+    {
+      model: "Claude Opus 5.5",
+      text: "Yeah dont explain to me. Make the UX better",
     },
   ],
 };
