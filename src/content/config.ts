@@ -7,6 +7,9 @@ const blog = defineCollection({
     date: z.date(),
     categories: z.array(z.string()).optional(),
     description: z.string().optional(),
+    // Picture for link previews: a path under public/, ideally 1200x630.
+    image: z.string().startsWith('/').optional(),
+    imageAlt: z.string().optional(),
   }),
 });
 

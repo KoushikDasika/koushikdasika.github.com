@@ -1,12 +1,37 @@
 ---
+import { existsSync } from 'node:fs';
 import '../styles/global.css';
 
 interface Props {
   title: string;
   description?: string;
+  /** Picture shown when the page is linked from Slack, Messages and the like. A path under public/. */
+  image?: string;
+  imageAlt?: string;
+  type?: 'website' | 'article';
 }
 
-const { title, description = 'Personal site of Koushik Dasika — full-stack developer, math nerd, and maker.' } = Astro.props;
+const DEFAULT_IMAGE = '/assets/images/social/default.jpg';
+
+const {
+  title,
+  description = 'Personal site of Koushik Dasika — full-stack developer, math nerd, and maker.',
+  image,
+  imageAlt = 'Koushik Dasika: hacker, builder, engineering leader',
+  type = 'website',
+} = Astro.props;
+
+// Link previews do not draw SVG, so those pages get the default card.
+const card = image && !image.endsWith('.svg') ? image : DEFAULT_IMAGE;
+const cardAlt = card === image ? imageAlt : 'Koushik Dasika: hacker, builder, engineering leader';
+if (!existsSync(`public${card}`)) {
+  throw new Error(`${Astro.url.pathname}: preview image ${card} is not in public/`);
+}
+
+// The site name has its own tag, so the preview title leaves it out.
+const shareTitle = title.replace(/ — Koushik Dasika$/, '');
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const cardUrl = new URL(card, Astro.site).href;
 ---
 
 <!doctype html>
@@ -19,6 +44,19 @@ const { title, description = 'Personal site of Koushik Dasika — full-stack dev
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content="Koushik Dasika" />
+    <link rel="canonical" href={pageUrl} />
+    <meta property="og:site_name" content="Koushik Dasika" />
+    <meta property="og:type" content={type} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:title" content={shareTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={cardUrl} />
+    <meta property="og:image:alt" content={cardAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={shareTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={cardUrl} />
+    <meta name="twitter:image:alt" content={cardAlt} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
