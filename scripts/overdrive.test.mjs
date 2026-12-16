@@ -18,8 +18,8 @@ const digest = (bytes, algorithm = 'sha256') => createHash(algorithm).update(byt
 const playDir = 'public/play/overdrive';
 // Exported from games/overdrive/game at hooray_racing commit sourceCommit with
 // Godot 4.7.2; public/play/overdrive/export-receipt.md records how.
-const sourceCommit = 'f41ef6134fb90d1c182a04f81869603b2deba311';
-const overdrivePackHash = 'c0cb434203f4cb050100edbfd65cb9314071f8d81a65b83b96e4cd4b0aae179c';
+const sourceCommit = 'b942c32edfd1c94ade4967da09e0f84513e086ae';
+const overdrivePackHash = '86af92d9a4255b623d9f920557276e7c84912efdac8014b42db12b7a04f4f990';
 const engineHashes = {
   '.js': '33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba',
   '.wasm': 'fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0',
@@ -100,17 +100,19 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.equal(playUrl(game), '/play/overdrive/');
   assert.match(game.description, /five bikers/i);
   assert.match(game.description, /four weapons/i);
-  assert.match(game.description, /three highways/i);
+  assert.match(game.description, /four highways/i);
   assert.match(game.description, /multi-phase boss/i);
   assert.match(game.description, /wheeled road drones/i);
   assert.match(game.description, /aircraft/i);
   for (const feature of [/partner/i, /Raiders/, /cannons/i, /lock-on salvo/i, /lock rings/i, /gun pod/i, /ARC/, /medal/i, /silent/i]) {
     assert.match(game.description, feature);
   }
-  for (const feature of [/Cinder Pass/, /Lumen Viaduct/, /Tempest Span/, /repair gates/i, /shoulder check/i, /K hit count/]) {
+  for (const feature of [/Cinder Pass/, /Lumen Viaduct/, /Keelshadow Run/, /Tempest Span/, /forks/i, /left of centre/i, /right of centre/i, /repair gates/i, /shoulder check/i, /K hit count/]) {
     assert.match(game.goal, feature);
   }
-  assert.doesNotMatch(game.tagline, /one highway/i, 'three highways ship');
+  assert.doesNotMatch(game.tagline, /one highway|three highways/i, 'four highways ship');
+  assert.match(game.description, /Keelshadow Run/);
+  assert.match(game.description, /road forks/i);
   for (const control of [/garage/i, /swipe.*up/i, /left.*right.*pad/i, /hold.*fire/i, /dodge/i, /NEXT GUN/i, /pause/i, /salvage/i, /retry/i]) {
     assert.match(game.touch.join(' '), control);
   }
@@ -148,6 +150,7 @@ test('new Web shell uses unchanged shared-engine paths and accurate byte sizes',
 test('PCK has valid resource integrity and excludes addons, test fixtures and reports', () => {
   const pack = fs.readFileSync(`${playDir}/index.pck`);
   assert.equal(digest(pack), overdrivePackHash, 'current published Overdrive artifact');
+  assert.notEqual(digest(pack), 'c0cb434203f4cb050100edbfd65cb9314071f8d81a65b83b96e4cd4b0aae179c', 'not the previous three-highway pack');
   assert.notEqual(digest(pack), 'd910fddd46371a6afa111b2c4f938a3503273a2999edfe17fa856ce989b5911a', 'not the previous faster-cruise pack');
   assert.notEqual(digest(pack), '905e59766ba40f50fd3cfc9f7435ff8756fb5a1eb92837b0744c760831823ead', 'not the obsolete keyboard-only pack');
   const receipt = read(`${playDir}/export-receipt.md`);
@@ -159,9 +162,10 @@ test('PCK has valid resource integrity and excludes addons, test fixtures and re
   assert.ok(entries.some(name => name.startsWith('scripts/core/ride.')));
   assert.ok(entries.some(name => name.startsWith('scripts/core/control_state.')), 'input ownership shipped');
   assert.ok(entries.some(name => name.startsWith('scripts/presentation/touch_controls.')), 'phone controls shipped');
-  for (const script of ['partner', 'lockon', 'tally', 'lock_ring', 'gates', 'boss_cannons', 'raider', 'pod']) {
+  for (const script of ['partner', 'lockon', 'tally', 'lock_ring', 'gates', 'boss_cannons', 'raider', 'pod', 'campaign', 'fork']) {
     assert.ok(entries.includes(`scripts/core/${script}.gdc`), `runtime script: ${script}`);
   }
+  assert.ok(entries.includes('scripts/presentation/carrier_view.gdc'), 'Keelshadow Run carrier shipped');
   for (const name of entries) {
     assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
   }
