@@ -104,10 +104,12 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   const listing = [game.description, game.goal, ...game.touch].join(' ');
   assert.match(game.description, /five bikers/i);
   assert.match(game.description, /four weapons/i);
-  assert.match(game.description, /four highways/i);
+  // The blurb pitches the finished eight-road campaign (user, 2026-12-16).
+  assert.match(game.description, /eight roads/i);
+  assert.match(game.description, /Tollmaster/);
   assert.match(game.description, /wheeled road drones/i);
   assert.match(game.description, /aircraft/i);
-  assert.match(game.description, /boss at the end of every road/i);
+  assert.match(game.description, /boss at the end of every one/i);
   for (const feature of [/partner/i, /Raiders/, /lock-on salvo/i, /silent/i]) {
     assert.match(game.description, feature);
   }
