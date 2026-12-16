@@ -1,0 +1,84 @@
+---
+title: "A Treasure Chest From One Prompt"
+date: 2026-12-16
+categories: ["AI", "Side Projects", "Game Development"]
+description: "Yesterday I said local models were good for low-poly props and nothing fancier. Then TRELLIS.2 turned a sentence into a textured treasure chest in nine minutes, on the same machine. It has problems."
+---
+
+[Yesterday's post](/blog/hooray-harness-blender) ended with a verdict: a local model
+writing Blender scripts is good enough for clean low-poly props, and not for anything
+with textures. Along the way I had asked about the fancier route and then parked it:
+
+> Are we able to run https://huggingface.co/microsoft/TRELLIS-image-large?
+
+> Or https://huggingface.co/microsoft/TRELLIS.2-4B
+
+Today I un-parked it. TRELLIS.2 is Microsoft's image-to-3D model: one picture in, a
+textured mesh out. Its setup script assumes x86, conda and sudo. The DGX Spark is ARM
+and Claude Code had no sudo.
+
+It took 45 minutes anyway. PyTorch has a build for this exact combination, and all six
+of TRELLIS.2's GPU extensions compiled from source without a single patch. Fifteen of
+those minutes were one attention library compiling.
+
+## A sentence in
+
+No picture to start from, so a second local model made one. This is Qwen-Image, about
+four minutes, from this prompt:
+
+> A wooden treasure chest with dark iron bands and a brass lock, closed lid, a single
+> game prop centered in the frame, three-quarter view from slightly above, fully visible
+> with empty space around it, plain pure white background, soft even studio lighting, no
+> cast shadow, no text
+
+![A generated picture of a wooden treasure chest with iron bands and a brass padlock](/assets/images/blog/hooray-harness-trellis/qwen-image-chest.jpg)
+
+It ignored "no cast shadow". Remember that.
+
+## A chest out
+
+TRELLIS.2 got that picture and nothing else. Just under five minutes later:
+
+![The chest as a 3D model seen from four sides, in three rows: shaded, surface normals and base colour](/assets/images/blog/hooray-harness-trellis/trellis-chest.jpg)
+
+About 194,000 triangles with real textures, viewable from every side. The third view is
+the back, which the picture never showed, so the model made one up: it gave the chest a
+second lock plate. The pale disc underneath is the shadow from before, faithfully
+modelled as a floor.
+
+For scale, yesterday's barrel took Qwen 4 fifteen minutes and has 1,088 triangles.
+
+Here is the example image that ships with TRELLIS.2, run the same way:
+
+![A steampunk T-shaped machine with gears and pipes as a 3D model from four sides](/assets/images/blog/hooray-harness-trellis/trellis-t-machine.jpg)
+
+## The catch, and there are several
+
+It is a statue, not a game asset. HoorayHarness's own mesh check passes 10 of its 15
+rules on the raw chest: it is open at the seams, has no real-world size, sits centred
+on the origin instead of on the ground, and is at 39 times the triangle budget. A
+20-line cleanup script and a much looser budget get it to 13.
+
+Asking TRELLIS.2 for fewer triangles does not help:
+
+![The same chest at 20,000 triangles, with holes torn in the lid and panels](/assets/images/blog/hooray-harness-trellis/trellis-chest-20k.jpg)
+
+Two of the models it depends on are behind licence gates, one of them non-commercial.
+This run used an ungated copy of the first and skipped the second, which is the
+background remover, and is why the shadow survived.
+
+And memory: TRELLIS.2 wants about 23 GB, Qwen-Image about 32, and the chat model that
+runs everything else was not loaded at the time.
+
+## Meanwhile, the sword
+
+The Blender tool from yesterday's ticket list exists now. Qwen 4 used it to remake the
+props, and this time it could see its own renders:
+
+![A sword standing point-down beside a red one-metre post, from four angles, with a crossguard on both sides](/assets/images/blog/hooray-harness-trellis/qwen4-sword-two-sided.jpg)
+
+Both halves of the guard. The blade is nearly invisible against the backdrop, but it is
+there. The red post is one metre tall, so the model can judge size.
+
+Still missing: the game with furniture in it. Qwen 4 has made the furniture and not the
+game, so that part is on me.
