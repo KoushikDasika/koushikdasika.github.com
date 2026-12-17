@@ -3,9 +3,16 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `e7b110b266df7b2b46ad5a1b0e8879c730e51323`, the tip of branch `overdrive/hooray-r-grw` (hooray-r-grw, RESUME RUN survives a closed tab).
-  - **This build is from unmerged work.** The commit is hooray_racing PR #103, one commit on `main` at `ced0e89` (the merge of PR #102, the garage wizard). PR #103 was open, not merged, when this export was made.
-  - What it changes from the previous export (`24014b3`, the garage wizard): the ride checkpoint is kept in localStorage instead of sessionStorage, so RESUME RUN survives closing the tab and opening the game again from a link.
+- Source commit: `c7573d9f5015378a4a39a5e6af5901eaacf55a7b`, the tip of branch `overdrive/hooray-r-dn6` (hooray-r-dn6, hooray-r-tc1 and hooray-r-ydr together).
+  - **This build is from unmerged work.** The commit is hooray_racing PR #104, one commit on `main` at `1e1a59f` (the merge of PR #103, the closed-tab resume fix). PR #104 was open, not merged, when this export was made.
+  - What it changes from the previous export (`e7b110b`, the closed-tab resume fix):
+    - Show, don't tell: no text warns of hazards ahead. Only the repair gates and a louder, pulsing OVERDRIVE APPROACHING still use words.
+    - The partner picks its own lanes and dodges every barrier on its own.
+    - Both OVERDRIVE stretches are twice as long (50–68 s and 115–135 s).
+    - The second Raider comes at 92 s.
+    - A lock ring runs at least 0.6 s before its shot.
+    - Road cash is worth 4 credits, and the garage's top rank costs 330.
+    - The save keeps three checksummed copies and sets aside an unreadable one instead of overwriting it.
   - Still silent: the game has no audio.
 - Project: `games/overdrive/game`.
 - Exporter and matching templates: Godot **4.7.2.stable** (`4.7.2.stable.official.ed1daf0bf`), standard build.
@@ -35,17 +42,20 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 ## Artifact
 
-- Pack: `index.pck`, **392,356 bytes** (previously 392,388).
-- SHA-256: `09e544afeeaaec861868f993df12b42cc14eb443cbb52459a81b415b2c85a908`.
+- Pack: `index.pck`, **399,808 bytes** (previously 392,356).
+- SHA-256: `699449236cb6a4be8e571c434cab153a7daf2453969efb0210ce50229b6b9377`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/overdrive/`.
 - Icons and splash (`index.icon.png`, `index.apple-touch-icon.png`, `index.png`) are byte-identical to the previous export.
-- The catalogue cover, `/assets/images/games/overdrive.png`, is unchanged (the previous build's `route-toll-crown` capture); this build does not change the ride.
+- The catalogue cover, `/assets/images/games/overdrive.png`, is unchanged (the previous build's `route-toll-crown` capture); this build does not change the cover.
 
 ## Verification and scope
 
 - **Godot import and Web release export:** both exited 0. All four exported engine files were byte-identical to the site's shared engine, so `public/play/engine/` is unchanged.
-- **Game web journey:** the game's own Playwright suite (`e2e/playwright.config.js`) against this export (`GAME_BUILD` set to the pack SHA-256 above) in Chromium on the GPU renderer passed **3/3** in 168 s. Its resume step clears sessionStorage before a reload, as a closed tab would, and still finds RESUME RUN. It walks the garage wizard by mouse, keys and thumb at 440x956 and 956x440, and covers STORY and ARCADE mode, RESUME RUN after a reload, phone touch controls, rotation, resize and focus loss, and a banked campaign that clears later highways and their bosses.
-- **Game unit and integration suites (same commit, PR #103):** GdUnit4 894 test cases, 0 failures.
+- **Game web journey:** the game's own Playwright suite (`e2e/playwright.config.js`) ran against this export (`GAME_BUILD` set to the pack SHA-256 above) in Chromium on the GPU renderer. It passed **3/3** in 168 s.
+  - Journey 1 now also tears the saved primary copy, deletes its backup and reloads. The garage restores the bank and sets the bad copy aside.
+  - The OVERDRIVE-window and Raider checks follow the new timings.
+  - Unchanged coverage: walking the garage wizard by mouse, keys and thumb at 440x956 and 956x440; STORY and ARCADE mode; RESUME RUN after a reload; phone touch controls, rotation, resize and focus loss; and a banked campaign that clears later highways and their bosses.
+- **Game unit and integration suites (same commit, PR #104):** GdUnit4, 914 test cases, 0 failures.
 - **Website:** see the pull request for `npm test` and `npm run build`.
 - **Not verified:** feel, thumb comfort and frame rate on a physical phone.
