@@ -18,8 +18,8 @@ const digest = (bytes, algorithm = 'sha256') => createHash(algorithm).update(byt
 const playDir = 'public/play/overdrive';
 // Exported from games/overdrive/game at hooray_racing commit sourceCommit with
 // Godot 4.7.2; public/play/overdrive/export-receipt.md records how.
-const sourceCommit = 'f45b87d7f1fe26d00311ecab768c6baf929a1074';
-const overdrivePackHash = '40223b3f2b662c43572951bf716cf6023b76339455a4c7b6dc24374e9643eba9';
+const sourceCommit = '897074c5914782d1e7ff7fce398cc95a122aa0c1';
+const overdrivePackHash = '32f919f1b0720d16a7e6d6afae200dcce056063af6b44741b0b684e5586fa55b';
 const engineHashes = {
   '.js': '33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba',
   '.wasm': 'fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0',
@@ -138,7 +138,7 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   for (const feature of [/attacks change as its hull drops/, /cannons?/i, /lock rings?|orange ring closing/i, /gun pod/i, /ARC/, /medal/i]) {
     assert.match(listing, feature);
   }
-  for (const feature of [/Cinder Pass/, /Lumen Viaduct/, /Keelshadow Run/, /Tempest Span/, /forks/i, /left of centre/i, /right of centre/i, /repair gates/i, /shoulder check/i, /K hit count/]) {
+  for (const feature of [/Cinder Pass/, /Lumen Viaduct/, /Keelshadow Run/, /Tempest Span/, /forks/i, /left of centre/i, /right of centre/i, /repair gates/i, /shoulder check/i, /hit count/]) {
     assert.match(game.goal, feature);
   }
   assert.doesNotMatch(game.tagline, /one highway|three highways/i, 'four highways ship');
@@ -150,6 +150,25 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.match(game.goal, /a fight of about two minutes/);
   assert.match(game.goal, /any elite you destroy drops a gun pod/);
   assert.doesNotMatch(game.goal, /cut-off elite drops/, 'pods no longer need a cut-off');
+  // Round 4 (hooray-r-zj2.2-zj2.11): eight rounds in a fixed order, Story and
+  // Arcade, STAGE SELECT after the final round, RESUME RUN and a plain-words HUD.
+  assert.match(game.goal, /eight rounds in a fixed order/);
+  for (const stage of [/Neon Row/, /Drydock Mile/, /Slagworks/, /Spire Ramp/, /Toll Crown/, /Grand Toll/]) {
+    assert.match(game.goal, stage);
+  }
+  for (const feature of [/STORY MODE/, /ARCADE MODE/, /three continues/, /STAGE SELECT/, /RESUME RUN/, /BACKUP/, /red HP bar/, /blue SHIELD bar/, /HITS/]) {
+    assert.match(game.goal, feature);
+  }
+  assert.doesNotMatch(game.goal, /K hit count|H hull|\+S shield|P your partner/, 'the HUD no longer uses letter codes');
+  assert.doesNotMatch(game.goal, /mint safe lane/, 'boss fights no longer mark a safe lane');
+  assert.doesNotMatch(game.goal, /green repair and blue shield pickups/, 'health pickups are red');
+  assert.doesNotMatch(game.goal, /unlocks both roads in the garage/, 'no level menu before STAGE SELECT');
+  for (const control of [/STORY MODE/, /ARCADE MODE/, /RESUME RUN/, /NEW RUN/, /STAGE SELECT/, /BACKUP/]) {
+    assert.match(game.touch.join(' '), control);
+  }
+  for (const control of [/^M switches between Story and Arcade/m, /^R in the garage resumes/m, /^T steps through STAGE SELECT/m, /BACKUP/]) {
+    assert.match(game.keyboard.join('\n'), control);
+  }
   for (const control of [/garage/i, /swipe.*up/i, /left.*right.*pad/i, /hold.*fire/i, /dodge/i, /NEXT GUN/i, /pause/i, /salvage/i, /retry/i]) {
     assert.match(game.touch.join(' '), control);
   }
@@ -187,6 +206,7 @@ test('new Web shell uses unchanged shared-engine paths and accurate byte sizes',
 test('PCK has valid resource integrity and excludes addons, test fixtures and reports', () => {
   const pack = fs.readFileSync(`${playDir}/index.pck`);
   assert.equal(digest(pack), overdrivePackHash, 'current published Overdrive artifact');
+  assert.notEqual(digest(pack), '40223b3f2b662c43572951bf716cf6023b76339455a4c7b6dc24374e9643eba9', 'not the four-highway rebalance pack');
   assert.notEqual(digest(pack), '86af92d9a4255b623d9f920557276e7c84912efdac8014b42db12b7a04f4f990', 'not the pre-rebalance four-highway pack');
   assert.notEqual(digest(pack), 'c0cb434203f4cb050100edbfd65cb9314071f8d81a65b83b96e4cd4b0aae179c', 'not the previous three-highway pack');
   assert.notEqual(digest(pack), 'd910fddd46371a6afa111b2c4f938a3503273a2999edfe17fa856ce989b5911a', 'not the previous faster-cruise pack');
@@ -204,6 +224,9 @@ test('PCK has valid resource integrity and excludes addons, test fixtures and re
     assert.ok(entries.includes(`scripts/core/${script}.gdc`), `runtime script: ${script}`);
   }
   assert.ok(entries.includes('scripts/presentation/carrier_view.gdc'), 'Keelshadow Run carrier shipped');
+  for (const script of ['arcade', 'checkpoint', 'story', 'backup', 'drums', 'gauntlet', 'final_boss', 'offer']) {
+    assert.ok(entries.includes(`scripts/core/${script}.gdc`), `round 4 runtime script: ${script}`);
+  }
   for (const name of entries) {
     assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
   }
