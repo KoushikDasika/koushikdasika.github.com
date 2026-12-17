@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 484" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">Hooray Overdrive phone controls</title>
+  <desc id="d">A phone held sideways. Left thumb: hold the left or right half of the steering pad at the bottom left to steer, and tap NEXT GUN above it to change guns. Right thumb, bottom to top: hold FIRE to shoot and paint lock-on marks, then let go for a salvo; tap DODGE, and tap it again while it recharges for a BACKUP strike; tap AUTO for auto-fire. PAUSE is at the top right. The strip at the top left shows health, shield, hits, cash, backups and your partner.</desc>
+  <!-- Button positions follow the game's own 956x440 landscape layout (hooray_racing main, touch-landscape capture). -->
+  <rect x="2" y="2" width="996" height="480" rx="44" fill="#0b1220"/>
+  <rect x="22" y="22" width="956" height="440" rx="26" fill="#172c46"/>
+  <!-- road -->
+  <path d="M488 150 L512 150 L590 462 L410 462 Z" fill="#33404f"/>
+  <path d="M488 150 L410 462 M512 150 L590 462" stroke="#5ee6e6" stroke-width="4"/>
+  <circle cx="500" cy="420" r="16" fill="#c9b3ff"/>
+  <!-- HUD strip -->
+  <rect x="40" y="35" width="379" height="46" rx="6" fill="#0b1220"/>
+  <rect x="46" y="40" width="186" height="16" rx="3" fill="#ff5a5a"/>
+  <rect x="46" y="60" width="186" height="16" rx="3" fill="#2a6db0"/>
+  <g font-size="13" font-weight="800" fill="#fff">
+    <text x="52" y="53">HP</text>
+    <text x="52" y="73">SHIELD</text>
+    <text x="242" y="54">HITS <tspan fill="#ffd25e">$</tspan> <tspan fill="#75ffb0">BACKUP</tspan></text>
+    <text x="242" y="73" fill="#75ffb0">PARTNER OK</text>
+  </g>
+  <text x="46" y="114" font-size="24" fill="#cfe3f5">health · shield · hits · cash</text>
+  <!-- buttons -->
+  <g font-weight="800" text-anchor="middle" fill="#fff" stroke-width="3">
+    <rect x="870" y="35" width="83" height="57" rx="12" fill="#21405b" stroke="#5ee6e6"/>
+    <rect x="862" y="137" width="91" height="58" rx="12" fill="#21405b" stroke="#f3c47a"/>
+    <rect x="862" y="212" width="91" height="91" rx="12" fill="#21405b" stroke="#5ee6e6"/>
+    <rect x="837" y="321" width="116" height="116" rx="14" fill="#21405b" stroke="#5ee6e6"/>
+    <rect x="46" y="246" width="215" height="57" rx="12" fill="#21405b" stroke="#f3c47a"/>
+    <rect x="46" y="321" width="99" height="116" rx="14" fill="#21405b" stroke="#5ee6e6"/>
+    <rect x="162" y="321" width="99" height="116" rx="14" fill="#21405b" stroke="#5ee6e6"/>
+  </g>
+  <g font-weight="800" text-anchor="middle" fill="#fff">
+    <text x="911.5" y="71" font-size="18">PAUSE</text>
+    <text x="907.5" y="173" font-size="20">AUTO</text>
+    <text x="907.5" y="265" font-size="20">DODGE</text>
+    <text x="895" y="387" font-size="28">FIRE</text>
+    <text x="153.5" y="283" font-size="22">NEXT GUN ›</text>
+    <text x="95.5" y="391" font-size="44">‹</text>
+    <text x="211.5" y="391" font-size="44">›</text>
+  </g>
+  <!-- what each one does -->
+  <g font-size="24" font-weight="700">
+    <g fill="#f3c47a"><text x="276" y="283">tap: next gun</text></g>
+    <g fill="#cfe3f5">
+      <text x="276" y="375">hold a side:</text>
+      <text x="276" y="405">steer</text>
+    </g>
+    <g text-anchor="end">
+      <text x="846" y="174" fill="#f3c47a">tap: auto-fire</text>
+      <text x="846" y="250" fill="#cfe3f5">tap: dodge</text>
+      <text x="846" y="280" fill="#ffd25e">again: BACKUP</text>
+      <text x="822" y="370" fill="#cfe3f5">hold: shoot,</text>
+      <text x="822" y="398" fill="#cfe3f5">lock on</text>
+      <text x="822" y="428" fill="#cfe3f5">let go: salvo</text>
+    </g>
+  </g>
+  <text x="500" y="135" font-size="22" fill="#9fb8d0" text-anchor="middle">the bike never brakes</text>
+</svg>

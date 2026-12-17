@@ -41,7 +41,12 @@ const sections = [
         data-intro
         class="absolute inset-0 overflow-y-auto flex items-start sm:items-center justify-center p-4"
       >
-        <div class="w-full max-w-md my-auto rounded-2xl border border-border bg-card text-card-foreground shadow-xl p-5 sm:p-6">
+        <div
+          class:list={[
+            'w-full my-auto rounded-2xl border border-border bg-card text-card-foreground shadow-xl p-5 sm:p-6',
+            game.controlsDiagram ? 'max-w-xl' : 'max-w-md',
+          ]}
+        >
           <h1 class="text-2xl font-bold tracking-tight">{game.name}</h1>
           <p class="text-sm text-muted-foreground mt-1">{game.tagline}</p>
           <p class="text-sm mt-2 flex flex-wrap gap-x-4 gap-y-1">
@@ -51,6 +56,11 @@ const sections = [
             <a href={blogPost} class="text-primary hover:underline">How HoorayHarness built it →</a>
           </p>
           <p class="mt-4 leading-relaxed">{game.goal}</p>
+          {game.controlsDiagram && (
+            <a href={game.controlsDiagram.src} class="block mt-4" data-controls-diagram>
+              <img src={game.controlsDiagram.src} alt={game.controlsDiagram.alt} class="w-full h-auto rounded-xl" />
+            </a>
+          )}
 
           <div class="mt-4 flex flex-col gap-4" data-controls>
             {sections.map((section) => (
@@ -96,6 +106,11 @@ const sections = [
         >
           How HoorayHarness built it
         </a>
+        {game.controlsDiagram && (
+          <a href={game.controlsDiagram.src} class="block mt-6" data-controls-diagram>
+            <img src={game.controlsDiagram.src} alt={game.controlsDiagram.alt} class="w-full h-auto rounded-xl" loading="lazy" />
+          </a>
+        )}
       </div>
       <div>
         <h2 class="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-2">
