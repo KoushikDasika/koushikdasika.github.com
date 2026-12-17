@@ -27,7 +27,7 @@ export const games: Game[] = [
     tagline: 'Nine tracks. One team.',
     description:
       'Six racers. Nine circuits. Two laps. No mercy. Drift Mount Compile, hang-glide off Elevator Pitch, launch over Inbox Zero Falls, jump the Budget Cuts of Quarterly Peaks, outrun the slime of Data Lake Archipelago and dodge the meteors on Moonshot Base. Grab the gold boxes, leave the pack in your dust and bring it home first.',
-    goal: 'Race two laps against five AI karts. Drive through the numbered gates in order, then cross the start line to finish a lap. You can leave the road where there is level ground beside it, but you slow right down off-road and cannot pass the dashed course boundary; where the road has a drop beside it, driving off is a fall and you are put back at your last gate. A WRONG WAY sign and arrow appear if you turn against the course. On Cloud Region us-east the road floats above the clouds: drive off and you are put back at your last gate, held for 3 seconds. On Elevator Pitch, Inbox Zero Falls, Quarterly Peaks, Data Lake Archipelago and Moonshot Base, hit the ramp fast to launch a hang-glider, then follow the yellow rings to the LAND road between the pink beacons, where white arrows point the way while you glide; hold brake to dive. On Moonshot Base the low gravity makes every glide floatier. Watch for the new traps: violet Spam Slick puddles on Inbox Zero Falls cut your grip for a moment; Budget Cut crevasses on Quarterly Peaks flash red, then open, so keep to the solid lane beside them; Scope Creep slime blobs on Data Lake Archipelago slow you to half speed and grow every lap; and on Moonshot Base, Hotfix Meteors hunt you through the crater field: a red ring follows you briefly, then locks, so swerve or change speed before it hits or you spin. On Data Lake Archipelago you can skip the glide by turning off onto the longer cable bridge.',
+    goal: 'Two laps. Five rival karts. Nine circuits of office-park mayhem. Hit the numbered gates in order, grab the gold boxes, drift the corners for a Ship It boost and hang-glide off the ramps. Cross the line first.',
     touch: [
       'Tap a racer, then a track',
       'Hold LEFT or RIGHT with your left thumb to steer',
@@ -44,6 +44,10 @@ export const games: Game[] = [
       'Space to use your item',
       'R after the finish to race again',
     ],
+    controlsDiagram: {
+      src: '/assets/images/games/hooray-racing-controls.svg',
+      alt: 'Phone controls, held sideways: one row along the bottom with LEFT and RIGHT to steer, ITEM to use a power-up, BRAKE to slow and reverse, and GAS to go; at speed, let go of GAS and hold BRAKE while steering to drift',
+    },
     image: '/assets/images/games/hooray-racing.png',
     imageAlt: 'A teal kart racing around a curve, with lap time and standings beside it',
     orientation: 'landscape',

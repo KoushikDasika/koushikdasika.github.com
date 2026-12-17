@@ -155,8 +155,8 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.equal((page.match(/data-controls-diagram/g) ?? []).length, 2, 'diagram in the intro card and under How to play');
   assert.ok(page.includes(`src="${game.controlsDiagram.src}"`));
   assert.equal(read(`dist${game.controlsDiagram.src}`), diagram, 'diagram ships with the page');
-  const racingPage = read('dist/games/hooray-racing/index.html');
-  assert.ok(!racingPage.includes('data-controls-diagram'), 'games without a diagram are unchanged');
+  const pixelPage = read('dist/games/pixel-fill/index.html');
+  assert.ok(!pixelPage.includes('data-controls-diagram'), 'games without a diagram are unchanged');
   for (const control of [/STORY MODE/, /ARCADE MODE/, /RESUME RUN/, /NEW RUN/, /STAGE SELECT/, /BACKUP/]) {
     assert.match(game.touch.join(' '), control);
   }
@@ -406,6 +406,18 @@ test('Hooray Racing remains discoverable with instructions-first landscape play'
     assert.match(game.description, new RegExp(track));
   }
   assert.match(game.touch.join(' '), /BRAKE.*drift/);
+  // A short hook and a controls diagram, like Overdrive (owner, 2026-12-16).
+  assert.ok(game.goal.length <= 300, `the hook is short, got ${game.goal.length} chars`);
+  for (const fact of [/Two laps/, /Nine circuits/, /numbered gates in order/, /drift/, /Ship It boost/, /hang-glide/]) {
+    assert.match(game.goal, fact);
+  }
+  assert.equal(game.controlsDiagram?.src, '/assets/images/games/hooray-racing-controls.svg');
+  const racingDiagram = read(`public${game.controlsDiagram.src}`);
+  for (const label of ['LEFT', 'RIGHT', 'ITEM', 'BRAKE', 'GAS', 'steer', 'power-up', 'Drift']) {
+    assert.ok(racingDiagram.includes(label), `diagram labels ${label}`);
+  }
+  assert.match(game.controlsDiagram.alt, /LEFT and RIGHT.*ITEM.*BRAKE.*GAS.*drift/);
+  assert.equal((read('dist/games/hooray-racing/index.html').match(/data-controls-diagram/g) ?? []).length, 2);
   assert.match(game.keyboard.join(' '), /hold S.*drift/);
   const listing = read('dist/games/index.html');
   assert.ok(listing.includes('href="/games/hooray-racing"'));

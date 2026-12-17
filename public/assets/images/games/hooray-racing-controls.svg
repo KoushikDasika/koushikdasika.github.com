@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 484" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <title id="t">Hooray Racing phone controls</title>
+  <desc id="d">A phone held sideways. One row of buttons along the bottom, left to right: LEFT and RIGHT, hold to steer; ITEM, tap to use your power-up; BRAKE, hold to slow down and then reverse (back up); GAS, hold to go. At speed, let go of GAS and hold BRAKE while steering to drift, then let go of BRAKE for a Ship It boost. Your lap, time, item and the standings are on the left.</desc>
+  <!-- Button positions follow the game's landscape phone layout (screen_layout.gd: one row of five equal buttons along the bottom when the screen is under 500 pt tall), scaled from 844x390 to 956x440. -->
+  <rect x="2" y="2" width="996" height="480" rx="44" fill="#0b1220"/>
+  <rect x="22" y="22" width="956" height="440" rx="26" fill="#1c1c24"/>
+  <!-- race view -->
+  <rect x="280" y="34" width="686" height="330" rx="4" fill="#3d3b45"/>
+  <path d="M770 60 L800 60 L920 318 L650 318 Z" fill="#6e6c74"/>
+  <path d="M770 60 L650 318 M800 60 L920 318" stroke="#f0c26a" stroke-width="5"/>
+  <rect x="752" y="262" width="66" height="34" rx="8" fill="#ff8e8e"/>
+  <!-- HUD and standings -->
+  <rect x="34" y="34" width="236" height="140" rx="10" fill="#1b2c47"/>
+  <rect x="34" y="182" width="236" height="104" rx="10" fill="#1b2c47"/>
+  <g font-size="20" fill="#fff" font-weight="600">
+    <text x="48" y="66">LAP 1/2 · 00:13.91</text>
+    <text x="48" y="96">ITEM —</text>
+    <text x="48" y="214">1 Racer 4</text>
+    <text x="48" y="244">2 Racer 5</text>
+    <text x="48" y="274">3 You *</text>
+  </g>
+  <text x="152" y="314" font-size="22" fill="#cfe3f5" text-anchor="middle">lap · time · item · place</text>
+  <!-- drift tip -->
+  <rect x="300" y="122" width="320" height="104" rx="12" fill="#0b1220" opacity=".85"/>
+  <g font-size="22" font-weight="700" fill="#ffd25e">
+    <text x="316" y="156">Drift: at speed, let go</text>
+    <text x="316" y="184">of GAS, hold BRAKE</text>
+    <text x="316" y="212">and steer. Let go: boost</text>
+  </g>
+  <!-- bottom row: LEFT RIGHT ITEM BRAKE GAS -->
+  <g stroke-width="3">
+    <rect x="34" y="372" width="180" height="78" rx="12" fill="#a9b8cf"/>
+    <rect x="222" y="372" width="180" height="78" rx="12" fill="#a9b8cf"/>
+    <rect x="410" y="372" width="180" height="78" rx="12" fill="#a9b8cf" stroke="#ffd25e"/>
+    <rect x="598" y="372" width="180" height="78" rx="12" fill="#a9b8cf"/>
+    <rect x="786" y="372" width="180" height="78" rx="12" fill="#5ee6c9"/>
+  </g>
+  <g font-size="24" font-weight="800" fill="#1c1c24" text-anchor="middle">
+    <text x="124" y="420">LEFT</text>
+    <text x="312" y="420">RIGHT</text>
+    <text x="500" y="420">ITEM</text>
+    <text x="688" y="420">BRAKE</text>
+    <text x="876" y="420">GAS</text>
+  </g>
+  <!-- what each one does -->
+  <g fill="#0b1220" opacity=".85">
+    <rect x="148" y="328" width="140" height="34" rx="8"/>
+    <rect x="420" y="328" width="160" height="34" rx="8"/>
+    <rect x="600" y="328" width="176" height="34" rx="8"/>
+    <rect x="818" y="328" width="116" height="34" rx="8"/>
+  </g>
+  <g font-size="22" font-weight="700" text-anchor="middle">
+    <text x="218" y="353" fill="#cfe3f5">hold: steer</text>
+    <text x="500" y="353" fill="#ffd25e">tap: power-up</text>
+    <text x="688" y="353" fill="#fff">hold: slow, back</text>
+    <text x="876" y="353" fill="#fff">hold: go</text>
+  </g>
+</svg>
