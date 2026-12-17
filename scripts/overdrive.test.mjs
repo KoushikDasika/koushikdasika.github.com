@@ -137,8 +137,8 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   }
   assert.doesNotMatch(game.tagline, /one highway|three highways/i, 'four highways ship');
   assert.match(game.description, /road forks/i);
-  assert.ok(game.goal.length <= 300, `the hook is short, got ${game.goal.length} chars`);
-  for (const fact of [/Eight roads/, /Cinder Pass/, /Toll Crown/, /Grand Toll/, /never brakes/, /STORY MODE/, /ARCADE MODE/, /three continues/]) {
+  assert.ok(game.goal.length <= 100, `the hook is short, got ${game.goal.length} chars`);
+  for (const fact of [/Eight roads/, /Eight bosses/, /One tower/, /never brakes/]) {
     assert.match(game.goal, fact);
   }
   assert.doesNotMatch(game.goal, /K hit count|H hull|\+S shield|P your partner/, 'the HUD no longer uses letter codes');
@@ -147,12 +147,14 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.equal(game.controlsDiagram?.src, '/assets/images/games/overdrive-controls.svg');
   const diagram = read(`public${game.controlsDiagram.src}`);
   assert.match(diagram, /<svg[^>]+viewBox="0 0 1000 484"/);
-  for (const label of ['PAUSE', 'AUTO', 'DODGE', 'FIRE', 'NEXT GUN', 'BACKUP', 'steer', 'salvo', 'HP', 'SHIELD']) {
+  for (const label of ['PAUSE', 'AUTO', 'DODGE', 'FIRE', 'NEXT GUN', 'BACKUP', 'hold', 'salvo', 'HP', 'SHIELD']) {
     assert.ok(diagram.includes(label), `diagram labels ${label}`);
   }
   assert.match(game.controlsDiagram.alt, /steering pad.*NEXT GUN.*FIRE.*DODGE.*AUTO.*PAUSE/);
   const page = read('dist/games/overdrive/index.html');
-  assert.equal((page.match(/data-controls-diagram/g) ?? []).length, 2, 'diagram in the intro card and under How to play');
+  assert.equal((page.match(/data-controls-diagram/g) ?? []).length, 1, 'diagram once, in the intro card');
+  assert.ok(page.includes('data-keys') && page.includes('data-all-controls'), 'keycaps on a computer; the full lists fold away');
+  for (const key of ['Space', 'Shift', 'Esc']) assert.ok(game.keys.some(entry => entry.keys.includes(key)), `keycap ${key}`);
   assert.ok(page.includes(`src="${game.controlsDiagram.src}"`));
   assert.equal(read(`dist${game.controlsDiagram.src}`), diagram, 'diagram ships with the page');
   const pixelPage = read('dist/games/pixel-fill/index.html');
@@ -407,17 +409,18 @@ test('Hooray Racing remains discoverable with instructions-first landscape play'
   }
   assert.match(game.touch.join(' '), /BRAKE.*drift/);
   // A short hook and a controls diagram, like Overdrive (owner, 2026-12-16).
-  assert.ok(game.goal.length <= 300, `the hook is short, got ${game.goal.length} chars`);
-  for (const fact of [/Two laps/, /Nine circuits/, /numbered gates in order/, /drift/, /Ship It boost/, /hang-glide/]) {
+  assert.ok(game.goal.length <= 100, `the hook is short, got ${game.goal.length} chars`);
+  for (const fact of [/Two laps/, /Five rival karts/, /[Dd]rift/, /glide/, /cross the line first/]) {
     assert.match(game.goal, fact);
   }
   assert.equal(game.controlsDiagram?.src, '/assets/images/games/hooray-racing-controls.svg');
   const racingDiagram = read(`public${game.controlsDiagram.src}`);
-  for (const label of ['LEFT', 'RIGHT', 'ITEM', 'BRAKE', 'GAS', 'steer', 'power-up', 'Drift']) {
+  for (const label of ['LEFT', 'RIGHT', 'ITEM', 'BRAKE', 'GAS', 'DRIFT']) {
     assert.ok(racingDiagram.includes(label), `diagram labels ${label}`);
   }
   assert.match(game.controlsDiagram.alt, /LEFT and RIGHT.*ITEM.*BRAKE.*GAS.*drift/);
-  assert.equal((read('dist/games/hooray-racing/index.html').match(/data-controls-diagram/g) ?? []).length, 2);
+  assert.equal((read('dist/games/hooray-racing/index.html').match(/data-controls-diagram/g) ?? []).length, 1);
+  assert.deepEqual(game.keys.map(entry => entry.label), ['gas', 'brake', 'steer', 'drift', 'item']);
   assert.match(game.keyboard.join(' '), /hold S.*drift/);
   const listing = read('dist/games/index.html');
   assert.ok(listing.includes('href="/games/hooray-racing"'));

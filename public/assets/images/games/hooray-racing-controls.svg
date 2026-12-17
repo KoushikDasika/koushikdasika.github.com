@@ -19,14 +19,10 @@
     <text x="48" y="244">2 Racer 5</text>
     <text x="48" y="274">3 You *</text>
   </g>
-  <text x="152" y="314" font-size="22" fill="#cfe3f5" text-anchor="middle">lap · time · item · place</text>
   <!-- drift tip -->
-  <rect x="300" y="122" width="320" height="104" rx="12" fill="#0b1220" opacity=".85"/>
-  <g font-size="22" font-weight="700" fill="#ffd25e">
-    <text x="316" y="156">Drift: at speed, let go</text>
-    <text x="316" y="184">of GAS, hold BRAKE</text>
-    <text x="316" y="212">and steer. Let go: boost</text>
-  </g>
+  <rect x="300" y="250" width="300" height="70" rx="12" fill="#0b1220" opacity=".85"/>
+  <text x="450" y="280" font-size="22" font-weight="700" fill="#ffd25e" text-anchor="middle">DRIFT</text>
+  <text x="450" y="308" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">BRAKE + steer, no GAS</text>
   <!-- bottom row: LEFT RIGHT ITEM BRAKE GAS -->
   <g stroke-width="3">
     <rect x="34" y="372" width="180" height="78" rx="12" fill="#a9b8cf"/>
@@ -41,18 +37,5 @@
     <text x="500" y="420">ITEM</text>
     <text x="688" y="420">BRAKE</text>
     <text x="876" y="420">GAS</text>
-  </g>
-  <!-- what each one does -->
-  <g fill="#0b1220" opacity=".85">
-    <rect x="148" y="328" width="140" height="34" rx="8"/>
-    <rect x="420" y="328" width="160" height="34" rx="8"/>
-    <rect x="600" y="328" width="176" height="34" rx="8"/>
-    <rect x="818" y="328" width="116" height="34" rx="8"/>
-  </g>
-  <g font-size="22" font-weight="700" text-anchor="middle">
-    <text x="218" y="353" fill="#cfe3f5">hold: steer</text>
-    <text x="500" y="353" fill="#ffd25e">tap: power-up</text>
-    <text x="688" y="353" fill="#fff">hold: slow, back</text>
-    <text x="876" y="353" fill="#fff">hold: go</text>
   </g>
 </svg>

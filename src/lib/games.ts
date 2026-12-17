@@ -9,8 +9,11 @@ export interface Game {
   touch: string[];
   /** Controls with a keyboard and mouse. */
   keyboard: string[];
-  /** Optional diagram of the phone controls, shown with the control lists. */
+  /** Optional diagram of the phone controls; games with one show it, and
+   * `keys` on a computer, in place of the control lists. */
   controlsDiagram?: { src: string; alt: string };
+  /** Keycaps shown on a computer next to a controls diagram. */
+  keys?: { keys: string[]; label: string }[];
   image: string;
   imageAlt: string;
   /** Portrait games play in a phone-shaped frame on wide screens. */
@@ -27,7 +30,7 @@ export const games: Game[] = [
     tagline: 'Nine tracks. One team.',
     description:
       'Six racers. Nine circuits. Two laps. No mercy. Drift Mount Compile, hang-glide off Elevator Pitch, launch over Inbox Zero Falls, jump the Budget Cuts of Quarterly Peaks, outrun the slime of Data Lake Archipelago and dodge the meteors on Moonshot Base. Grab the gold boxes, leave the pack in your dust and bring it home first.',
-    goal: 'Two laps. Five rival karts. Nine circuits of office-park mayhem. Hit the numbered gates in order, grab the gold boxes, drift the corners for a Ship It boost and hang-glide off the ramps. Cross the line first.',
+    goal: 'Two laps. Five rival karts. Drift the corners, glide the gaps, cross the line first.',
     touch: [
       'Tap a racer, then a track',
       'Hold LEFT or RIGHT with your left thumb to steer',
@@ -43,6 +46,13 @@ export const games: Game[] = [
       'At speed, hold S while steering to drift; let go of S for a Ship It boost',
       'Space to use your item',
       'R after the finish to race again',
+    ],
+    keys: [
+      { keys: ['W'], label: 'gas' },
+      { keys: ['S'], label: 'brake' },
+      { keys: ['A', 'D'], label: 'steer' },
+      { keys: ['S', 'A/D'], label: 'drift' },
+      { keys: ['Space'], label: 'item' },
     ],
     controlsDiagram: {
       src: '/assets/images/games/hooray-racing-controls.svg',
@@ -101,7 +111,7 @@ export const games: Game[] = [
     tagline: 'Pay no toll. Take back the city.',
     description:
       'Arclight City rode free until the Tollmaster wired its roads into his Gridlock gang. Now nobody rides without paying. Five bikers. Four weapons. Eight roads and a boss at the end of every one. Bring a partner, smash wheeled road drones, aircraft and Raiders, paint the pack for a lock-on salvo, and when the road forks, pick your fight. Silent for now.',
-    goal: 'Eight roads. Eight bosses. One tower. Your bike never brakes: steer, shoot and dodge from Cinder Pass to Toll Crown, then take down the Grand Toll at the top. Play STORY MODE with the garage between rounds, or ARCADE MODE: all eight in one sitting, three continues.',
+    goal: 'Eight roads. Eight bosses. One tower. Your bike never brakes.',
     touch: [
       'Tap STORY MODE or ARCADE MODE at the top of the garage menu; Arcade\'s launch button reads START ARCADE',
       'Tap a biker, starting gun and partner in the garage; all five bikers and four guns are free, or ride Solo',
@@ -133,6 +143,14 @@ export const games: Game[] = [
       'Shift to dodge in your steering direction (last direction when neutral); dodge into a Raider to shoulder-check it; Shift again while the dodge recharges calls BACKUP',
       'Escape to pause or resume; leaving the tab or window pauses the run',
       '1–3 or click to choose salvage upgrades between waves',
+    ],
+    keys: [
+      { keys: ['A', 'D'], label: 'steer' },
+      { keys: ['Space'], label: 'fire, hold to lock on' },
+      { keys: ['Shift'], label: 'dodge, ×2 backup' },
+      { keys: ['F'], label: 'auto' },
+      { keys: ['1–4'], label: 'guns' },
+      { keys: ['Esc'], label: 'pause' },
     ],
     controlsDiagram: {
       src: '/assets/images/games/overdrive-controls.svg',
