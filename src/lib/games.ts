@@ -110,7 +110,7 @@ export const games: Game[] = [
     name: 'Hooray Overdrive',
     tagline: 'Pay no toll. Take back the city.',
     description:
-      'Arclight City rode free until the Tollmaster wired its roads into his Gridlock gang. Now nobody rides without paying. Five bikers. Four weapons. Eight roads and a boss at the end of every one. Bring a partner, smash wheeled road drones, aircraft and Raiders, paint the pack for a lock-on salvo, and when the road forks, pick your fight. Silent for now.',
+      'The Tollmaster wired Arclight City\'s roads into his Gridlock gang. Five bikers. Four weapons. Eight roads and a boss at the end of every one: break it, take its gun. Bring a partner, smash wheeled road drones, aircraft and Raiders, paint the pack for a lock-on salvo, pick your fight where the road forks. The Grand Toll holds the best gun. Silent for now.',
     goal: 'Eight roads. Eight bosses. One tower. Your bike never brakes.',
     touch: [
       'The garage is a wizard, one step per screen: tap a choice, then NEXT; BACK steps back, and nothing scrolls',
