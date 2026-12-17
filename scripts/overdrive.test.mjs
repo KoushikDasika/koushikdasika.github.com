@@ -137,6 +137,9 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   }
   assert.doesNotMatch(game.tagline, /one highway|three highways/i, 'four highways ship');
   assert.match(game.description, /road forks/i);
+  // Each boss drops its gun, the Grand Toll the best (owner, 2026-12-17).
+  assert.match(game.description, /take its gun/i);
+  assert.match(game.description, /Grand Toll holds the best gun/);
   assert.ok(game.goal.length <= 100, `the hook is short, got ${game.goal.length} chars`);
   for (const fact of [/Eight roads/, /Eight bosses/, /One tower/, /never brakes/]) {
     assert.match(game.goal, fact);
