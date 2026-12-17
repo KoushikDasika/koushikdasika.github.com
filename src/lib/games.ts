@@ -117,7 +117,7 @@ export const games: Game[] = [
       'Tap STORY MODE or ARCADE MODE on the first garage step; Arcade\'s launch button reads START ARCADE',
       'Tap a biker, a starting gun and a partner, one step each; all five bikers and four guns are free, or ride Solo',
       'On the GARAGE step, tap a price to buy an upgrade rank; on READY, tap CHANGE beside any choice or LAUNCH RUN. Next time the garage opens on READY, so one tap rides',
-      'After a reload, tap RESUME RUN on the first garage step to pick up the saved Story ride, then RESUME to go on; while a run is saved, the launch button reads NEW RUN and discards it',
+      'After a reload, or when you come back later, tap RESUME RUN on the first garage step to pick up the saved Story ride, then RESUME to go on; while a run is saved, the launch button reads NEW RUN and discards it',
       'Once you beat Round 8, the ROUND step becomes STAGE SELECT: tap any round you have unlocked',
       'Hold the steering pad at the bottom left with your left thumb: its left half steers left, its right half steers right, with no dead spot between the arrows; forward travel is automatic',
       'Hold FIRE at the bottom right with your right thumb while you steer; holding also paints lock-on marks (FIRE reads LOCK and the count), and lifting after a hold of at least 0.4 s launches a seeker at each mark',

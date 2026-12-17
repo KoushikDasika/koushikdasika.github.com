@@ -18,8 +18,8 @@ const digest = (bytes, algorithm = 'sha256') => createHash(algorithm).update(byt
 const playDir = 'public/play/overdrive';
 // Exported from games/overdrive/game at hooray_racing commit sourceCommit with
 // Godot 4.7.2; public/play/overdrive/export-receipt.md records how.
-const sourceCommit = '24014b3dea70295e496f891160af0bb215d73333';
-const overdrivePackHash = '59ae1b2ed05ea418d69784cd2e94370b2a27ec792d733c31ae8ae70431efddb0';
+const sourceCommit = 'e7b110b266df7b2b46ad5a1b0e8879c730e51323';
+const overdrivePackHash = '09e544afeeaaec861868f993df12b42cc14eb443cbb52459a81b415b2c85a908';
 const engineHashes = {
   '.js': '33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba',
   '.wasm': 'fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0',
@@ -202,6 +202,7 @@ test('new Web shell uses unchanged shared-engine paths and accurate byte sizes',
 test('PCK has valid resource integrity and excludes addons, test fixtures and reports', () => {
   const pack = fs.readFileSync(`${playDir}/index.pck`);
   assert.equal(digest(pack), overdrivePackHash, 'current published Overdrive artifact');
+  assert.notEqual(digest(pack), '59ae1b2ed05ea418d69784cd2e94370b2a27ec792d733c31ae8ae70431efddb0', 'not the garage wizard pack before the closed-tab resume fix');
   assert.notEqual(digest(pack), '32f919f1b0720d16a7e6d6afae200dcce056063af6b44741b0b684e5586fa55b', 'not the round 4 pack before the garage wizard');
   assert.notEqual(digest(pack), '40223b3f2b662c43572951bf716cf6023b76339455a4c7b6dc24374e9643eba9', 'not the four-highway rebalance pack');
   assert.notEqual(digest(pack), '86af92d9a4255b623d9f920557276e7c84912efdac8014b42db12b7a04f4f990', 'not the pre-rebalance four-highway pack');
