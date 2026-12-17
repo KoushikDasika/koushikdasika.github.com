@@ -120,10 +120,10 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   assert.equal(game.name, 'Hooray Overdrive');
   assert.equal(game.orientation, 'landscape');
   assert.equal(playUrl(game), '/play/overdrive/');
-  // The description is a short arcade pitch; the full feature facts live in the
-  // whole listing (description, goal and controls) and are all still checked.
+  // The description and the hook are short arcade copy (owner, 2026-12-16:
+  // "the game hook, not this word vomit"); the controls lists and the controls
+  // diagram carry how to play.
   assert.ok(game.description.length <= 360, `catchy description, got ${game.description.length} chars`);
-  const listing = [game.description, game.goal, ...game.touch].join(' ');
   assert.match(game.description, /five bikers/i);
   assert.match(game.description, /four weapons/i);
   // The blurb pitches the finished eight-road campaign (user, 2026-12-16).
@@ -135,34 +135,30 @@ test('Overdrive has an accurate free starting-loadout entry and honest device co
   for (const feature of [/partner/i, /Raiders/, /lock-on salvo/i, /silent/i]) {
     assert.match(game.description, feature);
   }
-  for (const feature of [/attacks change as its hull drops/, /cannons?/i, /lock rings?|orange ring closing/i, /gun pod/i, /ARC/, /medal/i]) {
-    assert.match(listing, feature);
-  }
-  for (const feature of [/Cinder Pass/, /Lumen Viaduct/, /Keelshadow Run/, /Tempest Span/, /forks/i, /left of centre/i, /right of centre/i, /repair gates/i, /shoulder check/i, /hit count/]) {
-    assert.match(game.goal, feature);
-  }
   assert.doesNotMatch(game.tagline, /one highway|three highways/i, 'four highways ship');
-  assert.match(listing, /Keelshadow Run/);
   assert.match(game.description, /road forks/i);
-  // us2.26 HP rebalance: tougher enemies, two-minute bosses, pods from any elite kill.
-  assert.match(listing, /about two minutes/);
-  assert.match(listing, /gold needs (?:combos|multi-kills or salvos)/);
-  assert.match(game.goal, /a fight of about two minutes/);
-  assert.match(game.goal, /any elite you destroy drops a gun pod/);
-  assert.doesNotMatch(game.goal, /cut-off elite drops/, 'pods no longer need a cut-off');
-  // Round 4 (hooray-r-zj2.2-zj2.11): eight rounds in a fixed order, Story and
-  // Arcade, STAGE SELECT after the final round, RESUME RUN and a plain-words HUD.
-  assert.match(game.goal, /eight rounds in a fixed order/);
-  for (const stage of [/Neon Row/, /Drydock Mile/, /Slagworks/, /Spire Ramp/, /Toll Crown/, /Grand Toll/]) {
-    assert.match(game.goal, stage);
-  }
-  for (const feature of [/STORY MODE/, /ARCADE MODE/, /three continues/, /STAGE SELECT/, /RESUME RUN/, /BACKUP/, /red HP bar/, /blue SHIELD bar/, /HITS/]) {
-    assert.match(game.goal, feature);
+  assert.ok(game.goal.length <= 100, `the hook is short, got ${game.goal.length} chars`);
+  for (const fact of [/Eight roads/, /Eight bosses/, /One tower/, /never brakes/]) {
+    assert.match(game.goal, fact);
   }
   assert.doesNotMatch(game.goal, /K hit count|H hull|\+S shield|P your partner/, 'the HUD no longer uses letter codes');
   assert.doesNotMatch(game.goal, /mint safe lane/, 'boss fights no longer mark a safe lane');
-  assert.doesNotMatch(game.goal, /green repair and blue shield pickups/, 'health pickups are red');
-  assert.doesNotMatch(game.goal, /unlocks both roads in the garage/, 'no level menu before STAGE SELECT');
+  // The controls diagram follows the game's landscape touch layout.
+  assert.equal(game.controlsDiagram?.src, '/assets/images/games/overdrive-controls.svg');
+  const diagram = read(`public${game.controlsDiagram.src}`);
+  assert.match(diagram, /<svg[^>]+viewBox="0 0 1000 484"/);
+  for (const label of ['PAUSE', 'AUTO', 'DODGE', 'FIRE', 'NEXT GUN', 'BACKUP', 'hold', 'salvo', 'HP', 'SHIELD']) {
+    assert.ok(diagram.includes(label), `diagram labels ${label}`);
+  }
+  assert.match(game.controlsDiagram.alt, /steering pad.*NEXT GUN.*FIRE.*DODGE.*AUTO.*PAUSE/);
+  const page = read('dist/games/overdrive/index.html');
+  assert.equal((page.match(/data-controls-diagram/g) ?? []).length, 1, 'diagram once, in the intro card');
+  assert.ok(page.includes('data-keys') && page.includes('data-all-controls'), 'keycaps on a computer; the full lists fold away');
+  for (const key of ['Space', 'Shift', 'Esc']) assert.ok(game.keys.some(entry => entry.keys.includes(key)), `keycap ${key}`);
+  assert.ok(page.includes(`src="${game.controlsDiagram.src}"`));
+  assert.equal(read(`dist${game.controlsDiagram.src}`), diagram, 'diagram ships with the page');
+  const pixelPage = read('dist/games/pixel-fill/index.html');
+  assert.ok(!pixelPage.includes('data-controls-diagram'), 'games without a diagram are unchanged');
   for (const control of [/STORY MODE/, /ARCADE MODE/, /RESUME RUN/, /NEW RUN/, /STAGE SELECT/, /BACKUP/]) {
     assert.match(game.touch.join(' '), control);
   }
@@ -412,6 +408,19 @@ test('Hooray Racing remains discoverable with instructions-first landscape play'
     assert.match(game.description, new RegExp(track));
   }
   assert.match(game.touch.join(' '), /BRAKE.*drift/);
+  // A short hook and a controls diagram, like Overdrive (owner, 2026-12-16).
+  assert.ok(game.goal.length <= 100, `the hook is short, got ${game.goal.length} chars`);
+  for (const fact of [/Two laps/, /Five rival karts/, /[Dd]rift/, /glide/, /cross the line first/]) {
+    assert.match(game.goal, fact);
+  }
+  assert.equal(game.controlsDiagram?.src, '/assets/images/games/hooray-racing-controls.svg');
+  const racingDiagram = read(`public${game.controlsDiagram.src}`);
+  for (const label of ['LEFT', 'RIGHT', 'ITEM', 'BRAKE', 'GAS', 'DRIFT']) {
+    assert.ok(racingDiagram.includes(label), `diagram labels ${label}`);
+  }
+  assert.match(game.controlsDiagram.alt, /LEFT and RIGHT.*ITEM.*BRAKE.*GAS.*drift/);
+  assert.equal((read('dist/games/hooray-racing/index.html').match(/data-controls-diagram/g) ?? []).length, 1);
+  assert.deepEqual(game.keys.map(entry => entry.label), ['gas', 'brake', 'steer', 'drift', 'item']);
   assert.match(game.keyboard.join(' '), /hold S.*drift/);
   const listing = read('dist/games/index.html');
   assert.ok(listing.includes('href="/games/hooray-racing"'));

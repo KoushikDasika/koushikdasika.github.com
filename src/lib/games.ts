@@ -9,6 +9,11 @@ export interface Game {
   touch: string[];
   /** Controls with a keyboard and mouse. */
   keyboard: string[];
+  /** Optional diagram of the phone controls; games with one show it, and
+   * `keys` on a computer, in place of the control lists. */
+  controlsDiagram?: { src: string; alt: string };
+  /** Keycaps shown on a computer next to a controls diagram. */
+  keys?: { keys: string[]; label: string }[];
   image: string;
   imageAlt: string;
   /** Portrait games play in a phone-shaped frame on wide screens. */
@@ -25,7 +30,7 @@ export const games: Game[] = [
     tagline: 'Nine tracks. One team.',
     description:
       'Six racers. Nine circuits. Two laps. No mercy. Drift Mount Compile, hang-glide off Elevator Pitch, launch over Inbox Zero Falls, jump the Budget Cuts of Quarterly Peaks, outrun the slime of Data Lake Archipelago and dodge the meteors on Moonshot Base. Grab the gold boxes, leave the pack in your dust and bring it home first.',
-    goal: 'Race two laps against five AI karts. Drive through the numbered gates in order, then cross the start line to finish a lap. You can leave the road where there is level ground beside it, but you slow right down off-road and cannot pass the dashed course boundary; where the road has a drop beside it, driving off is a fall and you are put back at your last gate. A WRONG WAY sign and arrow appear if you turn against the course. On Cloud Region us-east the road floats above the clouds: drive off and you are put back at your last gate, held for 3 seconds. On Elevator Pitch, Inbox Zero Falls, Quarterly Peaks, Data Lake Archipelago and Moonshot Base, hit the ramp fast to launch a hang-glider, then follow the yellow rings to the LAND road between the pink beacons, where white arrows point the way while you glide; hold brake to dive. On Moonshot Base the low gravity makes every glide floatier. Watch for the new traps: violet Spam Slick puddles on Inbox Zero Falls cut your grip for a moment; Budget Cut crevasses on Quarterly Peaks flash red, then open, so keep to the solid lane beside them; Scope Creep slime blobs on Data Lake Archipelago slow you to half speed and grow every lap; and on Moonshot Base, Hotfix Meteors hunt you through the crater field: a red ring follows you briefly, then locks, so swerve or change speed before it hits or you spin. On Data Lake Archipelago you can skip the glide by turning off onto the longer cable bridge.',
+    goal: 'Two laps. Five rival karts. Drift the corners, glide the gaps, cross the line first.',
     touch: [
       'Tap a racer, then a track',
       'Hold LEFT or RIGHT with your left thumb to steer',
@@ -42,6 +47,17 @@ export const games: Game[] = [
       'Space to use your item',
       'R after the finish to race again',
     ],
+    keys: [
+      { keys: ['W'], label: 'gas' },
+      { keys: ['S'], label: 'brake' },
+      { keys: ['A', 'D'], label: 'steer' },
+      { keys: ['S', 'A/D'], label: 'drift' },
+      { keys: ['Space'], label: 'item' },
+    ],
+    controlsDiagram: {
+      src: '/assets/images/games/hooray-racing-controls.svg',
+      alt: 'Phone controls, held sideways: one row along the bottom with LEFT and RIGHT to steer, ITEM to use a power-up, BRAKE to slow and reverse, and GAS to go; at speed, let go of GAS and hold BRAKE while steering to drift',
+    },
     image: '/assets/images/games/hooray-racing.png',
     imageAlt: 'A teal kart racing around a curve, with lap time and standings beside it',
     orientation: 'landscape',
@@ -95,7 +111,7 @@ export const games: Game[] = [
     tagline: 'Pay no toll. Take back the city.',
     description:
       'Arclight City rode free until the Tollmaster wired its roads into his Gridlock gang. Now nobody rides without paying. Five bikers. Four weapons. Eight roads and a boss at the end of every one. Bring a partner, smash wheeled road drones, aircraft and Raiders, paint the pack for a lock-on salvo, and when the road forks, pick your fight. Silent for now.',
-    goal: 'Ride eight rounds in a fixed order, Round 1 to Round 8, each a three-minute highway that ends in its own boss. Pick STORY MODE or ARCADE MODE at the top of the garage. Story rides one round at a time, with the garage between rounds and your progress saved after each clear. Arcade rides all eight rounds back to back from Round 1 with three continues: your hull, shield and run upgrades carry from round to round, and the run\'s hits go on the arcade\'s own top-five table. Round 1 is Cinder Pass. When its boss falls, the road forks for five seconds with nothing on it: be left of centre (or dead centre) when the clock runs out to take Lumen Viaduct, right of centre to take Keelshadow Run, where crates drop from a carrier onto the shadows on the road. Destroy every shoulder gun on Cinder Pass and a secret centre lane opens at the fork. Every road leads on to Tempest Span, then Neon Row, Drydock Mile, Slagworks, Spire Ramp\'s gauntlet of three gatekeepers and, last, Toll Crown, where the Tollmaster rides the Grand Toll in two forms; when the first form falls in Story, he makes you an offer, and where you steer decides the ending. There is no level menu until you beat Round 8: then STAGE SELECT opens in the garage, so you can ride any round you have unlocked, the road you skipped at the fork included. A reload no longer throws a Story ride away: while the tab stays open, RESUME RUN in the garage brings it back, paused, from its last checkpoint (launch, each salvage choice or the boss). Every boss is a fight of about two minutes whose attacks change as its hull drops; armour limits how fast even a strong build can bring it down; read the banner that names each attack, shoot the gold core for extra damage, and shoot off one cannon per phase for thinner volleys. Your bike travels forward automatically and fast; twice on each highway it surges into OVERDRIVE, half again faster, after an OVERDRIVE APPROACHING warning. You steer and shoot. Dodge each road\'s hazards (barriers, weaving shuttles, live surge plates, crossing cars, mine pairs, press rows and blast doors) and the gold-marked volleys of the shoulder guns, or shoot the guns down. Drones and aircraft take a few seconds of focused fire to destroy. An orange ring closing on one means it is about to fire: kill it first for a cut-off bonus, which usually takes a salvo or a strong build. Elites, with a white stripe, have double hull, and any elite you destroy drops a gun pod with twelve ARC shots. When a Raider comes up beside you, steer clear of its swerve or dodge into it for a shoulder check. In a pinch, press DODGE again while it recharges to call BACKUP: every enemy shot vanishes, every enemy on the road takes a hit and a boss loses a slice of its hull. You get one BACKUP a ride, and rescuing your partner adds one, up to two. Once per highway, ride through all three green repair gates for +10 max hull. When your partner calls for help, shoot the magenta Hunter off it before its lock ends. Ride over red health, blue shield and gold cash pickups on the road, and shoot open the drums standing between waves for more. Each of your kills adds to your hit count, more for several kills with one shot or salvo, and beating the boss earns a medal for it; gold needs multi-kills or salvos, not single kills alone. The strip at the top shows a red HP bar and a blue SHIELD bar, HITS, your $ credits, your BACKUP count and your partner\'s name with OK, SOS! or DOWN; on a computer it also names your gun and shows DODGE READY or the seconds until it is.',
+    goal: 'Eight roads. Eight bosses. One tower. Your bike never brakes.',
     touch: [
       'Tap STORY MODE or ARCADE MODE at the top of the garage menu; Arcade\'s launch button reads START ARCADE',
       'Tap a biker, starting gun and partner in the garage; all five bikers and four guns are free, or ride Solo',
@@ -128,6 +144,18 @@ export const games: Game[] = [
       'Escape to pause or resume; leaving the tab or window pauses the run',
       '1–3 or click to choose salvage upgrades between waves',
     ],
+    keys: [
+      { keys: ['A', 'D'], label: 'steer' },
+      { keys: ['Space'], label: 'fire, hold to lock on' },
+      { keys: ['Shift'], label: 'dodge, ×2 backup' },
+      { keys: ['F'], label: 'auto' },
+      { keys: ['1–4'], label: 'guns' },
+      { keys: ['Esc'], label: 'pause' },
+    ],
+    controlsDiagram: {
+      src: '/assets/images/games/overdrive-controls.svg',
+      alt: 'Phone controls, held sideways: the left thumb holds the steering pad at the bottom left and taps NEXT GUN above it; the right thumb holds FIRE to shoot and lock on, lets go for a salvo, taps DODGE (again for BACKUP) and AUTO; PAUSE is top right',
+    },
     image: '/assets/images/games/overdrive.png',
     imageAlt: 'An Overdrive bike and its partner rider on Toll Crown at dawn, beside the Tollmaster\'s tower and under a row of great stone arches, with an orange barrier in the left lane, orange lock rings on two enemies ahead and red HP and blue SHIELD bars in the strip at the top',
     orientation: 'landscape',
