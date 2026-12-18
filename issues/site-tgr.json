@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-18T12:26:27Z",
@@ -7,8 +7,8 @@
   "id": "site-tgr",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Add charging railgun warship headline render",
   "type": "task",
-  "updated_at": "2026-12-18T12:26:27Z"
+  "updated_at": "2026-12-18T12:26:33Z"
 }
