@@ -3,16 +3,15 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `c7573d9f5015378a4a39a5e6af5901eaacf55a7b`, the tip of branch `overdrive/hooray-r-dn6` (hooray-r-dn6, hooray-r-tc1 and hooray-r-ydr together).
-  - **This build is from unmerged work.** The commit is hooray_racing PR #104, one commit on `main` at `1e1a59f` (the merge of PR #103, the closed-tab resume fix). PR #104 was open, not merged, when this export was made.
-  - What it changes from the previous export (`e7b110b`, the closed-tab resume fix):
-    - Show, don't tell: no text warns of hazards ahead. Only the repair gates and a louder, pulsing OVERDRIVE APPROACHING still use words.
-    - The partner picks its own lanes and dodges every barrier on its own.
-    - Both OVERDRIVE stretches are twice as long (50–68 s and 115–135 s).
-    - The second Raider comes at 92 s.
-    - A lock ring runs at least 0.6 s before its shot.
-    - Road cash is worth 4 credits, and the garage's top rank costs 330.
-    - The save keeps three checksummed copies and sets aside an unreadable one instead of overwriting it.
+- Source commit: `ff014bcbd52a242fe77104639850fa52f0bfa9e9`, the tip of branch `overdrive/hooray-r-887` (the CHEATS screen).
+  - **This build is from unmerged work.** The commit is hooray_racing PR #119, one commit on `main` at `7776491` (the merge of PR #118). PR #119 was open, not merged, when this export was made.
+  - What it changes from the previous export (`c7573d9`, show don't tell):
+    - Every boss is its own machine, with its own silhouette and its own attacks: Warden, Prism Hauler, Keel Battery, Stride Engine, Gale Anchor, Marquee, Breakwater, Piston Twins, Gridlock Marshal, Grand Toll and Crown Runner. No boss shares an attack.
+    - Each boss drops its own gun when beaten, and the Grand Toll drops TOLLBREAKER.
+    - Your partner talks to you through the run, and the partner's loss on the Spire plays out.
+    - When you win, the game collects any cash the boss dropped that is still on the road.
+    - A CHEATS screen on the MODE step replaces the save code: ALL ROUNDS, ALL GUNS, MAX GARAGE, EXPERT and SOLO OFF. Cheated runs stay off the score tables and show a CHEATS tag.
+    - A "by Koushik Dasika" mark on every screen.
   - Still silent: the game has no audio.
 - Project: `games/overdrive/game`.
 - Exporter and matching templates: Godot **4.7.2.stable** (`4.7.2.stable.official.ed1daf0bf`), standard build.
@@ -42,8 +41,8 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 ## Artifact
 
-- Pack: `index.pck`, **399,808 bytes** (previously 392,356).
-- SHA-256: `699449236cb6a4be8e571c434cab153a7daf2453969efb0210ce50229b6b9377`.
+- Pack: `index.pck`, **613,848 bytes** (previously 399,808).
+- SHA-256: `658e960f31855951dd3aa6c410ca75bca3e0b15c101d5b08093dc2f8745c8bcc`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/overdrive/`.
 - Icons and splash (`index.icon.png`, `index.apple-touch-icon.png`, `index.png`) are byte-identical to the previous export.
@@ -52,10 +51,14 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 ## Verification and scope
 
 - **Godot import and Web release export:** both exited 0. All four exported engine files were byte-identical to the site's shared engine, so `public/play/engine/` is unchanged.
-- **Game web journey:** the game's own Playwright suite (`e2e/playwright.config.js`) ran against this export (`GAME_BUILD` set to the pack SHA-256 above) in Chromium on the GPU renderer. It passed **3/3** in 168 s.
-  - Journey 1 now also tears the saved primary copy, deletes its backup and reloads. The garage restores the bank and sets the bad copy aside.
-  - The OVERDRIVE-window and Raider checks follow the new timings.
-  - Unchanged coverage: walking the garage wizard by mouse, keys and thumb at 440x956 and 956x440; STORY and ARCADE mode; RESUME RUN after a reload; phone touch controls, rotation, resize and focus loss; and a banked campaign that clears later highways and their bosses.
-- **Game unit and integration suites (same commit, PR #104):** GdUnit4, 914 test cases, 0 failures.
+- **Game web journey:** the game's own Playwright suite (`e2e/playwright.config.js`) ran against this exact pack (`GAME_BUILD` set to the pack SHA-256 above) in Chromium on the GPU renderer. It passed **3/3** in 173 s.
+  - Journey 1 now also opens CHEATS on the MODE step, switches ALL ROUNDS on (stage select opens on every round) and off again.
+  - The phone journey taps SOLO OFF on and off by thumb.
+  - Unchanged coverage: the garage wizard by mouse, keys and thumb at 440x956 and 956x440; STORY and ARCADE mode; RESUME RUN after a reload; the torn-save restore; phone touch controls, rotation, resize and focus loss; and a banked campaign that clears later highways and their bosses.
+  - Godot web exports are not byte-reproducible run to run: an earlier export of the same commit gave a different pack hash. The pack published here is the one the journeys ran against.
+- **Game unit and integration suites:**
+  - One full GdUnit4 run on the first version of the CHEATS commit (`a234218`, before the rebase onto `main`): 1262 test cases, 2 failures, both golden screen reads in `campaign_graph_test` that now include the CHEATS button.
+  - Those were fixed in the test, and only the affected suites were rerun on `ff014bc`: `campaign_graph_test` 12/12, `cheats_test` 13/13, `cheats_scene_test` 9/9, `watermark_test` 4/4, `mode_select_test` 6/6.
+  - The full suite was not rerun on `ff014bc`.
 - **Website:** see the pull request for `npm test` and `npm run build`.
 - **Not verified:** feel, thumb comfort and frame rate on a physical phone.
