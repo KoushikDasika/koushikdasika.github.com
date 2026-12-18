@@ -6,8 +6,8 @@ of any model's capabilities. The existing six scene images are preserved.
 ## Reproduction
 
 Source: [mistral_railgun_warship.py](../../../assets/models/mistral_railgun_warship/mistral_railgun_warship.py).
-Blender 4.0.2, metres, Z up, base-centred ground origin. Planned envelope was
-approximately 90 × 44 × 22 m; measured envelope is **89.65 × 44 × 22 m**.
+Blender 4.0.2, metres, Z up, base-centred ground origin. Measured Blender envelope
+is **97.9 × 54 × 29.5339 m** (length × beam × height).
 Budget: **500,000 triangles**, explicitly supplied to both check and export.
 
 Run the Blender tool's `run`, `check` (`max_tris: 500000`), `render`, and `export`
@@ -18,34 +18,33 @@ sheet to the public blog image. Publication integrity coverage is in
 
 ## Actual gate results
 
-- [run.json](run.json): passed; 8 meshes, **33,880 triangles**, no animations.
+- [run.json](run.json): passed; 8 meshes, **496,128 triangles**, no animations.
 - [check.json](check.json): passed **92 of 92 rules**; closed geometry,
   applied transforms, named materials, ground origin; 500,000-triangle budget.
-- [render.json](render.json): passed, 1.9 seconds;
+- [render.json](render.json): passed, 3.06 seconds;
   [turntable.png](turntable.png), 1024 × 1024, four 512 px views at azimuths
   45/135/225/315 degrees and 30 degrees elevation. One-metre grid and red post.
   No missing materials.
 - [export.json](export.json): passed; export/re-import `before` and `after` match:
-  eight meshes, 33,880 triangles, eight materials, zero actions.
+  eight meshes, 496,128 triangles, eight materials, zero actions.
 - [Manifest](../../../assets/models/mistral_railgun_warship/mistral_railgun_warship.asset.json):
-  Blender 4.0.2; metres; glTF **+Y up**, so dimensions are **x=89.65, y=22,
-  z=44 m** (height moves from Blender Z to glTF Y); collision `none`;
+  Blender 4.0.2; metres; glTF **+Y up**, so dimensions are **x=97.9, y=29.5339,
+  z=54 m** (height moves from Blender Z to glTF Y); collision `none`;
   animations `[]`; preview `reports/blender/mistral_railgun_warship/turntable.png`.
 
 Materials: `titanium_frame`, `blue_grey_armor`, `ivory_ceramic`,
 `copper_conductors`, `bridge_glass`, `cyan_charging_plasma`,
 `blue_engine_plasma`, `amber_warning`. The plasma and warning materials use
-Principled emission. Twin rails, accelerator rings, capacitor indicators and a
-contained ellipsoidal charge model a static charging pose, not a firing beam.
+Principled emission. The inspected sheet shows the swept armored prow, layered
+side plates, engine banks, integrated bridge, twin rails, accelerator rings and
+cyan charging filaments. This is a static **charging** pose, not a firing beam.
 
 ## Site verification
 
-Focused `verify` passed `npx --no-install tsc --noEmit` after installing the locked
-dependencies with `npm ci` and generating Astro content types with `astro sync`.
-The verification tool deferred `npm run build` and `npm test` to the loop's next
-verification phase; neither is claimed as passed here. It did not select the
-Python publication tests, so those also remain to be run with
-`python3 -m unittest discover -s assets/models`.
+Focused `verify` passed `npx --no-install tsc --noEmit`. The verification tool
+deferred `npm run build` and `npm test` to the loop's next verification phase;
+neither is claimed as passed here. It did not select the Python publication tests,
+so those also remain to be run with `python3 -m unittest discover -s assets/models`.
 
 ## Publication and visual-review limitations
 
@@ -54,13 +53,8 @@ Published image:
 `turntable.png`. The blog references it in both frontmatter and body, following
 the existing studio-sheet publication convention.
 
-The image read tool returned an image path and metadata, but pixels could not be
-reliably inspected in this run. **Human visual review is pending**; mechanical
-passes do not establish that the silhouette or charging effect reads well.
-
-An optional `render_headline.py` camera/light setup was written for a separate
-1600 × 900 cinematic image. Permission to execute it was denied, so it is
-**unexecuted and unverified**, and no cinematic render is claimed or published.
-A subsequent request to delete that newly created script was also denied; it is
-left for review rather than bypassing that refusal. The approved tool-generated
-four-view sheet is the headline image, not the optional script's output.
+The inspected four-view sheet shows the revised capital-ship silhouette and the
+charging railgun. The approved Blender tool produced the standard studio
+turntable; **no cinematic space render was produced**. The optional
+`render_headline.py` camera/light setup was not executed, so no cinematic image
+is claimed or published.

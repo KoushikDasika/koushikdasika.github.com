@@ -50,7 +50,7 @@ class PublishedScenesTest(unittest.TestCase):
         self.assertEqual(manifest['units'], 'm')
         self.assertEqual(manifest['collision'], 'none')
         self.assertEqual(manifest['animations'], [])
-        self.assertEqual(manifest['dimensions'], {'x': 89.65, 'y': 22.0, 'z': 44.0})
+        self.assertEqual(manifest['dimensions'], {'x': 97.9, 'y': 29.5339, 'z': 54.0})
         self.assertEqual(len(manifest['materials']), 8)
         self.assertIn('cyan_charging_plasma', manifest['materials'])
         self.assertGreater(manifest['triangles'], 0)

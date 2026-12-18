@@ -3,9 +3,9 @@
   "blender": "4.0.2",
   "collision": "none",
   "dimensions": {
-    "x": 89.65,
-    "y": 22.0,
-    "z": 44.0
+    "x": 97.9,
+    "y": 29.5339,
+    "z": 54.0
   },
   "materials": [
     "amber_warning",
@@ -22,8 +22,8 @@
     "reports/blender/mistral_railgun_warship/turntable.png"
   ],
   "source": "mistral_railgun_warship.py",
-  "source_sha256": "240b99d70364af268806455fbc6baf5970f3181cca785147480ee6329c1c562f",
-  "triangles": 33880,
+  "source_sha256": "d270cb8f81d8380d7738e72548373bb0ab24aecedb934c81919c3c77e83bf031",
+  "triangles": 496128,
   "units": "m",
   "up": "+Y"
 }

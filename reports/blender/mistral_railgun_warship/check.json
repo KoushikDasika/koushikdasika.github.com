@@ -3,7 +3,7 @@
     {
       "rule": "faces",
       "object": "titanium_frame",
-      "value": 1498,
+      "value": 71251,
       "limit": 1,
       "pass": true
     },
@@ -88,7 +88,7 @@
     {
       "rule": "faces",
       "object": "blue_grey_armor",
-      "value": 160,
+      "value": 24050,
       "limit": 1,
       "pass": true
     },
@@ -172,178 +172,8 @@
     },
     {
       "rule": "faces",
-      "object": "copper_conductors",
-      "value": 6896,
-      "limit": 1,
-      "pass": true
-    },
-    {
-      "rule": "degenerate_faces",
-      "object": "copper_conductors",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "loose_vertices",
-      "object": "copper_conductors",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "loose_edges",
-      "object": "copper_conductors",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "non_manifold_edges",
-      "object": "copper_conductors",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "boundary_edges",
-      "object": "copper_conductors",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "flipped_faces",
-      "object": "copper_conductors",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "unapplied_scale",
-      "object": "copper_conductors",
-      "value": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "limit": [
-        1,
-        1,
-        1
-      ],
-      "pass": true
-    },
-    {
-      "rule": "unapplied_rotation",
-      "object": "copper_conductors",
-      "value": 0.0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "material_slots",
-      "object": "copper_conductors",
-      "value": 1,
-      "limit": 1,
-      "pass": true
-    },
-    {
-      "rule": "image_without_uv",
-      "object": "copper_conductors",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "faces",
-      "object": "blue_engine_plasma",
-      "value": 100,
-      "limit": 1,
-      "pass": true
-    },
-    {
-      "rule": "degenerate_faces",
-      "object": "blue_engine_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "loose_vertices",
-      "object": "blue_engine_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "loose_edges",
-      "object": "blue_engine_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "non_manifold_edges",
-      "object": "blue_engine_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "boundary_edges",
-      "object": "blue_engine_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "flipped_faces",
-      "object": "blue_engine_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "unapplied_scale",
-      "object": "blue_engine_plasma",
-      "value": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "limit": [
-        1,
-        1,
-        1
-      ],
-      "pass": true
-    },
-    {
-      "rule": "unapplied_rotation",
-      "object": "blue_engine_plasma",
-      "value": 0.0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "material_slots",
-      "object": "blue_engine_plasma",
-      "value": 1,
-      "limit": 1,
-      "pass": true
-    },
-    {
-      "rule": "image_without_uv",
-      "object": "blue_engine_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "faces",
       "object": "ivory_ceramic",
-      "value": 1764,
+      "value": 41798,
       "limit": 1,
       "pass": true
     },
@@ -427,56 +257,56 @@
     },
     {
       "rule": "faces",
-      "object": "amber_warning",
-      "value": 588,
+      "object": "copper_conductors",
+      "value": 67228,
       "limit": 1,
       "pass": true
     },
     {
       "rule": "degenerate_faces",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 0,
       "limit": 0,
       "pass": true
     },
     {
       "rule": "loose_vertices",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 0,
       "limit": 0,
       "pass": true
     },
     {
       "rule": "loose_edges",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 0,
       "limit": 0,
       "pass": true
     },
     {
       "rule": "non_manifold_edges",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 0,
       "limit": 0,
       "pass": true
     },
     {
       "rule": "boundary_edges",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 0,
       "limit": 0,
       "pass": true
     },
     {
       "rule": "flipped_faces",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 0,
       "limit": 0,
       "pass": true
     },
     {
       "rule": "unapplied_scale",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": [
         1.0,
         1.0,
@@ -491,106 +321,21 @@
     },
     {
       "rule": "unapplied_rotation",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 0.0,
       "limit": 0,
       "pass": true
     },
     {
       "rule": "material_slots",
-      "object": "amber_warning",
+      "object": "copper_conductors",
       "value": 1,
       "limit": 1,
       "pass": true
     },
     {
       "rule": "image_without_uv",
-      "object": "amber_warning",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "faces",
-      "object": "cyan_charging_plasma",
-      "value": 5940,
-      "limit": 1,
-      "pass": true
-    },
-    {
-      "rule": "degenerate_faces",
-      "object": "cyan_charging_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "loose_vertices",
-      "object": "cyan_charging_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "loose_edges",
-      "object": "cyan_charging_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "non_manifold_edges",
-      "object": "cyan_charging_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "boundary_edges",
-      "object": "cyan_charging_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "flipped_faces",
-      "object": "cyan_charging_plasma",
-      "value": 0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "unapplied_scale",
-      "object": "cyan_charging_plasma",
-      "value": [
-        1.0,
-        1.0,
-        1.0
-      ],
-      "limit": [
-        1,
-        1,
-        1
-      ],
-      "pass": true
-    },
-    {
-      "rule": "unapplied_rotation",
-      "object": "cyan_charging_plasma",
-      "value": 0.0,
-      "limit": 0,
-      "pass": true
-    },
-    {
-      "rule": "material_slots",
-      "object": "cyan_charging_plasma",
-      "value": 1,
-      "limit": 1,
-      "pass": true
-    },
-    {
-      "rule": "image_without_uv",
-      "object": "cyan_charging_plasma",
+      "object": "copper_conductors",
       "value": 0,
       "limit": 0,
       "pass": true
@@ -598,7 +343,7 @@
     {
       "rule": "faces",
       "object": "bridge_glass",
-      "value": 98,
+      "value": 18,
       "limit": 1,
       "pass": true
     },
@@ -676,6 +421,261 @@
     {
       "rule": "image_without_uv",
       "object": "bridge_glass",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "cyan_charging_plasma",
+      "value": 31906,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "cyan_charging_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "cyan_charging_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "cyan_charging_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "cyan_charging_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "cyan_charging_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "cyan_charging_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "cyan_charging_plasma",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "cyan_charging_plasma",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "cyan_charging_plasma",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "cyan_charging_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "blue_engine_plasma",
+      "value": 660,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "blue_engine_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "blue_engine_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "blue_engine_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "blue_engine_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "blue_engine_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "blue_engine_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "blue_engine_plasma",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "blue_engine_plasma",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "blue_engine_plasma",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "blue_engine_plasma",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "amber_warning",
+      "value": 4220,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "amber_warning",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "amber_warning",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "amber_warning",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "amber_warning",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "amber_warning",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "amber_warning",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "amber_warning",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "amber_warning",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "amber_warning",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "amber_warning",
       "value": 0,
       "limit": 0,
       "pass": true
@@ -690,14 +690,14 @@
     {
       "rule": "triangles",
       "object": "asset",
-      "value": 33880,
+      "value": 496128,
       "limit": 500000,
       "pass": true
     },
     {
       "rule": "largest_dimension_m",
       "object": "asset",
-      "value": 89.65,
+      "value": 97.9,
       "limit": [
         0.01,
         100.0
@@ -713,5 +713,5 @@
     }
   ],
   "objects": 8,
-  "triangles": 33880
+  "triangles": 496128
 }

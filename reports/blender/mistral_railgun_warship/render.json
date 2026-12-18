@@ -7,16 +7,16 @@
   ],
   "elevation": 30,
   "dimensions": [
-    89.65,
-    44.0,
-    22.0
+    97.9,
+    54.0,
+    29.5339
   ],
   "no_material": [],
   "sheets": [
     {
-      "path": "/home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797596792-bf679568/reports/blender/mistral_railgun_warship/turntable.png",
-      "spread": 0.0853
+      "path": "/home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797602454-254ea596/reports/blender/mistral_railgun_warship/turntable.png",
+      "spread": 0.0996
     }
   ],
-  "seconds": 1.9
+  "seconds": 3.06
 }
