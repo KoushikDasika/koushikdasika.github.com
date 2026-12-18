@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-18T05:38:01Z",
+  "description": "## Why\nThe first Mistral 5 Blender renders and blog post were delivered in PR #77, which is merged. The user now wants 2-4 additional Blender images, exported into that blog post, with another PR. The user especially likes sci-fi and sci-fi/futuristic landscapes.\n\n## Files\n- Extend `src/content/blog/trying-mistral-5.mdx` with the additional renders and concise captions/context.\n- Add the new published images under `public/assets/images/blog/trying-mistral-5/`.\n- Add reproducible Blender source under `assets/models/` and the corresponding Blender gate reports under `reports/blender/` where required by the Blender tool workflow.\n- Do not modify unrelated files or the untracked `docs/` directory in the original checkout.\n\n## Action items\n- Start from the updated default branch containing merged PR #77; work in an isolated Git worktree and leave the original checkout untouched.\n- Create 2-4 additional interesting Blender renders with a sci-fi or futuristic-landscape theme, rather than duplicating the existing two sculptures.\n- Follow the Blender workflow: read existing asset conventions, state real-world size and triangle budget, run `run`, `check`, `render`, and `export` as applicable, and inspect the render sheets. Report gate output and honestly identify any visual review that remains pending.\n- Export/copy the final render images into the blog post's public image folder and add them to the existing Mistral 5 MDX post.\n- Run the relevant site verification and build, commit and push a new branch, and open a regular PR targeting `master`.\n\n## Verification\n- Report the Blender gate results, triangle counts, manifest details where applicable, and render sheet paths.\n- Confirm the new images are present in the blog post and the site build passes.\n- Report any checks that could not be run and any visual-review limitations.\n- Confirm the new PR is open and contains only the intended follow-up changes.\n\n## Acceptance\n- Between 2 and 4 new sci-fi/futuristic Blender renders are generated and exported.\n- The existing Mistral 5 blog post includes the new images.\n- The changes are committed, pushed, and delivered as a new open pull request.",
+  "id": "site-9ql",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Add sci-fi Blender renders to Mistral 5 post",
+  "type": "task",
+  "updated_at": "2026-12-18T05:38:01Z"
+}
