@@ -4,7 +4,7 @@ date: 2026-12-18
 categories: ["AI", "Side Projects", "Game Development"]
 description: "We are trying the Mistral 5 model. A charging railgun warship headlines six procedural Blender sci-fi scenes. This is an announcement, not a benchmark."
 image: "/assets/images/blog/trying-mistral-5/railgun-warship.png"
-imageAlt: "Four Blender studio views of an armored futuristic warship with twin railgun rails, cyan charging rings and blue engine cores"
+imageAlt: "Four Blender studio views of a 97.9-metre armored capital ship with layered armor, engine banks, an integrated bridge and a cyan charging railgun"
 ---
 
 We are trying the **Mistral 5** model. That's the announcement; the verdict can wait.
@@ -21,20 +21,21 @@ suggest a larger world outside the frame.
 
 ## A warship holding its charge
 
-![Four Blender studio views of a blue-grey armored warship with long twin railgun rails, cyan accelerator rings, a suspended charge and paired blue engines](/assets/images/blog/trying-mistral-5/railgun-warship.png)
+![Four Blender studio views of a blue-grey armored capital ship with layered plates, engine banks, an integrated bridge and a cyan charging railgun](/assets/images/blog/trying-mistral-5/railgun-warship.png)
 
 The headline now features a futuristic warship: twin forward rails surround cyan
 accelerator rings and a contained charge, while copper capacitor banks line the
 weapon. This is a static **charging** pose, not a beam firing into space. The
-**89.65 × 44 × 22 metre** ship uses **33,880 triangles**, within the explicitly
+**97.9 × 54 × 29.5339 metre** ship uses **496,128 triangles**, within the explicitly
 allowed **500,000-triangle budget**. Eight materials separate titanium structure,
 blue-grey armor, pale ceramic, copper, bridge glass, cyan charge, blue engine cores
 and amber warning lights.
 
 The mesh check passed **92 of 92 rules** and the GLB export/re-import matched all
-eight meshes, with no animations. This image is the tool's four-view studio sheet;
-a separate cinematic render was not run because execution permission was denied.
-Pixel-level visual review remains pending. The reproducible
+eight meshes, with no animations. The inspected four-view studio sheet shows the
+swept armored prow, layered side plates, engine banks, integrated bridge and cyan
+charging rings and filaments. A separate cinematic space render was not produced;
+this is the tool's standard studio sheet. The reproducible
 [Blender source](https://github.com/KoushikDasika/koushikdasika.github.com/blob/master/assets/models/mistral_railgun_warship/mistral_railgun_warship.py),
 [export manifest](https://github.com/KoushikDasika/koushikdasika.github.com/blob/master/assets/models/mistral_railgun_warship/mistral_railgun_warship.asset.json)
 and [verification notes and reports](https://github.com/KoushikDasika/koushikdasika.github.com/blob/master/reports/blender/mistral_railgun_warship/README.md)
@@ -90,17 +91,19 @@ A white rocket waits on a circular offshore deck, beside a service arm and an
 amber landing ring. Sparse white wave marks keep the ocean deliberately graphic.
 The **64-metre-wide** scene contains **2,178 triangles**.
 
-All six images are Blender's four-view studio sheets, with a one-metre grid and a
+All seven images are Blender's four-view studio sheets, with a one-metre grid and a
 red one-metre reference post. They are static renders, not screenshots of an
-interactive model; these are low-poly scene studies, not photoreal landscapes.
+interactive model; the six scene studies below are low-poly, while the warship is
+a high-detail capital-ship study.
 
 ## What this does, and doesn't, demonstrate
 
 These illustrations were built from procedural Python scripts and rendered with
-Blender 4.0.2 through the harness's Blender tool. All six passed its mesh checks,
+Blender 4.0.2 through the harness's Blender tool. All seven passed its mesh checks,
 including closed geometry, materials, applied transforms and ground placement.
 The two detailed terrain scenes use an explicit **20,000-triangle budget**; the
-other four pass the default **5,000-triangle budget**. Each also passed a GLB
+other four scene studies pass the default **5,000-triangle budget**, and the
+warship passes its explicit **500,000-triangle budget**. Each also passed a GLB
 export and re-import comparison. Reproducible Python sources, export manifests
 and gate reports live in the repository under `assets/models/` and
 `reports/blender/`.
