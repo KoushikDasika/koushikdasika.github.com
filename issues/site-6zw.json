@@ -11,11 +11,15 @@
     {
       "text": "Published https://github.com/KoushikDasika/koushikdasika.github.com/pull/77\ngit branch --show-current: {:ok, \"hh/site-6zw\"}\ngit rev-parse HEAD: {:ok, \"ea4c9510e31b03d40482a25e7cc90db73b511b7b\"}\ngit status --short: {:ok, \"\"}\nWorktree: /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797571622-1791650e",
       "timestamp": "2026-12-18T05:32:53Z"
+    },
+    {
+      "text": "Fleet left the worktree at /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797571622-1791650e: the checkout contains an unrecognized or changed ignored file: \".astro/collections/blog.schema.json\"",
+      "timestamp": "2026-12-18T05:32:57Z"
     }
   ],
   "priority": 2,
   "status": "closed",
   "title": "Add Mistral 5 Blender renders and blog post",
   "type": "task",
-  "updated_at": "2026-12-18T05:32:56Z"
+  "updated_at": "2026-12-18T05:32:57Z"
 }
