@@ -1,0 +1,1822 @@
+{
+  "rules": [
+    {
+      "rule": "faces",
+      "object": "ocean_tile",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "ocean_tile",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "ocean_tile",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "ocean_tile",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "ocean_tile",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "ocean_tile",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "ocean_tile",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "ocean_tile",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "ocean_tile",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "ocean_tile",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "ocean_tile",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "platform_leg_0_0",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "platform_leg_0_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "platform_leg_0_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "platform_leg_0_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "platform_leg_0_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "platform_leg_0_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "platform_leg_0_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "platform_leg_0_0",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "platform_leg_0_0",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "platform_leg_0_0",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "platform_leg_0_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "platform_leg_0_1",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "platform_leg_0_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "platform_leg_0_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "platform_leg_0_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "platform_leg_0_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "platform_leg_0_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "platform_leg_0_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "platform_leg_0_1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "platform_leg_0_1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "platform_leg_0_1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "platform_leg_0_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "platform_leg_1_0",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "platform_leg_1_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "platform_leg_1_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "platform_leg_1_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "platform_leg_1_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "platform_leg_1_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "platform_leg_1_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "platform_leg_1_0",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "platform_leg_1_0",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "platform_leg_1_0",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "platform_leg_1_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "platform_leg_1_1",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "platform_leg_1_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "platform_leg_1_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "platform_leg_1_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "platform_leg_1_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "platform_leg_1_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "platform_leg_1_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "platform_leg_1_1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "platform_leg_1_1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "platform_leg_1_1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "platform_leg_1_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "launch_deck",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "launch_deck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "launch_deck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "launch_deck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "launch_deck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "launch_deck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "launch_deck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "launch_deck",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "launch_deck",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "launch_deck",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "launch_deck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "landing_circle",
+      "value": 384,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "landing_circle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "landing_circle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "landing_circle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "landing_circle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "landing_circle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "landing_circle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "landing_circle",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "landing_circle",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "landing_circle",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "landing_circle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "shuttle_body",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "shuttle_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "shuttle_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "shuttle_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "shuttle_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "shuttle_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "shuttle_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "shuttle_body",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "shuttle_body",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "shuttle_body",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "shuttle_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "shuttle_nose",
+      "value": 33,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "shuttle_nose",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "shuttle_nose",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "shuttle_nose",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "shuttle_nose",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "shuttle_nose",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "shuttle_nose",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "shuttle_nose",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "shuttle_nose",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "shuttle_nose",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "shuttle_nose",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "engine_pod_0",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "engine_pod_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "engine_pod_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "engine_pod_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "engine_pod_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "engine_pod_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "engine_pod_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "engine_pod_0",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "engine_pod_0",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "engine_pod_0",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "engine_pod_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "engine_pod_1",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "engine_pod_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "engine_pod_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "engine_pod_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "engine_pod_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "engine_pod_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "engine_pod_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "engine_pod_1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "engine_pod_1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "engine_pod_1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "engine_pod_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "engine_pod_2",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "engine_pod_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "engine_pod_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "engine_pod_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "engine_pod_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "engine_pod_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "engine_pod_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "engine_pod_2",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "engine_pod_2",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "engine_pod_2",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "engine_pod_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "engine_pod_3",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "engine_pod_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "engine_pod_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "engine_pod_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "engine_pod_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "engine_pod_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "engine_pod_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "engine_pod_3",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "engine_pod_3",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "engine_pod_3",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "engine_pod_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "service_tower",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "service_tower",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "service_tower",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "service_tower",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "service_tower",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "service_tower",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "service_tower",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "service_tower",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "service_tower",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "service_tower",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "service_tower",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "service_arm",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "service_arm",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "service_arm",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "service_arm",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "service_arm",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "service_arm",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "service_arm",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "service_arm",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "service_arm",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "service_arm",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "service_arm",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "wave_crest_0",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "wave_crest_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "wave_crest_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "wave_crest_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "wave_crest_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "wave_crest_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "wave_crest_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "wave_crest_0",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "wave_crest_0",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "wave_crest_0",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "wave_crest_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "wave_crest_1",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "wave_crest_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "wave_crest_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "wave_crest_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "wave_crest_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "wave_crest_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "wave_crest_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "wave_crest_1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "wave_crest_1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "wave_crest_1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "wave_crest_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "wave_crest_2",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "wave_crest_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "wave_crest_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "wave_crest_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "wave_crest_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "wave_crest_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "wave_crest_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "wave_crest_2",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "wave_crest_2",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "wave_crest_2",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "wave_crest_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "wave_crest_3",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "wave_crest_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "wave_crest_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "wave_crest_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "wave_crest_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "wave_crest_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "wave_crest_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "wave_crest_3",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "wave_crest_3",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "wave_crest_3",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "wave_crest_3",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "wave_crest_4",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "wave_crest_4",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "wave_crest_4",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "wave_crest_4",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "wave_crest_4",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "wave_crest_4",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "wave_crest_4",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "wave_crest_4",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "wave_crest_4",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "wave_crest_4",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "wave_crest_4",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "wave_crest_5",
+      "value": 6,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "wave_crest_5",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "wave_crest_5",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "wave_crest_5",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "wave_crest_5",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "wave_crest_5",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "wave_crest_5",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "wave_crest_5",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "wave_crest_5",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "wave_crest_5",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "wave_crest_5",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "meshes",
+      "object": "asset",
+      "value": 21,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "triangles",
+      "object": "asset",
+      "value": 2178,
+      "limit": 5000,
+      "pass": true
+    },
+    {
+      "rule": "largest_dimension_m",
+      "object": "asset",
+      "value": 64.0,
+      "limit": [
+        0.01,
+        100.0
+      ],
+      "pass": true
+    },
+    {
+      "rule": "lowest_point_z_m",
+      "object": "asset",
+      "value": 0.0,
+      "limit": 0.001,
+      "pass": true
+    }
+  ],
+  "objects": 21,
+  "triangles": 2178
+}

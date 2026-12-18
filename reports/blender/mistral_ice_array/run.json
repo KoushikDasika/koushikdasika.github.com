@@ -1,0 +1,320 @@
+{
+  "objects": [
+    {
+      "name": "glacial_shelf",
+      "type": "MESH",
+      "dimensions": [
+        56.0,
+        48.0,
+        2.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "research_habitat",
+      "type": "MESH",
+      "dimensions": [
+        16.0,
+        8.0,
+        4.0
+      ],
+      "materials": [
+        "snow_ceramic"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "observation_window",
+      "type": "MESH",
+      "dimensions": [
+        13.0,
+        0.2,
+        1.6
+      ],
+      "materials": [
+        "polar_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_roof",
+      "type": "MESH",
+      "dimensions": [
+        17.0,
+        9.0,
+        0.6
+      ],
+      "materials": [
+        "rescue_orange"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "antenna_pedestal_0",
+      "type": "MESH",
+      "dimensions": [
+        2.0,
+        2.0,
+        8.0
+      ],
+      "materials": [
+        "polar_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "receiver_0",
+      "type": "MESH",
+      "dimensions": [
+        12.0,
+        5.9095,
+        11.0527
+      ],
+      "materials": [
+        "snow_ceramic"
+      ],
+      "vertices": 114,
+      "faces": 128,
+      "triangles": 224
+    },
+    {
+      "name": "feed_0",
+      "type": "MESH",
+      "dimensions": [
+        0.8,
+        7.0,
+        0.8
+      ],
+      "materials": [
+        "rescue_orange"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "antenna_pedestal_1",
+      "type": "MESH",
+      "dimensions": [
+        2.0,
+        2.0,
+        8.0
+      ],
+      "materials": [
+        "polar_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "receiver_1",
+      "type": "MESH",
+      "dimensions": [
+        12.0,
+        5.9095,
+        11.0527
+      ],
+      "materials": [
+        "snow_ceramic"
+      ],
+      "vertices": 114,
+      "faces": 128,
+      "triangles": 224
+    },
+    {
+      "name": "feed_1",
+      "type": "MESH",
+      "dimensions": [
+        0.8,
+        7.0,
+        0.8
+      ],
+      "materials": [
+        "rescue_orange"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "antenna_pedestal_2",
+      "type": "MESH",
+      "dimensions": [
+        2.0,
+        2.0,
+        8.0
+      ],
+      "materials": [
+        "polar_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "receiver_2",
+      "type": "MESH",
+      "dimensions": [
+        12.0,
+        5.9095,
+        11.0527
+      ],
+      "materials": [
+        "snow_ceramic"
+      ],
+      "vertices": 114,
+      "faces": 128,
+      "triangles": 224
+    },
+    {
+      "name": "feed_2",
+      "type": "MESH",
+      "dimensions": [
+        0.8,
+        7.0,
+        0.8
+      ],
+      "materials": [
+        "rescue_orange"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "ice_spire_0",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        5.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "ice_spire_1",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        6.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "ice_spire_2",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        7.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "ice_spire_3",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        5.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "ice_spire_4",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        6.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "ice_spire_5",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        7.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "ice_spire_6",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        5.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "ice_spire_7",
+      "type": "MESH",
+      "dimensions": [
+        5.7063,
+        5.4271,
+        6.0
+      ],
+      "materials": [
+        "glacier_blue"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    }
+  ],
+  "actions": []
+}

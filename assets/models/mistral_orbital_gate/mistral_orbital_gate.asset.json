@@ -1,0 +1,24 @@
+{
+  "animations": [],
+  "blender": "4.0.2",
+  "collision": "none",
+  "dimensions": {
+    "x": 48.0,
+    "y": 32.0,
+    "z": 40.0
+  },
+  "materials": [
+    "cyan_transit_lights",
+    "navy_alloy",
+    "silver_structure"
+  ],
+  "name": "mistral_orbital_gate",
+  "previews": [
+    "reports/blender/mistral_orbital_gate/turntable.png"
+  ],
+  "source": "mistral_orbital_gate.py",
+  "source_sha256": "127711ad11611c0973ed2b2b435d7f8ab2da80aa27b75c35c94a47fe5a183c2e",
+  "triangles": 2240,
+  "units": "m",
+  "up": "+Y"
+}

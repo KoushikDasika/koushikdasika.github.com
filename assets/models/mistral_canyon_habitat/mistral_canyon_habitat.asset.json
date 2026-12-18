@@ -1,0 +1,25 @@
+{
+  "animations": [],
+  "blender": "4.0.2",
+  "collision": "none",
+  "dimensions": {
+    "x": 60.0,
+    "y": 23.1,
+    "z": 43.0
+  },
+  "materials": [
+    "bridge_graphite",
+    "canyon_ochre",
+    "habitat_porcelain",
+    "hydroponic_glass"
+  ],
+  "name": "mistral_canyon_habitat",
+  "previews": [
+    "reports/blender/mistral_canyon_habitat/turntable.png"
+  ],
+  "source": "mistral_canyon_habitat.py",
+  "source_sha256": "35b09550a53843334d30d97d67e151ee8c5884fe08afd625c639ce78c34ebc21",
+  "triangles": 556,
+  "units": "m",
+  "up": "+Y"
+}

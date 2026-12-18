@@ -1,0 +1,620 @@
+{
+  "objects": [
+    {
+      "name": "canyon_floor",
+      "type": "MESH",
+      "dimensions": [
+        60.0,
+        40.0,
+        1.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "mesa_-1_0",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        10.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "mesa_-1_1",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        12.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "mesa_-1_2",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        14.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "mesa_-1_3",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        16.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "mesa_1_0",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        10.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "mesa_1_1",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        12.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "mesa_1_2",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        14.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "mesa_1_3",
+      "type": "MESH",
+      "dimensions": [
+        13.8564,
+        16.0,
+        16.0
+      ],
+      "materials": [
+        "canyon_ochre"
+      ],
+      "vertices": 12,
+      "faces": 8,
+      "triangles": 20
+    },
+    {
+      "name": "skybridge_0",
+      "type": "MESH",
+      "dimensions": [
+        46.0,
+        4.0,
+        1.2
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "rail_0_-1",
+      "type": "MESH",
+      "dimensions": [
+        46.0,
+        0.2,
+        1.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "rail_0_1",
+      "type": "MESH",
+      "dimensions": [
+        46.0,
+        0.2,
+        1.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_0_0",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_0_0",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_0_0",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_0_1",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_0_1",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_0_1",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_0_2",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_0_2",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_0_2",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_0_3",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_0_3",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_0_3",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "skybridge_1",
+      "type": "MESH",
+      "dimensions": [
+        46.0,
+        4.0,
+        1.2
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "rail_1_-1",
+      "type": "MESH",
+      "dimensions": [
+        46.0,
+        0.2,
+        1.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "rail_1_1",
+      "type": "MESH",
+      "dimensions": [
+        46.0,
+        0.2,
+        1.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_1_0",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_1_0",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_1_0",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_1_1",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_1_1",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_1_1",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_1_2",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_1_2",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_1_2",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_1_3",
+      "type": "MESH",
+      "dimensions": [
+        6.0,
+        7.0,
+        5.0
+      ],
+      "materials": [
+        "habitat_porcelain"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "greenhouse_1_3",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.2,
+        2.5
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_1_3",
+      "type": "MESH",
+      "dimensions": [
+        6.5,
+        7.5,
+        0.6
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "central_lift",
+      "type": "MESH",
+      "dimensions": [
+        3.0,
+        3.0,
+        18.0
+      ],
+      "materials": [
+        "hydroponic_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "connecting_deck",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        18.0,
+        1.0
+      ],
+      "materials": [
+        "bridge_graphite"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    }
+  ],
+  "actions": []
+}

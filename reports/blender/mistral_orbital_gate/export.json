@@ -1,0 +1,70 @@
+{
+  "before": {
+    "meshes": [
+      "arrival_causeway",
+      "control_tower_0",
+      "control_tower_1",
+      "control_window_0",
+      "control_window_1",
+      "gate_pier_0",
+      "gate_pier_1",
+      "landing_island",
+      "runway_marker_0",
+      "runway_marker_1",
+      "runway_marker_2",
+      "runway_marker_3",
+      "runway_marker_4",
+      "runway_marker_5",
+      "runway_marker_6",
+      "runway_marker_7",
+      "transit_ring_0",
+      "transit_ring_1"
+    ],
+    "triangles": 2240,
+    "dimensions": [
+      48.0,
+      40.0,
+      32.0
+    ],
+    "materials": [
+      "cyan_transit_lights",
+      "navy_alloy",
+      "silver_structure"
+    ],
+    "actions": []
+  },
+  "after": {
+    "meshes": [
+      "arrival_causeway",
+      "control_tower_0",
+      "control_tower_1",
+      "control_window_0",
+      "control_window_1",
+      "gate_pier_0",
+      "gate_pier_1",
+      "landing_island",
+      "runway_marker_0",
+      "runway_marker_1",
+      "runway_marker_2",
+      "runway_marker_3",
+      "runway_marker_4",
+      "runway_marker_5",
+      "runway_marker_6",
+      "runway_marker_7",
+      "transit_ring_0",
+      "transit_ring_1"
+    ],
+    "triangles": 2240,
+    "dimensions": [
+      48.0,
+      40.0,
+      32.0
+    ],
+    "materials": [
+      "cyan_transit_lights",
+      "navy_alloy",
+      "silver_structure"
+    ],
+    "actions": []
+  }
+}

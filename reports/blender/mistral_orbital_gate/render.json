@@ -1,0 +1,22 @@
+{
+  "views": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "elevation": 30,
+  "dimensions": [
+    48.0,
+    40.0,
+    32.0
+  ],
+  "no_material": [],
+  "sheets": [
+    {
+      "path": "/home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797572291-bd156529/reports/blender/mistral_orbital_gate/turntable.png",
+      "spread": 0.1128
+    }
+  ],
+  "seconds": 1.25
+}

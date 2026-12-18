@@ -1,0 +1,22 @@
+{
+  "views": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "elevation": 30,
+  "dimensions": [
+    80.0,
+    80.0,
+    20.049
+  ],
+  "no_material": [],
+  "sheets": [
+    {
+      "path": "/home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797572291-bd156529/reports/blender/mistral_reactor_terraces/turntable.png",
+      "spread": 0.1103
+    }
+  ],
+  "seconds": 2.25
+}

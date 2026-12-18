@@ -1,0 +1,78 @@
+{
+  "before": {
+    "meshes": [
+      "engine_pod_0",
+      "engine_pod_1",
+      "engine_pod_2",
+      "engine_pod_3",
+      "landing_circle",
+      "launch_deck",
+      "ocean_tile",
+      "platform_leg_0_0",
+      "platform_leg_0_1",
+      "platform_leg_1_0",
+      "platform_leg_1_1",
+      "service_arm",
+      "service_tower",
+      "shuttle_body",
+      "shuttle_nose",
+      "wave_crest_0",
+      "wave_crest_1",
+      "wave_crest_2",
+      "wave_crest_3",
+      "wave_crest_4",
+      "wave_crest_5"
+    ],
+    "triangles": 2178,
+    "dimensions": [
+      64.0,
+      56.0,
+      29.0
+    ],
+    "materials": [
+      "deep_ocean",
+      "launch_safety_amber",
+      "platform_alloy",
+      "shuttle_ceramic"
+    ],
+    "actions": []
+  },
+  "after": {
+    "meshes": [
+      "engine_pod_0",
+      "engine_pod_1",
+      "engine_pod_2",
+      "engine_pod_3",
+      "landing_circle",
+      "launch_deck",
+      "ocean_tile",
+      "platform_leg_0_0",
+      "platform_leg_0_1",
+      "platform_leg_1_0",
+      "platform_leg_1_1",
+      "service_arm",
+      "service_tower",
+      "shuttle_body",
+      "shuttle_nose",
+      "wave_crest_0",
+      "wave_crest_1",
+      "wave_crest_2",
+      "wave_crest_3",
+      "wave_crest_4",
+      "wave_crest_5"
+    ],
+    "triangles": 2178,
+    "dimensions": [
+      64.0,
+      56.0,
+      29.0
+    ],
+    "materials": [
+      "deep_ocean",
+      "launch_safety_amber",
+      "platform_alloy",
+      "shuttle_ceramic"
+    ],
+    "actions": []
+  }
+}
