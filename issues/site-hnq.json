@@ -15,11 +15,15 @@
     {
       "text": "Published https://github.com/KoushikDasika/koushikdasika.github.com/pull/80\ngit branch --show-current: {:ok, \"hh/site-hnq\"}\ngit rev-parse HEAD: {:ok, \"ebeaee3e268ad99430e610b5a333e6a4aea46ea8\"}\ngit status --short: {:ok, \"\"}\nWorktree: /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797602454-254ea596",
       "timestamp": "2026-12-18T15:09:37Z"
+    },
+    {
+      "text": "Fleet left the worktree at /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797602454-254ea596: the checkout contains an unrecognized or changed ignored file: \".astro/collections/blog.schema.json\"",
+      "timestamp": "2026-12-18T15:09:39Z"
     }
   ],
   "priority": 2,
   "status": "closed",
   "title": "Redesign railgun warship as a detailed capital ship",
   "type": "task",
-  "updated_at": "2026-12-18T15:09:38Z"
+  "updated_at": "2026-12-18T15:09:39Z"
 }
