@@ -2,9 +2,9 @@
 title: "Trying Mistral 5, With a Little Blender Weather"
 date: 2026-12-18
 categories: ["AI", "Side Projects", "Game Development"]
-description: "We are trying the Mistral 5 model. Six procedural Blender sci-fi scenes mark the experiment, from desert relays to ocean launch platforms. This is an announcement, not a benchmark."
-image: "/assets/images/blog/trying-mistral-5/desert-relay.png"
-imageAlt: "Four Blender studio views of a futuristic desert relay settlement surrounded by ochre ridges"
+description: "We are trying the Mistral 5 model. A charging railgun warship headlines six procedural Blender sci-fi scenes. This is an announcement, not a benchmark."
+image: "/assets/images/blog/trying-mistral-5/railgun-warship.png"
+imageAlt: "Four Blender studio views of an armored futuristic warship with twin railgun rails, cyan charging rings and blue engine cores"
 ---
 
 We are trying the **Mistral 5** model. That's the announcement; the verdict can wait.
@@ -18,6 +18,28 @@ what actually came out.
 The original version of this post featured two wind-themed sculptures. This
 follow-up replaces those images with six new sci-fi scenes: little places that
 suggest a larger world outside the frame.
+
+## A warship holding its charge
+
+![Four Blender studio views of a blue-grey armored warship with long twin railgun rails, cyan accelerator rings, a suspended charge and paired blue engines](/assets/images/blog/trying-mistral-5/railgun-warship.png)
+
+The headline now features a futuristic warship: twin forward rails surround cyan
+accelerator rings and a contained charge, while copper capacitor banks line the
+weapon. This is a static **charging** pose, not a beam firing into space. The
+**89.65 × 44 × 22 metre** ship uses **33,880 triangles**, within the explicitly
+allowed **500,000-triangle budget**. Eight materials separate titanium structure,
+blue-grey armor, pale ceramic, copper, bridge glass, cyan charge, blue engine cores
+and amber warning lights.
+
+The mesh check passed **92 of 92 rules** and the GLB export/re-import matched all
+eight meshes, with no animations. This image is the tool's four-view studio sheet;
+a separate cinematic render was not run because execution permission was denied.
+Pixel-level visual review remains pending. The reproducible
+[Blender source](https://github.com/KoushikDasika/koushikdasika.github.com/blob/master/assets/models/mistral_railgun_warship/mistral_railgun_warship.py),
+[export manifest](https://github.com/KoushikDasika/koushikdasika.github.com/blob/master/assets/models/mistral_railgun_warship/mistral_railgun_warship.asset.json)
+and [verification notes and reports](https://github.com/KoushikDasika/koushikdasika.github.com/blob/master/reports/blender/mistral_railgun_warship/README.md)
+are available for review. Like the scene studies below, this is an editorial
+illustration, **not a benchmark or evidence of Mistral 5's capabilities**.
 
 ## A relay in the red desert
 

@@ -1,0 +1,22 @@
+{
+  "views": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "elevation": 30,
+  "dimensions": [
+    89.65,
+    44.0,
+    22.0
+  ],
+  "no_material": [],
+  "sheets": [
+    {
+      "path": "/home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797596792-bf679568/reports/blender/mistral_railgun_warship/turntable.png",
+      "spread": 0.0853
+    }
+  ],
+  "seconds": 1.9
+}

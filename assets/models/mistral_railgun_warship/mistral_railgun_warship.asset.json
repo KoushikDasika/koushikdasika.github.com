@@ -1,0 +1,29 @@
+{
+  "animations": [],
+  "blender": "4.0.2",
+  "collision": "none",
+  "dimensions": {
+    "x": 89.65,
+    "y": 22.0,
+    "z": 44.0
+  },
+  "materials": [
+    "amber_warning",
+    "blue_engine_plasma",
+    "blue_grey_armor",
+    "bridge_glass",
+    "copper_conductors",
+    "cyan_charging_plasma",
+    "ivory_ceramic",
+    "titanium_frame"
+  ],
+  "name": "mistral_railgun_warship",
+  "previews": [
+    "reports/blender/mistral_railgun_warship/turntable.png"
+  ],
+  "source": "mistral_railgun_warship.py",
+  "source_sha256": "240b99d70364af268806455fbc6baf5970f3181cca785147480ee6329c1c562f",
+  "triangles": 33880,
+  "units": "m",
+  "up": "+Y"
+}

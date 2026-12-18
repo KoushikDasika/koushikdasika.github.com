@@ -1,0 +1,60 @@
+{
+  "before": {
+    "meshes": [
+      "amber_warning",
+      "blue_engine_plasma",
+      "blue_grey_armor",
+      "bridge_glass",
+      "copper_conductors",
+      "cyan_charging_plasma",
+      "ivory_ceramic",
+      "titanium_frame"
+    ],
+    "triangles": 33880,
+    "dimensions": [
+      89.65,
+      44.0,
+      22.0
+    ],
+    "materials": [
+      "amber_warning",
+      "blue_engine_plasma",
+      "blue_grey_armor",
+      "bridge_glass",
+      "copper_conductors",
+      "cyan_charging_plasma",
+      "ivory_ceramic",
+      "titanium_frame"
+    ],
+    "actions": []
+  },
+  "after": {
+    "meshes": [
+      "amber_warning",
+      "blue_engine_plasma",
+      "blue_grey_armor",
+      "bridge_glass",
+      "copper_conductors",
+      "cyan_charging_plasma",
+      "ivory_ceramic",
+      "titanium_frame"
+    ],
+    "triangles": 33880,
+    "dimensions": [
+      89.65,
+      44.0,
+      22.0
+    ],
+    "materials": [
+      "amber_warning",
+      "blue_engine_plasma",
+      "blue_grey_armor",
+      "bridge_glass",
+      "copper_conductors",
+      "cyan_charging_plasma",
+      "ivory_ceramic",
+      "titanium_frame"
+    ],
+    "actions": []
+  }
+}
