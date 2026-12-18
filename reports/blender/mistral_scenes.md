@@ -1,8 +1,27 @@
 # Mistral sci-fi follow-up
 
-Six newly generated images replace the two sculpture images and add four scenes,
-per the user's clarification during site-9ql. The original public files remain
-available for old direct links. Base commit: `1d639bab` (merged PR #77).
+Six newly generated images replace the two sculpture images and add four scenes.
+The original public files remain available for old direct links. Base commit:
+`1d639bab` (merged PR #77).
+
+## Scope clarification: direct user messages
+
+The implementation conversation contains these consecutive user clarifications:
+
+1. User: "No replace the existing images too"
+2. Assistant confirmed replacing the two existing sculpture images and their
+   sections with sci-fi landscapes, rather than appending a second gallery.
+3. User: "Yes so 6 net new image renders"
+4. Assistant confirmed six newly generated images total: two replacing the
+   existing images, plus four additional renders.
+
+These direct user messages amend the original ticket's 2–4-additional-image
+acceptance criteria: the final post has six new scene images, replacing the two
+original image references and adding four sections. The six sources, published
+images and reports are intentional, not an accidental expansion. The original
+sculpture image files remain intact for existing direct links. This clarification
+must accompany the review and PR so reviewers do not have to infer it from the
+original, unamended ticket text.
 
 All assets use metres, Z up, closed meshes and a ground-centred origin. Blender
 4.0.2 doctor passed, including CPU Cycles support. Each asset passed `run`,
@@ -64,5 +83,11 @@ The supported Blender tool produced all six published render sheets instead;
 there are no custom camera renders or additional download files.
 
 Leave unrelated `.blender-hooray` runtime changes and `docs/` out of publication.
+The review requested restoring the two runtime artifacts, but the Git tool denied
+worktree restoration (only `restore --staged` is permitted). The index versions of both artifacts were set to base commit `1d639bab` using
+`restore --staged`. `git diff --cached 1d639bab --stat -- .blender-hooray/ docs/`
+confirms no publication difference from that base for these paths. Their local
+worktree changes remain; do not use blanket staging that would add them back.
+`docs/` intentionally needs no change.
 The orchestrator owns site build/test gates, commit, push and regular PR to
 `master`; this execute step does not claim those have happened.
