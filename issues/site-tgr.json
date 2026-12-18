@@ -11,6 +11,10 @@
     {
       "text": "Published https://github.com/KoushikDasika/koushikdasika.github.com/pull/79\ngit branch --show-current: {:ok, \"hh/site-tgr\"}\ngit rev-parse HEAD: {:ok, \"3261f8554154614b08ca2416c8e82bb2ad291118\"}\ngit status --short: {:ok, \"\"}\nWorktree: /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797596792-bf679568",
       "timestamp": "2026-12-18T12:32:30Z"
+    },
+    {
+      "text": "Fleet left the worktree at /home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797596792-bf679568: the checkout contains an unrecognized or changed ignored file: \".astro/collections/blog.schema.json\"",
+      "timestamp": "2026-12-18T12:32:31Z"
     }
   ],
   "priority": 2,
