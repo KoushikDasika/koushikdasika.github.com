@@ -1,0 +1,22 @@
+{
+  "views": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "elevation": 30,
+  "dimensions": [
+    2.7,
+    2.7,
+    3.27
+  ],
+  "no_material": [],
+  "sheets": [
+    {
+      "path": "/home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797571622-1791650e/reports/blender/mistral_spiral_pavilion/turntable.png",
+      "spread": 0.1131
+    }
+  ],
+  "seconds": 2.86
+}

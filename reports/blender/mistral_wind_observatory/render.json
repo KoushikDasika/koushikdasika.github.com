@@ -1,0 +1,22 @@
+{
+  "views": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "elevation": 30,
+  "dimensions": [
+    2.4,
+    2.4,
+    2.6949
+  ],
+  "no_material": [],
+  "sheets": [
+    {
+      "path": "/home/halcyonicstorm/git/koushikdasika.github.com/.hooray/worktrees/1797571622-1791650e/reports/blender/mistral_wind_observatory/turntable.png",
+      "spread": 0.0935
+    }
+  ],
+  "seconds": 2.53
+}

@@ -1,0 +1,950 @@
+{
+  "objects": [
+    {
+      "name": "pavilion_foundation",
+      "type": "MESH",
+      "dimensions": [
+        2.7,
+        2.7,
+        0.2
+      ],
+      "materials": [
+        "navy_basalt"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "central_mast",
+      "type": "MESH",
+      "dimensions": [
+        0.32,
+        0.32,
+        2.8
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "frame_00_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        1.82,
+        0.1,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_00_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        1.82,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_00_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        1.82,
+        0.1,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_00_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        1.82,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_01_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        1.7743,
+        0.4083,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_01_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        0.4083,
+        1.7743,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_01_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        1.7743,
+        0.4083,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_01_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        0.4083,
+        1.7743,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_02_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        1.6768,
+        0.6918,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_02_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        0.6918,
+        1.6768,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_02_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        1.6768,
+        0.6918,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_02_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        0.6918,
+        1.6768,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_03_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        1.5326,
+        0.9426,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_03_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        0.9426,
+        1.5326,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_03_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        1.5326,
+        0.9426,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_03_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        0.9426,
+        1.5326,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_04_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        1.3482,
+        1.1539,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_04_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.1539,
+        1.3482,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_04_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        1.3482,
+        1.1539,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_04_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.1539,
+        1.3482,
+        0.085
+      ],
+      "materials": [
+        "lagoon"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_05_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        1.1308,
+        1.3206,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_05_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.3206,
+        1.1308,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_05_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        1.1308,
+        1.3206,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_05_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.3206,
+        1.1308,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_06_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.8886,
+        1.4391,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_06_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.4391,
+        0.8886,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_06_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.8886,
+        1.4391,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_06_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.4391,
+        0.8886,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_07_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.6303,
+        1.5076,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_07_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.5076,
+        0.6303,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_07_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.6303,
+        1.5076,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_07_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.5076,
+        0.6303,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_08_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.3645,
+        1.5261,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_08_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.5261,
+        0.3645,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_08_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.3645,
+        1.5261,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_08_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.5261,
+        0.3645,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_09_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        1.496,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_09_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.496,
+        0.1,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_09_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        1.496,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_09_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.496,
+        0.1,
+        0.085
+      ],
+      "materials": [
+        "sea_glass"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_10_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.352,
+        1.4552,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_10_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.4552,
+        0.352,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_10_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.352,
+        1.4552,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_10_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.4552,
+        0.352,
+        0.085
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_11_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.581,
+        1.3723,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_11_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.3723,
+        0.581,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_11_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.581,
+        1.3723,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_11_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.3723,
+        0.581,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_12_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.7806,
+        1.252,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_12_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.252,
+        0.7806,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_12_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.7806,
+        1.252,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_12_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.252,
+        0.7806,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_13_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        0.9457,
+        1.1,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_13_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        1.1,
+        0.9457,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_13_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        0.9457,
+        1.1,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_13_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        1.1,
+        0.9457,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_14_beam_0",
+      "type": "MESH",
+      "dimensions": [
+        1.0724,
+        0.9225,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_14_beam_1",
+      "type": "MESH",
+      "dimensions": [
+        0.9225,
+        1.0724,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_14_beam_2",
+      "type": "MESH",
+      "dimensions": [
+        1.0724,
+        0.9225,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "frame_14_beam_3",
+      "type": "MESH",
+      "dimensions": [
+        0.9225,
+        1.0724,
+        0.085
+      ],
+      "materials": [
+        "pale_mint"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "copper_finial",
+      "type": "MESH",
+      "dimensions": [
+        0.4185,
+        0.44,
+        0.44
+      ],
+      "materials": [
+        "copper_edges"
+      ],
+      "vertices": 42,
+      "faces": 80,
+      "triangles": 80
+    }
+  ],
+  "actions": []
+}

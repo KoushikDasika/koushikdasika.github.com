@@ -1,0 +1,66 @@
+---
+title: "Trying Mistral 5, With a Little Blender Weather"
+date: 2026-12-18
+categories: ["AI", "Side Projects", "Game Development"]
+description: "We are trying the Mistral 5 model. To mark the experiment, two procedural Blender sculptures: an orbital observatory and a wind-twisted pavilion. This is an announcement, not a benchmark."
+image: "/assets/images/blog/trying-mistral-5/wind-observatory.png"
+imageAlt: "Four Blender studio views of an orbital sculpture with nested hoops on a circular plinth"
+---
+
+We are trying the **Mistral 5** model. That's the announcement; the verdict can wait.
+
+[The last Blender experiment](/blog/hooray-harness-blender) was about whether a
+model could write code that builds useful geometry. It also produced a sword that
+passed the mesh checks while missing half its guard. That is still a useful
+standard for the next experiment: run the code, check the geometry, then look at
+what actually came out.
+
+For this post, I wanted something less practical than another barrel. Two little
+sculptures, with wind as the theme.
+
+## An observatory for imaginary weather
+
+![Four studio views of a procedural observatory with brass, jade and coral orbital hoops around a faceted centre](/assets/images/blog/trying-mistral-5/wind-observatory.png)
+
+Three nested hoops sit around a faceted centre, on a dark circular plinth. Five
+small markers circle the base. The hoops occupy different planes, so a turn around
+the object changes how they overlap. It's an instrument for measuring absolutely
+nothing, which is a nice break from dashboards.
+
+The Blender script uses cylinders, toruses and low-poly spheres. The result is
+**2,796 triangles**, with named materials and applied transforms.
+
+## A pavilion caught in a spiral
+
+![Four studio views of a procedural pavilion made from stacked square frames twisting around a copper-coloured mast](/assets/images/blog/trying-mistral-5/spiral-pavilion.png)
+
+The second sculpture starts with a square frame and repeats it fifteen times. Each
+level turns ten degrees and gets a little smaller. Copper-coloured bands interrupt
+the teal-to-mint stack, with a central mast holding the composition together.
+
+Sixty simple beams do most of the work. Including the base, mast and finial, this
+one is **1,112 triangles**. The spiral comes from repetition and rotation, not a
+complicated surface.
+
+Both images are Blender's four-view studio sheets: the same object from four
+angles, with a one-metre grid and a red one-metre reference post. They are static
+renders, not screenshots of an interactive model.
+
+## What this does, and doesn't, demonstrate
+
+These illustrations were built from procedural Python scripts and rendered with
+Blender 4.0.2 through the harness's Blender tool. Both passed its default mesh
+checks, including closed geometry, materials, applied transforms, ground placement
+and the 5,000-triangle budget.
+
+Those are checks on these assets, **not benchmarks for Mistral 5**. The images are
+illustrations for this announcement, not evidence that Mistral 5 generated the
+scripts. There are no measured model timings, model comparisons or capability
+claims to report here.
+
+What I want to learn next is whether Mistral 5 can work through the whole loop:
+write a small scene, respond to concrete check failures, and revise it after seeing
+the render. A successful script is one result. A model noticing that its sculpture
+looks wrong would be a more interesting one.
+
+For now: we're trying it. These are the ornaments, not the scorecard.

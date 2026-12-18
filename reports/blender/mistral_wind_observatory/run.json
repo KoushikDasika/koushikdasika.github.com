@@ -1,0 +1,170 @@
+{
+  "objects": [
+    {
+      "name": "observatory_plinth",
+      "type": "MESH",
+      "dimensions": [
+        2.4,
+        2.4,
+        0.24
+      ],
+      "materials": [
+        "midnight_ceramic"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "brass_spindle",
+      "type": "MESH",
+      "dimensions": [
+        0.36,
+        0.36,
+        1.7
+      ],
+      "materials": [
+        "warm_brass"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "orbital_hoop_0",
+      "type": "MESH",
+      "dimensions": [
+        2.0482,
+        0.4855,
+        2.0899
+      ],
+      "materials": [
+        "warm_brass"
+      ],
+      "vertices": 384,
+      "faces": 384,
+      "triangles": 768
+    },
+    {
+      "name": "orbital_hoop_1",
+      "type": "MESH",
+      "dimensions": [
+        1.3741,
+        1.1088,
+        1.73
+      ],
+      "materials": [
+        "jade_enamel"
+      ],
+      "vertices": 384,
+      "faces": 384,
+      "triangles": 768
+    },
+    {
+      "name": "orbital_hoop_2",
+      "type": "MESH",
+      "dimensions": [
+        1.1643,
+        0.9262,
+        1.2277
+      ],
+      "materials": [
+        "coral_enamel"
+      ],
+      "vertices": 384,
+      "faces": 384,
+      "triangles": 768
+    },
+    {
+      "name": "faceted_sun",
+      "type": "MESH",
+      "dimensions": [
+        0.5706,
+        0.6,
+        0.6
+      ],
+      "materials": [
+        "coral_enamel"
+      ],
+      "vertices": 42,
+      "faces": 80,
+      "triangles": 80
+    },
+    {
+      "name": "five_markers_0",
+      "type": "MESH",
+      "dimensions": [
+        0.1878,
+        0.1786,
+        0.21
+      ],
+      "materials": [
+        "warm_brass"
+      ],
+      "vertices": 12,
+      "faces": 20,
+      "triangles": 20
+    },
+    {
+      "name": "five_markers_1",
+      "type": "MESH",
+      "dimensions": [
+        0.1878,
+        0.1786,
+        0.21
+      ],
+      "materials": [
+        "warm_brass"
+      ],
+      "vertices": 12,
+      "faces": 20,
+      "triangles": 20
+    },
+    {
+      "name": "five_markers_2",
+      "type": "MESH",
+      "dimensions": [
+        0.1878,
+        0.1786,
+        0.21
+      ],
+      "materials": [
+        "warm_brass"
+      ],
+      "vertices": 12,
+      "faces": 20,
+      "triangles": 20
+    },
+    {
+      "name": "five_markers_3",
+      "type": "MESH",
+      "dimensions": [
+        0.1878,
+        0.1786,
+        0.21
+      ],
+      "materials": [
+        "warm_brass"
+      ],
+      "vertices": 12,
+      "faces": 20,
+      "triangles": 20
+    },
+    {
+      "name": "five_markers_4",
+      "type": "MESH",
+      "dimensions": [
+        0.1878,
+        0.1786,
+        0.21
+      ],
+      "materials": [
+        "warm_brass"
+      ],
+      "vertices": 12,
+      "faces": 20,
+      "triangles": 20
+    }
+  ],
+  "actions": []
+}
