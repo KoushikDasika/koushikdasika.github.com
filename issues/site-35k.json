@@ -5,7 +5,9 @@
   "created": "2026-12-18T15:09:37Z",
   "description": "## Why\nMajor finding from the review of https://github.com/KoushikDasika/koushikdasika.github.com/pull/80 (site-hnq): The redesigned engine bank floats behind the ship. nozzle(-49, ...) ends at x=-45, and its surrounding braces end near x=-45.5, while the main hull begins at x=-43 and the outboard hulls at x=-40. No geometry connects the engines to those hulls. Grouping disconnected components by material passes the mesh checks but does not make the machinery structurally integrated.\nReady to pick up once that PR merges; remove `needs-triage` then.\n\u003c!-- review-follow-up: 2b4d2274209a873aa1a71d5c0979c03080ae11f290051ae9d8cd699950c18366 --\u003e\n\n## Files\n- `assets/models/mistral_railgun_warship/mistral_railgun_warship.py`\n\n## Action items\nAt `assets/models/mistral_railgun_warship/mistral_railgun_warship.py:196`: Follow up by extending the existing engine mounts into the corresponding aft hull sections, or repositioning the engines so their mounts intersect those sections. Regenerate the export and sheet and inspect the rear views.\n\n## Verification\nRun the focused checks for the affected behavior.\n\n## Acceptance\nThe reported issue is resolved.\n",
   "id": "site-35k",
-  "labels": [],
+  "labels": [
+    "needs-triage"
+  ],
   "priority": 2,
   "status": "open",
   "title": "The redesigned engine bank floats behind the ship. nozzle(-49, ...) ends at x=-45, and its surrounding braces end near x=-45.5, while the main hull begins at x=-43 and the outboard hulls at x=-40. No geometry connects the engines to those hulls. Grouping disconnected components by material passes the mesh checks but does not make the machinery structurally integrated.",
