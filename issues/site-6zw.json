@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-18T05:26:45Z",
@@ -7,8 +7,8 @@
   "id": "site-6zw",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Add Mistral 5 Blender renders and blog post",
   "type": "task",
-  "updated_at": "2026-12-18T05:26:45Z"
+  "updated_at": "2026-12-18T05:27:03Z"
 }
