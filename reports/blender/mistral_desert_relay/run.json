@@ -1,0 +1,695 @@
+{
+  "objects": [
+    {
+      "name": "ridged_desert_landscape",
+      "type": "MESH",
+      "dimensions": [
+        80.0,
+        80.0,
+        20.2277
+      ],
+      "materials": [
+        "ochre_regolith"
+      ],
+      "vertices": 3362,
+      "faces": 3360,
+      "triangles": 6720
+    },
+    {
+      "name": "mesa_0",
+      "type": "MESH",
+      "dimensions": [
+        10.9192,
+        10.6454,
+        12.8
+      ],
+      "materials": [
+        "red_sandstone"
+      ],
+      "vertices": 14,
+      "faces": 9,
+      "triangles": 24
+    },
+    {
+      "name": "mesa_1",
+      "type": "MESH",
+      "dimensions": [
+        10.9192,
+        10.6454,
+        18.4
+      ],
+      "materials": [
+        "red_sandstone"
+      ],
+      "vertices": 14,
+      "faces": 9,
+      "triangles": 24
+    },
+    {
+      "name": "mesa_2",
+      "type": "MESH",
+      "dimensions": [
+        10.9192,
+        10.6454,
+        10.8
+      ],
+      "materials": [
+        "red_sandstone"
+      ],
+      "vertices": 14,
+      "faces": 9,
+      "triangles": 24
+    },
+    {
+      "name": "mesa_3",
+      "type": "MESH",
+      "dimensions": [
+        10.9192,
+        10.6454,
+        8.8
+      ],
+      "materials": [
+        "red_sandstone"
+      ],
+      "vertices": 14,
+      "faces": 9,
+      "triangles": 24
+    },
+    {
+      "name": "relay_footing",
+      "type": "MESH",
+      "dimensions": [
+        12.0,
+        12.0,
+        2.4
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "relay_spire",
+      "type": "MESH",
+      "dimensions": [
+        1.92,
+        1.92,
+        21.6
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "signal_band_0",
+      "type": "MESH",
+      "dimensions": [
+        3.36,
+        3.36,
+        0.52
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "signal_band_1",
+      "type": "MESH",
+      "dimensions": [
+        3.36,
+        3.36,
+        0.52
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "signal_band_2",
+      "type": "MESH",
+      "dimensions": [
+        3.36,
+        3.36,
+        0.52
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "signal_band_3",
+      "type": "MESH",
+      "dimensions": [
+        3.36,
+        3.36,
+        0.52
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "relay_antenna_halo",
+      "type": "MESH",
+      "dimensions": [
+        13.04,
+        0.9007,
+        13.04
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "habitat_0",
+      "type": "MESH",
+      "dimensions": [
+        10.8,
+        8.0,
+        5.2
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_0",
+      "type": "MESH",
+      "dimensions": [
+        8.4,
+        0.24,
+        1.6
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_0",
+      "type": "MESH",
+      "dimensions": [
+        11.6,
+        8.8,
+        0.64
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "walkway_0",
+      "type": "MESH",
+      "dimensions": [
+        12.8,
+        2.6,
+        0.72
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "habitat_1",
+      "type": "MESH",
+      "dimensions": [
+        10.8,
+        8.0,
+        5.2
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_1",
+      "type": "MESH",
+      "dimensions": [
+        8.4,
+        0.24,
+        1.6
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "roof_1",
+      "type": "MESH",
+      "dimensions": [
+        11.6,
+        8.8,
+        0.64
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "walkway_1",
+      "type": "MESH",
+      "dimensions": [
+        12.8,
+        2.6,
+        0.72
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "solar_stalk_0",
+      "type": "MESH",
+      "dimensions": [
+        0.8,
+        0.8,
+        4.0
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "solar_panel_0",
+      "type": "MESH",
+      "dimensions": [
+        8.8,
+        5.2372,
+        2.3025
+      ],
+      "materials": [
+        "indigo_solar_cells"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_0_0",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_0_1",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_0_2",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "solar_stalk_1",
+      "type": "MESH",
+      "dimensions": [
+        0.8,
+        0.8,
+        4.0
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "solar_panel_1",
+      "type": "MESH",
+      "dimensions": [
+        8.8,
+        5.2372,
+        2.3025
+      ],
+      "materials": [
+        "indigo_solar_cells"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_1_0",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_1_1",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_1_2",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "solar_stalk_2",
+      "type": "MESH",
+      "dimensions": [
+        0.8,
+        0.8,
+        4.0
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "solar_panel_2",
+      "type": "MESH",
+      "dimensions": [
+        8.8,
+        5.2372,
+        2.3025
+      ],
+      "materials": [
+        "indigo_solar_cells"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_2_0",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_2_1",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_2_2",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "solar_stalk_3",
+      "type": "MESH",
+      "dimensions": [
+        0.8,
+        0.8,
+        4.0
+      ],
+      "materials": [
+        "graphite_structure"
+      ],
+      "vertices": 24,
+      "faces": 14,
+      "triangles": 44
+    },
+    {
+      "name": "solar_panel_3",
+      "type": "MESH",
+      "dimensions": [
+        8.8,
+        5.2372,
+        2.3025
+      ],
+      "materials": [
+        "indigo_solar_cells"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_3_0",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_3_1",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "panel_contact_3_2",
+      "type": "MESH",
+      "dimensions": [
+        0.14,
+        4.1881,
+        1.659
+      ],
+      "materials": [
+        "ivory_habitat"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "landing_guide_0",
+      "type": "MESH",
+      "dimensions": [
+        1.0,
+        2.2,
+        0.32
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "landing_guide_1",
+      "type": "MESH",
+      "dimensions": [
+        1.0,
+        2.2,
+        0.32
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "landing_guide_2",
+      "type": "MESH",
+      "dimensions": [
+        1.0,
+        2.2,
+        0.32
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "landing_guide_3",
+      "type": "MESH",
+      "dimensions": [
+        1.0,
+        2.2,
+        0.32
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "landing_guide_4",
+      "type": "MESH",
+      "dimensions": [
+        1.0,
+        2.2,
+        0.32
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "landing_guide_5",
+      "type": "MESH",
+      "dimensions": [
+        1.0,
+        2.2,
+        0.32
+      ],
+      "materials": [
+        "cyan_signal"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    }
+  ],
+  "actions": []
+}

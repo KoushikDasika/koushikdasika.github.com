@@ -1,0 +1,26 @@
+{
+  "animations": [],
+  "blender": "4.0.2",
+  "collision": "none",
+  "dimensions": {
+    "x": 80.0,
+    "y": 20.049,
+    "z": 80.0
+  },
+  "materials": [
+    "amber_windows",
+    "midnight_towers",
+    "titanium_housing",
+    "turquoise_coolant",
+    "violet_basalt"
+  ],
+  "name": "mistral_reactor_terraces",
+  "previews": [
+    "reports/blender/mistral_reactor_terraces/turntable.png"
+  ],
+  "source": "mistral_reactor_terraces.py",
+  "source_sha256": "d2c66b3323504ebc78133dae831b70bea8535d45feea863d6428b8eb22898946",
+  "triangles": 10020,
+  "units": "m",
+  "up": "+Y"
+}

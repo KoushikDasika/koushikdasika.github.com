@@ -1,0 +1,25 @@
+{
+  "animations": [],
+  "blender": "4.0.2",
+  "collision": "none",
+  "dimensions": {
+    "x": 56.0,
+    "y": 17.5264,
+    "z": 48.0
+  },
+  "materials": [
+    "glacier_blue",
+    "polar_alloy",
+    "rescue_orange",
+    "snow_ceramic"
+  ],
+  "name": "mistral_ice_array",
+  "previews": [
+    "reports/blender/mistral_ice_array/turntable.png"
+  ],
+  "source": "mistral_ice_array.py",
+  "source_sha256": "66961f2c8af28f42fa1d55e093a3829398d2c086be4311c1603575f392a659e2",
+  "triangles": 920,
+  "units": "m",
+  "up": "+Y"
+}

@@ -1,0 +1,27 @@
+{
+  "animations": [],
+  "blender": "4.0.2",
+  "collision": "none",
+  "dimensions": {
+    "x": 80.0,
+    "y": 31.72,
+    "z": 80.0
+  },
+  "materials": [
+    "cyan_signal",
+    "graphite_structure",
+    "indigo_solar_cells",
+    "ivory_habitat",
+    "ochre_regolith",
+    "red_sandstone"
+  ],
+  "name": "mistral_desert_relay",
+  "previews": [
+    "reports/blender/mistral_desert_relay/turntable.png"
+  ],
+  "source": "mistral_desert_relay.py",
+  "source_sha256": "8c7fb24bb9627f2312ec2cc04a14861e87bfb360c89f896084a5cf40bae58c33",
+  "triangles": 8096,
+  "units": "m",
+  "up": "+Y"
+}

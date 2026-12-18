@@ -1,0 +1,320 @@
+{
+  "objects": [
+    {
+      "name": "ocean_tile",
+      "type": "MESH",
+      "dimensions": [
+        64.0,
+        56.0,
+        1.0
+      ],
+      "materials": [
+        "deep_ocean"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "platform_leg_0_0",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        4.0,
+        6.0
+      ],
+      "materials": [
+        "platform_alloy"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "platform_leg_0_1",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        4.0,
+        6.0
+      ],
+      "materials": [
+        "platform_alloy"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "platform_leg_1_0",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        4.0,
+        6.0
+      ],
+      "materials": [
+        "platform_alloy"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "platform_leg_1_1",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        4.0,
+        6.0
+      ],
+      "materials": [
+        "platform_alloy"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "launch_deck",
+      "type": "MESH",
+      "dimensions": [
+        38.0,
+        38.0,
+        2.0
+      ],
+      "materials": [
+        "platform_alloy"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "landing_circle",
+      "type": "MESH",
+      "dimensions": [
+        28.5,
+        28.5,
+        0.433
+      ],
+      "materials": [
+        "launch_safety_amber"
+      ],
+      "vertices": 384,
+      "faces": 384,
+      "triangles": 768
+    },
+    {
+      "name": "shuttle_body",
+      "type": "MESH",
+      "dimensions": [
+        5.6,
+        5.6,
+        14.0
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "shuttle_nose",
+      "type": "MESH",
+      "dimensions": [
+        5.6,
+        5.6,
+        6.0
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 33,
+      "faces": 33,
+      "triangles": 62
+    },
+    {
+      "name": "engine_pod_0",
+      "type": "MESH",
+      "dimensions": [
+        2.0,
+        2.0,
+        7.0
+      ],
+      "materials": [
+        "launch_safety_amber"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "engine_pod_1",
+      "type": "MESH",
+      "dimensions": [
+        2.0,
+        2.0,
+        7.0
+      ],
+      "materials": [
+        "launch_safety_amber"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "engine_pod_2",
+      "type": "MESH",
+      "dimensions": [
+        2.0,
+        2.0,
+        7.0
+      ],
+      "materials": [
+        "launch_safety_amber"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "engine_pod_3",
+      "type": "MESH",
+      "dimensions": [
+        2.0,
+        2.0,
+        7.0
+      ],
+      "materials": [
+        "launch_safety_amber"
+      ],
+      "vertices": 64,
+      "faces": 34,
+      "triangles": 124
+    },
+    {
+      "name": "service_tower",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        4.0,
+        20.0
+      ],
+      "materials": [
+        "platform_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "service_arm",
+      "type": "MESH",
+      "dimensions": [
+        8.0,
+        2.0,
+        2.0
+      ],
+      "materials": [
+        "launch_safety_amber"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "wave_crest_0",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.3,
+        0.2
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "wave_crest_1",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.3,
+        0.2
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "wave_crest_2",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.3,
+        0.2
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "wave_crest_3",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.3,
+        0.2
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "wave_crest_4",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.3,
+        0.2
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "wave_crest_5",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        0.3,
+        0.2
+      ],
+      "materials": [
+        "shuttle_ceramic"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    }
+  ],
+  "actions": []
+}

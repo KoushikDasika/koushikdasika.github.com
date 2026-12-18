@@ -2,9 +2,9 @@
 title: "Trying Mistral 5, With a Little Blender Weather"
 date: 2026-12-18
 categories: ["AI", "Side Projects", "Game Development"]
-description: "We are trying the Mistral 5 model. To mark the experiment, two procedural Blender sculptures: an orbital observatory and a wind-twisted pavilion. This is an announcement, not a benchmark."
-image: "/assets/images/blog/trying-mistral-5/wind-observatory.png"
-imageAlt: "Four Blender studio views of an orbital sculpture with nested hoops on a circular plinth"
+description: "We are trying the Mistral 5 model. Six procedural Blender sci-fi scenes mark the experiment, from desert relays to ocean launch platforms. This is an announcement, not a benchmark."
+image: "/assets/images/blog/trying-mistral-5/desert-relay.png"
+imageAlt: "Four Blender studio views of a futuristic desert relay settlement surrounded by ochre ridges"
 ---
 
 We are trying the **Mistral 5** model. That's the announcement; the verdict can wait.
@@ -15,43 +15,73 @@ passed the mesh checks while missing half its guard. That is still a useful
 standard for the next experiment: run the code, check the geometry, then look at
 what actually came out.
 
-For this post, I wanted something less practical than another barrel. Two little
-sculptures, with wind as the theme.
+The original version of this post featured two wind-themed sculptures. This
+follow-up replaces those images with six new sci-fi scenes: little places that
+suggest a larger world outside the frame.
 
-## An observatory for imaginary weather
+## A relay in the red desert
 
-![Four studio views of a procedural observatory with brass, jade and coral orbital hoops around a faceted centre](/assets/images/blog/trying-mistral-5/wind-observatory.png)
+![Four studio views of a desert settlement with an antenna halo, ivory habitats, solar panels and ochre ridges](/assets/images/blog/trying-mistral-5/desert-relay.png)
 
-Three nested hoops sit around a faceted centre, on a dark circular plinth. Five
-small markers circle the base. The hoops occupy different planes, so a turn around
-the object changes how they overlap. It's an instrument for measuring absolutely
-nothing, which is a nice break from dashboards.
+A tall antenna halo overlooks two habitats and a row of solar panels. Rust-red
+mesas and ridged regolith surround the outpost. The **80 × 80 metre** landscape
+contains **8,096 triangles**; it feels like somewhere waiting for a signal.
 
-The Blender script uses cylinders, toruses and low-poly spheres. The result is
-**2,796 triangles**, with named materials and applied transforms.
+## A settlement around a reactor
 
-## A pavilion caught in a spiral
+![Four studio views of a terraced reactor settlement with turquoise coolant, silver containment rings and amber-windowed towers](/assets/images/blog/trying-mistral-5/reactor-terraces.png)
 
-![Four studio views of a procedural pavilion made from stacked square frames twisting around a copper-coloured mast](/assets/images/blog/trying-mistral-5/spiral-pavilion.png)
+Turquoise coolant circles a stepped settlement in violet highlands. Nine small
+towers face a ringed reactor, with radial bridges linking the terraces to the
+shore. This second **80 × 80 metre** landscape contains **10,020 triangles**.
 
-The second sculpture starts with a square frame and repeats it fifteen times. Each
-level turns ten degrees and gets a little smaller. Copper-coloured bands interrupt
-the teal-to-mint stack, with a central mast holding the composition together.
+## An orbital transit gate
 
-Sixty simple beams do most of the work. Including the base, mast and finial, this
-one is **1,112 triangles**. The spiral comes from repetition and rotation, not a
-complicated surface.
+![Four studio views of a tall silver transit ring above a cyan-marked arrival causeway and two control towers](/assets/images/blog/trying-mistral-5/orbital-gate.png)
 
-Both images are Blender's four-view studio sheets: the same object from four
-angles, with a one-metre grid and a red one-metre reference post. They are static
-renders, not screenshots of an interactive model.
+A silver ring frames an empty arrival lane, with cyan guidance lights and paired
+control towers. The **48-metre-wide** platform uses **2,240 triangles**. Whatever
+comes through the gate has plenty of room to make an entrance.
+
+## Listening at the ice line
+
+![Four studio views of a polar research station with three oval receivers, orange feeds and blue ice spires](/assets/images/blog/trying-mistral-5/ice-array.png)
+
+Three flattened, tilted receivers stand behind a low research habitat. Orange
+feeds and a bright roof break up the cold blue shelf. This **56-metre-wide**
+listening station needs just **920 triangles**; the receivers are stylised solid
+panels, not physically modelled concave dishes.
+
+## Homes above a canyon
+
+![Four studio views of white habitats with green window panels on twin bridges spanning ochre mesas](/assets/images/blog/trying-mistral-5/canyon-habitat.png)
+
+Two elevated streets carry eight habitats over a canyon floor, joined by a central
+lift and connecting deck. Green window panels suggest hydroponic rooms above the
+rock. The **60-metre-wide** settlement is the lightest scene at **556 triangles**.
+
+## A launch pad at sea
+
+![Four studio views of an ocean launch platform with a white rocket, amber engine pods and a dark service tower](/assets/images/blog/trying-mistral-5/ocean-launch.png)
+
+A white rocket waits on a circular offshore deck, beside a service arm and an
+amber landing ring. Sparse white wave marks keep the ocean deliberately graphic.
+The **64-metre-wide** scene contains **2,178 triangles**.
+
+All six images are Blender's four-view studio sheets, with a one-metre grid and a
+red one-metre reference post. They are static renders, not screenshots of an
+interactive model; these are low-poly scene studies, not photoreal landscapes.
 
 ## What this does, and doesn't, demonstrate
 
 These illustrations were built from procedural Python scripts and rendered with
-Blender 4.0.2 through the harness's Blender tool. Both passed its default mesh
-checks, including closed geometry, materials, applied transforms, ground placement
-and the 5,000-triangle budget.
+Blender 4.0.2 through the harness's Blender tool. All six passed its mesh checks,
+including closed geometry, materials, applied transforms and ground placement.
+The two detailed terrain scenes use an explicit **20,000-triangle budget**; the
+other four pass the default **5,000-triangle budget**. Each also passed a GLB
+export and re-import comparison. Reproducible Python sources, export manifests
+and gate reports live in the repository under `assets/models/` and
+`reports/blender/`.
 
 Those are checks on these assets, **not benchmarks for Mistral 5**. The images are
 illustrations for this announcement, not evidence that Mistral 5 generated the

@@ -1,0 +1,1115 @@
+{
+  "objects": [
+    {
+      "name": "crater_highlands",
+      "type": "MESH",
+      "dimensions": [
+        80.0,
+        80.0,
+        20.049
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 3362,
+      "faces": 3360,
+      "triangles": 6720
+    },
+    {
+      "name": "coolant_reservoir",
+      "type": "MESH",
+      "dimensions": [
+        54.4,
+        54.4,
+        0.48
+      ],
+      "materials": [
+        "turquoise_coolant"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "lower_terrace",
+      "type": "MESH",
+      "dimensions": [
+        44.0,
+        44.0,
+        2.0
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "terrace_rim",
+      "type": "MESH",
+      "dimensions": [
+        33.6,
+        33.6,
+        0.4
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "upper_terrace",
+      "type": "MESH",
+      "dimensions": [
+        31.2,
+        31.2,
+        1.6
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "reactor_base",
+      "type": "MESH",
+      "dimensions": [
+        13.6,
+        13.6,
+        2.4
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "reactor_core",
+      "type": "MESH",
+      "dimensions": [
+        5.6,
+        5.6,
+        9.6
+      ],
+      "materials": [
+        "turquoise_coolant"
+      ],
+      "vertices": 32,
+      "faces": 18,
+      "triangles": 60
+    },
+    {
+      "name": "containment_ring_0",
+      "type": "MESH",
+      "dimensions": [
+        12.64,
+        12.64,
+        0.9007
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "containment_ring_1",
+      "type": "MESH",
+      "dimensions": [
+        12.64,
+        12.64,
+        0.9007
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "containment_ring_2",
+      "type": "MESH",
+      "dimensions": [
+        12.64,
+        12.64,
+        0.9007
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "containment_pylon_0",
+      "type": "MESH",
+      "dimensions": [
+        0.88,
+        0.88,
+        11.2
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "containment_pylon_1",
+      "type": "MESH",
+      "dimensions": [
+        0.88,
+        0.88,
+        11.2
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "containment_pylon_2",
+      "type": "MESH",
+      "dimensions": [
+        0.88,
+        0.88,
+        11.2
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "containment_pylon_3",
+      "type": "MESH",
+      "dimensions": [
+        0.88,
+        0.88,
+        11.2
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_0",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        4.4,
+        6.4
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_0",
+      "type": "MESH",
+      "dimensions": [
+        4.4,
+        4.8,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_0_0",
+      "type": "MESH",
+      "dimensions": [
+        4.14,
+        4.54,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_0_1",
+      "type": "MESH",
+      "dimensions": [
+        4.14,
+        4.54,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_0_2",
+      "type": "MESH",
+      "dimensions": [
+        4.14,
+        4.54,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_1",
+      "type": "MESH",
+      "dimensions": [
+        5.8924,
+        5.9417,
+        9.2
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_1",
+      "type": "MESH",
+      "dimensions": [
+        6.456,
+        6.5053,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_1_0",
+      "type": "MESH",
+      "dimensions": [
+        6.0897,
+        6.139,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_1_1",
+      "type": "MESH",
+      "dimensions": [
+        6.0897,
+        6.139,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_1_2",
+      "type": "MESH",
+      "dimensions": [
+        6.0897,
+        6.139,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_2",
+      "type": "MESH",
+      "dimensions": [
+        5.0277,
+        4.7033,
+        12.0
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_2",
+      "type": "MESH",
+      "dimensions": [
+        5.4911,
+        5.1667,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_2_0",
+      "type": "MESH",
+      "dimensions": [
+        5.1899,
+        4.8655,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_2_1",
+      "type": "MESH",
+      "dimensions": [
+        5.1899,
+        4.8655,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_2_2",
+      "type": "MESH",
+      "dimensions": [
+        5.1899,
+        4.8655,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_3",
+      "type": "MESH",
+      "dimensions": [
+        5.8105,
+        5.6641,
+        6.4
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_3",
+      "type": "MESH",
+      "dimensions": [
+        6.3569,
+        6.2105,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_3_0",
+      "type": "MESH",
+      "dimensions": [
+        6.0018,
+        5.8553,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_3_1",
+      "type": "MESH",
+      "dimensions": [
+        6.0018,
+        5.8553,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_3_2",
+      "type": "MESH",
+      "dimensions": [
+        6.0018,
+        5.8553,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_4",
+      "type": "MESH",
+      "dimensions": [
+        5.2637,
+        5.5027,
+        9.2
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_4",
+      "type": "MESH",
+      "dimensions": [
+        5.7763,
+        6.0154,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_4_0",
+      "type": "MESH",
+      "dimensions": [
+        5.4431,
+        5.6822,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_4_1",
+      "type": "MESH",
+      "dimensions": [
+        5.4431,
+        5.6822,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_4_2",
+      "type": "MESH",
+      "dimensions": [
+        5.4431,
+        5.6822,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_5",
+      "type": "MESH",
+      "dimensions": [
+        5.2637,
+        5.5027,
+        12.0
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_5",
+      "type": "MESH",
+      "dimensions": [
+        5.7763,
+        6.0154,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_5_0",
+      "type": "MESH",
+      "dimensions": [
+        5.4431,
+        5.6822,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_5_1",
+      "type": "MESH",
+      "dimensions": [
+        5.4431,
+        5.6822,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_5_2",
+      "type": "MESH",
+      "dimensions": [
+        5.4431,
+        5.6822,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_6",
+      "type": "MESH",
+      "dimensions": [
+        5.8105,
+        5.6641,
+        6.4
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_6",
+      "type": "MESH",
+      "dimensions": [
+        6.3569,
+        6.2105,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_6_0",
+      "type": "MESH",
+      "dimensions": [
+        6.0018,
+        5.8553,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_6_1",
+      "type": "MESH",
+      "dimensions": [
+        6.0018,
+        5.8553,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_6_2",
+      "type": "MESH",
+      "dimensions": [
+        6.0018,
+        5.8553,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_7",
+      "type": "MESH",
+      "dimensions": [
+        5.0277,
+        4.7033,
+        9.2
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_7",
+      "type": "MESH",
+      "dimensions": [
+        5.4911,
+        5.1667,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_7_0",
+      "type": "MESH",
+      "dimensions": [
+        5.1899,
+        4.8655,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_7_1",
+      "type": "MESH",
+      "dimensions": [
+        5.1899,
+        4.8655,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_7_2",
+      "type": "MESH",
+      "dimensions": [
+        5.1899,
+        4.8655,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "residential_tower_8",
+      "type": "MESH",
+      "dimensions": [
+        5.8924,
+        5.9417,
+        12.0
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "tower_crown_8",
+      "type": "MESH",
+      "dimensions": [
+        6.456,
+        6.5053,
+        0.64
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_8_0",
+      "type": "MESH",
+      "dimensions": [
+        6.0897,
+        6.139,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_8_1",
+      "type": "MESH",
+      "dimensions": [
+        6.0897,
+        6.139,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "window_band_8_2",
+      "type": "MESH",
+      "dimensions": [
+        6.0897,
+        6.139,
+        0.48
+      ],
+      "materials": [
+        "amber_windows"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "radial_bridge_0",
+      "type": "MESH",
+      "dimensions": [
+        13.1522,
+        13.1522,
+        0.8
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "bridge_pier_0",
+      "type": "MESH",
+      "dimensions": [
+        1.92,
+        1.92,
+        2.0
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 16,
+      "faces": 10,
+      "triangles": 28
+    },
+    {
+      "name": "radial_bridge_1",
+      "type": "MESH",
+      "dimensions": [
+        13.1522,
+        13.1522,
+        0.8
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "bridge_pier_1",
+      "type": "MESH",
+      "dimensions": [
+        1.92,
+        1.92,
+        2.0
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 16,
+      "faces": 10,
+      "triangles": 28
+    },
+    {
+      "name": "radial_bridge_2",
+      "type": "MESH",
+      "dimensions": [
+        13.1522,
+        13.1522,
+        0.8
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "bridge_pier_2",
+      "type": "MESH",
+      "dimensions": [
+        1.92,
+        1.92,
+        2.0
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 16,
+      "faces": 10,
+      "triangles": 28
+    },
+    {
+      "name": "radial_bridge_3",
+      "type": "MESH",
+      "dimensions": [
+        13.1522,
+        13.1522,
+        0.8
+      ],
+      "materials": [
+        "titanium_housing"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "bridge_pier_3",
+      "type": "MESH",
+      "dimensions": [
+        1.92,
+        1.92,
+        2.0
+      ],
+      "materials": [
+        "midnight_towers"
+      ],
+      "vertices": 16,
+      "faces": 10,
+      "triangles": 28
+    },
+    {
+      "name": "crater_crystal_0",
+      "type": "MESH",
+      "dimensions": [
+        4.9455,
+        4.7034,
+        4.8
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "crater_crystal_1",
+      "type": "MESH",
+      "dimensions": [
+        4.9455,
+        4.7034,
+        4.8
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "crater_crystal_2",
+      "type": "MESH",
+      "dimensions": [
+        4.9455,
+        4.7034,
+        4.8
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "crater_crystal_3",
+      "type": "MESH",
+      "dimensions": [
+        4.9455,
+        4.7034,
+        4.8
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "crater_crystal_4",
+      "type": "MESH",
+      "dimensions": [
+        4.9455,
+        4.7034,
+        4.8
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "crater_crystal_5",
+      "type": "MESH",
+      "dimensions": [
+        4.9455,
+        4.7034,
+        4.8
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    },
+    {
+      "name": "crater_crystal_6",
+      "type": "MESH",
+      "dimensions": [
+        4.9455,
+        4.7034,
+        4.8
+      ],
+      "materials": [
+        "violet_basalt"
+      ],
+      "vertices": 10,
+      "faces": 7,
+      "triangles": 16
+    }
+  ],
+  "actions": []
+}

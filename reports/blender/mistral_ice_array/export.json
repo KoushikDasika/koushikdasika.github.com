@@ -1,0 +1,78 @@
+{
+  "before": {
+    "meshes": [
+      "antenna_pedestal_0",
+      "antenna_pedestal_1",
+      "antenna_pedestal_2",
+      "feed_0",
+      "feed_1",
+      "feed_2",
+      "glacial_shelf",
+      "habitat_roof",
+      "ice_spire_0",
+      "ice_spire_1",
+      "ice_spire_2",
+      "ice_spire_3",
+      "ice_spire_4",
+      "ice_spire_5",
+      "ice_spire_6",
+      "ice_spire_7",
+      "observation_window",
+      "receiver_0",
+      "receiver_1",
+      "receiver_2",
+      "research_habitat"
+    ],
+    "triangles": 920,
+    "dimensions": [
+      56.0,
+      48.0,
+      17.5264
+    ],
+    "materials": [
+      "glacier_blue",
+      "polar_alloy",
+      "rescue_orange",
+      "snow_ceramic"
+    ],
+    "actions": []
+  },
+  "after": {
+    "meshes": [
+      "antenna_pedestal_0",
+      "antenna_pedestal_1",
+      "antenna_pedestal_2",
+      "feed_0",
+      "feed_1",
+      "feed_2",
+      "glacial_shelf",
+      "habitat_roof",
+      "ice_spire_0",
+      "ice_spire_1",
+      "ice_spire_2",
+      "ice_spire_3",
+      "ice_spire_4",
+      "ice_spire_5",
+      "ice_spire_6",
+      "ice_spire_7",
+      "observation_window",
+      "receiver_0",
+      "receiver_1",
+      "receiver_2",
+      "research_habitat"
+    ],
+    "triangles": 920,
+    "dimensions": [
+      56.0,
+      48.0,
+      17.5264
+    ],
+    "materials": [
+      "glacier_blue",
+      "polar_alloy",
+      "rescue_orange",
+      "snow_ceramic"
+    ],
+    "actions": []
+  }
+}

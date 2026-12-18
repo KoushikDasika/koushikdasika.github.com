@@ -1,0 +1,275 @@
+{
+  "objects": [
+    {
+      "name": "landing_island",
+      "type": "MESH",
+      "dimensions": [
+        48.0,
+        40.0,
+        2.0
+      ],
+      "materials": [
+        "navy_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "arrival_causeway",
+      "type": "MESH",
+      "dimensions": [
+        10.0,
+        23.0,
+        0.6
+      ],
+      "materials": [
+        "silver_structure"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "gate_pier_0",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        7.0,
+        12.0
+      ],
+      "materials": [
+        "silver_structure"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "gate_pier_1",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        7.0,
+        12.0
+      ],
+      "materials": [
+        "silver_structure"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "transit_ring_0",
+      "type": "MESH",
+      "dimensions": [
+        28.0,
+        2.0,
+        28.0
+      ],
+      "materials": [
+        "silver_structure"
+      ],
+      "vertices": 512,
+      "faces": 512,
+      "triangles": 1024
+    },
+    {
+      "name": "transit_ring_1",
+      "type": "MESH",
+      "dimensions": [
+        23.6,
+        0.6,
+        23.6
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 512,
+      "faces": 512,
+      "triangles": 1024
+    },
+    {
+      "name": "runway_marker_0",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "runway_marker_1",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "runway_marker_2",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "runway_marker_3",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "runway_marker_4",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "runway_marker_5",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "runway_marker_6",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "runway_marker_7",
+      "type": "MESH",
+      "dimensions": [
+        0.5,
+        2.0,
+        0.3
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "control_tower_0",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        5.0,
+        8.0
+      ],
+      "materials": [
+        "navy_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "control_window_0",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        0.2,
+        2.0
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "control_tower_1",
+      "type": "MESH",
+      "dimensions": [
+        5.0,
+        5.0,
+        8.0
+      ],
+      "materials": [
+        "navy_alloy"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    },
+    {
+      "name": "control_window_1",
+      "type": "MESH",
+      "dimensions": [
+        4.0,
+        0.2,
+        2.0
+      ],
+      "materials": [
+        "cyan_transit_lights"
+      ],
+      "vertices": 8,
+      "faces": 6,
+      "triangles": 12
+    }
+  ],
+  "actions": []
+}

@@ -1,0 +1,25 @@
+{
+  "animations": [],
+  "blender": "4.0.2",
+  "collision": "none",
+  "dimensions": {
+    "x": 64.0,
+    "y": 29.0,
+    "z": 56.0
+  },
+  "materials": [
+    "deep_ocean",
+    "launch_safety_amber",
+    "platform_alloy",
+    "shuttle_ceramic"
+  ],
+  "name": "mistral_ocean_launch",
+  "previews": [
+    "reports/blender/mistral_ocean_launch/turntable.png"
+  ],
+  "source": "mistral_ocean_launch.py",
+  "source_sha256": "f916e5f8e5771f213dc911eb306a3f791d8b1d0a88da3a1628fa1a519d34083c",
+  "triangles": 2178,
+  "units": "m",
+  "up": "+Y"
+}
