@@ -1,0 +1,125 @@
+{
+  "objects": [
+    {
+      "name": "titanium_frame",
+      "type": "MESH",
+      "dimensions": [
+        89.0,
+        41.0,
+        22.0
+      ],
+      "materials": [
+        "titanium_frame"
+      ],
+      "vertices": 1568,
+      "faces": 1498,
+      "triangles": 3068
+    },
+    {
+      "name": "blue_grey_armor",
+      "type": "MESH",
+      "dimensions": [
+        56.0,
+        44.0,
+        14.0
+      ],
+      "materials": [
+        "blue_grey_armor"
+      ],
+      "vertices": 176,
+      "faces": 160,
+      "triangles": 336
+    },
+    {
+      "name": "copper_conductors",
+      "type": "MESH",
+      "dimensions": [
+        88.9,
+        39.6,
+        10.03
+      ],
+      "materials": [
+        "copper_conductors"
+      ],
+      "vertices": 6912,
+      "faces": 6896,
+      "triangles": 13664
+    },
+    {
+      "name": "blue_engine_plasma",
+      "type": "MESH",
+      "dimensions": [
+        0.3,
+        38.4,
+        4.4
+      ],
+      "materials": [
+        "blue_engine_plasma"
+      ],
+      "vertices": 192,
+      "faces": 100,
+      "triangles": 376
+    },
+    {
+      "name": "ivory_ceramic",
+      "type": "MESH",
+      "dimensions": [
+        78.0,
+        40.0,
+        10.45
+      ],
+      "materials": [
+        "ivory_ceramic"
+      ],
+      "vertices": 1728,
+      "faces": 1764,
+      "triangles": 3384
+    },
+    {
+      "name": "amber_warning",
+      "type": "MESH",
+      "dimensions": [
+        16.5,
+        40.3,
+        0.5
+      ],
+      "materials": [
+        "amber_warning"
+      ],
+      "vertices": 576,
+      "faces": 588,
+      "triangles": 1128
+    },
+    {
+      "name": "cyan_charging_plasma",
+      "type": "MESH",
+      "dimensions": [
+        59.7,
+        12.2,
+        9.115
+      ],
+      "materials": [
+        "cyan_charging_plasma"
+      ],
+      "vertices": 5906,
+      "faces": 5940,
+      "triangles": 11736
+    },
+    {
+      "name": "bridge_glass",
+      "type": "MESH",
+      "dimensions": [
+        0.35,
+        7.5,
+        1.2
+      ],
+      "materials": [
+        "bridge_glass"
+      ],
+      "vertices": 96,
+      "faces": 98,
+      "triangles": 188
+    }
+  ],
+  "actions": []
+}
