@@ -3,15 +3,12 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_racing
-- Source commit: `ff014bcbd52a242fe77104639850fa52f0bfa9e9`, the tip of branch `overdrive/hooray-r-887` (the CHEATS screen).
-  - **This build is from unmerged work.** The commit is hooray_racing PR #119, one commit on `main` at `7776491` (the merge of PR #118). PR #119 was open, not merged, when this export was made.
-  - What it changes from the previous export (`c7573d9`, show don't tell):
-    - Every boss is its own machine, with its own silhouette and its own attacks: Warden, Prism Hauler, Keel Battery, Stride Engine, Gale Anchor, Marquee, Breakwater, Piston Twins, Gridlock Marshal, Grand Toll and Crown Runner. No boss shares an attack.
-    - Each boss drops its own gun when beaten, and the Grand Toll drops TOLLBREAKER.
-    - Your partner talks to you through the run, and the partner's loss on the Spire plays out.
-    - When you win, the game collects any cash the boss dropped that is still on the road.
-    - A CHEATS screen on the MODE step replaces the save code: ALL ROUNDS, ALL GUNS, MAX GARAGE, EXPERT and SOLO OFF. Cheated runs stay off the score tables and show a CHEATS tag.
-    - A "by Koushik Dasika" mark on every screen.
+- Source commit: `7986931cb42d6c93110c53f7b631f79953683ae6`, `main` of hooray_racing (the merge of PR #121).
+  - What it changes from the previous export (`ff014bc`, the CHEATS build):
+    - Every garage-wizard decision fits on one page at every phone size. With every gun earned, CARRY shows all 14 guns at once as one-line chips, with the four carried slots numbered and one stats line for the starting gun.
+    - The CHEATS screen and the GARAGE fit one page too. Four garage effect lines are shorter so none is cut off at 375x667 ("-0.2 s recharge", "-0.3 s recharge", "+15% ally dmg", "+20% pickups").
+    - Folding the layout waits for a finger to lift, so a row is never rebuilt under a tap.
+    - Also on main since then: "Catch the Coin" changes (PR #120) are in other games, not Overdrive.
   - Still silent: the game has no audio.
 - Project: `games/overdrive/game`.
 - Exporter and matching templates: Godot **4.7.2.stable** (`4.7.2.stable.official.ed1daf0bf`), standard build.
@@ -41,8 +38,8 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 ## Artifact
 
-- Pack: `index.pck`, **613,848 bytes** (previously 399,808).
-- SHA-256: `658e960f31855951dd3aa6c410ca75bca3e0b15c101d5b08093dc2f8745c8bcc`.
+- Pack: `index.pck`, **620,696 bytes** (previously 613,848).
+- SHA-256: `2dc73e7bbe1c759aad42a4fdb0bd48f0264b6eada0060d1c7ed52da3eb69c989`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/overdrive/`.
 - Icons and splash (`index.icon.png`, `index.apple-touch-icon.png`, `index.png`) are byte-identical to the previous export.
@@ -51,14 +48,7 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 ## Verification and scope
 
 - **Godot import and Web release export:** both exited 0. All four exported engine files were byte-identical to the site's shared engine, so `public/play/engine/` is unchanged.
-- **Game web journey:** the game's own Playwright suite (`e2e/playwright.config.js`) ran against this exact pack (`GAME_BUILD` set to the pack SHA-256 above) in Chromium on the GPU renderer. It passed **3/3** in 173 s.
-  - Journey 1 now also opens CHEATS on the MODE step, switches ALL ROUNDS on (stage select opens on every round) and off again.
-  - The phone journey taps SOLO OFF on and off by thumb.
-  - Unchanged coverage: the garage wizard by mouse, keys and thumb at 440x956 and 956x440; STORY and ARCADE mode; RESUME RUN after a reload; the torn-save restore; phone touch controls, rotation, resize and focus loss; and a banked campaign that clears later highways and their bosses.
-  - Godot web exports are not byte-reproducible run to run: an earlier export of the same commit gave a different pack hash. The pack published here is the one the journeys ran against.
-- **Game unit and integration suites:**
-  - One full GdUnit4 run on the first version of the CHEATS commit (`a234218`, before the rebase onto `main`): 1262 test cases, 2 failures, both golden screen reads in `campaign_graph_test` that now include the CHEATS button.
-  - Those were fixed in the test, and only the affected suites were rerun on `ff014bc`: `campaign_graph_test` 12/12, `cheats_test` 13/13, `cheats_scene_test` 9/9, `watermark_test` 4/4, `mode_select_test` 6/6.
-  - The full suite was not rerun on `ff014bc`.
+- **Game web journey:** the game's own Playwright suite ran against this exact pack (`GAME_BUILD` = the SHA-256 above) in Chromium on the GPU renderer: **3/3** in 173 s.
+- **Game unit and integration suites:** PR #121 ran the full GdUnit4 suite once before its last two fixes (1269 test cases, 0 failures); after them only the touched suites were rerun, all green. Not rerun on the merge commit.
 - **Website:** see the pull request for `npm test` and `npm run build`.
 - **Not verified:** feel, thumb comfort and frame rate on a physical phone.
