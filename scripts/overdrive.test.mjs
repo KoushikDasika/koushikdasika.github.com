@@ -115,7 +115,7 @@ test('Overdrive prompt history is grouped into rounds of iteration', () => {
 });
 
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
-  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill']);
+  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill', 'pocket-hole']);
   const game = games.find(game => game.slug === 'overdrive');
   assert.equal(game.name, 'Hooray Overdrive');
   assert.equal(game.orientation, 'landscape');
@@ -459,4 +459,37 @@ test('the separate browser acceptance entry point is parseable and requires an e
     assert.match(String(error.stderr), /supply the intended release pack SHA-256/);
     return true;
   });
+});
+
+test('Pocket Hole stages the verified pack on the unchanged shared engine', () => {
+  // Exported from games/pocket-hole at hooray_games commit
+  // 0c5b70525603f233a85f1476075410a51725a582 with Godot 4.7.2; the receipt records how.
+  const directory = 'public/play/pocket-hole';
+  const html = read(`${directory}/index.html`);
+  const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
+  assert.equal(config.executable, '/play/engine/godot');
+  assert.equal(config.mainPack, 'index.pck');
+  assert.deepEqual(config.gdextensionLibs, []);
+  assert.ok(html.includes('<script src="/play/engine/godot.js"></script>'));
+  assert.ok(html.includes('touch-action:none'), 'touch-first shell retained');
+  const pack = fs.readFileSync(`${directory}/index.pck`);
+  assert.equal(digest(pack), 'd6b4ea11ed8cec5aefb2aff8723ac8c490817a3375115f874591c485e33eddf7');
+  assert.equal(config.fileSizes['index.pck'], pack.length);
+  assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
+  const receipt = read(`${directory}/export-receipt.md`);
+  assert.ok(receipt.includes('0c5b70525603f233a85f1476075410a51725a582'), 'pinned source provenance');
+  assert.ok(receipt.includes(digest(pack)), 'receipt identifies this artifact');
+  const entries = readPack(pack);
+  assert.ok(entries.includes('project.binary'));
+  assert.ok(entries.includes('main.tscn.remap'));
+  for (const script of ['main', 'pocket_layout', 'score']) {
+    assert.ok(entries.includes(`scripts/${script}.gdc`), `runtime script: ${script}`);
+  }
+  for (const name of entries) {
+    assert.ok(!/(^|\/)(addons|tests|e2e|reports|build)\//.test(name), `unexpected shipped resource: ${name}`);
+  }
+  const game = games.find(entry => entry.slug === 'pocket-hole');
+  assert.equal(playUrl(game), '/play/pocket-hole/');
+  assert.ok(fs.existsSync(`public${game.image}`), 'cover image exists');
+  assert.ok(game.description.length <= 360, `catchy description, got ${game.description.length} chars`);
 });
