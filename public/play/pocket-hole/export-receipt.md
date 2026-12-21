@@ -3,8 +3,8 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_games
-- Source commit: `0c5b70525603f233a85f1476075410a51725a582`, `main` of hooray_games (the merge of PR #123, hooray-r-2q0).
-  - First publication on this site: six relaxed collection levels across a fruit garden, a snack party and a toy box; four hole sizes; 48 objects a level; no timer, enemies or saved data.
+- Source commit: `5135f0bb00cd70ef808d2d4c4b71a2b36f28bc05`, the head of hooray_games PR #125 (hooray-r-4q4, Pocket Hole v2.1), built on `main` at the merge of PR #124 (hooray-r-qa5, v2). PR #125 was still open on GitHub when this was built; its head is the code a clean merge brings in.
+  - Replaces the v1 pack (`0c5b705`): an angled 3D field of 810 objects a level that tip over a white rim into the hole; touch-anywhere trackpad drag and mouse-hold steering; ring meter, size-up burst and an edge arrow to the nearest fitting object; six levels, four sizes; no timer, enemies or saved data.
   - Silent: the game has no audio.
 - Project: `games/pocket-hole`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
@@ -28,17 +28,17 @@ node scripts/add-godot-game.mjs <export-directory> pocket-hole
 
 ## Artifact
 
-- Pack: `index.pck`, **21,168 bytes**.
-- SHA-256: `d6b4ea11ed8cec5aefb2aff8723ac8c490817a3375115f874591c485e33eddf7`.
+- Pack: `index.pck`, **41,932 bytes**.
+- SHA-256: `12152d329d25088d73e8d0bd0778856ac5a73682344c2adc93758fc17a9f73e8`.
 - Engine executable URL: `/play/engine/godot`; main pack `index.pck`, relative to `/play/pocket-hole/`.
 - Icons and splash are Godot's defaults, byte-identical to the other Godot games here.
-- The catalogue cover, `/assets/images/games/pocket-hole.png`, is the web gallery's `fruit-grown` capture from this pack.
+- The catalogue cover, `/assets/images/games/pocket-hole.png`, is the web gallery's `size-up` capture from this pack.
 
 ## Verification and scope
 
-- **Godot import, script check and Web release export:** import exited 0; 7 scripts checked, 0 failed; the Web export exited 0.
-- **Game unit and integration suites:** GdUnit4 under Xvfb: **14 test cases, 0 failures, 0 errors** (4 suites).
+- **Godot import, script check and Web release export:** import exited 0; 11 scripts checked, 0 failed; the Web export exited 0.
+- **Game unit and integration suites:** GdUnit4 under Xvfb: **31 test cases, 0 failures, 0 errors**.
 - **Smoke:** the main scene printed HOORAY_READY.
-- **Game web journey:** the game's own Playwright suite ran against this exact pack (`GAME_BUILD` = the SHA-256 above) in Chromium with the GPU flags (`HOORAY_GPU=1`): **3/3** in 28 s (boot and render; real input through wins and replay; phone touch, pause, resize and focus).
+- **Game web journey:** the game's own Playwright suite ran against this exact pack (`GAME_BUILD` = the SHA-256 above) in Chromium with the GPU flags (`HOORAY_GPU=1`): **3/3** on five consecutive runs, 46–50 s each (boot and render of the 810-object field; real input through a full win, next level and restart; phone touch, pause, resize and focus at DPR 3 inside a player-page iframe). Frame time of the dense start field on the GPU gate: median 16.7 ms, p95 16.7 ms over 179 frames.
 - **Website:** see the pull request for `npm test` and `npm run build`.
 - **Not verified:** Safari/iPhone rendering, thumb comfort and frame rate on a physical phone.
