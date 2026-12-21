@@ -193,6 +193,31 @@ export const games: Game[] = [
     background: '#101012',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
   },
+  {
+    slug: 'pocket-hole',
+    name: 'Pocket Hole',
+    tagline: 'Start small. Swallow the garden.',
+    description:
+      'You are a hole in the ground, and you are hungry. Gulp the berries, grow, then swallow the apples, the doughnuts, the burgers and the toy cars. Six levels across a fruit garden, a snack party and a toy box. Four sizes. Forty-eight bites a level. No timer, no enemies, no way to lose.',
+    goal: 'Collect all 48 objects in a level. Swallow small things to grow; outlined objects wait until you reach the size on their label.',
+    touch: [
+      'Drag the thumb pad in the lower left to move the hole; lift your thumb to stop',
+      'Small things first: each patch has enough small objects to reach the next size',
+      'Tap Pause at the top to resume, replay or choose a level',
+      'Complete a level to unlock the next one',
+    ],
+    keyboard: [
+      'Arrow keys or WASD to move the hole',
+      'Or hold and drag on the board to guide it',
+      'Escape to pause; resume, replay and level select are in the pause menu',
+      'Complete a level to unlock the next one',
+    ],
+    image: '/assets/images/games/pocket-hole.png',
+    imageAlt: 'A dark hole, grown to its largest size, among watermelons on a green board, with 37 of 48 collected at size 4 in Fruit Garden, Berry Meadow',
+    orientation: 'portrait',
+    background: '#faf5e8',
+    stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
+  },
 ];
 
 /** Where a game's web build is served from (public/play/<dir>/). */
