@@ -10,11 +10,15 @@
     {
       "text": "Post written and committed on branch site-13k/bobsyouruncle-blog-post (worktree ~/git/koushikdasika.github.com-wt-bbyu-post). npm run build passes; the post renders at /blog/bobsyouruncle/ and its internal links resolve. Not pushed and no PR: a push to master publishes the site, so publishing waits for the owner.",
       "timestamp": "2026-12-22T23:13:51Z"
+    },
+    {
+      "text": "PR opened: https://github.com/KoushikDasika/koushikdasika.github.com/pull/86 (npm run build passed, npm test 13/13). Merging to master publishes; left for the owner.",
+      "timestamp": "2026-12-22T23:16:52Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Blog: BobsYourUncle, and why agent-written test suites need an evaluator",
   "type": "task",
-  "updated_at": "2026-12-22T23:13:51Z"
+  "updated_at": "2026-12-22T23:16:52Z"
 }
