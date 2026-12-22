@@ -27,7 +27,7 @@ const sections = [
 >
   <Header />
   <main>
-    <div class="relative flex justify-center" style={`background:${game.background}`}>
+    <div data-stage class="relative flex justify-center" style={`background:${game.background}`}>
       <!-- The game loads only once the player taps Play: the engine is a 39 MB download. -->
       <iframe
         data-src={src}
@@ -199,20 +199,44 @@ const sections = [
 </style>
 
 <script>
+  // Play gives the game the whole window: `html.playing` hides the header and the
+  // page around it. It is a history entry, so the browser's Back returns to this page.
+  const root = document.documentElement;
+  const isPlaying = () => root.classList.contains('playing');
+  const frame = () => document.querySelector<HTMLIFrameElement>('iframe[data-src]');
+
+  function start() {
+    const game = frame();
+    if (!game || isPlaying()) return;
+    root.classList.add('playing');
+    game.src = game.dataset.src ?? '';
+    game.focus();
+  }
+
+  function stop() {
+    const game = frame();
+    if (!game || !isPlaying()) return;
+    // A fresh frame ends the game and its sound, and leaves no history entry of its own.
+    const idle = game.cloneNode() as HTMLIFrameElement;
+    idle.removeAttribute('src');
+    game.replaceWith(idle);
+    root.classList.remove('playing');
+    document.querySelector<HTMLElement>('[data-play]')?.focus();
+  }
+
+  // A reload while playing comes back to the intro.
+  if (history.state?.playing) history.replaceState(null, '');
+
   document.querySelector('[data-play]')?.addEventListener('click', () => {
-    const frame = document.querySelector<HTMLIFrameElement>('iframe[data-src]');
-    const intro = document.querySelector<HTMLElement>('[data-intro]');
-    if (!frame || !intro) return;
-    frame.src = frame.dataset.src ?? '';
-    intro.remove();
-    frame.focus();
+    history.pushState({ playing: true }, '');
+    start();
   });
+  window.addEventListener('popstate', (event) => (event.state?.playing ? start() : stop()));
 </script>
 
 <style>
-  /* The frame fills the screen under the 4rem header. A portrait game keeps a
-     9:16 phone shape; a landscape one is 16:9 on wide screens and fills a phone,
-     where the game lays itself out for the narrow window. */
+  /* Before Play the frame is the backdrop of the intro, under the 4rem header: a
+     portrait game keeps a 9:16 phone shape, a landscape one is 16:9 on wide screens. */
   .game-frame {
     width: 100%;
     height: calc(100dvh - 4rem);
@@ -224,5 +248,25 @@ const sections = [
     .game-frame.landscape {
       height: min(calc(100dvh - 4rem), 56.25vw);
     }
+  }
+
+  /* Playing: the game has the whole window, and nothing else shows or scrolls. */
+  :global(html.playing),
+  :global(html.playing body) {
+    overflow: hidden;
+  }
+  :global(html.playing body > header),
+  :global(html.playing) main > :not([data-stage]),
+  :global(html.playing) [data-intro] {
+    display: none;
+  }
+  :global(html.playing) [data-stage] {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+  }
+  :global(html.playing) .game-frame {
+    width: 100%;
+    height: 100%;
   }
 </style>

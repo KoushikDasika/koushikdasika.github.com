@@ -447,6 +447,23 @@ test('Hooray Racing remains discoverable with instructions-first landscape play'
   assert.ok(detail.includes('Inbox Zero Falls'));
 });
 
+test('playing any game hides the header and page and gives the game the whole window', () => {
+  for (const game of games) {
+    const detail = read(`dist/games/${game.slug}/index.html`);
+    const links = [...detail.matchAll(/href="(\/_astro\/[^"]+\.css)"/g)].map(match => read(`dist${match[1]}`));
+    const inline = [...detail.matchAll(/<style[^>]*>([^<]*)<\/style>/g)].map(match => match[1]);
+    const css = [...links, ...inline].join('\n');
+    const playing = [...css.matchAll(/([^{}]*html\.playing[^{}]*)\{([^}]*)\}/g)].map(([, selector, body]) => ({ selector, body }));
+    const rule = (selector, body) => assert.ok(playing.some(entry => selector.test(entry.selector) && body.test(entry.body)), `${game.slug}: ${selector}`);
+    rule(/html\.playing body\s*>\s*header/, /display:\s*none/);
+    rule(/html\.playing [^,>]*\[data-intro\]/, /display:\s*none/);
+    rule(/html\.playing [^,>]*\[data-stage\]/, /position:\s*fixed/);
+    rule(/html\.playing \.game-frame/, /height:\s*100%/);
+    assert.match(detail, /<body[^>]*>\s*<header/, `${game.slug}: the header is where the rule finds it`);
+    assert.match(detail, /data-stage[^>]*>[\s\S]*?<iframe/, `${game.slug}: the game is on the stage`);
+  }
+});
+
 test('the separate browser acceptance entry point is parseable and requires an explicit release hash', () => {
   const manifest = JSON.parse(read('package.json'));
   assert.equal(manifest.scripts['test:browser'], 'node scripts/pixel-fill-browser.mjs');
@@ -463,7 +480,7 @@ test('the separate browser acceptance entry point is parseable and requires an e
 
 test('Pocket Hole stages the verified pack on the unchanged shared engine', () => {
   // Exported from games/pocket-hole at hooray_games commit
-  // 5135f0bb00cd70ef808d2d4c4b71a2b36f28bc05 (PR #125, Pocket Hole v2.1) with Godot 4.7.2; the receipt records how.
+  // 4bb186d08bf2a21ea61ea6f76be90212b4eb975b (PR #126, Pocket Hole v2.2) with Godot 4.7.2; the receipt records how.
   const directory = 'public/play/pocket-hole';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
@@ -473,11 +490,11 @@ test('Pocket Hole stages the verified pack on the unchanged shared engine', () =
   assert.ok(html.includes('<script src="/play/engine/godot.js"></script>'));
   assert.ok(html.includes('touch-action:none'), 'touch-first shell retained');
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), '12152d329d25088d73e8d0bd0778856ac5a73682344c2adc93758fc17a9f73e8');
+  assert.equal(digest(pack), 'c13f055b61072d0bc862672f5b85fac23007acd1b71a3e165a74060a36b74286');
   assert.equal(config.fileSizes['index.pck'], pack.length);
   assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('5135f0bb00cd70ef808d2d4c4b71a2b36f28bc05'), 'pinned source provenance');
+  assert.ok(receipt.includes('4bb186d08bf2a21ea61ea6f76be90212b4eb975b'), 'pinned source provenance');
   assert.ok(receipt.includes(digest(pack)), 'receipt identifies this artifact');
   const entries = readPack(pack);
   assert.ok(entries.includes('project.binary'));

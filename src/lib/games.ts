@@ -213,7 +213,7 @@ export const games: Game[] = [
       'Clear a level to unlock the next one',
     ],
     image: '/assets/images/games/pocket-hole.png',
-    imageAlt: 'A white-rimmed hole flashing Size 2 in a yellow burst on an angled 3D field of berries, apples, bananas and melons, 181 of 810 collected in Berry Meadow',
+    imageAlt: 'A white-rimmed hole flashing Size 2 in a bright burst of rays on an angled 3D field of berries, apples and melons, 181 of 810 collected in Berry Meadow',
     orientation: 'portrait',
     background: '#faf5e8',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
