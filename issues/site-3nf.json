@@ -2,13 +2,14 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-23T20:39:40Z",
   "created": "2026-12-23T19:34:41Z",
   "description": "## Problem\nThe Last Vector post (PR #87) is about 4,950 words in one page and stops at the second preview. Since then the film has had a day of director's notes: a longer cut, three new character shots, a rebuilt gate ship, and a third preview. The owner asked for the post to be updated and to be \"a bit more terse OR split into multiple posts\".\n\n## Goal\nSplit the post into a short series, tighten each part, add the day-two story, and show preview 3.\n\n## Acceptance\n- The existing URL `/blog/the-last-vector` still works and is part one.\n- Each part is clearly shorter than the current post and links to the others.\n- The day-two notes are covered with the owner's prompts verbatim and only measured numbers.\n- Preview 3 is the top video once it is rendered.\n- `npm run build` passes.\n- A pull request is open; nothing is pushed to master.\n\n## Out of scope\nThe finished 1080p film (site-5bh covers swapping it in). The film itself (site-y3i).\n\n## Notes\nDecision on the owner's \"terse OR split\": both, lightly. Three parts, each tightened. Rejected: one tersely rewritten page (it would still carry three different stories: the film, the night it failed, the director's notes) and a straight split with no trimming (three long posts).",
   "id": "site-3nf",
   "labels": [],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: split The Last Vector into a series and add day two",
   "type": "task",
-  "updated_at": "2026-12-23T19:34:45Z"
+  "updated_at": "2026-12-23T20:39:40Z"
 }
