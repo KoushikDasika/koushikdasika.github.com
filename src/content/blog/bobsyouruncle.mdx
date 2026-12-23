@@ -1,0 +1,280 @@
+---
+title: "BobsYourUncle: Which Tests Earn Their Keep?"
+date: 2026-12-22
+categories: ["AI", "Side Projects", "Software Engineering"]
+description: "Agents write most of my code and they love writing tests, so CI became the slow part. bbyu measures what each test costs and proves a suite got faster without catching less."
+---
+
+My agents love writing tests. Ask for a feature and you get the feature, plus forty
+tests about it. Ask for a new theme and you get the theme, checked for colour contrast
+on twelve pages.
+
+[HoorayHarness](/blog/hooray-harness) is pure vibe coded, tests included. At last count it
+had 5,040 unit tests and 542 browser tests. [Overdrive](/games/overdrive/), a Godot game
+the harness built, has 1,296 more. The gates run all of them, over and over.
+
+That last part started to bother me, so I asked about it. Prompts in this post are
+verbatim, typos included.
+
+> I'm thinking about building a tool like BobsMyUncle but for tests. I want test evals.
+> With CI being the limiting factor now and agents building most code, the question
+> becomes how we can write tests that maintain the maximum quality and prevent
+> regressions while minimizing runtime.
+
+The answer is [BobsYourUncle](https://github.com/KoushikDasika/BobsYourUncle), or
+`bbyu` on the command line. It works out what each test costs, points at the ones worth
+merging, moving or dropping, and then proves the suite still catches what it caught
+before.
+
+## About the name
+
+[BobsMyUncle](https://github.com/johnkabler/BobsMyUncle) watches code quality while
+agents work: complexity, coverage, dependency rules. I run it on the harness. I wanted
+its sibling for the test suite, and my first prompt ended with a naming decision:
+
+> I will call this project codename RobsMyUncle to pair with BobsMyUncle
+
+That name survived two messages.
+
+> Actually lets change the name to BobsYourUncle
+
+Bob is my uncle. He is also yours. The family is growing.
+
+## Why CI is the slow part now
+
+In [Coding Was Never the Hard Part](/blog/coding-was-never-the-hard-part) I argued that
+typing the code was a small share of the work. Agents made that share smaller still.
+Checking the work did not speed up to match. Every change goes through the same gates,
+and there are many more changes.
+
+I'm in good company here. Linear
+[wrote up the same problem](https://linear.app/now/ci-bottleneck-reworked), with test
+suites that almost quadrupled inside a year.
+
+A suite also gets worse in specific ways when nobody reads every test. My first prompt
+had the list:
+
+> One thing I've learned is lots of duplication of tests on different layers of the
+> app. I also see tests sharing state across tests. Shared states means database locks.
+> Tests hitting file systems etc. we want things running in memory. We want every test
+> partitioned. Ideally tests are run in gransaction blocks and are reolled back after
+> the test. They create their own data structures instead of creating shared state.
+> Always have factories instead of fixtures.
+
+Those are opinions. I wanted them as checks that run without me.
+
+There is a quieter problem too. A
+[study of 86,156 test patches written by coding agents](https://arxiv.org/abs/2606.18168)
+found that 80.2% had a weak oracle or none, meaning little or nothing in the test that
+checks a result. A test file that exists tells you very little about what it would
+catch.
+
+## Deleting a test is the hard part
+
+Making a suite faster is easy. You delete tests. Knowing what you gave up is the hard
+part, and it's why slow suites stay slow. Nobody wants to be the person who removed
+the test that would have caught the outage.
+
+So this became the requirement the whole tool hangs on:
+
+> The tests need to be measurable same quality by some framework but run much faster.
+> We want to a/b test test runs
+
+`bbyu ab` runs the old suite against the new one. For speed, it alternates the two and
+reports a confidence interval, since one run on a busy machine proves nothing. For
+quality, it plants bugs in the code and requires the new suite to catch every planted
+bug the old one caught. It also checks that no test changed its outcome, nothing
+became flaky, and the linters have nothing new to say.
+
+Then it gives a verdict. Here is a real one from the harness's browser tests, shortened
+to fit:
+
+```text
+bbyu ab #2 e2e: A HEAD (7a7225b) vs B working tree (7a7225b)
+  warm (5 and 5 reps, interleaved ABBA): median wall A 143.98 s · B 113.24 s
+  speed-up A/B 1.27× [95% CI 1.19–1.30, 5 pairs, seed 1]
+  K kills: ok, A kills 7 of 30 mutants; B keeps 7
+  O outcomes: ok, 448 tests in both arms, 0 changed outcome; 0 added, 169 removed
+  F flakes: ok, A 0 flaky, B 0 flaky; 0 new in B, 0 fixed
+  L lint: ok, credo, eslint, mix-format: no new diagnostic on 1 changed test file
+  verdict: same-quality-faster: speed-up lower bound 1.19 clears 1.10
+```
+
+169 tests gone, 31 seconds off a 144 second run, and the new suite catches everything
+the old one did.
+
+Look at the kills line again, though. The old suite caught 7 of the 30 planted bugs.
+The new suite keeps all 7, which is the claim. The other 23 are a separate finding
+about what those tests never looked at.
+
+## Where the time was going
+
+Before any of that, bbyu builds a ledger: what every test costs.
+
+On the harness's browser suite, one file held 337 tests and 70% of the test time. The
+colour contrast checks alone were 312 tests and over half the suite. Every theme I
+added grew that matrix. You may remember the
+[GTA6 theme with the police helicopter](/blog/hooray-harness). It turns out the
+helicopter has running costs.
+
+On Overdrive, 41 of the 1,296 cases take half the time. Another 779 finish within a
+tenth of a second each and add up to 12 seconds between them. The cases filed under
+`tests/unit` average 2.24 seconds. The ones under `tests/integration` average 1.30.
+Folder names are a mood.
+
+Measuring first also saved me from a bad idea. The plan for the contrast tests was to
+check each distinct colour pair once. The experiment counted them first: 577 distinct
+pairs, against 312 tests. One test per pair would have made the suite bigger. The
+version that won runs each palette on the 3 to 6 pages that cover all of its pairs.
+
+A second experiment ran the layout tests on three screen sizes in place of five. That
+removed 96 tests for a 1.09× speed-up, with the same planted bugs caught. A version of
+both changes has since landed in the harness.
+
+Then there is the test I wanted to delete. Overdrive has a balance suite where one case
+takes 72 seconds, more than half the suite's time. bbyu planted 32 bugs and that case
+caught none of them. The report told me to keep my hands off it anyway. The planted
+bugs were crude, most landed in files that suite never calls, and a balance check with
+tolerances is built to ignore small changes. bbyu calls it advisory dead weight. What I
+got was a better question to ask next time.
+
+## One gate run in seven
+
+> Ooo we also need to consider test suite flakiness. We want to reduce test flakiness
+> and eliminate root causes where we can
+
+bbyu ran the harness's unit suite 52 times on one unchanged commit. It failed 8 times.
+That is about one gate run in seven going red with nothing wrong.
+
+The gate history could not have told me this. A gate keeps its last report, and a red
+gate gets rerun until it's green, so what survives is mostly passes. Only a test that
+fails more than half the time would have shown up.
+
+Three tests were responsible, and one of them is my favourite. Remember my list: every
+test in a transaction, rolled back afterwards. The harness already does that. The flake
+was a database lock *between* two of those transactions. One test edits a shared seeded
+row. Another test's setup tries to insert the same row and has to wait. If the first
+test runs long enough, the second one times out.
+
+So the list held up, in the most annoying way possible. The transaction rule was
+followed. The "create their own data" rule was broken in one place, and one place was
+enough. bbyu could not name that cause, for the record. It came from reading the
+failure log.
+
+Overdrive had a different problem. Its three browser journeys passed the gate. Two days
+later, on the same code, two of the three failed 7 times out of 9. The difference was
+the GPU. My local model server was holding it at around 90%. Frames slowed down, the
+scripted rider's timing drifted, and shots that used to hit started missing. The
+machine that runs the tests also runs the model that writes them.
+
+That led to two more prompts:
+
+> Add a ticket to track and correlate test flakiness with cpu or gpu load
+
+> Perhaps we can run tests under reduced hardware conditions?
+
+bbyu now samples CPU and GPU load beside every run. It can also rerun a suite on fewer
+cores, less memory or a CI-sized container, to find the tests that only pass on a fast,
+idle machine.
+
+## Lint first, models second
+
+> We want our deterministic tests to be like credo or biomejs or eslint tests that
+> don't need inference. Some will need inference
+
+Most of bbyu is deterministic. It has static rules for test code: sleeps, reads of the
+wall clock, writes outside a temp directory, tests that assert nothing. Where the
+ecosystem already has a linter, such as Credo or ESLint, bbyu reads that linter's
+report. It also checks every diff for an agent that weakened a test to get to green,
+which is a thing agents do.
+
+No model runs unless you turn one on, and there is no telemetry.
+
+One more constraint, added later:
+
+> The tests need to still be idiomatic to their ecosystem btw
+
+A fix for an ExUnit test should look like Elixir. A Playwright wait should use
+Playwright's own polling. Fast and unreadable is a bad trade when the next reader is an
+agent that will copy whatever it finds.
+
+## Where it was wrong
+
+The first run of the static rules on my two repos was humbling. A sample of the
+findings got read one by one. On the harness, 25 of 38 were false. On Overdrive, 26 of
+50.
+
+Two rules did most of the damage. One flagged every file write it couldn't prove was
+inside a temp directory. The other flagged tests that compare a string, when the string
+was the behaviour under test.
+
+The fix was a principle: report what you can prove, and treat unknown as unknown. The
+file-write rule went from 662 findings on the harness to 2. Both are real.
+
+Also worth saying: no static rule predicted any of the flakes above. Those were slow
+waits, a lock between two tests and a busy GPU. Finding them took running the suites
+many times.
+
+The other limits are plain. This is version 0.1. It has seen two codebases, both mine,
+on one machine. The planted-bug samples in the experiments were 30 and 20.
+
+## How it got built
+
+> You dont need to implement. Do research. Make bw tickets and plans.
+
+One Claude Code session did the research and wrote the plan and the tickets. Other
+sessions picked the tickets up and implemented them. The first commit is from
+December 20. Two days later there were 89 commits and 60 tickets.
+
+My part was the prompts above, and saying no. This one is also in the record:
+
+> What page? I didn't ask for a page
+
+So is this:
+
+> Do we really need that many CLI commands? Make your case. The answer could be yes we
+> do
+
+The answer was that every command earned its place and the list was still a mess.
+Thirty-three top-level commands became nine groups.
+
+## Try it
+
+In Claude Code:
+
+```text
+/plugin marketplace add KoushikDasika/BobsYourUncle
+/plugin install bbyu@bobsyouruncle
+```
+
+In your own shell or CI, with [mise](https://mise.jdx.dev):
+
+```sh
+mise use -g github:KoushikDasika/BobsYourUncle
+```
+
+Then run `bbyu triage` in a repo. It reads the project, starts no tests, and tells you
+what it found and what to run next. It knows ExUnit, Playwright, Vitest, Jest, pytest,
+PHPUnit, `node --test` and GdUnit4. There are hooks for Codex and OpenCode as well.
+
+It will probably be wrong about something in your repo. `bbyu gap report` drafts a
+GitHub issue with your project's details stripped out, and files it only if you say
+yes. Every one of those should end up as a test. I have a tool for checking whether
+that test is worth running.
+
+## Reading
+
+My first prompt also asked for the best minds on the subject, so I'd have reading to
+do. The [full list](https://github.com/KoushikDasika/BobsYourUncle/blob/main/docs/READING.md)
+is in the repo. These are the ones I'd start with:
+
+- Kent Beck, [Test Desiderata](https://testdesiderata.com/). Twelve properties of a
+  good test, and they trade off against each other.
+- Adam Bender, [SMURF: Beyond the Test Pyramid](https://testing.googleblog.com/2024/10/smurf-beyond-test-pyramid.html).
+- Petrović and others, [Practical Mutation Testing at Scale](https://arxiv.org/abs/2102.11378).
+  How to plant bugs without planting all of them.
+- Martin Fowler, [Eradicating Non-Determinism in Tests](https://martinfowler.com/articles/nonDeterminism.html).
+- Birgitta Böckeler, [Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html).
+- Linear, [AI coding has made CI a bottleneck](https://linear.app/now/ci-bottleneck-reworked).
+
+Write the tests, find out which ones are worth running, and Bob's your uncle.
