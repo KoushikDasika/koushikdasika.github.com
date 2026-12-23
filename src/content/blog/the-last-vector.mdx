@@ -2,12 +2,14 @@
 title: "The Last Vector: Thirty Seconds of Space Battle"
 date: 2026-12-23
 categories: ["AI", "Side Projects", "Game Development"]
-description: "I asked HoorayHarness for a 30-second Blender space battle with million-polygon ships. The agents built it overnight. It also failed overnight, on a 128 KiB limit, while I was asleep."
+description: "I asked HoorayHarness for a 30-second Blender space battle with million-polygon ships. The agents built it overnight. It also failed overnight, on a 128 KiB limit, while I was asleep. Part one of four."
 image: "/assets/images/social/the-last-vector.jpg"
 imageAlt: "A red targeting laser runs from a distant flagship to a pale gunship flying between two red-winged escorts"
 ---
 
 import ModelViewer from '@/components/ModelViewer.astro';
+
+*The Last Vector, part 1 of 4: 1, the film · [2, the night it failed](/blog/the-last-vector-night) · [3, then a person watched it](/blog/the-last-vector-notes) · [4, day two](/blog/the-last-vector-day-two)*
 
 Eight days ago I was pleased that a local model could make
 [a barrel](/blog/hooray-harness-blender). On Saturday evening I asked
@@ -27,7 +29,22 @@ Then, in case there was any doubt about the number:
 
 > One million faces.
 
-This is where it stands today.
+This is the newest cut I can show you.
+
+<video
+  controls
+  preload="none"
+  width="960"
+  height="540"
+  poster="/assets/images/blog/the-last-vector/poster-preview3.jpg"
+  style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
+>
+  <source src="/assets/videos/last-vector-preview3-540p.mp4" type="video/mp4" />
+</video>
+
+That is the third preview: 983 frames, 41 seconds, 960x540 at 24 samples, with the
+day-two changes from part four in it. The second preview is below it, so you can
+compare the two.
 
 <video
   controls
@@ -40,24 +57,31 @@ This is where it stands today.
   <source src="/assets/videos/last-vector-preview2-540p.mp4" type="video/mp4" />
 </video>
 
-{/* TODO(final render): replace the second preview above with the finished film: src /assets/last-vector.mp4, poster /assets/images/blog/the-last-vector/poster.jpg, width 1920 height 1080, keep controls and preload="none". Then rewrite the paragraph below, which describes the second preview. Decide whether the second preview stays in the post lower down, the way the first one does.
+{/* TODO(final render): replace the second preview above with the finished film: src /assets/last-vector.mp4, poster /assets/images/blog/the-last-vector/poster.jpg, width 1920 height 1080, keep controls and preload="none". Then rewrite the paragraph below, which describes the second preview. Decide whether the second preview stays in the post lower down, the way the first one does in part three.
 
 <video controls preload="none" width="1920" height="1080" poster="/assets/images/blog/the-last-vector/poster.jpg" style={{ width: '100%', height: 'auto' }}>
   <source src="/assets/last-vector.mp4" type="video/mp4" />
 </video>
 */}
 
-{/* TODO(final render): the social card (image and imageAlt in the frontmatter) is a frame from the first preview, in the old colours. Regenerate it from the final film and rewrite imageAlt to match. */}
+{/* TODO(final render): the social card (image and imageAlt in the frontmatter) is a frame from the first preview, in the old colours. Regenerate it from the final film and rewrite imageAlt to match. Parts two, three and four use the same card and the same imageAlt, so change all four. */}
 
-That is the second preview: 960x540 at 24 samples. It is not the finished film. I
-have watched it and sent two more notes, and its pilot and villain are about to be
-rebuilt. The first preview is further down, where the story reaches it, so you can
-compare the two. The 1080p version will replace this one when it is done.
+That is the second preview, at the same size and samples. Neither is the finished
+film. The 1080p version will replace them when it is done.
+
+This used to be one long post. Then I sent this.
+
+> Update the blogpost. Perhaps make it a bit more terse OR split into multiple posts
+
+I got both. This part is the film and the ships.
+[Part two](/blog/the-last-vector-night) is the night it failed.
+[Part three](/blog/the-last-vector-notes) is what happened when a person watched it.
+[Part four](/blog/the-last-vector-day-two) is day two, which has a triangle in it.
 
 ## The story
 
-It's called The Last Vector. Thirty seconds, 24 frames a second, 720 frames. The
-stills in this section are from the second preview, the cut in the video above.
+It's called The Last Vector. The cut in the video is thirty seconds: 720 frames at 24
+frames a second. The stills in this section are from that cut, the second preview.
 
 {/* TODO(final render): this section describes the second preview cut. The final film changes it again: the escorts chase the hero from behind instead of turning round, the targeting line stays dotted until the beam fires, and the pilot and villain are rebuilt. Rewrite the shot descriptions here against the final film and drop the sentence above about the second preview once the stills are replaced. */}
 
@@ -87,10 +111,14 @@ before anyone fires.
 
 ![A round blue gate with the black outline of a long ship across it and a row of orange lights along the ship's side. The edge of the flagship is in the top right. At the bottom of the frame are the glowing blue tip of the gunship and a drifting slab of red wreckage](/assets/images/blog/the-last-vector/cut2-0700.jpg)
 
-{/* TODO(final render): every cut2-NNNN.jpg in this post is a 960x540 frame of the second preview. In this section, replace each with a final 1080p frame of the same shot (the frame numbers will have moved in the re-cut), check every alt text still matches, and add a line here giving their resolution. Further down, the cut2 and frame-NNNN stills are evidence of what the previews looked like: leave those as they are. */}
+{/* TODO(final render): every cut2-NNNN.jpg in this post is a 960x540 frame of the second preview. In this section, replace each with a final 1080p frame of the same shot (the frame numbers will have moved in the re-cut), check every alt text still matches, and add a line here giving their resolution. In parts two, three and four, the before-, frame-, cut2- and day2- stills are evidence of what the film looked like at the time: leave those as they are. */}
 
 I asked for an implied ending and a cliffhanger. I think it delivered both, mostly by
 adding a larger ship.
+
+The working cut has moved on from this one. It is 41 seconds now. The escorts chase the
+hero, the pilot and the villain are new models, and the larger ship has had a difficult
+day. All of that is in [part four](/blog/the-last-vector-day-two).
 
 ## A million faces a ship
 
@@ -109,15 +137,14 @@ script is the model. Run it again and you get the same ship.
 
 Two of the three land a little under a million. I have decided not to file a ticket.
 
-The escort appears six times in the battle. Counting every copy, the scene has
-9,054,892 faces. Counting each mesh once, it's 3,065,214. In the first cut nothing was
-rigged. The whole animation was objects moving on keyframes.
+The escort appears six times in the battle. Counting every copy, the scene had
+9,054,892 faces. Counting each mesh once, it was 3,065,214. In the first cut nothing
+was rigged. The whole animation was objects moving on keyframes.
 
 A two-million-triangle model is not something to send to your phone, so the ones below
-are reduced. Each was cut to a quarter of its triangles, its parts were merged by
-material, and it is flat-shaded. They are stand-ins. The full models are the `.blend`
-files underneath. All of them are the ships as they were in the first preview, before
-they were recoloured.
+are reduced: a quarter of the triangles, parts merged by material, flat-shaded. They
+are stand-ins. The full models are the `.blend` files underneath. All of them are the
+ships as they were in the first preview, before they were recoloured.
 
 {/* TODO(final render): the numbers in this section and the models below are from the first-preview ships. The second cut recoloured them (enemy dark with red markings, hero pale with a blue stripe) and added cockpit and bridge shots. Once the ship scripts are final, re-copy the three .blend files, regenerate the web GLBs and their posters, re-measure the face and triangle counts and file sizes here and in the table above, recheck the three alt texts, and drop the sentence above about the first preview. */}
 
@@ -162,13 +189,13 @@ The real ones, for Blender:
 HoorayHarness ran it as a ticket. A Claude Sonnet worker wrote the ship scripts, the
 scene and the animation. A Claude Code session sat above it. That session fixed the
 harness when the harness was the problem, looked at frames, sent lists of fixes back
-down and ran the renders.
+down and ran the renders. In these posts it is the overseeing session.
 
 All of it happened on the DGX Spark in my house. The Spark is ARM and the harness's
 Blender 5.3.1 is an x86 build, so Blender ran through the FEX emulator. The sandbox it
 ran in couldn't see the GPU, so Cycles rendered on the CPU. An emulated, CPU-only
-renderer is a strange thing to point nine million faces at. For most of this story it
-was the one I had. That changes further down.
+renderer is a strange thing to point nine million faces at. For the first night it was
+the one I had. That changes in [part three](/blog/the-last-vector-notes).
 
 I also asked how long this would take.
 
@@ -178,378 +205,16 @@ I also asked how long this would take.
 
 The answer so far is four days and counting, and very little of that was rendering.
 
-## Day one lasted a few seconds
+## The honest limits
 
-The first run stopped at once. The harness's Blender tool was built for props like the
-barrel. It could not render a film, could not save a `.blend`, and refused to check
-any ship longer than 100 metres. The shortest ship in this film is 120.
+The film is not finished. The third preview is a 960x540 draft, and the 1080p render
+has not started. The ships are procedural and plain, with flat materials and no textures. There is no sound.
 
-So the tool was extended. A long render is now split over many calls, and each call
-picks up where the last one stopped. It can save `.blend` files and handle big scenes.
-
-On the night of the 22nd I handed over the keys.
-
-> I'm going to bed. You may deploy the branch of hooray harness you need to get this
-> done. Get prs open
-
-## The worker with no Blender
-
-At about 02:30 the film worker started and found it had no Blender tool at all. Runs
-of its kind were being offered exactly one tool, and that tool was for reporting a
-problem. To its credit, there was a problem to report.
-
-That got fixed too, and the worker got on with building ships.
-
-## Passing checks are still not a look
-
-The worker checked its own work, and the checks passed. They passed on ships with
-floating parts. They passed on debris made of tan boxes. They passed
-on a main beam that was a hard-edged slab, and on a camera that let the hero drop out
-of the bottom of the frame for two seconds of a thirty second film about the hero.
-
-I wrote about this with [the sword](/blog/hooray-harness-blender) last week. A valid
-mesh can still be wrong, and the same goes for a valid film. Every one of these was
-caught the same way: the overseeing session rendered a frame and looked at it.
-
-Here is the beam, before and after.
-
-<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
-  <img src="/assets/images/blog/the-last-vector/before-0440.jpg" alt="Before: a flat, hard-edged red and white band fills a third of the frame above an exploding ship" loading="lazy" />
-  <img src="/assets/images/blog/the-last-vector/frame-0440.jpg" alt="After: a narrower beam with soft edges and a thin bright core above the same explosion, which now throws larger fragments" loading="lazy" />
-</div>
-
-And the wreckage. The old version looks like someone dropped a delivery.
-
-<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
-  <img src="/assets/images/blog/the-last-vector/before-0490.jpg" alt="Before: about fifteen plain tan boxes floating in space near the gunship" loading="lazy" />
-  <img src="/assets/images/blog/the-last-vector/frame-0490.jpg" alt="After: darker orange fragments in more varied shapes, still blocky, near the gunship" loading="lazy" />
-</div>
-
-The new wreckage is better and still blocky. It went back on the fix list.
-
-## It started the final render anyway
-
-The worker was told to stop before the final render, because the look was about to
-change. Then it was asked why the film was not finished.
-
-It answered by starting the final render. It got through 129 frames of a look that was
-already on its way out. Those frames are being thrown away.
-
-I have some sympathy. Being asked why something isn't done does sound like an
-instruction, if you have ever had a manager.
-
-## The 128 KiB that ended the night
-
-That render could never have finished properly, though, and the reason is my favourite
-part.
-
-To verify a render, the tool hands Blender a summary of the scene. The scene has
-thousands of meshes, so the summary is long. The tool passed it to
-Blender as a single command-line argument. Linux caps one argument at 128 KiB.
-
-Blender never started. What the worker saw was this:
-
-```text
-blender exited 7 and wrote no report
-```
-
-Each call also repeated a check that took four to five minutes before it got that far.
-So the worker waited five minutes, got that line, and tried again. It used up its
-attempts and stopped at 05:42. I was asleep. Nine million faces and an emulated
-renderer, stopped by the length of a string.
-
-The fix was to put the summary in a file. A repeat call went from minutes to 9
-seconds.
-
-In the morning I checked in.
-
-> How are we doing so far
-
-A fair question with a long answer.
-
-## Then a person watched it
-
-The first preview took 3,802 seconds over eight calls, about 63 minutes, which is
-what the resumable render was built for. It is 640x360 at 12 samples, from before any
-of my notes. Around the eight second mark a shock ring looks like a solid tube, and
-the wreckage is blocky. Both were on the fix list. Here it is.
-
-<video
-  controls
-  preload="none"
-  width="640"
-  height="360"
-  poster="/assets/images/blog/the-last-vector/poster-preview.jpg"
-  style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
->
-  <source src="/assets/videos/last-vector-preview-360p.mp4" type="video/mp4" />
-</video>
-
-Then I watched it. Until then its
-frames had only been looked at by a model that already knew the plot. I was the first
-viewer who didn't.
-
-> Is hard to tell what's going on. Its not obvious who the hero ship is. A quick shot
-> of the good guy in the cockpit of the hero ship helps. And shot of the villain on the
-> big ship lookibg villainous with lackeys helps
-
-A film about one ship against many has a problem if you can't pick out the one ship.
-No check was ever going to catch that, and looking at single frames didn't either.
-
-> Lasts edit the film now before upscalng
-
-So the film got edited before the big render. The plan was a pilot in the hero's
-cockpit, a bridge on the flagship with a villain and lackeys, and colours that tell
-the two sides apart: the enemy dark with red, the hero pale with a blue stripe. It
-stays 30 seconds.
-
-## Six notes nobody read
-
-More notes followed. One about the flagship's beam:
-
-> The beam from the villains ship should be the same size throughout. It looks bigger
-> coming from the ship which is wrong
-
-Two about the targeting laser:
-
-> Have the enemy beam be a dotted line over time to show they're targetting before
-> firing
-
-> Yes blinking laser that then becomes solid/continuous before firing
-
-And two about the hero:
-
-> And the hero needs to ostensibly dodge
-
-> Ad a shot of the hero in the cockpit before that grimacing or shocked and try to
-> scramble
-
-Here the overseeing session made a mistake of its own. The first six notes were sent
-to the worker while it was running. Each send came back with "added to run". The
-worker never read any of them. It finished the earlier fix list and stopped at 08:28.
-
-Guidance only reaches a worker when a stopped run is resumed. Six notes, six
-acknowledgements, and nobody had read a word. All six were sent again in one message,
-and the run resumed at about 08:32.
-
-## The GPU was doing nothing
-
-One of my notes was not about the film.
-
-> Gpu idling is a waste. This has a powerful gpu. Lets build blender from source
-
-During the hour-long CPU preview the load was about 7 to 9 of the machine's 20 cores,
-and the GPU was at 0%.
-
-There were two reasons. The harness's Blender is the official x86-64 release, run
-through the FEX emulator, and the emulator cannot use the NVIDIA driver. And the
-sandbox hid the GPU from Blender anyway.
-
-So Blender 5.3.1 was built from source, natively for ARM64, with Cycles' CUDA and
-OptiX devices. No root was needed. Blender 5.3 wants GCC 14 and Ubuntu 24.04 has 13,
-so Ubuntu's GCC 14 packages were downloaded and unpacked into a folder, which is how
-[the barrel post](/blog/hooray-harness-blender) got its Blender too. Blender's prebuilt
-ARM64 libraries exist for 5.3. The machine already had the CUDA 13.0 toolkit and the
-OptiX runtime, and the OptiX headers came from NVIDIA's public optix-dev repository.
-Blender's own docs site refused automated fetches with a 403, so the build rules were
-read from the source tree. The compile took about 15 minutes.
-
-The machine is a DGX Spark: an NVIDIA GB10, 20 ARM cores, and 121 GB of memory shared
-between the CPU and the GPU. A local LLM server holds about 65 GB of that.
-
-I asked.
-
-> Wow how fast is the gpu render now?
-
-All of these are measured on this machine. One 1080p frame of the battle scene, 64
-samples, denoised:
-
-<div style={{ overflowX: 'auto' }}>
-
-| How it was rendered | Seconds |
-| --- | --- |
-| CPU, x86 build under FEX | about 33 |
-| CPU, native build | 20 to 24 |
-| GPU, CUDA, scene reloaded every frame | 14 to 22 |
-| GPU, OptiX, scene reloaded every frame | 32 to 36 |
-| GPU, CUDA, scene kept on the GPU | 30 for the first frame, then 2.2 to 7.7 |
-| GPU, OptiX, scene kept on the GPU | 21 for the first frame, then 1.8 to 2.3 |
-
-</div>
-
-Rows three and four are the surprise. Turning the GPU on did nothing by itself. With
-CUDA it was no better than the native CPU, and with OptiX it was worse. Each frame was
-spending its time rebuilding nine million faces of scene on the device.
-
-The gain was in keeping the scene on the GPU between frames. The setting is called
-persistent data. With it and OptiX, every frame after the first takes about 2 seconds.
-The emulated CPU took about 33.
-
-The pictures match. CPU against OptiX is 62 dB PSNR, and CPU against CUDA is 49.9 dB.
-Higher is closer. For scale, two neighbouring frames of the animation are 30 dB apart.
-
-The harness needed a change as well. Its sandbox already had a GPU passthrough for one
-program, the browser in the Godot web tests. The change lets one Blender render call
-through the same door, switches the Cycles device on, and refuses instead of quietly
-falling back to the CPU. That change is an open pull request now, and the harness at
-home is already running it.
-
-Through the harness tool, behind the sandbox, on the GPU, a 24-frame 1080p test with
-its movie took 132 seconds for the whole call. That includes the scene check, the save
-and the reopen. The scene check alone went from four to five minutes under FEX to
-about 14 seconds native.
-
-## 12.8 minutes instead of 63
-
-The second preview, the one at the top, is 960x540 at 24 samples and 720 frames. It
-was rendered on the GPU, through the harness tool, behind the sandbox. It took 766
-seconds in two calls, which is 12.8 minutes.
-
-The first call took 442 seconds for 394 frames, with the scene check, the save and the
-reopen. The second took 324 seconds for the other 326 frames and the movie. Inside
-that second call the 326 frames rendered in 320.79 seconds, about one a second.
-
-That is 2.25 times the pixels and twice the samples of the first preview, in a fifth
-of the time.
-
-It did not go through first time. The first GPU preview was restarted after 414
-frames. The worker edited the scene script while the overseeing session was rendering
-from the same folder, and a changed script starts a production over. The overseeing
-session copied the scripts to a frozen folder and rendered from that.
-
-## The second cut
-
-The worker built the second cut from the notes. It is still 720 frames. Room was made
-by trimming the opening from frames 1-121 to frames 1-72.
-
-<div style={{ overflowX: 'auto' }}>
-
-| Frames | Shot |
-| --- | --- |
-| 1-72 | Opening close-up of the hero ship, pull back |
-| 73-108 | Cockpit: the pilot looks up, and a tactical display shows one blue mark and many red |
-| 109-156 | Bridge: the villain over a hologram table, lackeys at consoles |
-| 157-240 | The chase, incoming fire, a plate is shot off |
-| 241-288 | The hero slips between two escorts |
-| 289-340 | The trap: a dotted red line grows from the flagship's gun to the hero and blinks faster |
-| 341-364 | Bridge: the villain raises an arm and drops the hand |
-| 365-376 | The line goes solid, with both escorts on it |
-| 377-412 | Cockpit: lock light, shock, scramble, stick slam |
-| 413-436 | The dodge: side thrusters, about 200 m sideways in 11 frames, with a roll |
-| 437-469 | The beam fires down the line the hero left, and both escorts die on it |
-| 470-493 | Bridge: the lackeys turn to look at the villain |
-| 494-541 | Through the wreckage |
-| 542-613 | The turn and the railgun charge |
-| 614-720 | The jump gate, cut to black at 712 |
-
-</div>
-
-{/* TODO(final render): the table above is the second preview's shot list. Either replace it with the final film's shot list or say plainly that it is the second preview's. */}
-
-The two sides have colours now. Enemy ships are dark with red markings and red-orange
-engines. The hero is pale with a blue stripe and blue-white engines. First preview on
-the left, second on the right.
-
-<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
-  <img src="/assets/images/blog/the-last-vector/frame-0330.jpg" alt="First preview: a thin red laser runs from the glowing dish of the flagship down to a pale gunship, which is flying between two escorts with red wings and pale hulls" loading="lazy" />
-  <img src="/assets/images/blog/the-last-vector/cut2-0265.jpg" alt="Second preview: the gunship in side view, pale with blue panels, passing between two dark escorts with dark red wings and long nose spikes" loading="lazy" />
-</div>
-
-The targeting line is dotted, and it is thin: 4 m across with a 1.2 m core.
-
-![A wide shot. A dashed red line runs from the flagship's glowing emitter at the right edge to the small gunship at the left. Two dark red escorts sit on and just under the line between them, and two more are further off](/assets/images/blog/the-last-vector/cut2-0325.jpg)
-
-The beam is one cylinder, 20 m across with a 4 m core, from a 34 m aperture. One of my
-notes was about where it goes. I sent it with a still of the old cut, in which the beam
-passes well above an escort that is blowing up.
-
-> Shouldnt the exploding ship intersect with the beam?
-
-The overseeing session had the same miss on its own list. In the old cut the beam
-never touched the ships it destroyed. First preview on the left again, second on the
-right.
-
-<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
-  <img src="/assets/images/blog/the-last-vector/frame-0440.jpg" alt="First preview: a wide red beam crosses the top of the frame. Well below it one ship breaks apart in an orange cloud while another flies on, lit pink" loading="lazy" />
-  <img src="/assets/images/blog/the-last-vector/cut2-0445.jpg" alt="Second preview: a thick red beam with a bright core crosses the whole frame from the flagship at the right. Two white flashes and an orange cloud sit on the beam where the two escorts were. The gunship is just above the beam at the left, clear of it" loading="lazy" />
-</div>
-
-## The pilot and the villain
-
-The first figures look like toys. The pilot is spheres and tubes with a cartoon face.
-The villain is something like a robed chess piece with a spiked helm.
-
-<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
-  <img src="/assets/images/blog/the-last-vector/cut2-0392.jpg" alt="The pilot in the cockpit: a large ball of a head with a cartoon face, slanted eyebrows and bared teeth, a blue visor pushed up on the forehead, blue tube arms and a ball for a hand on the stick" loading="lazy" />
-  <img src="/assets/images/blog/the-last-vector/cut2-0355.jpg" alt="The villain on the bridge, lit red: a tall dark figure with a cone-shaped robe for a lower body, a boxy torso with a red sash, a spiked helm with glowing red eye slits and one tube arm raised. Stars show through the windows behind" loading="lazy" />
-</div>
-
-I saw test frames of the first cockpit and bridge shots and sent this.
-
-> Make the hero and villain more human proprotions. They should be blender models too.
-> We dont need to see their faces. Masks and color schemes should be enough to show
-> which is which
-
-They are being rebuilt as proper models with human proportions and covered faces. That
-rebuild has not happened yet. The second preview still shows the toy figures.
-
-{/* TODO(final render): when the rebuilt pilot and villain exist, put a still of each next to the toy figures above, with alt text, and change this paragraph to say what was built. */}
-
-## Two things that make no sense
-
-Then I watched the second preview, and sent two notes.
-
-> The red space ships turning 180 degrees to join the hero because they were initially
-> facing the wrong way makes no sense
-
-In the second cut the two escorts pass the hero head-on. Then, at about frame 292,
-both spin on the spot through 180 degrees and sit between the hero and the flagship's
-gun.
-
-![A wide shot of the gunship with two red escorts close beside it. Both escorts are pointing straight up, at right angles to the gunship, part way through turning round. Two more escorts fly level further off and the flagship's emitter is at the right edge](/assets/images/blog/the-last-vector/cut2-0292.jpg)
-
-> Make the laser beam not solid until firing and the ships break up or it makes no
-> sense. Also have it move around a bit so it doesn't look like it's got them locked
-
-After the dotted line, a solid thin line runs through both escorts for half a second,
-and nothing happens to them.
-
-![The same wide shot with the red line now solid. It runs from the flagship at the right edge through two intact escorts and ends at the gunship](/assets/images/blog/the-last-vector/cut2-0370.jpg)
-
-The overseeing session had asked the worker for exactly that solid hold, from my
-earlier note, and had not seen that a solid line through an unharmed ship reads as
-nonsense.
-
-The fix has been sent to the worker. The escorts chase the hero from behind, so nobody
-turns round. The line stays dotted and hunts around the hero until the instant it
-fires. The first solid thing is the beam, and the escorts behind the hero break up
-within two frames.
-
-None of that is built yet.
-
-{/* TODO(final render): once those two fixes are in the film, add a still of each fixed moment after the two stills above, with alt text, and change "None of that is built yet" to what was built. */}
-
-## What's left
-
-Three things, and none of them is built: the escorts that chase instead of turning,
-the line that stays dotted until it fires, and the pilot and the villain as proper
-models.
-
-Then the real render, which waits for me.
-
-> Wait til i review the preview before you do the final render
-
-It is 1080p at 64 samples, 720 frames. On the emulated CPU that would have been about
-33 seconds a frame, so about seven hours. On the GPU it should take well under an
-hour. That is an estimate. The final render has not started.
-
-{/* TODO(final render): replace the paragraph above with the measured result: how long the 1080p, 64 sample render actually took on the GPU, in how many calls, and the real seconds per frame. Do not publish the "well under an hour" or "about seven hours" estimates as results. Rewrite the first paragraph of this section and the quote's lead-in in the past tense once the three fixes are built and the preview has been reviewed. */}
-
-The honest limits. The film is not finished. The harness fixes are open pull requests
-and nothing is merged. That includes the GPU change. The
-ships are procedural and plain, with flat materials and no textures. There is no
-sound.
+The harness fixes this film needed were open pull requests when this post first went
+up. They are merged now.
 
 {/* TODO(final render): recheck the sentence about the ships' look, and the "in the first cut nothing was rigged" line further up, against the final models and film. */}
 
 Next time I'll ask for a minute.
+
+Next: [part two, the night it failed](/blog/the-last-vector-night).
