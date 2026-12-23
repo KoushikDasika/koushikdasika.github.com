@@ -2,13 +2,15 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-23T15:12:19Z",
+  "close_reason": "Merged as PR #87 by the owner; live at /blog/the-last-vector/. Updates for the finished film go in new PRs.",
   "created": "2026-12-23T12:53:01Z",
   "description": "User asked for a blog post on the film (site-y3i): how it was made, with frame images and the ship models. New post, own branch from origin/master. Stills get replaced by final 1080p frames, and the PR opens, once the film's final render is done. Do not merge or publish.",
   "id": "site-xs4",
   "labels": [],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: The Last Vector, how the film got made",
   "type": "task",
-  "updated_at": "2026-12-23T12:53:01Z"
+  "updated_at": "2026-12-23T15:12:19Z"
 }
