@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-23T15:12:19Z",
+  "description": "## Problem\nThe post went live (PR #87) while the film was unfinished. It shows two preview cuts and says three things are not built: the escorts' pursuit restaging, the targeting line that stays dotted until the beam fires, and the rebuilt pilot, villain and lackeys.\n\n## Goal\nBring the live post up to date once the film is finished, in a new PR.\n\n## Acceptance\n- The top video is the finished 1080p film with its poster.\n- The eleven `TODO(final render)` comments in `src/content/blog/the-last-vector.mdx` are each resolved or removed: stills, shot table, ship files and numbers if their scripts changed, measured final render time, social image, the GPU pull request line.\n- Nothing in the post describes unbuilt work as pending once it is built.\n\n## Out of scope\nThe film itself (site-y3i).\n\n## Notes\nThe owner said updates go in new PRs. Start the branch from origin/master. The owner has not yet given a verdict on two sentences of the writer's framing: \"I was the first viewer who didn't.\" and \"No check was ever going to catch that, and looking at single frames didn't either.\"",
+  "id": "site-5bh",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: update The Last Vector post with the finished film",
+  "type": "task",
+  "updated_at": "2026-12-23T15:12:19Z"
+}
