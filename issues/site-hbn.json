@@ -2,13 +2,14 @@
   "assignee": "",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-23T21:37:16Z",
   "created": "2026-12-23T20:39:07Z",
   "description": "## Problem\nAll four parts of The Last Vector series share one social card, a frame from the first preview in the old colours (pale hero, no engine flames, sparse sky). The user asked whether the link preview image is exciting; it is not.\n\n## Goal\nEach part has its own 1200x630 card rendered from the preview 3 scene at 1080p and 64 samples: the chase (part 1), the beam (part 2), the pilot (part 3), the gate ship (part 4), with matching imageAlt text.\n\n## Acceptance\n- `image` and `imageAlt` in the four parts point at four new files under `public/assets/images/social/`.\n- `npm run build` passes and each built page's `og:image` names its own card.\n- The old shared card is removed if nothing references it.\n\n## Out of scope\nThe finished-film card (site-5bh regenerates cards from the final render).\n\n## Notes\nFrames 200, 450, 640 and 879 of the 14:41 scene (2026-12-23).",
   "id": "site-hbn",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "title": "Blog: one social card per part for The Last Vector",
   "type": "task",
-  "updated_at": "2026-12-23T20:39:07Z"
+  "updated_at": "2026-12-23T21:37:16Z"
 }
