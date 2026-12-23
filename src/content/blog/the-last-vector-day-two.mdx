@@ -1,0 +1,284 @@
+---
+title: "The Last Vector, Part 4: The Ship That Was a Triangle"
+date: 2026-12-23T00:03:00Z
+categories: ["AI", "Side Projects", "Game Development"]
+description: "Day two of notes on a Blender space battle made by agents. The cut grew to 41 seconds, the ship in the gate rendered as a triangle, and the hero passed 44,402 checks while in two pieces."
+image: "/assets/images/social/the-last-vector.jpg"
+imageAlt: "A red targeting laser runs from a distant flagship to a pale gunship flying between two red-winged escorts"
+---
+
+*The Last Vector, part 4 of 4: [1, the film](/blog/the-last-vector) · [2, the night it failed](/blog/the-last-vector-night) · [3, then a person watched it](/blog/the-last-vector-notes) · 4, day two*
+
+[Part three](/blog/the-last-vector-notes) ended with a list of fixes. Day two started
+like this. Prompts in this post are verbatim, typos included.
+
+> The ship emerging from the wormhole at the end appears to be coming in sideways
+
+> Let me get all the nitpicks out first
+
+I did. The film is still not finished, and the third preview was still rendering when
+I wrote this. Every day-two still here is one key frame at 960x540, rendered on the
+GPU from the scene as it stood at that moment.
+
+## Thirty seconds was an estimate
+
+> 30 seconds was an estimate, not a hard requirement
+
+> If we do 45 seconds so the pacing is better, that's fine
+
+The day-one cut was 720 frames, 30.0 seconds. By 12:48 on day two it was 888 frames,
+37.0 seconds, in 21 shots. Five were new: a close-up of the flagship's gun, a third
+cockpit shot, a fourth bridge shot, one the shot list calls "lackey snap", and a
+bridge on the ship in the gate. With the end card it is 983 frames, 41.0 seconds.
+
+The three things that were not built are built. The escorts chase the hero from
+behind. The aiming line stays thin and broken until the beam fires. The pilot, the
+villain and the lackeys are new models.
+
+## The aiming line
+
+> Make the dotted line of the laser as its aiming look more realistic. Maybe make it
+> very thin and vary in spacing. Take the deathstars powerup as inspiration
+
+The line's glow is now about 0.8 m across with a 0.25 m core. The beam is 20 m with a
+4 m core. Dashes run 15 to 120 m with gaps of 10 to 90 m, seeded, streaming from the
+gun to the hero. The charge-up is thin rays from emitters on the rim of the 34 m
+aperture, meeting at a ball in front of the muzzle.
+
+Second preview on the left, day two on the right.
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
+  <img src="/assets/images/blog/the-last-vector/cut2-0325.jpg" alt="Second preview: a dashed red line with even dashes runs from the flagship's glowing emitter at the right edge to the small gunship at the left, with two dark red escorts on and just under the line" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys3-0345.jpg" alt="Day two: the pale gunship with a blue stripe flies right with a blue-white flame behind it. A thin red line comes in from the right in three dashes of different lengths and ends at its nose. Red ships with orange engine flames follow at the left edge and dark ships sit further off" loading="lazy" />
+</div>
+
+And when it fires, the escorts are on it.
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
+  <img src="/assets/images/blog/the-last-vector/cut2-0370.jpg" alt="Second preview: a solid thin red line runs from the flagship at the right edge through two intact escorts and ends at the gunship" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys3-0455.jpg" alt="Day two: a thick red beam with a bright core crosses the frame from an emitter at the right edge to the lower left, where it ends in two orange fireballs throwing sparks. The gunship is above the beam, clear of it, and other ships are scattered around" loading="lazy" />
+</div>
+
+On the way there I noticed the escorts faced a different way while they were being
+lasered. The cause was `atan2(0.0, -0.0) = pi`. Negative zero is zero everywhere
+except there, where it is half a turn.
+
+## Gloves
+
+The villain, second preview and day two.
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
+  <img src="/assets/images/blog/the-last-vector/cut2-0355.jpg" alt="Second preview: the villain as a tall dark figure with a cone-shaped robe, a boxy torso with a red sash, a spiked helm with glowing red eye slits and one tube arm raised" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys3-0695.jpg" alt="Day two: the villain seen from below on a bridge lit red, with arms, legs and a torso in human proportions, a horned helmet with a glowing visor band, a red stripe down the chest, a red cape and one gloved fist held out to the side. Stars and small lights show through the windows behind" loading="lazy" />
+</div>
+
+> Make the pilot look mad and determined as he was charging to fire at the bad guy.
+> Lets have a shot of the bad guy looking overconfident and expectingly like bring it on
+
+The first mad and determined pilot was slumped over the console. The re-pose is on the
+right.
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
+  <img src="/assets/images/blog/the-last-vector/day2-keys3-0650.jpg" alt="Before: the pilot in a white suit and a white helmet with a blue band, head tipped far forward so that only the top of the helmet faces the camera, behind a grey console" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys4-0650.jpg" alt="After: the same pilot sitting upright behind the console, the helmet's dark visor facing forward, shoulders square, with a blue band on the upper arm" loading="lazy" />
+</div>
+
+Then hands.
+
+> Villain is missing a right hand
+
+The hand targets were behind the figure.
+
+> Gloves are ok. We dont need hands
+
+Everyone has gloves.
+
+## A busy battlefield
+
+> Have many more lower resolutuon ships in the distance in the background when they're
+> not in focus. We want a busy battle field
+
+There are now 490 background ships in three tiers. The worker measured a wide-shot
+frame going from 1.3 seconds to 3.1. Then it added a seeded schedule of 4 events in
+every second of the film (a fireball and flash, a thin beam, a tracer bolt) and 6
+burning ships.
+
+At one check the scene had 5,054 meshes and 6,974,492 triangles. At the
+latest it had 8,605,991 faces counting every instance, against a limit of 10,000,000.
+
+## The ship in the gate
+
+For the sideways note, the worker rebuilt the ship in the gate as a stretched wedge
+6,000 m long, 3,300 m wide and 2,200 m tall.
+
+> The ship looks like a rendering mistake. It just looks like a traingle
+
+It rendered as a flat black triangle with three ruler-straight rows of dots, sliced
+off in mid-air, and wider than the ring it came through.
+
+The overseeing session told the worker to stop adding decks to a triangle and use a
+real ship model. There was one in the repository: the railgun carrier from
+[an earlier post](/blog/trying-mistral-5), 98 x 54 x 29.5 m and about 241,000 faces.
+It was scaled 40 times, later 44 times, which makes it 2,376 m wide in a 3,400 m ring.
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
+  <img src="/assets/images/blog/the-last-vector/day2-keys3-0792.jpg" alt="Before: a round blue gate with a flat black triangle inside it, three straight rows of yellow dots on the triangle and its lower edge cut off in a straight line. The pale gunship is small at the lower right" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys4-0790.jpg" alt="After: the same view. A small pale blue ship made of boxy hulls, with one yellow light, sits low and left of centre in the gate. At the right, a thin blue bar and a pale ball hang in space below the gunship" loading="lazy" />
+</div>
+
+Look at the hero in the second frame. Loading the new model moved its hull 50 m above
+its own engine flame and charge ball. The centre of the hull's bounding box went from
+z = -0.8 m to 49.2 m, and the effects stayed put. The scene check passed 44,402 of
+44,402 rules with the hero in two pieces.
+
+The cause, from the worker: loading the new model after the ship templates parked
+those templates 50 m up. It loads first now.
+
+Then the direction.
+
+> I would also rotate the last wormhole to the right so it seems like they're facing
+> the good guy and bad guy instead of emerging and facing away from them. Just check
+> before you fix
+
+The overseeing session measured first. The hero was 33 degrees off the ship's line at
+frame 790 and 41 degrees at 879, and the flagship 38 and 48. The worker turned the
+gate and the path 40.5 degrees. After that the hero was about 4 degrees off,
+horizontally.
+
+> The bow through and etc frames are still facing left. Is that ok?
+
+Measured again. The leading tenth of the hull was 810 m wide and the trailing tenth
+2,323 m, and on screen it travelled right, toward the fleet. So it was bow-first. It
+still read as facing left. The model's bow is a blunt pair of rails, and the wide
+stern, shrunk by distance and cut by the portal, looked like a nose.
+
+The camera moved to 1,050 m behind the hero and the flagship, looking past them at the
+gate through a 24 mm lens, so the ship comes straight at them.
+
+> The ship still looks to be emerging backwards from the gate
+
+The overseeing session's reading: the leading end was two blunt boxes with a glowing
+amber square between them, which is what an engine exhaust looks like. It had asked
+for amber lamps at the bow itself, one message earlier, and withdrew that.
+
+So the worker made a small prow asset, 3 meshes and 4,960 triangles, fitted to the
+warship: a spearhead prow about a fifth of the hull's length, four forward guns, and a
+raked bridge tower with amber windows on its front face only. Nothing glows on the
+front third. The engine bells at the stern are blue-white. It passed a plain-grey
+"which end is the front" test frame before it went into the film.
+
+The pale hull had a one-word cause. The rim-light node used "Facing", which is bright
+on every face turned to the camera, where it should have used "Fresnel", which is
+edges only. The hull is charcoal with blue edges now. Before on the left, after on the
+right, both times.
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
+  <img src="/assets/images/blog/the-last-vector/day2-keys7-0790.jpg" alt="Before, from behind the two ships: the pale gunship at the lower left and the dark flagship with red panels at the right, level with the blue gate. In the gate's dark centre the new ship is head-on as two pale boxes side by side with a small amber light between them" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys8-0790.jpg" alt="After, the same view: the ship in the gate is dark with blue edges, an eight-sided hull seen head-on with gun barrels angled out from it and a tower above carrying rows of amber windows. The flagship now sits below the ring, with the gunship at the lower left" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys7-0879.jpg" alt="Before, close up from below with the gate behind: two blunt pale hulls with black box ends, an amber glowing panel between them, and a smaller box with an amber square face sticking out at the left" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys8-0879.jpg" alt="After, close up: a dark hull with blue edges that narrows to a point at the right, long gun barrels reaching forward past it, and a tower on top with rows of amber windows. A pale box with an amber square is further back at the left, in front of the gate" loading="lazy" />
+</div>
+
+> The red ship is too close to the emerging ship
+
+That is answered in the second frame: the flagship sits low and clear of the ring. The
+overseeing session checked all of this in rendered frames. I will see it in the
+preview.
+
+## Who are they
+
+> Show the bridge of the third people in the new ship but entirely in shadow to be
+> like who are they
+
+Version one was two figures in silhouette against a window, with the gate's blue disc
+behind. It was fine. Then I had an idea.
+
+> Maybe we need a little light showing the bottom of the new persons face but
+> obscuring most of it
+
+For the light, the worker moved the camera in front of the figures and the shot went
+almost completely black. Next came a flat blue panel behind them, which read as a blue
+screen, and the two figures merged into one tower. Then back to the window, and a
+light at energy 30 that made a bright white mass like a collar.
+
+<div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
+  <img src="/assets/images/blog/the-last-vector/day2-keys3-0810.jpg" alt="Version one: two black silhouettes with tall pointed headpieces and raised arms stand apart in front of a wide window filled by the gate's blue disc. Ships with orange engines pass at the right" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys5-0800.jpg" alt="The blue screen: a flat, even blue background. Two black figures with pointed hats overlap into one shape like a castle with two towers, and a small grey smudge of light sits where the taller one's face would be" loading="lazy" />
+  <img src="/assets/images/blog/the-last-vector/day2-keys8-0822.jpg" alt="The last version: back at the window, closer in, two black figures with raised arms against the blue disc. The nearer one has a faint grey smudge at the collar under a brimmed, pointed hat" loading="lazy" />
+</div>
+
+Those are version one, the blue screen and the last version. It ended as a dim smudge
+at the collar. By the worker's own account that is not a clean jaw line.
+
+## The frontend engineer
+
+Until 12:08 on day two, the film worker's system prompt said it was a "staff frontend
+engineer working in TypeScript, React and Astro". The harness picked the persona from
+the repository's stack.
+
+> Make sure the persona is blender on all the HoorayHarness workers
+
+Two harness fixes later, the prompt read "staff 3D artist".
+
+The other problem was pace. The worker closes about one item per step and a step takes
+2 to 7 minutes. The work loop stops and waits for a human after three "not finished"
+steps, so the overseeing session ran a small watcher that resumed it, more than nine
+rounds in the morning. By 12:50 the status log was at "step 60", much of it
+re-rendering single frames to prove shots it had already ticked.
+
+> Is it really going to take long? You said gpu render of frames are 2 seconds
+
+With the GPU free, 20 key frames took 44 seconds. The steps were the slow part. At
+12:50 the overseeing session dropped the proof demands: build, look at one frame per
+change, move on. After that each fix took 4 to 12 minutes.
+
+> Workloop crashing needing so many interventions is not acceptible. We'll fix that
+> after the renders
+
+## Where it stands
+
+> Lets add TO BE Continued at the end
+
+![White capital letters on a black frame: TO BE CONTINUED](/assets/images/blog/the-last-vector/day2-keys8-0940.jpg)
+
+The card fades in on black after the cut. The scene check passes 44,523 of 44,523
+rules, and this time the overseeing session looked at the frames as well.
+
+> Yes start the preview render after these fixes. Its really good
+
+The third preview started rendering at 14:43: 983 frames, 960x540, 24 samples. It was
+not finished when I wrote this.
+
+{/* TODO(preview 3): when /assets/videos/last-vector-preview3-540p.mp4 and its poster exist, uncomment the video below, replace the paragraph above with the draft sentence (add the measured render time if there is one), and fix "was still rendering when I wrote this" in the intro.
+
+Draft copy: Here is the third preview: 983 frames, 960x540 at 24 samples, with everything above in it.
+
+<video
+  controls
+  preload="none"
+  width="960"
+  height="540"
+  poster="/assets/images/blog/the-last-vector/poster-preview3.jpg"
+  style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
+>
+  <source src="/assets/videos/last-vector-preview3-540p.mp4" type="video/mp4" />
+</video>
+*/}
+
+The final render is 1080p at 64 samples. It has not started, and it waits for me. This
+is from day one and still stands.
+
+> Wait til i review the preview before you do the final render
+
+The day-one estimate was for 720 frames. The cut is longer now and the wide shots are
+slower, so I have no current number.
+
+{/* TODO(final render): replace the paragraph above with the measured result: how long the 1080p, 64 sample render actually took on the GPU, in how many calls, and the real seconds per frame. The day-one estimates ("well under an hour" on the GPU and "about seven hours" on the emulated CPU, both for 720 frames) were taken out of the prose when the post was split: do not bring them back as results. Rewrite this section and the quote's lead-in in the past tense once the preview has been reviewed and the final render is done. */}
+
+A retro on the harness and on the overseeing session comes after the renders.
+
+I asked for thirty seconds and a cliffhanger. I got 41, and the cliffhanger has a
+title card.
+
+There is no part five yet. The finished film will go at the top of
+[part one](/blog/the-last-vector).
