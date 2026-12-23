@@ -391,10 +391,8 @@ Higher is closer. For scale, two neighbouring frames of the animation are 30 dB 
 The harness needed a change as well. Its sandbox already had a GPU passthrough for one
 program, the browser in the Godot web tests. The change lets one Blender render call
 through the same door, switches the Cycles device on, and refuses instead of quietly
-falling back to the CPU. That change is on a branch with an open ticket. It is not a
-pull request yet.
-
-{/* TODO(final render): the GPU change had no pull request when this was written. If it has one by then, say so here and in the limits paragraph at the end. Do not add a PR number that has not been checked. */}
+falling back to the CPU. That change is an open pull request now, and the harness at
+home is already running it.
 
 Through the harness tool, behind the sandbox, on the GPU, a 24-frame 1080p test with
 its movie took 132 seconds for the whole call. That includes the scene check, the save
@@ -548,7 +546,7 @@ hour. That is an estimate. The final render has not started.
 {/* TODO(final render): replace the paragraph above with the measured result: how long the 1080p, 64 sample render actually took on the GPU, in how many calls, and the real seconds per frame. Do not publish the "well under an hour" or "about seven hours" estimates as results. Rewrite the first paragraph of this section and the quote's lead-in in the past tense once the three fixes are built and the preview has been reviewed. */}
 
 The honest limits. The film is not finished. The harness fixes are open pull requests
-and nothing is merged. The GPU change is a branch and not yet a pull request. The
+and nothing is merged. That includes the GPU change. The
 ships are procedural and plain, with flat materials and no textures. There is no
 sound.
 
