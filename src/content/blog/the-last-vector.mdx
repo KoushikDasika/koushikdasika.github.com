@@ -47,13 +47,17 @@ This is where it stands today.
 </video>
 */}
 
-That is a preview: 640x360 at 12 samples, rendered before the last round of fixes. The
-1080p version will replace it when it is done. Around the eight second mark a shock
+That is a preview: 640x360 at 12 samples, rendered before the last round of fixes and
+before I had watched it and sent notes. More on the notes below. The 1080p version
+will replace it when it is done. Around the eight second mark a shock
 ring looks like a solid tube, and the wreckage is blocky. Both are on the fix list.
 
 ## The story
 
-It's called The Last Vector. Thirty seconds, 24 frames a second, 720 frames.
+It's called The Last Vector. Thirty seconds, 24 frames a second, 720 frames. The
+stills here are from the same cut as the preview, the one from before my notes.
+
+{/* TODO(final render): the story is being re-cut (a pilot in the hero's cockpit, a villain and lackeys on the flagship's bridge, new colours for the two sides). Rewrite the shot descriptions in this section against the final film, and drop the sentence above about the cut before the notes once the stills are replaced. */}
 
 A lone gunship is close to the camera. The camera pulls back to show what it is up
 against: a 700 metre flagship and its escorts.
@@ -105,13 +109,15 @@ script is the model. Run it again and you get the same ship.
 Two of the three land a little under a million. I have decided not to file a ticket.
 
 The escort appears six times in the battle. Counting every copy, the scene has
-9,054,892 faces. Counting each mesh once, it's 3,065,214. Nothing in it is rigged. The
+9,054,892 faces. Counting each mesh once, it's 3,065,214. In this cut nothing is rigged. The
 whole animation is objects moving on keyframes.
 
 A two-million-triangle model is not something to send to your phone, so the ones below
 are reduced. Each was cut to a quarter of its triangles, its parts were merged by
 material, and it is flat-shaded. They are stand-ins. The full models are the `.blend`
-files underneath.
+files underneath. All of them are the ships as they were in the preview cut.
+
+{/* TODO(final render): the ships are being recoloured (enemy dark with red, hero pale with a blue stripe) and the hero gets a cockpit. If the ship scripts change, re-copy the three .blend files, regenerate the web GLBs and their posters, re-measure the triangle counts and file sizes here and in the table above, recheck the three alt texts, and drop the sentence above about the preview cut. */}
 
 <ModelViewer
   src="/assets/models/blog/last-vector/web/hero.glb"
@@ -258,11 +264,29 @@ In the morning I checked in.
 
 A fair question with a long answer.
 
-## What's left
+## Then a person watched it
 
 The preview at the top took 3,802 seconds over eight calls, about 63 minutes, which is
-what the resumable render was built for. One more round of fixes is going in: some
-shots where nothing moves, the shock ring and the wreckage.
+what the resumable render was built for. Then I watched it. Until then its
+frames had only been looked at by a model that already knew the plot. I was the first
+viewer who didn't.
+
+> Is hard to tell what's going on. Its not obvious who the hero ship is. A quick shot
+> of the good guy in the cockpit of the hero ship helps. And shot of the villain on the
+> big ship lookibg villainous with lackeys helps
+
+A film about one ship against many has a problem if you can't pick out the one ship.
+No check was ever going to catch that, and looking at single frames didn't either.
+
+So the film is being edited before the big render. The hero gets a helmeted pilot in
+its cockpit. The flagship gets a bridge, a masked villain and lackeys. The two sides
+get colours that tell them apart: the enemy dark with red, the hero pale with a blue
+stripe. It stays 30 seconds.
+
+## What's left
+
+Those edits, plus one more round of fixes: some shots where nothing moves, the shock
+ring and the wreckage.
 
 Then the real render. At 1080p and 64 samples a frame takes about 33 seconds. There
 are 720 of them.
@@ -271,6 +295,8 @@ are 720 of them.
 
 The honest limits. The film is not finished. The harness fixes are open pull requests
 and nothing is merged. The ships are procedural and plain, with flat materials and no
-textures. Nothing is rigged and there is no sound.
+textures. There is no sound.
+
+{/* TODO(final render): recheck the sentence about the ships' look, and the "in this cut nothing is rigged" line further up, against the final models and film. */}
 
 Next time I'll ask for a minute.
