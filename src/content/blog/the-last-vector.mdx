@@ -29,22 +29,22 @@ Then, in case there was any doubt about the number:
 
 > One million faces.
 
-This is the newest cut I can show you.
+This is the film, rendered at 1080p.
 
 <video
   controls
   preload="none"
-  width="960"
-  height="540"
-  poster="/assets/images/blog/the-last-vector/poster-preview6.jpg"
+  width="1920"
+  height="1080"
+  poster="/assets/images/blog/the-last-vector/poster-1080p.jpg"
   style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
 >
-  <source src="/assets/videos/last-vector-preview6-540p.mp4" type="video/mp4" />
+  <source src="/assets/videos/last-vector-1080p.mp4" type="video/mp4" />
 </video>
 
-That is the sixth preview: 1,057 frames, 44 seconds, 960x540 at 24 samples, with the
-day-two changes from parts four and five in it. The second preview is below it, so you
-can compare the two.
+That is 1,057 frames, 44 seconds, 1920x1080 at 64 samples, with the day-two changes
+from parts four and five in it. It rendered in 60 minutes. The second preview is below
+it, so you can compare the two.
 
 <video
   controls
@@ -57,17 +57,9 @@ can compare the two.
   <source src="/assets/videos/last-vector-preview2-540p.mp4" type="video/mp4" />
 </video>
 
-{/* TODO(final render): replace the second preview above with the finished film: src /assets/last-vector.mp4, poster /assets/images/blog/the-last-vector/poster.jpg, width 1920 height 1080, keep controls and preload="none". Then rewrite the paragraph below, which describes the second preview. Decide whether the second preview stays in the post lower down, the way the first one does in part three.
-
-<video controls preload="none" width="1920" height="1080" poster="/assets/images/blog/the-last-vector/poster.jpg" style={{ width: '100%', height: 'auto' }}>
-  <source src="/assets/last-vector.mp4" type="video/mp4" />
-</video>
-*/}
-
 {/* TODO(final render): each part has its own social card (image and imageAlt in the frontmatter), cut from the third preview's scene: chase, beam, pilot, gate. Regenerate all four from the final film and recheck each imageAlt. */}
 
-That is the second preview, at the same size and samples. Neither is the finished
-film. The 1080p version will replace them when it is done.
+That is the second preview: 720 frames, 960x540 at 24 samples.
 
 This used to be one long post. Then I sent this.
 
@@ -208,8 +200,9 @@ The answer so far is four days and counting, and very little of that was renderi
 
 ## The honest limits
 
-The film is not finished. The sixth preview is a 960x540 draft, and the 1080p render
-started on the evening of day two. The ships are procedural and plain, with flat materials and no textures. There is no sound.
+The 1080p render at the top is the first one. The ships are procedural and plain, with
+flat materials and no textures. There is no sound. A pass to make it look more real
+comes next.
 
 The harness fixes this film needed were open pull requests when this post first went
 up. They are merged now.
