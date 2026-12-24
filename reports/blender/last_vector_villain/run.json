@@ -1,0 +1,1177 @@
+{
+  "objects": [
+    {
+      "name": "villain_root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_pelvis",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_torso",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_head",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_hips",
+      "type": "MESH",
+      "dimensions": [
+        0.396,
+        0.2645,
+        0.2111
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 98,
+      "faces": 120,
+      "triangles": 192
+    },
+    {
+      "name": "villain_chest_body",
+      "type": "MESH",
+      "dimensions": [
+        0.444,
+        0.3036,
+        0.5888
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 146,
+      "faces": 168,
+      "triangles": 288
+    },
+    {
+      "name": "villain_neck",
+      "type": "MESH",
+      "dimensions": [
+        0.1248,
+        0.1242,
+        0.1778
+      ],
+      "materials": [
+        "villain_glove_black"
+      ],
+      "vertices": 50,
+      "faces": 72,
+      "triangles": 96
+    },
+    {
+      "name": "villain_belt",
+      "type": "MESH",
+      "dimensions": [
+        0.4128,
+        0.276,
+        0.0555
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 58,
+      "faces": 84,
+      "triangles": 112
+    },
+    {
+      "name": "villain_belt_buckle",
+      "type": "MESH",
+      "dimensions": [
+        0.096,
+        0.0288,
+        0.0667
+      ],
+      "materials": [
+        "villain_fittings"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_chest_plate",
+      "type": "MESH",
+      "dimensions": [
+        0.36,
+        0.0805,
+        0.2444
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_chest_trim",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.0184,
+        0.2444
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_chest_lower_plate",
+      "type": "MESH",
+      "dimensions": [
+        0.24,
+        0.0575,
+        0.1111
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_collar_blade_l",
+      "type": "MESH",
+      "dimensions": [
+        0.0869,
+        0.1725,
+        0.1889
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_collar_trim_l",
+      "type": "MESH",
+      "dimensions": [
+        0.0178,
+        0.1725,
+        0.023
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_collar_blade_r",
+      "type": "MESH",
+      "dimensions": [
+        0.0869,
+        0.1725,
+        0.1889
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_collar_trim_r",
+      "type": "MESH",
+      "dimensions": [
+        0.0178,
+        0.1725,
+        0.023
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_collar_back",
+      "type": "MESH",
+      "dimensions": [
+        0.24,
+        0.046,
+        0.2444
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_coat_back",
+      "type": "MESH",
+      "dimensions": [
+        0.6,
+        0.1046,
+        0.7777
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_coat_back_hem",
+      "type": "MESH",
+      "dimensions": [
+        0.6,
+        0.0414,
+        0.0555
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_coat_flap_l",
+      "type": "MESH",
+      "dimensions": [
+        0.27,
+        0.0686,
+        0.7333
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 74,
+      "faces": 90,
+      "triangles": 144
+    },
+    {
+      "name": "villain_coat_flap_hem_l",
+      "type": "MESH",
+      "dimensions": [
+        0.24,
+        0.0391,
+        0.0555
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_coat_flap_r",
+      "type": "MESH",
+      "dimensions": [
+        0.27,
+        0.0686,
+        0.7333
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 74,
+      "faces": 90,
+      "triangles": 144
+    },
+    {
+      "name": "villain_coat_flap_hem_r",
+      "type": "MESH",
+      "dimensions": [
+        0.24,
+        0.0391,
+        0.0555
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_cloak",
+      "type": "MESH",
+      "dimensions": [
+        0.816,
+        0.1702,
+        1.2221
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 98,
+      "faces": 120,
+      "triangles": 192
+    },
+    {
+      "name": "villain_helm",
+      "type": "MESH",
+      "dimensions": [
+        0.228,
+        0.253,
+        0.2666
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 226,
+      "faces": 256,
+      "triangles": 448
+    },
+    {
+      "name": "villain_helm_brow",
+      "type": "MESH",
+      "dimensions": [
+        0.204,
+        0.049,
+        0.0395
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_mask_slit",
+      "type": "MESH",
+      "dimensions": [
+        0.18,
+        0.0161,
+        0.0244
+      ],
+      "materials": [
+        "villain_mask_slit"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_mask_jaw",
+      "type": "MESH",
+      "dimensions": [
+        0.12,
+        0.0719,
+        0.0897
+      ],
+      "materials": [
+        "villain_fittings"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_crest",
+      "type": "MESH",
+      "dimensions": [
+        0.024,
+        0.2464,
+        0.1884
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 16,
+      "faces": 14,
+      "triangles": 28
+    },
+    {
+      "name": "villain_horn_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1512,
+        0.0414,
+        0.3152
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 16,
+      "faces": 14,
+      "triangles": 28
+    },
+    {
+      "name": "villain_horn_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1512,
+        0.0414,
+        0.3152
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 16,
+      "faces": 14,
+      "triangles": 28
+    },
+    {
+      "name": "villain_arm_l_up",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_arm_l_fore",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_hand_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_fingers_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_shoulder_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1488,
+        0.139,
+        0.1333
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 72,
+      "faces": 84,
+      "triangles": 140
+    },
+    {
+      "name": "villain_upper_arm_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1272,
+        0.1288,
+        0.3444
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_elbow_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1008,
+        0.0987,
+        0.0833
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "villain_forearm_l",
+      "type": "MESH",
+      "dimensions": [
+        0.0996,
+        0.0989,
+        0.3222
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_gauntlet_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1176,
+        0.1196,
+        0.2222
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_gauntlet_trim_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1248,
+        0.1265,
+        0.0178
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_pauldron_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1514,
+        0.1955,
+        0.1054
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_pauldron_upper_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1192,
+        0.161,
+        0.0754
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_pauldron_trim_l",
+      "type": "MESH",
+      "dimensions": [
+        0.0379,
+        0.1955,
+        0.045
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_palm_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1008,
+        0.0474,
+        0.1278
+      ],
+      "materials": [
+        "villain_glove_black"
+      ],
+      "vertices": 44,
+      "faces": 56,
+      "triangles": 84
+    },
+    {
+      "name": "villain_finger_block_l",
+      "type": "MESH",
+      "dimensions": [
+        0.096,
+        0.0429,
+        0.1
+      ],
+      "materials": [
+        "villain_glove_black"
+      ],
+      "vertices": 44,
+      "faces": 56,
+      "triangles": 84
+    },
+    {
+      "name": "villain_thumb_l",
+      "type": "MESH",
+      "dimensions": [
+        0.042,
+        0.0448,
+        0.1
+      ],
+      "materials": [
+        "villain_glove_black"
+      ],
+      "vertices": 26,
+      "faces": 32,
+      "triangles": 48
+    },
+    {
+      "name": "villain_arm_r_up",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_arm_r_fore",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_hand_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_fingers_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_shoulder_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1488,
+        0.139,
+        0.1333
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 72,
+      "faces": 84,
+      "triangles": 140
+    },
+    {
+      "name": "villain_upper_arm_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1272,
+        0.1288,
+        0.3444
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_elbow_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1008,
+        0.0987,
+        0.0833
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "villain_forearm_r",
+      "type": "MESH",
+      "dimensions": [
+        0.0996,
+        0.0989,
+        0.3222
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_gauntlet_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1176,
+        0.1196,
+        0.2222
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_gauntlet_trim_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1248,
+        0.1265,
+        0.0178
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_pauldron_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1514,
+        0.1955,
+        0.1054
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_pauldron_upper_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1192,
+        0.161,
+        0.0754
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_pauldron_trim_r",
+      "type": "MESH",
+      "dimensions": [
+        0.0379,
+        0.1955,
+        0.045
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_palm_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1008,
+        0.0474,
+        0.1278
+      ],
+      "materials": [
+        "villain_glove_black"
+      ],
+      "vertices": 44,
+      "faces": 56,
+      "triangles": 84
+    },
+    {
+      "name": "villain_finger_block_r",
+      "type": "MESH",
+      "dimensions": [
+        0.096,
+        0.0429,
+        0.1
+      ],
+      "materials": [
+        "villain_glove_black"
+      ],
+      "vertices": 44,
+      "faces": 56,
+      "triangles": 84
+    },
+    {
+      "name": "villain_thumb_r",
+      "type": "MESH",
+      "dimensions": [
+        0.042,
+        0.0448,
+        0.1
+      ],
+      "materials": [
+        "villain_glove_black"
+      ],
+      "vertices": 26,
+      "faces": 32,
+      "triangles": 48
+    },
+    {
+      "name": "villain_thigh_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_shin_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_foot_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_thigh_mesh_l",
+      "type": "MESH",
+      "dimensions": [
+        0.2352,
+        0.23,
+        0.5111
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_calf_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1488,
+        0.1633,
+        0.4333
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_knee_pad_l",
+      "type": "MESH",
+      "dimensions": [
+        0.12,
+        0.0575,
+        0.1333
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_boot_shaft_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1392,
+        0.1426,
+        0.25
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 62,
+      "faces": 80,
+      "triangles": 120
+    },
+    {
+      "name": "villain_boot_l",
+      "type": "MESH",
+      "dimensions": [
+        0.138,
+        0.3105,
+        0.1111
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_boot_trim_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1512,
+        0.1495,
+        0.02
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_thigh_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_shin_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_foot_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "villain_thigh_mesh_r",
+      "type": "MESH",
+      "dimensions": [
+        0.2352,
+        0.23,
+        0.5111
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_calf_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1488,
+        0.1633,
+        0.4333
+      ],
+      "materials": [
+        "villain_coat_black"
+      ],
+      "vertices": 82,
+      "faces": 100,
+      "triangles": 160
+    },
+    {
+      "name": "villain_knee_pad_r",
+      "type": "MESH",
+      "dimensions": [
+        0.12,
+        0.0575,
+        0.1333
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_boot_shaft_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1392,
+        0.1426,
+        0.25
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 62,
+      "faces": 80,
+      "triangles": 120
+    },
+    {
+      "name": "villain_boot_r",
+      "type": "MESH",
+      "dimensions": [
+        0.138,
+        0.3105,
+        0.1111
+      ],
+      "materials": [
+        "villain_armour_black"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_boot_trim_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1512,
+        0.1495,
+        0.02
+      ],
+      "materials": [
+        "villain_trim_red"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_chest_stud_0",
+      "type": "MESH",
+      "dimensions": [
+        0.024,
+        0.0138,
+        0.0222
+      ],
+      "materials": [
+        "villain_fittings"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_chest_stud_1",
+      "type": "MESH",
+      "dimensions": [
+        0.024,
+        0.0138,
+        0.0222
+      ],
+      "materials": [
+        "villain_fittings"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "villain_chest_stud_2",
+      "type": "MESH",
+      "dimensions": [
+        0.024,
+        0.0138,
+        0.0222
+      ],
+      "materials": [
+        "villain_fittings"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    }
+  ],
+  "actions": [],
+  "faces": 3718,
+  "triangles": 6356
+}

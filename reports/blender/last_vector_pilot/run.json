@@ -1,0 +1,1012 @@
+{
+  "objects": [
+    {
+      "name": "pilot_root",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_pelvis",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_torso",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_head",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_hips",
+      "type": "MESH",
+      "dimensions": [
+        0.33,
+        0.23,
+        0.19
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 66,
+      "faces": 80,
+      "triangles": 128
+    },
+    {
+      "name": "pilot_torso.001",
+      "type": "MESH",
+      "dimensions": [
+        0.37,
+        0.264,
+        0.53
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 98,
+      "faces": 112,
+      "triangles": 192
+    },
+    {
+      "name": "pilot_neck",
+      "type": "MESH",
+      "dimensions": [
+        0.104,
+        0.108,
+        0.16
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 34,
+      "faces": 48,
+      "triangles": 64
+    },
+    {
+      "name": "pilot_collar",
+      "type": "MESH",
+      "dimensions": [
+        0.196,
+        0.17,
+        0.085
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 50,
+      "faces": 64,
+      "triangles": 96
+    },
+    {
+      "name": "pilot_belt",
+      "type": "MESH",
+      "dimensions": [
+        0.344,
+        0.24,
+        0.05
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 42,
+      "faces": 60,
+      "triangles": 80
+    },
+    {
+      "name": "pilot_belt_buckle",
+      "type": "MESH",
+      "dimensions": [
+        0.07,
+        0.025,
+        0.05
+      ],
+      "materials": [
+        "pilot_fittings"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_chest_plate",
+      "type": "MESH",
+      "dimensions": [
+        0.28,
+        0.06,
+        0.2
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_chest_stripe",
+      "type": "MESH",
+      "dimensions": [
+        0.07,
+        0.02,
+        0.2
+      ],
+      "materials": [
+        "pilot_stripe_blue"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_chest_light",
+      "type": "MESH",
+      "dimensions": [
+        0.04,
+        0.012,
+        0.025
+      ],
+      "materials": [
+        "pilot_chest_light"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_harness_l",
+      "type": "MESH",
+      "dimensions": [
+        0.079,
+        0.0359,
+        0.3011
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 12,
+      "faces": 10,
+      "triangles": 20
+    },
+    {
+      "name": "pilot_harness_r",
+      "type": "MESH",
+      "dimensions": [
+        0.079,
+        0.0359,
+        0.3011
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 12,
+      "faces": 10,
+      "triangles": 20
+    },
+    {
+      "name": "pilot_helmet",
+      "type": "MESH",
+      "dimensions": [
+        0.19,
+        0.22,
+        0.24
+      ],
+      "materials": [
+        "pilot_helmet"
+      ],
+      "vertices": 142,
+      "faces": 160,
+      "triangles": 280
+    },
+    {
+      "name": "pilot_visor",
+      "type": "MESH",
+      "dimensions": [
+        0.164,
+        0.08,
+        0.11
+      ],
+      "materials": [
+        "pilot_visor_glass"
+      ],
+      "vertices": 102,
+      "faces": 120,
+      "triangles": 200
+    },
+    {
+      "name": "pilot_chin_guard",
+      "type": "MESH",
+      "dimensions": [
+        0.07,
+        0.04,
+        0.045
+      ],
+      "materials": [
+        "pilot_fittings"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_ear_pod_l",
+      "type": "MESH",
+      "dimensions": [
+        0.03,
+        0.07,
+        0.07
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_ear_pod_r",
+      "type": "MESH",
+      "dimensions": [
+        0.03,
+        0.07,
+        0.07
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_crown_stripe",
+      "type": "MESH",
+      "dimensions": [
+        0.044,
+        0.2385,
+        0.1226
+      ],
+      "materials": [
+        "pilot_stripe_blue"
+      ],
+      "vertices": 36,
+      "faces": 34,
+      "triangles": 68
+    },
+    {
+      "name": "pilot_helmet_vent_0",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.012,
+        0.006
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_helmet_vent_1",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.012,
+        0.006
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_helmet_vent_2",
+      "type": "MESH",
+      "dimensions": [
+        0.06,
+        0.012,
+        0.006
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_arm_l_up",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_arm_l_fore",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_hand_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_fingers_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_shoulder_l",
+      "type": "MESH",
+      "dimensions": [
+        0.124,
+        0.1209,
+        0.12
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 72,
+      "faces": 84,
+      "triangles": 140
+    },
+    {
+      "name": "pilot_upper_arm_l",
+      "type": "MESH",
+      "dimensions": [
+        0.106,
+        0.1092,
+        0.31
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_elbow_l",
+      "type": "MESH",
+      "dimensions": [
+        0.084,
+        0.0858,
+        0.075
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_forearm_l",
+      "type": "MESH",
+      "dimensions": [
+        0.083,
+        0.0838,
+        0.29
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_forearm_guard_l",
+      "type": "MESH",
+      "dimensions": [
+        0.092,
+        0.098,
+        0.17
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_shoulder_pad_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1022,
+        0.12,
+        0.0836
+      ],
+      "materials": [
+        "pilot_stripe_blue"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_palm_l",
+      "type": "MESH",
+      "dimensions": [
+        0.084,
+        0.042,
+        0.115
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 38,
+      "faces": 48,
+      "triangles": 72
+    },
+    {
+      "name": "pilot_finger_block_l",
+      "type": "MESH",
+      "dimensions": [
+        0.08,
+        0.038,
+        0.09
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 38,
+      "faces": 48,
+      "triangles": 72
+    },
+    {
+      "name": "pilot_thumb_l",
+      "type": "MESH",
+      "dimensions": [
+        0.035,
+        0.039,
+        0.09
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 26,
+      "faces": 32,
+      "triangles": 48
+    },
+    {
+      "name": "pilot_arm_stripe_l",
+      "type": "MESH",
+      "dimensions": [
+        0.114,
+        0.117,
+        0.07
+      ],
+      "materials": [
+        "pilot_stripe_blue"
+      ],
+      "vertices": 30,
+      "faces": 42,
+      "triangles": 56
+    },
+    {
+      "name": "pilot_arm_r_up",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_arm_r_fore",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_hand_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_fingers_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_shoulder_r",
+      "type": "MESH",
+      "dimensions": [
+        0.124,
+        0.1209,
+        0.12
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 72,
+      "faces": 84,
+      "triangles": 140
+    },
+    {
+      "name": "pilot_upper_arm_r",
+      "type": "MESH",
+      "dimensions": [
+        0.106,
+        0.1092,
+        0.31
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_elbow_r",
+      "type": "MESH",
+      "dimensions": [
+        0.084,
+        0.0858,
+        0.075
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_forearm_r",
+      "type": "MESH",
+      "dimensions": [
+        0.083,
+        0.0838,
+        0.29
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_forearm_guard_r",
+      "type": "MESH",
+      "dimensions": [
+        0.092,
+        0.098,
+        0.17
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_shoulder_pad_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1022,
+        0.12,
+        0.0836
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_palm_r",
+      "type": "MESH",
+      "dimensions": [
+        0.084,
+        0.042,
+        0.115
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 38,
+      "faces": 48,
+      "triangles": 72
+    },
+    {
+      "name": "pilot_finger_block_r",
+      "type": "MESH",
+      "dimensions": [
+        0.08,
+        0.038,
+        0.09
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 38,
+      "faces": 48,
+      "triangles": 72
+    },
+    {
+      "name": "pilot_thumb_r",
+      "type": "MESH",
+      "dimensions": [
+        0.035,
+        0.039,
+        0.09
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 26,
+      "faces": 32,
+      "triangles": 48
+    },
+    {
+      "name": "pilot_thigh_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_shin_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_foot_l",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_thigh_l.001",
+      "type": "MESH",
+      "dimensions": [
+        0.196,
+        0.195,
+        0.46
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_knee_l",
+      "type": "MESH",
+      "dimensions": [
+        0.12,
+        0.1209,
+        0.08
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_calf_l",
+      "type": "MESH",
+      "dimensions": [
+        0.124,
+        0.1386,
+        0.39
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_thigh_plate_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        0.04,
+        0.2
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_knee_pad_l",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        0.05,
+        0.11
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_boot_shaft_l",
+      "type": "MESH",
+      "dimensions": [
+        0.112,
+        0.117,
+        0.155
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 44,
+      "faces": 56,
+      "triangles": 84
+    },
+    {
+      "name": "pilot_boot_l",
+      "type": "MESH",
+      "dimensions": [
+        0.11,
+        0.27,
+        0.1
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_boot_toe_l",
+      "type": "MESH",
+      "dimensions": [
+        0.105,
+        0.08,
+        0.075
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_thigh_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_shin_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_foot_r",
+      "type": "EMPTY",
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": []
+    },
+    {
+      "name": "pilot_thigh_r.001",
+      "type": "MESH",
+      "dimensions": [
+        0.196,
+        0.195,
+        0.46
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_knee_r",
+      "type": "MESH",
+      "dimensions": [
+        0.12,
+        0.1209,
+        0.08
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_calf_r",
+      "type": "MESH",
+      "dimensions": [
+        0.124,
+        0.1386,
+        0.39
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 58,
+      "faces": 70,
+      "triangles": 112
+    },
+    {
+      "name": "pilot_thigh_plate_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        0.04,
+        0.2
+      ],
+      "materials": [
+        "pilot_suit_white"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_knee_pad_r",
+      "type": "MESH",
+      "dimensions": [
+        0.1,
+        0.05,
+        0.11
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_boot_shaft_r",
+      "type": "MESH",
+      "dimensions": [
+        0.112,
+        0.117,
+        0.155
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 44,
+      "faces": 56,
+      "triangles": 84
+    },
+    {
+      "name": "pilot_boot_r",
+      "type": "MESH",
+      "dimensions": [
+        0.11,
+        0.27,
+        0.1
+      ],
+      "materials": [
+        "pilot_boot_glove"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    },
+    {
+      "name": "pilot_boot_toe_r",
+      "type": "MESH",
+      "dimensions": [
+        0.105,
+        0.08,
+        0.075
+      ],
+      "materials": [
+        "pilot_suit_grey"
+      ],
+      "vertices": 32,
+      "faces": 30,
+      "triangles": 60
+    }
+  ],
+  "actions": [],
+  "faces": 2776,
+  "triangles": 4700
+}
