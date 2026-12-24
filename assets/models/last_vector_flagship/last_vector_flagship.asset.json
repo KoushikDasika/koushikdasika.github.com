@@ -1,0 +1,30 @@
+{
+  "animations": [],
+  "blender": "5.3.1",
+  "collision": "none",
+  "dimensions": {
+    "x": 170.6824,
+    "y": 211.857,
+    "z": 700.0
+  },
+  "materials": [
+    "flagship_brushed_metal",
+    "flagship_ceramic_armor",
+    "flagship_ceramic_dark",
+    "flagship_ceramic_light",
+    "flagship_engine_emissive",
+    "flagship_engine_glow",
+    "flagship_engine_mid",
+    "flagship_heat_darkened",
+    "flagship_weapon_red"
+  ],
+  "name": "last_vector_flagship",
+  "previews": [
+    "reports/blender/last_vector_flagship/turntable.png"
+  ],
+  "source": "last_vector_flagship.py",
+  "source_sha256": "42e9d07a5136bcf48c10e74e69e05740583aaeb8e1777126741d6ccd8b9a5344",
+  "triangles": 1991604,
+  "units": "m",
+  "up": "+Y"
+}

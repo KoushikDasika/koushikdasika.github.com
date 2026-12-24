@@ -1,0 +1,6247 @@
+{
+  "objects": [
+    {
+      "name": "flagship_heat_darkened_000",
+      "type": "MESH",
+      "dimensions": [
+        89.7317,
+        46.2535,
+        49.9537
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 282,
+      "faces": 280,
+      "triangles": 560
+    },
+    {
+      "name": "flagship_heat_darkened_001",
+      "type": "MESH",
+      "dimensions": [
+        56.4292,
+        120.259,
+        9.2507
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 250,
+      "faces": 248,
+      "triangles": 496
+    },
+    {
+      "name": "flagship_heat_darkened_002",
+      "type": "MESH",
+      "dimensions": [
+        55.9006,
+        120.259,
+        61.6096
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 408,
+      "faces": 406,
+      "triangles": 812
+    },
+    {
+      "name": "flagship_heat_darkened_003",
+      "type": "MESH",
+      "dimensions": [
+        55.9006,
+        120.259,
+        61.6096
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 408,
+      "faces": 406,
+      "triangles": 812
+    },
+    {
+      "name": "flagship_heat_darkened_004",
+      "type": "MESH",
+      "dimensions": [
+        56.4292,
+        111.0083,
+        9.2507
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 218,
+      "faces": 216,
+      "triangles": 432
+    },
+    {
+      "name": "flagship_heat_darkened_005",
+      "type": "MESH",
+      "dimensions": [
+        55.5753,
+        111.0083,
+        69.3802
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 434,
+      "faces": 432,
+      "triangles": 864
+    },
+    {
+      "name": "flagship_heat_darkened_006",
+      "type": "MESH",
+      "dimensions": [
+        55.5753,
+        111.0083,
+        69.3802
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 434,
+      "faces": 432,
+      "triangles": 864
+    },
+    {
+      "name": "flagship_heat_darkened_007",
+      "type": "MESH",
+      "dimensions": [
+        56.4292,
+        138.7604,
+        9.2507
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 282,
+      "faces": 280,
+      "triangles": 560
+    },
+    {
+      "name": "flagship_heat_darkened_008",
+      "type": "MESH",
+      "dimensions": [
+        55.5753,
+        138.7604,
+        69.3802
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 546,
+      "faces": 544,
+      "triangles": 1088
+    },
+    {
+      "name": "flagship_heat_darkened_009",
+      "type": "MESH",
+      "dimensions": [
+        55.5753,
+        138.7604,
+        69.3802
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 546,
+      "faces": 544,
+      "triangles": 1088
+    },
+    {
+      "name": "flagship_heat_darkened_010",
+      "type": "MESH",
+      "dimensions": [
+        56.4292,
+        166.5125,
+        9.2507
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 330,
+      "faces": 328,
+      "triangles": 656
+    },
+    {
+      "name": "flagship_heat_darkened_011",
+      "type": "MESH",
+      "dimensions": [
+        53.4406,
+        166.5125,
+        68.5392
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 630,
+      "faces": 628,
+      "triangles": 1256
+    },
+    {
+      "name": "flagship_heat_darkened_012",
+      "type": "MESH",
+      "dimensions": [
+        53.4406,
+        166.5125,
+        68.5392
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 630,
+      "faces": 628,
+      "triangles": 1256
+    },
+    {
+      "name": "flagship_ceramic_armor_013",
+      "type": "MESH",
+      "dimensions": [
+        44.817,
+        45.6059,
+        10.9248
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 2764,
+      "faces": 2762,
+      "triangles": 5524
+    },
+    {
+      "name": "flagship_ceramic_armor_014",
+      "type": "MESH",
+      "dimensions": [
+        23.2613,
+        28.1354,
+        8.4928
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1096,
+      "faces": 1094,
+      "triangles": 2188
+    },
+    {
+      "name": "flagship_ceramic_armor_015",
+      "type": "MESH",
+      "dimensions": [
+        11.1321,
+        9.6869,
+        2.1541
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 190,
+      "faces": 188,
+      "triangles": 376
+    },
+    {
+      "name": "flagship_ceramic_dark_016",
+      "type": "MESH",
+      "dimensions": [
+        17.2345,
+        36.5446,
+        8.3332
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1168,
+      "faces": 1166,
+      "triangles": 2332
+    },
+    {
+      "name": "flagship_ceramic_light_017",
+      "type": "MESH",
+      "dimensions": [
+        20.6988,
+        53.4517,
+        8.3331
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1758,
+      "faces": 1756,
+      "triangles": 3512
+    },
+    {
+      "name": "flagship_ceramic_armor_018",
+      "type": "MESH",
+      "dimensions": [
+        23.5155,
+        43.1664,
+        7.6453
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1608,
+      "faces": 1606,
+      "triangles": 3212
+    },
+    {
+      "name": "flagship_ceramic_armor_019",
+      "type": "MESH",
+      "dimensions": [
+        12.5428,
+        8.8602,
+        1.4353
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 210,
+      "faces": 208,
+      "triangles": 416
+    },
+    {
+      "name": "flagship_ceramic_armor_020",
+      "type": "MESH",
+      "dimensions": [
+        24.2131,
+        26.7496,
+        6.689
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1102,
+      "faces": 1100,
+      "triangles": 2200
+    },
+    {
+      "name": "flagship_ceramic_dark_021",
+      "type": "MESH",
+      "dimensions": [
+        24.2164,
+        32.5283,
+        7.0065
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1286,
+      "faces": 1284,
+      "triangles": 2568
+    },
+    {
+      "name": "flagship_ceramic_armor_022",
+      "type": "MESH",
+      "dimensions": [
+        23.9867,
+        51.5954,
+        5.6408
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1884,
+      "faces": 1882,
+      "triangles": 3764
+    },
+    {
+      "name": "flagship_ceramic_armor_023",
+      "type": "MESH",
+      "dimensions": [
+        23.6251,
+        45.6178,
+        5.6906
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1700,
+      "faces": 1698,
+      "triangles": 3396
+    },
+    {
+      "name": "flagship_ceramic_dark_024",
+      "type": "MESH",
+      "dimensions": [
+        23.3048,
+        38.5547,
+        5.668
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1470,
+      "faces": 1468,
+      "triangles": 2936
+    },
+    {
+      "name": "flagship_brushed_metal_025",
+      "type": "MESH",
+      "dimensions": [
+        14.0122,
+        14.565,
+        7.4992
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 3046,
+      "faces": 3044,
+      "triangles": 6088
+    },
+    {
+      "name": "flagship_heat_darkened_026",
+      "type": "MESH",
+      "dimensions": [
+        2.3834,
+        19.9772,
+        2.363
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1258,
+      "faces": 1256,
+      "triangles": 2512
+    },
+    {
+      "name": "flagship_heat_darkened_027",
+      "type": "MESH",
+      "dimensions": [
+        2.436,
+        20.2124,
+        2.4849
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1298,
+      "faces": 1296,
+      "triangles": 2592
+    },
+    {
+      "name": "flagship_ceramic_armor_028",
+      "type": "MESH",
+      "dimensions": [
+        23.0334,
+        46.4481,
+        5.6933
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1700,
+      "faces": 1698,
+      "triangles": 3396
+    },
+    {
+      "name": "flagship_ceramic_armor_029",
+      "type": "MESH",
+      "dimensions": [
+        22.6858,
+        41.646,
+        5.674
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1492,
+      "faces": 1490,
+      "triangles": 2980
+    },
+    {
+      "name": "flagship_ceramic_armor_030",
+      "type": "MESH",
+      "dimensions": [
+        20.4171,
+        48.3162,
+        5.6997
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1632,
+      "faces": 1630,
+      "triangles": 3260
+    },
+    {
+      "name": "flagship_ceramic_light_031",
+      "type": "MESH",
+      "dimensions": [
+        17.3662,
+        35.3679,
+        5.6573
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1130,
+      "faces": 1128,
+      "triangles": 2256
+    },
+    {
+      "name": "flagship_ceramic_armor_032",
+      "type": "MESH",
+      "dimensions": [
+        9.3174,
+        11.646,
+        0.9016
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 190,
+      "faces": 188,
+      "triangles": 376
+    },
+    {
+      "name": "flagship_ceramic_dark_033",
+      "type": "MESH",
+      "dimensions": [
+        25.1937,
+        42.1372,
+        22.5697
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1422,
+      "faces": 1420,
+      "triangles": 2840
+    },
+    {
+      "name": "flagship_ceramic_armor_034",
+      "type": "MESH",
+      "dimensions": [
+        28.0512,
+        46.9496,
+        22.2859
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1824,
+      "faces": 1822,
+      "triangles": 3644
+    },
+    {
+      "name": "flagship_ceramic_dark_035",
+      "type": "MESH",
+      "dimensions": [
+        29.015,
+        27.5183,
+        20.9252
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1252,
+      "faces": 1250,
+      "triangles": 2500
+    },
+    {
+      "name": "flagship_ceramic_dark_036",
+      "type": "MESH",
+      "dimensions": [
+        29.8093,
+        45.0736,
+        22.1552
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1876,
+      "faces": 1874,
+      "triangles": 3748
+    },
+    {
+      "name": "flagship_ceramic_armor_037",
+      "type": "MESH",
+      "dimensions": [
+        28.9375,
+        30.579,
+        21.0739
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1408,
+      "faces": 1406,
+      "triangles": 2812
+    },
+    {
+      "name": "flagship_ceramic_light_038",
+      "type": "MESH",
+      "dimensions": [
+        28.8034,
+        49.3759,
+        19.3596
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 2032,
+      "faces": 2030,
+      "triangles": 4060
+    },
+    {
+      "name": "flagship_ceramic_light_039",
+      "type": "MESH",
+      "dimensions": [
+        28.4071,
+        53.2713,
+        19.3829
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 2188,
+      "faces": 2186,
+      "triangles": 4372
+    },
+    {
+      "name": "flagship_ceramic_armor_040",
+      "type": "MESH",
+      "dimensions": [
+        27.8076,
+        32.575,
+        19.2572
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1460,
+      "faces": 1458,
+      "triangles": 2916
+    },
+    {
+      "name": "flagship_ceramic_dark_041",
+      "type": "MESH",
+      "dimensions": [
+        27.5067,
+        29.7286,
+        19.2398
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1302,
+      "faces": 1300,
+      "triangles": 2600
+    },
+    {
+      "name": "flagship_ceramic_armor_042",
+      "type": "MESH",
+      "dimensions": [
+        28.6655,
+        40.9829,
+        19.3071
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1702,
+      "faces": 1700,
+      "triangles": 3400
+    },
+    {
+      "name": "flagship_brushed_metal_043",
+      "type": "MESH",
+      "dimensions": [
+        29.4529,
+        48.9948,
+        12.4635
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 10900,
+      "faces": 10898,
+      "triangles": 21796
+    },
+    {
+      "name": "flagship_heat_darkened_044",
+      "type": "MESH",
+      "dimensions": [
+        25.0398,
+        1.8501,
+        2.3216
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 338,
+      "faces": 336,
+      "triangles": 672
+    },
+    {
+      "name": "flagship_heat_darkened_045",
+      "type": "MESH",
+      "dimensions": [
+        21.6005,
+        1.8501,
+        2.3216
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 306,
+      "faces": 304,
+      "triangles": 608
+    },
+    {
+      "name": "flagship_ceramic_armor_046",
+      "type": "MESH",
+      "dimensions": [
+        24.1409,
+        46.5625,
+        19.3472
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1548,
+      "faces": 1546,
+      "triangles": 3092
+    },
+    {
+      "name": "flagship_ceramic_dark_047",
+      "type": "MESH",
+      "dimensions": [
+        19.6225,
+        31.5614,
+        15.5194
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 454,
+      "faces": 452,
+      "triangles": 904
+    },
+    {
+      "name": "flagship_ceramic_dark_048",
+      "type": "MESH",
+      "dimensions": [
+        23.5704,
+        44.8497,
+        17.3798
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 698,
+      "faces": 696,
+      "triangles": 1392
+    },
+    {
+      "name": "flagship_ceramic_dark_049",
+      "type": "MESH",
+      "dimensions": [
+        12.9683,
+        38.2836,
+        16.4676
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 722,
+      "faces": 720,
+      "triangles": 1440
+    },
+    {
+      "name": "flagship_ceramic_dark_050",
+      "type": "MESH",
+      "dimensions": [
+        7.8646,
+        33.6831,
+        18.8707
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 744,
+      "faces": 742,
+      "triangles": 1484
+    },
+    {
+      "name": "flagship_ceramic_armor_051",
+      "type": "MESH",
+      "dimensions": [
+        9.4582,
+        44.8385,
+        22.0547
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1082,
+      "faces": 1080,
+      "triangles": 2160
+    },
+    {
+      "name": "flagship_ceramic_light_052",
+      "type": "MESH",
+      "dimensions": [
+        6.3439,
+        45.6707,
+        25.297
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1248,
+      "faces": 1246,
+      "triangles": 2492
+    },
+    {
+      "name": "flagship_ceramic_armor_053",
+      "type": "MESH",
+      "dimensions": [
+        3.6504,
+        38.8482,
+        27.7253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1170,
+      "faces": 1168,
+      "triangles": 2336
+    },
+    {
+      "name": "flagship_ceramic_armor_054",
+      "type": "MESH",
+      "dimensions": [
+        3.637,
+        37.9777,
+        27.7213
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1170,
+      "faces": 1168,
+      "triangles": 2336
+    },
+    {
+      "name": "flagship_ceramic_dark_055",
+      "type": "MESH",
+      "dimensions": [
+        3.6987,
+        41.9854,
+        27.4873
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1254,
+      "faces": 1252,
+      "triangles": 2504
+    },
+    {
+      "name": "flagship_ceramic_armor_056",
+      "type": "MESH",
+      "dimensions": [
+        3.6152,
+        36.5611,
+        27.2289
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1074,
+      "faces": 1072,
+      "triangles": 2144
+    },
+    {
+      "name": "flagship_ceramic_armor_057",
+      "type": "MESH",
+      "dimensions": [
+        3.5934,
+        35.1431,
+        27.0034
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1034,
+      "faces": 1032,
+      "triangles": 2064
+    },
+    {
+      "name": "flagship_ceramic_armor_058",
+      "type": "MESH",
+      "dimensions": [
+        7.2713,
+        53.2992,
+        26.7865
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1514,
+      "faces": 1512,
+      "triangles": 3024
+    },
+    {
+      "name": "flagship_ceramic_dark_059",
+      "type": "MESH",
+      "dimensions": [
+        8.345,
+        38.2222,
+        26.4595
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1114,
+      "faces": 1112,
+      "triangles": 2224
+    },
+    {
+      "name": "flagship_ceramic_dark_060",
+      "type": "MESH",
+      "dimensions": [
+        10.3641,
+        52.8042,
+        26.2239
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1514,
+      "faces": 1512,
+      "triangles": 3024
+    },
+    {
+      "name": "flagship_ceramic_armor_061",
+      "type": "MESH",
+      "dimensions": [
+        29.0319,
+        51.6184,
+        32.2488
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1770,
+      "faces": 1768,
+      "triangles": 3536
+    },
+    {
+      "name": "flagship_ceramic_armor_062",
+      "type": "MESH",
+      "dimensions": [
+        21.5543,
+        43.689,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1594,
+      "faces": 1592,
+      "triangles": 3184
+    },
+    {
+      "name": "flagship_ceramic_dark_063",
+      "type": "MESH",
+      "dimensions": [
+        7.7728,
+        33.0404,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1194,
+      "faces": 1192,
+      "triangles": 2384
+    },
+    {
+      "name": "flagship_ceramic_armor_064",
+      "type": "MESH",
+      "dimensions": [
+        6.738,
+        25.7967,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 944,
+      "faces": 942,
+      "triangles": 1884
+    },
+    {
+      "name": "flagship_ceramic_armor_065",
+      "type": "MESH",
+      "dimensions": [
+        9.0078,
+        41.6856,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1494,
+      "faces": 1492,
+      "triangles": 2984
+    },
+    {
+      "name": "flagship_ceramic_armor_066",
+      "type": "MESH",
+      "dimensions": [
+        6.1653,
+        30.395,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1144,
+      "faces": 1142,
+      "triangles": 2284
+    },
+    {
+      "name": "flagship_ceramic_armor_067",
+      "type": "MESH",
+      "dimensions": [
+        3.8628,
+        52.6533,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1894,
+      "faces": 1892,
+      "triangles": 3784
+    },
+    {
+      "name": "flagship_ceramic_dark_068",
+      "type": "MESH",
+      "dimensions": [
+        3.631,
+        37.585,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1344,
+      "faces": 1342,
+      "triangles": 2684
+    },
+    {
+      "name": "flagship_ceramic_armor_069",
+      "type": "MESH",
+      "dimensions": [
+        3.5926,
+        35.0939,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1294,
+      "faces": 1292,
+      "triangles": 2584
+    },
+    {
+      "name": "flagship_ceramic_light_070",
+      "type": "MESH",
+      "dimensions": [
+        3.7301,
+        44.0281,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1594,
+      "faces": 1592,
+      "triangles": 3184
+    },
+    {
+      "name": "flagship_ceramic_light_071",
+      "type": "MESH",
+      "dimensions": [
+        3.6906,
+        41.4612,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1494,
+      "faces": 1492,
+      "triangles": 2984
+    },
+    {
+      "name": "flagship_ceramic_armor_072",
+      "type": "MESH",
+      "dimensions": [
+        5.0859,
+        30.7208,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1144,
+      "faces": 1142,
+      "triangles": 2284
+    },
+    {
+      "name": "flagship_ceramic_light_073",
+      "type": "MESH",
+      "dimensions": [
+        10.4855,
+        53.6813,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1894,
+      "faces": 1892,
+      "triangles": 3784
+    },
+    {
+      "name": "flagship_ceramic_armor_074",
+      "type": "MESH",
+      "dimensions": [
+        10.2914,
+        52.2793,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1844,
+      "faces": 1842,
+      "triangles": 3684
+    },
+    {
+      "name": "flagship_ceramic_armor_075",
+      "type": "MESH",
+      "dimensions": [
+        36.1258,
+        36.5854,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 2000,
+      "faces": 1998,
+      "triangles": 3996
+    },
+    {
+      "name": "flagship_ceramic_armor_076",
+      "type": "MESH",
+      "dimensions": [
+        54.0355,
+        39.1312,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 2856,
+      "faces": 2854,
+      "triangles": 5708
+    },
+    {
+      "name": "flagship_ceramic_armor_077",
+      "type": "MESH",
+      "dimensions": [
+        64.3755,
+        37.3126,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 3216,
+      "faces": 3214,
+      "triangles": 6428
+    },
+    {
+      "name": "flagship_ceramic_light_078",
+      "type": "MESH",
+      "dimensions": [
+        70.0866,
+        38.9509,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3516,
+      "faces": 3514,
+      "triangles": 7028
+    },
+    {
+      "name": "flagship_ceramic_armor_079",
+      "type": "MESH",
+      "dimensions": [
+        77.6314,
+        52.1659,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 4908,
+      "faces": 4906,
+      "triangles": 9812
+    },
+    {
+      "name": "flagship_ceramic_light_080",
+      "type": "MESH",
+      "dimensions": [
+        79.2554,
+        51.0166,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 4954,
+      "faces": 4952,
+      "triangles": 9904
+    },
+    {
+      "name": "flagship_ceramic_armor_081",
+      "type": "MESH",
+      "dimensions": [
+        79.2517,
+        29.2023,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 3246,
+      "faces": 3244,
+      "triangles": 6488
+    },
+    {
+      "name": "flagship_ceramic_dark_082",
+      "type": "MESH",
+      "dimensions": [
+        78.7925,
+        39.4804,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 4032,
+      "faces": 4030,
+      "triangles": 8060
+    },
+    {
+      "name": "flagship_ceramic_armor_083",
+      "type": "MESH",
+      "dimensions": [
+        78.1751,
+        41.6549,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 4152,
+      "faces": 4150,
+      "triangles": 8300
+    },
+    {
+      "name": "flagship_ceramic_light_084",
+      "type": "MESH",
+      "dimensions": [
+        77.5243,
+        31.9943,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3374,
+      "faces": 3372,
+      "triangles": 6744
+    },
+    {
+      "name": "flagship_ceramic_dark_085",
+      "type": "MESH",
+      "dimensions": [
+        77.0221,
+        50.4716,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 4790,
+      "faces": 4788,
+      "triangles": 9576
+    },
+    {
+      "name": "flagship_ceramic_dark_086",
+      "type": "MESH",
+      "dimensions": [
+        76.1904,
+        35.6799,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 3610,
+      "faces": 3608,
+      "triangles": 7216
+    },
+    {
+      "name": "flagship_ceramic_light_087",
+      "type": "MESH",
+      "dimensions": [
+        72.0259,
+        41.0066,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3872,
+      "faces": 3870,
+      "triangles": 7740
+    },
+    {
+      "name": "flagship_ceramic_light_088",
+      "type": "MESH",
+      "dimensions": [
+        66.2584,
+        49.0755,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 4112,
+      "faces": 4110,
+      "triangles": 8220
+    },
+    {
+      "name": "flagship_ceramic_light_089",
+      "type": "MESH",
+      "dimensions": [
+        14.3678,
+        48.6962,
+        19.097
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 2064,
+      "faces": 2062,
+      "triangles": 4124
+    },
+    {
+      "name": "flagship_ceramic_dark_090",
+      "type": "MESH",
+      "dimensions": [
+        15.9174,
+        33.8447,
+        18.0901
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1640,
+      "faces": 1638,
+      "triangles": 3276
+    },
+    {
+      "name": "flagship_ceramic_light_091",
+      "type": "MESH",
+      "dimensions": [
+        8.896,
+        9.6201,
+        1.4885
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 170,
+      "faces": 168,
+      "triangles": 336
+    },
+    {
+      "name": "flagship_ceramic_armor_092",
+      "type": "MESH",
+      "dimensions": [
+        15.9302,
+        41.4242,
+        18.5928
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1900,
+      "faces": 1898,
+      "triangles": 3796
+    },
+    {
+      "name": "flagship_ceramic_armor_093",
+      "type": "MESH",
+      "dimensions": [
+        9.0407,
+        14.5672,
+        1.8348
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 230,
+      "faces": 228,
+      "triangles": 456
+    },
+    {
+      "name": "flagship_ceramic_armor_094",
+      "type": "MESH",
+      "dimensions": [
+        15.6389,
+        30.029,
+        16.4928
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1484,
+      "faces": 1482,
+      "triangles": 2964
+    },
+    {
+      "name": "flagship_ceramic_dark_095",
+      "type": "MESH",
+      "dimensions": [
+        8.9022,
+        13.0938,
+        0.9104
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 210,
+      "faces": 208,
+      "triangles": 416
+    },
+    {
+      "name": "flagship_ceramic_dark_096",
+      "type": "MESH",
+      "dimensions": [
+        15.4266,
+        27.1782,
+        16.5458
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1314,
+      "faces": 1312,
+      "triangles": 2624
+    },
+    {
+      "name": "flagship_heat_darkened_097",
+      "type": "MESH",
+      "dimensions": [
+        10.641,
+        16.9194,
+        3.6862
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1180,
+      "faces": 1178,
+      "triangles": 2356
+    },
+    {
+      "name": "flagship_ceramic_armor_098",
+      "type": "MESH",
+      "dimensions": [
+        15.2339,
+        49.511,
+        16.621
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 2064,
+      "faces": 2062,
+      "triangles": 4124
+    },
+    {
+      "name": "flagship_ceramic_armor_099",
+      "type": "MESH",
+      "dimensions": [
+        14.8867,
+        48.236,
+        16.6168
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 2064,
+      "faces": 2062,
+      "triangles": 4124
+    },
+    {
+      "name": "flagship_ceramic_armor_100",
+      "type": "MESH",
+      "dimensions": [
+        14.54,
+        45.2803,
+        16.607
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1964,
+      "faces": 1962,
+      "triangles": 3924
+    },
+    {
+      "name": "flagship_heat_darkened_101",
+      "type": "MESH",
+      "dimensions": [
+        10.3651,
+        14.9752,
+        3.5531
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1082,
+      "faces": 1080,
+      "triangles": 2160
+    },
+    {
+      "name": "flagship_ceramic_dark_102",
+      "type": "MESH",
+      "dimensions": [
+        13.364,
+        30.7496,
+        16.5503
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1392,
+      "faces": 1390,
+      "triangles": 2780
+    },
+    {
+      "name": "flagship_ceramic_light_103",
+      "type": "MESH",
+      "dimensions": [
+        3.0716,
+        55.2141,
+        17.741
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 852,
+      "faces": 850,
+      "triangles": 1700
+    },
+    {
+      "name": "flagship_ceramic_light_104",
+      "type": "MESH",
+      "dimensions": [
+        3.1036,
+        40.5859,
+        14.6525
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 632,
+      "faces": 630,
+      "triangles": 1260
+    },
+    {
+      "name": "flagship_ceramic_light_105",
+      "type": "MESH",
+      "dimensions": [
+        1.2736,
+        10.2386,
+        0.8946
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 50,
+      "faces": 48,
+      "triangles": 96
+    },
+    {
+      "name": "flagship_ceramic_light_106",
+      "type": "MESH",
+      "dimensions": [
+        3.3093,
+        29.066,
+        14.5224
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 478,
+      "faces": 476,
+      "triangles": 952
+    },
+    {
+      "name": "flagship_ceramic_light_107",
+      "type": "MESH",
+      "dimensions": [
+        1.4086,
+        9.9906,
+        0.8931
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 42,
+      "faces": 40,
+      "triangles": 80
+    },
+    {
+      "name": "flagship_ceramic_armor_108",
+      "type": "MESH",
+      "dimensions": [
+        3.575,
+        37.7273,
+        14.5511
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 588,
+      "faces": 586,
+      "triangles": 1172
+    },
+    {
+      "name": "flagship_ceramic_armor_109",
+      "type": "MESH",
+      "dimensions": [
+        3.89,
+        44.851,
+        14.5147
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 776,
+      "faces": 774,
+      "triangles": 1548
+    },
+    {
+      "name": "flagship_ceramic_light_110",
+      "type": "MESH",
+      "dimensions": [
+        4.0965,
+        29.1886,
+        14.4618
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 536,
+      "faces": 534,
+      "triangles": 1068
+    },
+    {
+      "name": "flagship_brushed_metal_111",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.6373
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_112",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.6065
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_113",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.5756
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_114",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.5448
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_115",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.5139
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_116",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.4831
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_117",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.4523
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_118",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.4214
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_119",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.3906
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_120",
+      "type": "MESH",
+      "dimensions": [
+        6.5979,
+        1.2951,
+        42.3598
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_121",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.3289
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_122",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2981
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_123",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2673
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_124",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2364
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_125",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2056
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_126",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.1748
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_127",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.1439
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_128",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.1131
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_129",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.0822
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_130",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.0514
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_131",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.0206
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_132",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.9897
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_133",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.9589
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_134",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.9281
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_135",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8972
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_136",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8664
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_137",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8356
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_138",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8047
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_139",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.7739
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_140",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.7431
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_141",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.7122
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_142",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.6814
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_143",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.6505
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_144",
+      "type": "MESH",
+      "dimensions": [
+        6.4755,
+        1.2951,
+        41.6281
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_ceramic_light_145",
+      "type": "MESH",
+      "dimensions": [
+        44.8171,
+        45.6059,
+        10.9248
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 2764,
+      "faces": 2762,
+      "triangles": 5524
+    },
+    {
+      "name": "flagship_brushed_metal_146",
+      "type": "MESH",
+      "dimensions": [
+        25.1139,
+        53.5411,
+        18.7144
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 10714,
+      "faces": 10712,
+      "triangles": 21424
+    },
+    {
+      "name": "flagship_heat_darkened_147",
+      "type": "MESH",
+      "dimensions": [
+        22.9796,
+        1.8501,
+        2.5204
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 306,
+      "faces": 304,
+      "triangles": 608
+    },
+    {
+      "name": "flagship_heat_darkened_148",
+      "type": "MESH",
+      "dimensions": [
+        16.3453,
+        1.8501,
+        2.4163
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 242,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "flagship_ceramic_light_149",
+      "type": "MESH",
+      "dimensions": [
+        19.2749,
+        45.2014,
+        7.775
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1472,
+      "faces": 1470,
+      "triangles": 2940
+    },
+    {
+      "name": "flagship_ceramic_light_150",
+      "type": "MESH",
+      "dimensions": [
+        22.0914,
+        43.1643,
+        7.6436
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1536,
+      "faces": 1534,
+      "triangles": 3068
+    },
+    {
+      "name": "flagship_ceramic_armor_151",
+      "type": "MESH",
+      "dimensions": [
+        24.2488,
+        41.9841,
+        7.571
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1562,
+      "faces": 1560,
+      "triangles": 3120
+    },
+    {
+      "name": "flagship_ceramic_armor_152",
+      "type": "MESH",
+      "dimensions": [
+        24.2643,
+        46.6261,
+        7.8661
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1746,
+      "faces": 1744,
+      "triangles": 3488
+    },
+    {
+      "name": "flagship_ceramic_armor_153",
+      "type": "MESH",
+      "dimensions": [
+        23.937,
+        47.0243,
+        5.6954
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1746,
+      "faces": 1744,
+      "triangles": 3488
+    },
+    {
+      "name": "flagship_ceramic_dark_154",
+      "type": "MESH",
+      "dimensions": [
+        23.607,
+        35.2817,
+        5.657
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1378,
+      "faces": 1376,
+      "triangles": 2752
+    },
+    {
+      "name": "flagship_heat_darkened_155",
+      "type": "MESH",
+      "dimensions": [
+        14.9478,
+        17.9857,
+        3.4068
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1794,
+      "faces": 1792,
+      "triangles": 3584
+    },
+    {
+      "name": "flagship_ceramic_dark_156",
+      "type": "MESH",
+      "dimensions": [
+        23.3583,
+        46.9885,
+        5.6953
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1746,
+      "faces": 1744,
+      "triangles": 3488
+    },
+    {
+      "name": "flagship_brushed_metal_157",
+      "type": "MESH",
+      "dimensions": [
+        14.0053,
+        14.5405,
+        7.5533
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 3118,
+      "faces": 3116,
+      "triangles": 6232
+    },
+    {
+      "name": "flagship_heat_darkened_158",
+      "type": "MESH",
+      "dimensions": [
+        2.551,
+        20.0877,
+        2.5331
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1282,
+      "faces": 1280,
+      "triangles": 2560
+    },
+    {
+      "name": "flagship_heat_darkened_159",
+      "type": "MESH",
+      "dimensions": [
+        2.4117,
+        20.2879,
+        2.4764
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1310,
+      "faces": 1308,
+      "triangles": 2616
+    },
+    {
+      "name": "flagship_ceramic_dark_160",
+      "type": "MESH",
+      "dimensions": [
+        23.0285,
+        33.8207,
+        5.6528
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1332,
+      "faces": 1330,
+      "triangles": 2660
+    },
+    {
+      "name": "flagship_ceramic_light_161",
+      "type": "MESH",
+      "dimensions": [
+        22.7815,
+        27.6697,
+        5.6292
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1096,
+      "faces": 1094,
+      "triangles": 2188
+    },
+    {
+      "name": "flagship_ceramic_armor_162",
+      "type": "MESH",
+      "dimensions": [
+        22.0306,
+        27.2479,
+        5.6261
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1052,
+      "faces": 1050,
+      "triangles": 2100
+    },
+    {
+      "name": "flagship_ceramic_armor_163",
+      "type": "MESH",
+      "dimensions": [
+        12.0219,
+        13.1869,
+        0.911
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_ceramic_armor_164",
+      "type": "MESH",
+      "dimensions": [
+        20.2925,
+        29.2068,
+        5.6361
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1086,
+      "faces": 1084,
+      "triangles": 2168
+    },
+    {
+      "name": "flagship_ceramic_light_165",
+      "type": "MESH",
+      "dimensions": [
+        18.4324,
+        52.4785,
+        5.7135
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1548,
+      "faces": 1546,
+      "triangles": 3092
+    },
+    {
+      "name": "flagship_ceramic_armor_166",
+      "type": "MESH",
+      "dimensions": [
+        9.6106,
+        12.7079,
+        0.9081
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 210,
+      "faces": 208,
+      "triangles": 416
+    },
+    {
+      "name": "flagship_ceramic_armor_167",
+      "type": "MESH",
+      "dimensions": [
+        25.4787,
+        44.1192,
+        22.709
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1580,
+      "faces": 1578,
+      "triangles": 3156
+    },
+    {
+      "name": "flagship_ceramic_light_168",
+      "type": "MESH",
+      "dimensions": [
+        27.4455,
+        41.6201,
+        21.9127
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1632,
+      "faces": 1630,
+      "triangles": 3260
+    },
+    {
+      "name": "flagship_ceramic_light_169",
+      "type": "MESH",
+      "dimensions": [
+        30.5476,
+        40.087,
+        21.8052
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1720,
+      "faces": 1718,
+      "triangles": 3436
+    },
+    {
+      "name": "flagship_ceramic_dark_170",
+      "type": "MESH",
+      "dimensions": [
+        29.2576,
+        34.065,
+        21.3848
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1512,
+      "faces": 1510,
+      "triangles": 3020
+    },
+    {
+      "name": "flagship_ceramic_dark_171",
+      "type": "MESH",
+      "dimensions": [
+        28.9677,
+        32.7636,
+        21.1973
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1460,
+      "faces": 1458,
+      "triangles": 2916
+    },
+    {
+      "name": "flagship_ceramic_armor_172",
+      "type": "MESH",
+      "dimensions": [
+        28.7252,
+        38.5675,
+        19.2941
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1668,
+      "faces": 1666,
+      "triangles": 3332
+    },
+    {
+      "name": "flagship_brushed_metal_173",
+      "type": "MESH",
+      "dimensions": [
+        30.1107,
+        43.0441,
+        12.4827
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 10506,
+      "faces": 10504,
+      "triangles": 21008
+    },
+    {
+      "name": "flagship_heat_darkened_174",
+      "type": "MESH",
+      "dimensions": [
+        28.1454,
+        1.8501,
+        2.3216
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 370,
+      "faces": 368,
+      "triangles": 736
+    },
+    {
+      "name": "flagship_heat_darkened_175",
+      "type": "MESH",
+      "dimensions": [
+        27.815,
+        1.8501,
+        2.3216
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 370,
+      "faces": 368,
+      "triangles": 736
+    },
+    {
+      "name": "flagship_ceramic_light_176",
+      "type": "MESH",
+      "dimensions": [
+        27.9642,
+        27.3563,
+        19.2257
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1252,
+      "faces": 1250,
+      "triangles": 2500
+    },
+    {
+      "name": "flagship_ceramic_armor_177",
+      "type": "MESH",
+      "dimensions": [
+        27.8912,
+        51.0381,
+        19.369
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 2084,
+      "faces": 2082,
+      "triangles": 4164
+    },
+    {
+      "name": "flagship_ceramic_dark_178",
+      "type": "MESH",
+      "dimensions": [
+        28.8717,
+        49.2395,
+        19.3573
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1952,
+      "faces": 1950,
+      "triangles": 3900
+    },
+    {
+      "name": "flagship_ceramic_armor_179",
+      "type": "MESH",
+      "dimensions": [
+        27.1328,
+        38.2399,
+        19.2902
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1536,
+      "faces": 1534,
+      "triangles": 3068
+    },
+    {
+      "name": "flagship_ceramic_light_180",
+      "type": "MESH",
+      "dimensions": [
+        25.1391,
+        53.7715,
+        19.3906
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1844,
+      "faces": 1842,
+      "triangles": 3684
+    },
+    {
+      "name": "flagship_ceramic_armor_181",
+      "type": "MESH",
+      "dimensions": [
+        28.1875,
+        49.742,
+        18.0647
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 714,
+      "faces": 712,
+      "triangles": 1424
+    },
+    {
+      "name": "flagship_ceramic_light_182",
+      "type": "MESH",
+      "dimensions": [
+        22.996,
+        49.7468,
+        17.5087
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 858,
+      "faces": 856,
+      "triangles": 1712
+    },
+    {
+      "name": "flagship_ceramic_dark_183",
+      "type": "MESH",
+      "dimensions": [
+        9.6189,
+        45.9633,
+        18.6206
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 984,
+      "faces": 982,
+      "triangles": 1964
+    },
+    {
+      "name": "flagship_ceramic_dark_184",
+      "type": "MESH",
+      "dimensions": [
+        9.6013,
+        45.8399,
+        21.8747
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1116,
+      "faces": 1114,
+      "triangles": 2228
+    },
+    {
+      "name": "flagship_ceramic_armor_185",
+      "type": "MESH",
+      "dimensions": [
+        6.8455,
+        39.5252,
+        24.6868
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1096,
+      "faces": 1094,
+      "triangles": 2188
+    },
+    {
+      "name": "flagship_ceramic_dark_186",
+      "type": "MESH",
+      "dimensions": [
+        3.7739,
+        46.8748,
+        27.7295
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1422,
+      "faces": 1420,
+      "triangles": 2840
+    },
+    {
+      "name": "flagship_ceramic_armor_187",
+      "type": "MESH",
+      "dimensions": [
+        3.6104,
+        36.2489,
+        27.7255
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1086,
+      "faces": 1084,
+      "triangles": 2168
+    },
+    {
+      "name": "flagship_ceramic_light_188",
+      "type": "MESH",
+      "dimensions": [
+        3.7351,
+        44.3552,
+        27.5019
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1338,
+      "faces": 1336,
+      "triangles": 2672
+    },
+    {
+      "name": "flagship_ceramic_armor_189",
+      "type": "MESH",
+      "dimensions": [
+        3.6743,
+        40.4048,
+        27.2292
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1154,
+      "faces": 1152,
+      "triangles": 2304
+    },
+    {
+      "name": "flagship_ceramic_light_190",
+      "type": "MESH",
+      "dimensions": [
+        3.6422,
+        38.3154,
+        26.9804
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1114,
+      "faces": 1112,
+      "triangles": 2224
+    },
+    {
+      "name": "flagship_ceramic_armor_191",
+      "type": "MESH",
+      "dimensions": [
+        6.2906,
+        40.0236,
+        26.7442
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1154,
+      "faces": 1152,
+      "triangles": 2304
+    },
+    {
+      "name": "flagship_ceramic_light_192",
+      "type": "MESH",
+      "dimensions": [
+        6.6117,
+        25.7037,
+        26.4977
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 754,
+      "faces": 752,
+      "triangles": 1504
+    },
+    {
+      "name": "flagship_ceramic_armor_193",
+      "type": "MESH",
+      "dimensions": [
+        7.1313,
+        29.4566,
+        26.338
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 874,
+      "faces": 872,
+      "triangles": 1744
+    },
+    {
+      "name": "flagship_ceramic_light_194",
+      "type": "MESH",
+      "dimensions": [
+        8.8027,
+        41.5278,
+        26.1556
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1194,
+      "faces": 1192,
+      "triangles": 2384
+    },
+    {
+      "name": "flagship_ceramic_armor_195",
+      "type": "MESH",
+      "dimensions": [
+        27.5647,
+        48.358,
+        31.7923
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1604,
+      "faces": 1602,
+      "triangles": 3204
+    },
+    {
+      "name": "flagship_ceramic_armor_196",
+      "type": "MESH",
+      "dimensions": [
+        15.1502,
+        26.8833,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 994,
+      "faces": 992,
+      "triangles": 1984
+    },
+    {
+      "name": "flagship_ceramic_light_197",
+      "type": "MESH",
+      "dimensions": [
+        15.1017,
+        50.702,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1794,
+      "faces": 1792,
+      "triangles": 3584
+    },
+    {
+      "name": "flagship_ceramic_armor_198",
+      "type": "MESH",
+      "dimensions": [
+        10.2996,
+        50.728,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1794,
+      "faces": 1792,
+      "triangles": 3584
+    },
+    {
+      "name": "flagship_ceramic_light_199",
+      "type": "MESH",
+      "dimensions": [
+        9.0377,
+        47.4149,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1694,
+      "faces": 1692,
+      "triangles": 3384
+    },
+    {
+      "name": "flagship_ceramic_armor_200",
+      "type": "MESH",
+      "dimensions": [
+        3.6064,
+        35.9902,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1294,
+      "faces": 1292,
+      "triangles": 2584
+    },
+    {
+      "name": "flagship_ceramic_dark_201",
+      "type": "MESH",
+      "dimensions": [
+        3.5521,
+        32.4566,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1194,
+      "faces": 1192,
+      "triangles": 2384
+    },
+    {
+      "name": "flagship_ceramic_armor_202",
+      "type": "MESH",
+      "dimensions": [
+        3.8243,
+        50.1519,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1794,
+      "faces": 1792,
+      "triangles": 3584
+    },
+    {
+      "name": "flagship_ceramic_armor_203",
+      "type": "MESH",
+      "dimensions": [
+        3.7375,
+        44.5089,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1594,
+      "faces": 1592,
+      "triangles": 3184
+    },
+    {
+      "name": "flagship_ceramic_armor_204",
+      "type": "MESH",
+      "dimensions": [
+        3.5228,
+        30.5548,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1144,
+      "faces": 1142,
+      "triangles": 2284
+    },
+    {
+      "name": "flagship_ceramic_armor_205",
+      "type": "MESH",
+      "dimensions": [
+        3.5385,
+        31.5763,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1144,
+      "faces": 1142,
+      "triangles": 2284
+    },
+    {
+      "name": "flagship_ceramic_light_206",
+      "type": "MESH",
+      "dimensions": [
+        9.2191,
+        49.6578,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1794,
+      "faces": 1792,
+      "triangles": 3584
+    },
+    {
+      "name": "flagship_ceramic_armor_207",
+      "type": "MESH",
+      "dimensions": [
+        6.6375,
+        25.8903,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 944,
+      "faces": 942,
+      "triangles": 1884
+    },
+    {
+      "name": "flagship_ceramic_light_208",
+      "type": "MESH",
+      "dimensions": [
+        9.8173,
+        48.8552,
+        34.2276
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1744,
+      "faces": 1742,
+      "triangles": 3484
+    },
+    {
+      "name": "flagship_ceramic_dark_209",
+      "type": "MESH",
+      "dimensions": [
+        33.1818,
+        30.9778,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1632,
+      "faces": 1630,
+      "triangles": 3260
+    },
+    {
+      "name": "flagship_ceramic_dark_210",
+      "type": "MESH",
+      "dimensions": [
+        46.2132,
+        27.3571,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 1852,
+      "faces": 1850,
+      "triangles": 3700
+    },
+    {
+      "name": "flagship_ceramic_dark_211",
+      "type": "MESH",
+      "dimensions": [
+        62.7913,
+        43.8926,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 3652,
+      "faces": 3650,
+      "triangles": 7300
+    },
+    {
+      "name": "flagship_ceramic_light_212",
+      "type": "MESH",
+      "dimensions": [
+        68.0252,
+        35.3227,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3238,
+      "faces": 3236,
+      "triangles": 6472
+    },
+    {
+      "name": "flagship_ceramic_light_213",
+      "type": "MESH",
+      "dimensions": [
+        73.9573,
+        40.8768,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3942,
+      "faces": 3940,
+      "triangles": 7880
+    },
+    {
+      "name": "flagship_ceramic_light_214",
+      "type": "MESH",
+      "dimensions": [
+        79.6616,
+        47.6961,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 4710,
+      "faces": 4708,
+      "triangles": 9416
+    },
+    {
+      "name": "flagship_ceramic_armor_215",
+      "type": "MESH",
+      "dimensions": [
+        79.6984,
+        36.7472,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 3856,
+      "faces": 3854,
+      "triangles": 7708
+    },
+    {
+      "name": "flagship_ceramic_light_216",
+      "type": "MESH",
+      "dimensions": [
+        79.1231,
+        52.215,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 4992,
+      "faces": 4990,
+      "triangles": 9980
+    },
+    {
+      "name": "flagship_ceramic_armor_217",
+      "type": "MESH",
+      "dimensions": [
+        78.3099,
+        56.7478,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 5352,
+      "faces": 5350,
+      "triangles": 10700
+    },
+    {
+      "name": "flagship_ceramic_light_218",
+      "type": "MESH",
+      "dimensions": [
+        77.4269,
+        37.0016,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3728,
+      "faces": 3726,
+      "triangles": 7452
+    },
+    {
+      "name": "flagship_ceramic_armor_219",
+      "type": "MESH",
+      "dimensions": [
+        76.8477,
+        34.7853,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 3610,
+      "faces": 3608,
+      "triangles": 7216
+    },
+    {
+      "name": "flagship_ceramic_light_220",
+      "type": "MESH",
+      "dimensions": [
+        76.2589,
+        50.0594,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 4790,
+      "faces": 4788,
+      "triangles": 9576
+    },
+    {
+      "name": "flagship_ceramic_light_221",
+      "type": "MESH",
+      "dimensions": [
+        70.6367,
+        40.4949,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3692,
+      "faces": 3690,
+      "triangles": 7380
+    },
+    {
+      "name": "flagship_ceramic_light_222",
+      "type": "MESH",
+      "dimensions": [
+        64.94,
+        39.5537,
+        4.6253
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 3420,
+      "faces": 3418,
+      "triangles": 6836
+    },
+    {
+      "name": "flagship_ceramic_armor_223",
+      "type": "MESH",
+      "dimensions": [
+        13.8573,
+        40.7551,
+        18.5464
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1728,
+      "faces": 1726,
+      "triangles": 3452
+    },
+    {
+      "name": "flagship_heat_darkened_224",
+      "type": "MESH",
+      "dimensions": [
+        9.0885,
+        15.7111,
+        3.4442
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 914,
+      "faces": 912,
+      "triangles": 1824
+    },
+    {
+      "name": "flagship_ceramic_light_225",
+      "type": "MESH",
+      "dimensions": [
+        15.9505,
+        36.1969,
+        18.2408
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1692,
+      "faces": 1690,
+      "triangles": 3380
+    },
+    {
+      "name": "flagship_ceramic_dark_226",
+      "type": "MESH",
+      "dimensions": [
+        15.9689,
+        44.4954,
+        18.8057
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 2004,
+      "faces": 2002,
+      "triangles": 4004
+    },
+    {
+      "name": "flagship_ceramic_light_227",
+      "type": "MESH",
+      "dimensions": [
+        15.6564,
+        40.0927,
+        16.5594
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1848,
+      "faces": 1846,
+      "triangles": 3692
+    },
+    {
+      "name": "flagship_ceramic_armor_228",
+      "type": "MESH",
+      "dimensions": [
+        15.3743,
+        50.0407,
+        16.6227
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 2114,
+      "faces": 2112,
+      "triangles": 4224
+    },
+    {
+      "name": "flagship_ceramic_dark_229",
+      "type": "MESH",
+      "dimensions": [
+        8.7185,
+        13.9857,
+        0.9158
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 210,
+      "faces": 208,
+      "triangles": 416
+    },
+    {
+      "name": "flagship_ceramic_armor_230",
+      "type": "MESH",
+      "dimensions": [
+        15.0234,
+        34.4005,
+        16.5708
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1564,
+      "faces": 1562,
+      "triangles": 3124
+    },
+    {
+      "name": "flagship_ceramic_light_231",
+      "type": "MESH",
+      "dimensions": [
+        14.7808,
+        29.4433,
+        16.5542
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 1414,
+      "faces": 1412,
+      "triangles": 2824
+    },
+    {
+      "name": "flagship_heat_darkened_232",
+      "type": "MESH",
+      "dimensions": [
+        10.1591,
+        11.4361,
+        3.2845
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 874,
+      "faces": 872,
+      "triangles": 1744
+    },
+    {
+      "name": "flagship_ceramic_armor_233",
+      "type": "MESH",
+      "dimensions": [
+        14.5724,
+        33.151,
+        16.5669
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1514,
+      "faces": 1512,
+      "triangles": 3024
+    },
+    {
+      "name": "flagship_ceramic_armor_234",
+      "type": "MESH",
+      "dimensions": [
+        14.3131,
+        46.3734,
+        16.6106
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 1964,
+      "faces": 1962,
+      "triangles": 3924
+    },
+    {
+      "name": "flagship_ceramic_armor_235",
+      "type": "MESH",
+      "dimensions": [
+        3.0716,
+        31.1554,
+        16.0569
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 500,
+      "faces": 498,
+      "triangles": 996
+    },
+    {
+      "name": "flagship_ceramic_dark_236",
+      "type": "MESH",
+      "dimensions": [
+        3.0204,
+        52.6258,
+        16.0388
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 830,
+      "faces": 828,
+      "triangles": 1656
+    },
+    {
+      "name": "flagship_ceramic_light_237",
+      "type": "MESH",
+      "dimensions": [
+        1.2049,
+        14.6879,
+        1.7825
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 66,
+      "faces": 64,
+      "triangles": 128
+    },
+    {
+      "name": "flagship_ceramic_armor_238",
+      "type": "MESH",
+      "dimensions": [
+        3.367,
+        49.4141,
+        14.5908
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 764,
+      "faces": 762,
+      "triangles": 1524
+    },
+    {
+      "name": "flagship_ceramic_armor_239",
+      "type": "MESH",
+      "dimensions": [
+        3.6829,
+        44.981,
+        14.5757
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 698,
+      "faces": 696,
+      "triangles": 1392
+    },
+    {
+      "name": "flagship_ceramic_armor_240",
+      "type": "MESH",
+      "dimensions": [
+        3.866,
+        25.811,
+        14.4505
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 464,
+      "faces": 462,
+      "triangles": 924
+    },
+    {
+      "name": "flagship_heat_darkened_241",
+      "type": "MESH",
+      "dimensions": [
+        2.2312,
+        10.2419,
+        2.0093
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 506,
+      "faces": 504,
+      "triangles": 1008
+    },
+    {
+      "name": "flagship_ceramic_light_242",
+      "type": "MESH",
+      "dimensions": [
+        4.0965,
+        32.6455,
+        14.4733
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 584,
+      "faces": 582,
+      "triangles": 1164
+    },
+    {
+      "name": "flagship_brushed_metal_243",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.6373
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_244",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.6065
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_245",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.5756
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_246",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.5448
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_247",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.5139
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_248",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.4831
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_249",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.4523
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_250",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.4214
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_251",
+      "type": "MESH",
+      "dimensions": [
+        6.4954,
+        1.2951,
+        42.3906
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_252",
+      "type": "MESH",
+      "dimensions": [
+        6.5979,
+        1.2951,
+        42.3598
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_253",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.3289
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_254",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2981
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_255",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2673
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_256",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2364
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_257",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.2056
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_258",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.1748
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_259",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.1439
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_260",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.1131
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_261",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.0822
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_262",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.0514
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 526,
+      "faces": 524,
+      "triangles": 1048
+    },
+    {
+      "name": "flagship_brushed_metal_263",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        42.0206
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_264",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.9897
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_265",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.9589
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_266",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.9281
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_267",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8972
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_268",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8664
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_269",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8356
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_270",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.8047
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_271",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.7739
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_272",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.7431
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_273",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.7122
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_274",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.6814
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_275",
+      "type": "MESH",
+      "dimensions": [
+        6.6548,
+        1.2951,
+        41.6505
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_brushed_metal_276",
+      "type": "MESH",
+      "dimensions": [
+        6.4755,
+        1.2951,
+        41.6281
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 512,
+      "faces": 510,
+      "triangles": 1020
+    },
+    {
+      "name": "flagship_heat_darkened_277",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        17.671,
+        1.0305
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 418,
+      "faces": 416,
+      "triangles": 832
+    },
+    {
+      "name": "flagship_heat_darkened_278",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        16.1796,
+        1.0214
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 390,
+      "faces": 388,
+      "triangles": 776
+    },
+    {
+      "name": "flagship_heat_darkened_279",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        17.6159,
+        1.0302
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 418,
+      "faces": 416,
+      "triangles": 832
+    },
+    {
+      "name": "flagship_heat_darkened_280",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        14.0324,
+        1.0084
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 362,
+      "faces": 360,
+      "triangles": 720
+    },
+    {
+      "name": "flagship_heat_darkened_281",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        12.702,
+        1.7948
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 334,
+      "faces": 332,
+      "triangles": 664
+    },
+    {
+      "name": "flagship_heat_darkened_282",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        17.3241,
+        1.0284
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 418,
+      "faces": 416,
+      "triangles": 832
+    },
+    {
+      "name": "flagship_heat_darkened_283",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        14.9644,
+        1.9532
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 362,
+      "faces": 360,
+      "triangles": 720
+    },
+    {
+      "name": "flagship_heat_darkened_284",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        18.6824,
+        1.0366
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 446,
+      "faces": 444,
+      "triangles": 888
+    },
+    {
+      "name": "flagship_heat_darkened_285",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        16.576,
+        1.0238
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 390,
+      "faces": 388,
+      "triangles": 776
+    },
+    {
+      "name": "flagship_heat_darkened_286",
+      "type": "MESH",
+      "dimensions": [
+        14.8011,
+        19.6834,
+        1.0427
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 446,
+      "faces": 444,
+      "triangles": 888
+    },
+    {
+      "name": "flagship_brushed_metal_287",
+      "type": "MESH",
+      "dimensions": [
+        44.926,
+        309.4998,
+        44.9423
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 121460,
+      "faces": 121458,
+      "triangles": 242916
+    },
+    {
+      "name": "flagship_brushed_metal_288",
+      "type": "MESH",
+      "dimensions": [
+        50.9914,
+        372.7184,
+        14.5533
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 79456,
+      "faces": 79454,
+      "triangles": 158908
+    },
+    {
+      "name": "flagship_brushed_metal_289",
+      "type": "MESH",
+      "dimensions": [
+        51.1744,
+        11.9683,
+        51.3636
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26016,
+      "faces": 26014,
+      "triangles": 52028
+    },
+    {
+      "name": "flagship_brushed_metal_290",
+      "type": "MESH",
+      "dimensions": [
+        51.247,
+        12.1432,
+        51.6109
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26044,
+      "faces": 26042,
+      "triangles": 52084
+    },
+    {
+      "name": "flagship_brushed_metal_291",
+      "type": "MESH",
+      "dimensions": [
+        51.4464,
+        12.0195,
+        51.3442
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26128,
+      "faces": 26126,
+      "triangles": 52252
+    },
+    {
+      "name": "flagship_brushed_metal_292",
+      "type": "MESH",
+      "dimensions": [
+        51.3622,
+        12.0166,
+        51.4348
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26304,
+      "faces": 26302,
+      "triangles": 52604
+    },
+    {
+      "name": "flagship_brushed_metal_293",
+      "type": "MESH",
+      "dimensions": [
+        51.479,
+        11.9115,
+        51.5481
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 25992,
+      "faces": 25990,
+      "triangles": 51980
+    },
+    {
+      "name": "flagship_brushed_metal_294",
+      "type": "MESH",
+      "dimensions": [
+        51.1971,
+        12.181,
+        51.3607
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26128,
+      "faces": 26126,
+      "triangles": 52252
+    },
+    {
+      "name": "flagship_brushed_metal_295",
+      "type": "MESH",
+      "dimensions": [
+        51.5335,
+        12.0639,
+        51.4574
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26252,
+      "faces": 26250,
+      "triangles": 52500
+    },
+    {
+      "name": "flagship_brushed_metal_296",
+      "type": "MESH",
+      "dimensions": [
+        51.0529,
+        12.1276,
+        51.4167
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26156,
+      "faces": 26154,
+      "triangles": 52308
+    },
+    {
+      "name": "flagship_brushed_metal_297",
+      "type": "MESH",
+      "dimensions": [
+        51.2663,
+        11.9039,
+        51.4465
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 26064,
+      "faces": 26062,
+      "triangles": 52124
+    },
+    {
+      "name": "flagship_heat_darkened_298",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_299",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_300",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_301",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_302",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_303",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_304",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_305",
+      "type": "MESH",
+      "dimensions": [
+        44.6742,
+        21.2766,
+        44.6742
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 872,
+      "faces": 870,
+      "triangles": 1740
+    },
+    {
+      "name": "flagship_heat_darkened_306",
+      "type": "MESH",
+      "dimensions": [
+        4.6253,
+        31.4524,
+        12.951
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 900,
+      "faces": 898,
+      "triangles": 1796
+    },
+    {
+      "name": "flagship_heat_darkened_307",
+      "type": "MESH",
+      "dimensions": [
+        12.951,
+        31.4524,
+        4.6253
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1260,
+      "faces": 1258,
+      "triangles": 2516
+    },
+    {
+      "name": "flagship_heat_darkened_308",
+      "type": "MESH",
+      "dimensions": [
+        4.6253,
+        31.4524,
+        12.951
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 900,
+      "faces": 898,
+      "triangles": 1796
+    },
+    {
+      "name": "flagship_heat_darkened_309",
+      "type": "MESH",
+      "dimensions": [
+        12.951,
+        31.4524,
+        4.6253
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 1260,
+      "faces": 1258,
+      "triangles": 2516
+    },
+    {
+      "name": "flagship_heat_darkened_310",
+      "type": "MESH",
+      "dimensions": [
+        44.4033,
+        4.6253,
+        44.4033
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 192,
+      "faces": 192,
+      "triangles": 384
+    },
+    {
+      "name": "flagship_weapon_red_311",
+      "type": "MESH",
+      "dimensions": [
+        31.4524,
+        0.925,
+        31.4524
+      ],
+      "materials": [
+        "flagship_weapon_red"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_weapon_red_312",
+      "type": "MESH",
+      "dimensions": [
+        30.5273,
+        1.11,
+        30.5273
+      ],
+      "materials": [
+        "flagship_weapon_red"
+      ],
+      "vertices": 192,
+      "faces": 192,
+      "triangles": 384
+    },
+    {
+      "name": "flagship_ceramic_dark_313",
+      "type": "MESH",
+      "dimensions": [
+        96.2072,
+        129.5097,
+        24.0063
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 17400,
+      "faces": 17398,
+      "triangles": 34796
+    },
+    {
+      "name": "flagship_ceramic_armor_314",
+      "type": "MESH",
+      "dimensions": [
+        70.3053,
+        92.5069,
+        22.6819
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 10050,
+      "faces": 10048,
+      "triangles": 20096
+    },
+    {
+      "name": "flagship_ceramic_light_315",
+      "type": "MESH",
+      "dimensions": [
+        44.4033,
+        59.2044,
+        22.387
+      ],
+      "materials": [
+        "flagship_ceramic_light"
+      ],
+      "vertices": 5058,
+      "faces": 5056,
+      "triangles": 10112
+    },
+    {
+      "name": "flagship_engine_glow_316",
+      "type": "MESH",
+      "dimensions": [
+        37.0028,
+        2.3127,
+        11.1148
+      ],
+      "materials": [
+        "flagship_engine_glow"
+      ],
+      "vertices": 534,
+      "faces": 532,
+      "triangles": 1064
+    },
+    {
+      "name": "flagship_brushed_metal_317",
+      "type": "MESH",
+      "dimensions": [
+        6.3669,
+        4.6003,
+        62.9512
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 12616,
+      "faces": 12614,
+      "triangles": 25228
+    },
+    {
+      "name": "flagship_heat_darkened_318",
+      "type": "MESH",
+      "dimensions": [
+        3.6446,
+        112.9134,
+        21.9273
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 14384,
+      "faces": 14382,
+      "triangles": 28764
+    },
+    {
+      "name": "flagship_heat_darkened_319",
+      "type": "MESH",
+      "dimensions": [
+        3.5625,
+        112.4358,
+        21.8151
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 14588,
+      "faces": 14586,
+      "triangles": 29172
+    },
+    {
+      "name": "flagship_ceramic_dark_320",
+      "type": "MESH",
+      "dimensions": [
+        127.6596,
+        18.5014,
+        69.3802
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 12258,
+      "faces": 12256,
+      "triangles": 24512
+    },
+    {
+      "name": "flagship_ceramic_armor_321",
+      "type": "MESH",
+      "dimensions": [
+        122.1092,
+        14.8011,
+        58.0944
+      ],
+      "materials": [
+        "flagship_ceramic_armor"
+      ],
+      "vertices": 9890,
+      "faces": 9888,
+      "triangles": 19776
+    },
+    {
+      "name": "flagship_ceramic_dark_322",
+      "type": "MESH",
+      "dimensions": [
+        118.4089,
+        10.1758,
+        48.6473
+      ],
+      "materials": [
+        "flagship_ceramic_dark"
+      ],
+      "vertices": 7666,
+      "faces": 7664,
+      "triangles": 15328
+    },
+    {
+      "name": "flagship_heat_darkened_323",
+      "type": "MESH",
+      "dimensions": [
+        118.7403,
+        6.1487,
+        48.6181
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 33858,
+      "faces": 33856,
+      "triangles": 67712
+    },
+    {
+      "name": "flagship_brushed_metal_324",
+      "type": "MESH",
+      "dimensions": [
+        43.6614,
+        16.4388,
+        2.8548
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 7028,
+      "faces": 7026,
+      "triangles": 14052
+    },
+    {
+      "name": "flagship_brushed_metal_325",
+      "type": "MESH",
+      "dimensions": [
+        43.9787,
+        16.4646,
+        2.8046
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 7044,
+      "faces": 7042,
+      "triangles": 14084
+    },
+    {
+      "name": "flagship_brushed_metal_326",
+      "type": "MESH",
+      "dimensions": [
+        29.6022,
+        27.7521,
+        29.6022
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "flagship_heat_darkened_327",
+      "type": "MESH",
+      "dimensions": [
+        27.8705,
+        1.7761,
+        27.8705
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_heat_darkened_328",
+      "type": "MESH",
+      "dimensions": [
+        30.508,
+        1.7761,
+        30.508
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_brushed_metal_329",
+      "type": "MESH",
+      "dimensions": [
+        7.5332,
+        16.8548,
+        0.7105
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_330",
+      "type": "MESH",
+      "dimensions": [
+        6.8792,
+        16.8548,
+        4.3819
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_331",
+      "type": "MESH",
+      "dimensions": [
+        4.3819,
+        16.8548,
+        6.8792
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_332",
+      "type": "MESH",
+      "dimensions": [
+        0.7105,
+        16.8548,
+        7.5332
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_333",
+      "type": "MESH",
+      "dimensions": [
+        4.3819,
+        16.8548,
+        6.8792
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_334",
+      "type": "MESH",
+      "dimensions": [
+        6.8792,
+        16.8548,
+        4.3819
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_335",
+      "type": "MESH",
+      "dimensions": [
+        7.5332,
+        16.8548,
+        0.7105
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_336",
+      "type": "MESH",
+      "dimensions": [
+        6.8792,
+        16.8548,
+        4.3819
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_337",
+      "type": "MESH",
+      "dimensions": [
+        4.3819,
+        16.8548,
+        6.8792
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_338",
+      "type": "MESH",
+      "dimensions": [
+        0.7105,
+        16.8548,
+        7.5332
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_339",
+      "type": "MESH",
+      "dimensions": [
+        4.3819,
+        16.8548,
+        6.8792
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_brushed_metal_340",
+      "type": "MESH",
+      "dimensions": [
+        6.8792,
+        16.8548,
+        4.3819
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 344,
+      "faces": 342,
+      "triangles": 684
+    },
+    {
+      "name": "flagship_engine_glow_341",
+      "type": "MESH",
+      "dimensions": [
+        15.6892,
+        0.7401,
+        15.6892
+      ],
+      "materials": [
+        "flagship_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_mid_342",
+      "type": "MESH",
+      "dimensions": [
+        11.7225,
+        0.74,
+        11.7225
+      ],
+      "materials": [
+        "flagship_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_emissive_343",
+      "type": "MESH",
+      "dimensions": [
+        6.8381,
+        0.7401,
+        6.8381
+      ],
+      "materials": [
+        "flagship_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_brushed_metal_344",
+      "type": "MESH",
+      "dimensions": [
+        22.2017,
+        22.2017,
+        22.2017
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "flagship_heat_darkened_345",
+      "type": "MESH",
+      "dimensions": [
+        20.9029,
+        1.3321,
+        20.9029
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_heat_darkened_346",
+      "type": "MESH",
+      "dimensions": [
+        22.881,
+        1.3321,
+        22.881
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_brushed_metal_347",
+      "type": "MESH",
+      "dimensions": [
+        5.663,
+        13.543,
+        0.5328
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_348",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_349",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_350",
+      "type": "MESH",
+      "dimensions": [
+        0.5328,
+        13.543,
+        5.663
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_351",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_352",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_353",
+      "type": "MESH",
+      "dimensions": [
+        5.663,
+        13.543,
+        0.5328
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_354",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_355",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_356",
+      "type": "MESH",
+      "dimensions": [
+        0.5328,
+        13.543,
+        5.663
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_357",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_358",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_engine_glow_359",
+      "type": "MESH",
+      "dimensions": [
+        11.7669,
+        0.555,
+        11.7669
+      ],
+      "materials": [
+        "flagship_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_mid_360",
+      "type": "MESH",
+      "dimensions": [
+        8.7919,
+        0.555,
+        8.7919
+      ],
+      "materials": [
+        "flagship_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_emissive_361",
+      "type": "MESH",
+      "dimensions": [
+        5.1286,
+        0.555,
+        5.1286
+      ],
+      "materials": [
+        "flagship_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_brushed_metal_362",
+      "type": "MESH",
+      "dimensions": [
+        16.6512,
+        16.6512,
+        16.6512
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "flagship_heat_darkened_363",
+      "type": "MESH",
+      "dimensions": [
+        15.6772,
+        0.9991,
+        15.6771
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_heat_darkened_364",
+      "type": "MESH",
+      "dimensions": [
+        17.1608,
+        0.9991,
+        17.1608
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_brushed_metal_365",
+      "type": "MESH",
+      "dimensions": [
+        4.2473,
+        10.1573,
+        0.3996
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_366",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_367",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_368",
+      "type": "MESH",
+      "dimensions": [
+        0.3996,
+        10.1573,
+        4.2473
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_369",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_370",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_371",
+      "type": "MESH",
+      "dimensions": [
+        4.2473,
+        10.1573,
+        0.3996
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_372",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_373",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_374",
+      "type": "MESH",
+      "dimensions": [
+        0.3996,
+        10.1573,
+        4.2473
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_375",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_376",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_engine_glow_377",
+      "type": "MESH",
+      "dimensions": [
+        8.8252,
+        0.4163,
+        8.8252
+      ],
+      "materials": [
+        "flagship_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_mid_378",
+      "type": "MESH",
+      "dimensions": [
+        6.5939,
+        0.4163,
+        6.5939
+      ],
+      "materials": [
+        "flagship_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_emissive_379",
+      "type": "MESH",
+      "dimensions": [
+        3.8464,
+        0.4163,
+        3.8464
+      ],
+      "materials": [
+        "flagship_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_brushed_metal_380",
+      "type": "MESH",
+      "dimensions": [
+        22.2017,
+        22.2017,
+        22.2017
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "flagship_heat_darkened_381",
+      "type": "MESH",
+      "dimensions": [
+        20.9029,
+        1.3321,
+        20.9029
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_heat_darkened_382",
+      "type": "MESH",
+      "dimensions": [
+        22.881,
+        1.3321,
+        22.881
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_brushed_metal_383",
+      "type": "MESH",
+      "dimensions": [
+        5.663,
+        13.543,
+        0.5328
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_384",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_385",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_386",
+      "type": "MESH",
+      "dimensions": [
+        0.5328,
+        13.543,
+        5.663
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_387",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_388",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_389",
+      "type": "MESH",
+      "dimensions": [
+        5.663,
+        13.543,
+        0.5328
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_390",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_391",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_392",
+      "type": "MESH",
+      "dimensions": [
+        0.5328,
+        13.543,
+        5.663
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_393",
+      "type": "MESH",
+      "dimensions": [
+        3.293,
+        13.543,
+        5.1707
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_brushed_metal_394",
+      "type": "MESH",
+      "dimensions": [
+        5.1707,
+        13.543,
+        3.293
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 234,
+      "faces": 232,
+      "triangles": 464
+    },
+    {
+      "name": "flagship_engine_glow_395",
+      "type": "MESH",
+      "dimensions": [
+        11.7669,
+        0.555,
+        11.7669
+      ],
+      "materials": [
+        "flagship_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_mid_396",
+      "type": "MESH",
+      "dimensions": [
+        8.7919,
+        0.555,
+        8.7919
+      ],
+      "materials": [
+        "flagship_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_emissive_397",
+      "type": "MESH",
+      "dimensions": [
+        5.1286,
+        0.555,
+        5.1286
+      ],
+      "materials": [
+        "flagship_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_brushed_metal_398",
+      "type": "MESH",
+      "dimensions": [
+        16.6512,
+        16.6512,
+        16.6512
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "flagship_heat_darkened_399",
+      "type": "MESH",
+      "dimensions": [
+        15.6772,
+        0.9991,
+        15.6771
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_heat_darkened_400",
+      "type": "MESH",
+      "dimensions": [
+        17.1608,
+        0.9991,
+        17.1608
+      ],
+      "materials": [
+        "flagship_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "flagship_brushed_metal_401",
+      "type": "MESH",
+      "dimensions": [
+        4.2473,
+        10.1573,
+        0.3996
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_402",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_403",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_404",
+      "type": "MESH",
+      "dimensions": [
+        0.3996,
+        10.1573,
+        4.2473
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_405",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_406",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_407",
+      "type": "MESH",
+      "dimensions": [
+        4.2473,
+        10.1573,
+        0.3996
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_408",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_409",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_410",
+      "type": "MESH",
+      "dimensions": [
+        0.3996,
+        10.1573,
+        4.2473
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_411",
+      "type": "MESH",
+      "dimensions": [
+        2.4697,
+        10.1573,
+        3.878
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_brushed_metal_412",
+      "type": "MESH",
+      "dimensions": [
+        3.878,
+        10.1573,
+        2.4697
+      ],
+      "materials": [
+        "flagship_brushed_metal"
+      ],
+      "vertices": 154,
+      "faces": 152,
+      "triangles": 304
+    },
+    {
+      "name": "flagship_engine_glow_413",
+      "type": "MESH",
+      "dimensions": [
+        8.8252,
+        0.4163,
+        8.8252
+      ],
+      "materials": [
+        "flagship_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_mid_414",
+      "type": "MESH",
+      "dimensions": [
+        6.5939,
+        0.4163,
+        6.5939
+      ],
+      "materials": [
+        "flagship_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "flagship_engine_emissive_415",
+      "type": "MESH",
+      "dimensions": [
+        3.8464,
+        0.4163,
+        3.8464
+      ],
+      "materials": [
+        "flagship_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    }
+  ],
+  "actions": [],
+  "faces": 1007952,
+  "triangles": 2017312
+}

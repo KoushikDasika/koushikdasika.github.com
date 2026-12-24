@@ -1,0 +1,20 @@
+{
+  "status": "benchmark",
+  "benchmark": {
+    "frame": 173,
+    "seconds": 5.626,
+    "path": "<worktree>/production/last_vector_bench/benchmark/frame_0173.png",
+    "warm_seconds": 1.464
+  },
+  "gpu": {
+    "backend": "OPTIX",
+    "devices": [
+      "NVIDIA GB10"
+    ]
+  },
+  "resolution": [
+    960,
+    540
+  ],
+  "seconds": 121.2
+}

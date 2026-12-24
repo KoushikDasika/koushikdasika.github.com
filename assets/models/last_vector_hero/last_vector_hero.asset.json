@@ -1,0 +1,29 @@
+{
+  "animations": [],
+  "blender": "5.3.1",
+  "collision": "none",
+  "dimensions": {
+    "x": 70.0194,
+    "y": 22.3196,
+    "z": 180.0
+  },
+  "materials": [
+    "hero_brushed_metal",
+    "hero_ceramic_armor",
+    "hero_ceramic_dark",
+    "hero_ceramic_light",
+    "hero_engine_emissive",
+    "hero_engine_glow",
+    "hero_engine_mid",
+    "hero_heat_darkened"
+  ],
+  "name": "last_vector_hero",
+  "previews": [
+    "reports/blender/last_vector_hero/turntable.png"
+  ],
+  "source": "last_vector_hero.py",
+  "source_sha256": "658fa0b28f5e221c4cc19d2d583042a1c52d4a11c49602c76aa31139f8905166",
+  "triangles": 2002348,
+  "units": "m",
+  "up": "+Y"
+}

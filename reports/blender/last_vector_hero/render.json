@@ -1,0 +1,22 @@
+{
+  "views": [
+    45,
+    135,
+    225,
+    315
+  ],
+  "elevation": 30,
+  "dimensions": [
+    70.1215,
+    180.0,
+    29.3912
+  ],
+  "no_material": [],
+  "sheets": [
+    {
+      "path": "<worktree>/reports/blender/last_vector_hero/turntable.png",
+      "spread": 0.0616
+    }
+  ],
+  "seconds": 18.28
+}
