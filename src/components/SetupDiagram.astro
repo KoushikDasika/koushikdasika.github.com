@@ -8,7 +8,7 @@
     <svg
       viewBox="0 0 760 776"
       role="img"
-      aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude RC, which runs inside tmux and starts Claude Code sessions there. Claude Code writes tickets into beadwork. HoorayHarness makes tickets there too, picks up the ready ones and starts one worker agent per ticket. The workers use a local model, Mistral 5 Nano on llama.cpp, or a hosted one, and finished work goes to GitHub as a pull request. Beads is the old tracker that beadwork replaced. The Spark is set up from my dotfiles."
+      aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude RC, which runs inside tmux and starts Claude Code sessions there. Claude Code writes tickets into beadwork. HoorayHarness makes tickets there too, picks up the ready ones and starts one worker agent per ticket. The workers use a local model, Mistral 5 Nano on llama.cpp, or a hosted one from Anthropic or OpenAI, and finished work goes to GitHub as a pull request. Beads is the old tracker that beadwork replaced. The Spark is set up from my dotfiles."
     >
       <defs>
         <marker id="setup-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -98,7 +98,8 @@
 
       <g class="box">
         <rect x="44" y="700" width="180" height="52" rx="10" />
-        <text class="name" x="134" y="732">Hosted models</text>
+        <text class="name" x="134" y="723">Hosted models</text>
+        <text class="note" x="134" y="742">Anthropic, OpenAI</text>
 
         <rect x="252" y="700" width="246" height="52" rx="10" />
         <text class="name" x="375" y="732">GitHub</text>

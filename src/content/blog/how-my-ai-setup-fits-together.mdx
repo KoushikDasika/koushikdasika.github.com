@@ -36,8 +36,8 @@ tickets. Either one can make a ticket, and the harness picks it up and gets it b
   doesn't need tmux. It has its own chat and ticket board, so it makes tickets too, and it
   runs the work loop that gets them done.
 - **The worker agents** do the coding. The harness starts one per ticket and gives it its
-  own git worktree, so two of them can't edit the same files. Each one runs on the
-  local model or a hosted one.
+  own git worktree, so two of them can't edit the same files. Each one runs on a
+  local model, an Anthropic model or an OpenAI model.
 - **beadwork** holds the tickets. They live on a branch in the project's own git repo.
 - **beads** is what I used before beadwork.
 
@@ -64,8 +64,12 @@ that's Mistral 5 Nano. It has 95 billion parameters. That's the Nano.
   workers want it, one waits.
 - It runs in a sandbox that can't reach the internet.
 
-It isn't fast, but it doesn't have a usage limit. The harness can use this one or a hosted
-one. I swap the local model a lot. Earlier this month it was Qwen 4.
+It isn't fast, but it doesn't have a usage limit. I swap it out a lot. Earlier this month
+it was Qwen 4.
+
+The harness isn't tied to it, either. It also works with Anthropic's models, and with
+OpenAI's by signing in with a ChatGPT account, so there's no API key for that one. I can
+pick a different model for each chat.
 
 ## Where the setup lives
 
