@@ -8,7 +8,7 @@
     <svg
       viewBox="0 0 760 776"
       role="img"
-      aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude RC, which runs inside tmux and starts Claude Code sessions there. Claude Code writes tickets into beadwork. HoorayHarness makes tickets there too, picks up the ready ones and starts one worker agent per ticket. The workers use a local model, Mistral 5 Nano on llama.cpp, or a hosted one from Anthropic or OpenAI, and finished work goes to GitHub as a pull request. Beads is the old tracker that beadwork replaced. The Spark is set up from my dotfiles."
+      aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude RC, which runs inside tmux and starts Claude Code sessions there. Claude Code writes tickets into beadwork. HoorayHarness makes tickets there too, picks up the ready ones and starts one worker agent per ticket. The workers use local models or hosted models. Beads is the old tracker that beadwork replaced. The Spark is set up from my dotfiles."
     >
       <defs>
         <marker id="setup-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -31,7 +31,6 @@
         <path d="M434 432H375V312H316" marker-start="url(#setup-arrow)" />
         <path d="M179 348V410" />
         <path d="M179 484V544" />
-        <path d="M314 462H375V698" />
         <path d="M44 448H32V724H42" />
       </g>
       <path class="old" d="M596 544V486" marker-end="url(#setup-arrow)" />
@@ -44,7 +43,6 @@
         <text x="189" y="384">one per ticket</text>
         <text x="189" y="519">thinks with</text>
         <text x="606" y="519">replaced by</text>
-        <text x="385" y="680">pull request</text>
         <text x="42" y="680">or</text>
         <text x="375" y="368" class="mid cut">makes and</text>
         <text x="375" y="386" class="mid cut">picks up tickets</text>
@@ -86,8 +84,7 @@
         <text class="note" x="576" y="465">tickets, on a branch in each repo</text>
 
         <rect x="44" y="546" width="270" height="72" rx="10" />
-        <text class="name" x="179" y="577">Local model</text>
-        <text class="note" x="179" y="599">Mistral 5 Nano, on llama.cpp</text>
+        <text class="name" x="179" y="588">Local models</text>
       </g>
 
       <g class="box faded">
@@ -97,17 +94,13 @@
       </g>
 
       <g class="box">
-        <rect x="44" y="700" width="180" height="52" rx="10" />
-        <text class="name" x="134" y="723">Hosted models</text>
-        <text class="note" x="134" y="742">Anthropic, OpenAI</text>
-
-        <rect x="252" y="700" width="246" height="52" rx="10" />
-        <text class="name" x="375" y="732">GitHub</text>
+        <rect x="44" y="700" width="270" height="52" rx="10" />
+        <text class="name" x="179" y="732">Hosted models</text>
       </g>
     </svg>
   </div>
   <figcaption class="mt-3 text-sm text-muted-foreground text-center italic">
-    Two ways in at the top, tickets in the middle, pull requests out the bottom.
+    Two ways in at the top, tickets in the middle, models at the bottom.
   </figcaption>
 </figure>
 
