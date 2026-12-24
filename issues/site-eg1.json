@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-24T12:56:27Z",
+  "description": "hooray-harness post: replace the plain numbered list with a flow that shows the two send-back loops.",
+  "id": "site-eg1",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: make the ticket-to-PR steps a visual flow",
+  "type": "task",
+  "updated_at": "2026-12-24T12:56:27Z"
+}
