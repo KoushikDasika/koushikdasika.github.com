@@ -8,7 +8,7 @@ imageAlt: "A new HoorayHarness chat in the Christmas theme. Santa's sleigh and r
 ---
 
 import ThemeVideo from '@/components/ThemeVideo.astro';
-import ThemeVideoGrid from '@/components/ThemeVideoGrid.astro';
+import TicketFlow from '@/components/TicketFlow.astro';
 
 This is what happens when I start a new chat in my coding tool.
 
@@ -26,15 +26,13 @@ It runs on my machine, and I bring the model: a local one, Anthropic's, OpenAI's
 
 - **I can use it from anywhere.** There's a web app, which I also have installed on my phone, and there's a terminal app. Both can be open on the same conversation, and if I close them both, it keeps working.
 - **I can see what it's doing.** Every command, every file change, and how full its memory is getting. I can pause it, stop it, or line up the next message.
-- **It has roles.** One plans, one researches, one writes tickets, one codes, and one reviews. The planner doesn't need the same permissions as the coder.
 - **It can call for help.** A chat can hand work to as many as five teammates. I can look in on any of them, or steer one that's headed the wrong way.
 - **It remembers.** It can save what it learns about a project and look it up the next time. It still forgets things. So do I.
-- **It has a board and a notepad.** I can type or dictate a half-baked thought, and turn it into a ticket when it's fully baked.
 - **It takes plugins.** It loads Claude-style plugins and skills, and it connects to outside tools over MCP.
 
 There's also `hooray -p`, for when I want an answer in a script and don't want to talk about it.
 
-So far I've used it to make [a game](/blog/hooray-harness-godot), [a barrel](/blog/hooray-harness-blender), [a treasure chest](/blog/hooray-harness-trellis), and [a 30-second space battle](/blog/the-last-vector).
+So far I've used it to make [a game](/blog/hooray-harness-godot), [a barrel](/blog/hooray-harness-blender), [a treasure chest](/blog/hooray-harness-trellis), and [a 48-second space battle](/blog/the-last-vector).
 
 ## "Done!" is not a test result
 
@@ -42,24 +40,57 @@ Models love to tell you they're done. So the part I care about most is the part 
 
 When I run a ticket, it goes like this:
 
-1. It gets its own copy of the code, so it can't step on mine.
-2. It looks up what it already knows about the project.
-3. An agent writes the change.
-4. The tests run. If they fail, the agent gets the errors and tries again, up to a limit.
-5. A second agent, with no memory of writing any of it, reviews the change. It can send it back.
-6. It opens a pull request.
+<TicketFlow />
 
 It doesn't merge. If the reviewer still isn't happy, the pull request says so, and the ticket stays open for me.
 
 There's a catch: **the checks have to exist.** If a project has no tests, there's nothing to run. The harness tells me it skipped that step. It doesn't pretend the code is fine.
 
-There are limits on what an agent can touch, too. Commands run in a sandbox. Each role has its own permissions, and I pick how much it has to ask before it does something. None of that is perfect, so I still read the commands.
+There are limits on what an agent can touch, too. Commands run in a sandbox, and I pick how much an agent has to ask before it does something. None of that is perfect, so I still read the commands.
+
+## What makes it different
+
+Plenty of tools let you chat with a model. These four parts are what make this one mine. The lemonade stand in the pictures is made up, but the screens are real.
+
+### Personas
+
+![The personas page: a grid of cards, each with a name, a one-line job and the tools it can use.](/assets/images/blog/hooray-harness/personas.jpg)
+
+A persona is a job. Each one has its own instructions, its own tools, and its own rules about when to ask me first. The planner can read all my code but only write plans. The devil's advocate can't change a thing. It's just there to argue.
+
+I can switch personas in the middle of a chat, and the conversation carries over. It comes with a bunch of them, including a database expert, a Blender artist, and a guitar coach. I can write my own, too.
+
+### Seeing what the model sees
+
+![The context panel: the full history on the left with four messages crossed out, and what was sent to the model on the right, starting with a short brief.](/assets/images/blog/hooray-harness/context.jpg)
+
+A model only knows what you send it, and most tools never show you what that is. This one does. I can open up any chat and see every message, how much room it takes, and how close the chat is to full. If something in there is wrong or useless, I can edit it or delete it.
+
+It can also clean up after itself. After a while, a long chat is mostly old files the model already read. So another model picks what still matters, crosses out the rest, and leaves a short note about what's missing. Nothing gets thrown away. If the agent needs something back, it can go get it.
+
+That last part is called curation. It's still off by default, because I'm still testing it.
+
+### The board
+
+![The board: made-up lemonade stand tickets in Open, In progress and Blocked columns, under a box for describing new work.](/assets/images/blog/hooray-harness/board.jpg)
+
+Every project gets a board. I describe what I want in plain English, or just say it out loud, and it drafts the tickets for me to approve. If one ticket is waiting on another, it moves itself to Blocked. When a ticket's ready, I press play and an agent gets to work.
+
+There's a notepad, too, for the thoughts that aren't tickets yet.
+
+### The code view
+
+![The code view: a change to the lemonade stand's prices, with line 8 selected and a comment about it ready to send to an agent.](/assets/images/blog/hooray-harness/code.jpg)
+
+I can read the files on any branch, see what changed, and check on the pull request, all without leaving the app. When I don't like a line, I click it, say why, and send it to an agent to fix. For the small stuff, I just edit it right there.
+
+It works on my phone, so I can review code from the couch.
 
 ## And then there are the themes
 
 Most apps give you light and dark. This one has thirteen themes, and twelve of them put on a show when you open a new chat.
 
-Christmas is one of my favorites. This is another one.
+You've already seen Christmas. This is GTA VI.
 
 <ThemeVideo theme="gta6" />
 
@@ -71,9 +102,7 @@ And this is Dune: Part Three.
 
 Two riders on a sandworm, right through the box where I'm supposed to type. The spice must flow, and so must the pull requests.
 
-Here are the other nine.
-
-<ThemeVideoGrid />
+Those three are my favorites. There's also Factorio, DOOM, Cyberpunk 2077, Death Note, Horizon Zero Dawn, Avengers: Doomsday, Halloween, Thanksgiving, and New Year.
 
 A theme changes the colors, the logo, and the icon, and the terminal app gets the colors too. The show plays once and gets out of the way. It stays off on phones, and if you've told your computer you don't like motion, it won't play at all.
 

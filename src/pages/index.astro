@@ -6,6 +6,7 @@ import Footer from '@/components/Footer.astro';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
+import { games } from '@/lib/games';
 
 const recentPosts = (await getCollection('blog'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
@@ -19,6 +20,23 @@ const techStack = {
   'Data': ['PostgreSQL', 'MongoDB', 'DynamoDB', 'Kafka', 'Elasticsearch', 'OpenSearch', 'Redis'],
   'Practices': ['Event Sourcing', 'CI/CD', 'Agile', 'Infrastructure as Code'],
 };
+const overdrive = games.find((game) => game.slug === 'overdrive')!;
+const sideProjects = [
+  {
+    name: overdrive.name,
+    href: `/games/${overdrive.slug}`,
+    image: overdrive.image,
+    imageAlt: overdrive.imageAlt,
+    text: 'A motorcycle shooter. Eight roads, eight bosses, and a bike that never brakes.',
+  },
+  {
+    name: 'The Last Vector',
+    href: '/blog/the-last-vector',
+    image: '/assets/images/blog/the-last-vector/poster-realism-1080p.jpg',
+    imageAlt: "The enemy ship's round cannon glows red and fires a bright beam across space.",
+    text: 'A 48-second space battle, made in Blender by AI agents and my notes.',
+  },
+];
 const interests = ['Baking', 'Running', 'AI/ML'];
 ---
 
@@ -113,6 +131,28 @@ const interests = ['Baking', 'Running', 'AI/ML'];
             hiring and onboarding great engineers, and building the processes that help everyone
             do their best work.
           </p>
+          <p class="mt-4 text-foreground/80 leading-relaxed">
+            Outside of work, I make <a href="/games" class="text-primary underline underline-offset-4">games you can play in your browser</a> and
+            animations. Here's one of each.
+          </p>
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {sideProjects.map((project) => (
+              <a href={project.href} class="group block overflow-hidden rounded-xl border border-border bg-card hover:border-primary transition-colors">
+                <img
+                  src={project.image}
+                  alt={project.imageAlt}
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  class="block aspect-video w-full object-cover"
+                />
+                <div class="p-4">
+                  <h3 class="font-semibold group-hover:text-primary transition-colors">{project.name}</h3>
+                  <p class="mt-1 text-sm text-muted-foreground">{project.text}</p>
+                </div>
+              </a>
+            ))}
+          </div>
         </section>
 
         <Separator />
