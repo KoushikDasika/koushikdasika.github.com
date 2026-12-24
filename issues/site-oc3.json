@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-24T12:07:44Z",
@@ -7,8 +7,8 @@
   "id": "site-oc3",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Blog: how my AI dev setup fits together (architecture diagram)",
   "type": "task",
-  "updated_at": "2026-12-24T12:07:44Z"
+  "updated_at": "2026-12-24T12:08:27Z"
 }
