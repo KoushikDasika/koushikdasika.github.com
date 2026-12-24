@@ -3,7 +3,7 @@
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-24T00:51:26Z",
-  "description": "",
+  "description": "## Why\nThe ships have a million faces each but nothing that tells the eye how big they are; the third side's ship is an older 500,000-triangle model in the longest hero shot.\n\n## Files\n- assets/models/last_vector_battle/last_vector_battle.py and the last_vector_* model scripts it loads\n- reports/blender/last_vector/PROGRESS.md\n\n## Action items\n- Spend the existing face budget on things with a known size: rows of windows, running lights, framed hatches, railings, antennae, turrets with barrels, docking bays, bevelled panel lines, some damage, less symmetry.\n- Each ship keeps its outer shape, size, origin and anchor points (the flagship's muzzle, the hero's rail slot and deck line, the canopy).\n- Rebuild the third side's ship to the same standard, bow first as now.\n- Raise max_scene_faces only as far as needed and say by how much.\n\n## Verification\n- Scene check passes. The operator's per-frame matrix comparison against the 1080p final's scene shows no mover changed, the cut list is the same and the film is 1,057 frames.\n- Before and after stills of the key frames are on the preview page.\n\n## Acceptance\n- The user has seen the key frames. No 1080p render without the user's go.",
   "id": "site-797.6",
   "labels": [],
   "parent": "site-797",
@@ -11,5 +11,5 @@
   "status": "open",
   "title": "R6 ship detail and the gate ship",
   "type": "task",
-  "updated_at": "2026-12-24T00:51:26Z"
+  "updated_at": "2026-12-24T00:51:44Z"
 }
