@@ -11,11 +11,15 @@
     {
       "text": "Built 20:54 (STATUS 86): wear() in each ship's own material function: plate shade, pointiness grime and edge wear, roughness noise, heat ramp at the nozzles, Voronoi block markings, fine bump; face total unchanged; activity check unchanged. Too faint at film size: sent back to roughly double it (art56).",
       "timestamp": "2026-12-24T01:58:16Z"
+    },
+    {
+      "text": "Second, stronger version built (STATUS 86-88); clear on the hero. Open: the flagship's wear reads as blotchy red camouflage at 640/680; goes to the worker with the R4 brief. Ship .blend downloads not re-exported after the wear change.",
+      "timestamp": "2026-12-24T02:14:21Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "R2 ship surfaces: wear, grime, variation",
   "type": "task",
-  "updated_at": "2026-12-24T01:58:16Z"
+  "updated_at": "2026-12-24T02:14:21Z"
 }
