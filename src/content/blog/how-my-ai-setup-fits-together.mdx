@@ -25,11 +25,13 @@ the other picks it up.
 
 - **Tailscale** is a private network between my own devices. It's how my laptop and phone
   reach the DGX Spark at my house when I'm not there. No agents run on it. It's the road.
-- **tmux** keeps a terminal open on the Spark after I disconnect. Claude Code runs in there,
-  so closing my laptop doesn't stop it.
+- **tmux** keeps a terminal open on the Spark after I disconnect. Claude Code and Claude RC
+  run in there, so closing my laptop doesn't stop them.
 - **Claude Code** is where I talk through what I want. It writes the tickets, checks the
-  results, and fixes the harness when the harness is the problem. I can reach it from the
-  terminal, or from the Claude app on my phone, which doesn't need Tailscale.
+  results, and fixes the harness when the harness is the problem.
+- **Claude RC** is Claude Code's remote control. It starts Claude Code sessions on the Spark
+  and lets me talk to them from the Claude app on my phone. That way in doesn't need
+  Tailscale.
 - **HoorayHarness** is the coding harness I built. It runs as a background service, so it
   doesn't need tmux. It has its own chat and ticket board, and it runs the work loop.
 - **The worker agents** do the coding. The harness starts one per ticket and gives it its

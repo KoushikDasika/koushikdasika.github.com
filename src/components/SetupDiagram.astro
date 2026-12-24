@@ -8,7 +8,7 @@
     <svg
       viewBox="0 0 760 760"
       role="img"
-      aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude Code, which runs inside tmux. Claude Code writes tickets into beadwork. HoorayHarness picks up ready tickets and starts one worker agent per ticket. The workers use a local or hosted model, and finished work goes to GitHub as a pull request. Beads is the old tracker that beadwork replaced."
+      aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude RC, which runs inside tmux and starts Claude Code sessions there. Claude Code writes tickets into beadwork. HoorayHarness picks up ready tickets and starts one worker agent per ticket. The workers use a local or hosted model, and finished work goes to GitHub as a pull request. Beads is the old tracker that beadwork replaced."
     >
       <defs>
         <marker id="setup-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -24,8 +24,9 @@
         <path d="M596 74V118" />
         <path d="M179 162V254" />
         <path d="M475 162V254" />
-        <path d="M640 162V276" />
-        <path d="M596 348V410" />
+        <path d="M648 162V284" />
+        <path d="M590 311H566" />
+        <path d="M506 336V410" />
         <path d="M436 432H375V312H316" />
         <path d="M179 348V410" />
         <path d="M179 484V544" />
@@ -36,8 +37,8 @@
       <g class="labels">
         <text x="189" y="194">web page</text>
         <text x="485" y="194">terminal</text>
-        <text x="650" y="194">chat</text>
-        <text x="606" y="384">writes tickets</text>
+        <text x="658" y="194">chat</text>
+        <text x="516" y="384">writes tickets</text>
         <text x="189" y="384">one per ticket</text>
         <text x="189" y="519">thinks with</text>
         <text x="606" y="519">replaced by</text>
@@ -66,9 +67,11 @@
       <text class="zone" x="450" y="276">tmux</text>
 
       <g class="box">
-        <rect x="506" y="278" width="196" height="56" rx="8" />
-        <text class="name" x="604" y="302">Claude Code</text>
-        <text class="note" x="604" y="321">plans and supervises</text>
+        <rect x="448" y="286" width="116" height="50" rx="8" />
+        <text class="name" x="506" y="317">Claude Code</text>
+
+        <rect x="592" y="286" width="112" height="50" rx="8" />
+        <text class="name" x="648" y="317">Claude RC</text>
 
         <rect x="44" y="412" width="270" height="72" rx="10" />
         <text class="name" x="179" y="443">Worker agents</text>
