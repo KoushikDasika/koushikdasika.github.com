@@ -7,9 +7,15 @@
   "id": "site-797.6",
   "labels": [],
   "parent": "site-797",
+  "comments": [
+    {
+      "text": "R6 accepted 2026-12-24 02:20 (frozen ~/git/tmp/last-vector/snap27): hero flank fittings and windows, flagship gun mouth as a recessed barrel (dark rings, glowing gaps, dark hold restored: mouth mean grey 88 -\u003e 51 at frame 512), gate ship masts/strobes/bays/trenches, softer gate rim. One send-back round (rings too bright, trenches outside the hull, ragged gate rim, sticker-like fittings). Not built on purpose: escort nozzle detail (hidden by plumes). Check: 2,046 movers on 1,166 frames unchanged vs snap25; old-film check 0 of 8,100.",
+      "timestamp": "2026-12-24T07:19:04Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "R6 ship detail and the gate ship",
   "type": "task",
-  "updated_at": "2026-12-24T05:21:46Z"
+  "updated_at": "2026-12-24T07:19:04Z"
 }
