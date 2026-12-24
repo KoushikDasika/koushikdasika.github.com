@@ -1,0 +1,19 @@
+---
+import ThemeVideo from './ThemeVideo.astro';
+import { themeVideos, type ThemeName } from '@/lib/themeVideos';
+
+// The post shows these full size on their own.
+const featured: ThemeName[] = ['christmas', 'gta6', 'dune3'];
+const themes = (Object.keys(themeVideos) as ThemeName[]).filter((theme) => !featured.includes(theme));
+---
+
+<div class="theme-videos">
+  {themes.map((theme) => <ThemeVideo theme={theme} />)}
+</div>
+
+<style>
+  .theme-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
+  .theme-videos :global(figure) { margin: 0; }
+  /* Nine videos in two columns: the first takes a whole row. */
+  .theme-videos :global(figure:first-child) { grid-column: 1 / -1; }
+</style>
