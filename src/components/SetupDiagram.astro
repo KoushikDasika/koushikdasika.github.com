@@ -6,7 +6,7 @@
 <figure class="setup-diagram my-8 rounded-xl border border-border bg-card p-4 sm:p-6">
   <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Architecture diagram, scrolls sideways on small screens">
     <svg
-      viewBox="0 0 760 776"
+      viewBox="0 0 760 672"
       role="img"
       aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude RC, which runs inside tmux and starts Claude Code sessions there. Claude Code writes tickets into beadwork. HoorayHarness makes tickets there too, picks up the ready ones and starts one worker agent per ticket. The workers use local models or hosted models. Beads is the old tracker that beadwork replaced. The Spark is set up from my dotfiles."
     >
@@ -16,7 +16,8 @@
         </marker>
       </defs>
 
-      <rect class="machine" x="20" y="206" width="720" height="448" rx="14" />
+      {/* The outline steps in at the bottom left: hosted models are not on the Spark. */}
+      <path class="machine" d="M34 206H726a14 14 0 0 1 14 14V640a14 14 0 0 1 -14 14H194a14 14 0 0 1 -14 -14V520a14 14 0 0 0 -14 -14H34a14 14 0 0 1 -14 -14V220a14 14 0 0 1 14 -14z" />
       <text class="zone" x="327" y="234" text-anchor="middle">DGX Spark, at my house</text>
       <text class="note" x="576" y="640">all set up from my dotfiles</text>
 
@@ -30,8 +31,8 @@
         <path d="M506 336V410" />
         <path d="M434 432H375V312H316" marker-start="url(#setup-arrow)" />
         <path d="M179 348V410" />
-        <path d="M179 484V544" />
-        <path d="M44 448H32V724H42" />
+        <path d="M93 484V544" />
+        <path d="M262 484V544" />
       </g>
       <path class="old" d="M596 544V486" marker-end="url(#setup-arrow)" />
 
@@ -41,9 +42,8 @@
         <text x="658" y="194">chat</text>
         <text x="516" y="384">writes tickets</text>
         <text x="189" y="384">one per ticket</text>
-        <text x="189" y="519">thinks with</text>
+        <text x="272" y="519">thinks with either</text>
         <text x="606" y="519">replaced by</text>
-        <text x="42" y="680">or</text>
         <text x="375" y="368" class="mid cut">makes and</text>
         <text x="375" y="386" class="mid cut">picks up tickets</text>
       </g>
@@ -83,19 +83,17 @@
         <text class="name" x="576" y="443">beadwork</text>
         <text class="note" x="576" y="465">tickets, on a branch in each repo</text>
 
-        <rect x="44" y="546" width="270" height="72" rx="10" />
-        <text class="name" x="179" y="588">Local models</text>
+        <rect x="20" y="546" width="146" height="72" rx="10" />
+        <text class="name" x="93" y="588">Hosted models</text>
+
+        <rect x="194" y="546" width="136" height="72" rx="10" />
+        <text class="name" x="262" y="588">Local models</text>
       </g>
 
       <g class="box faded">
         <rect x="436" y="546" width="280" height="72" rx="10" />
         <text class="name" x="576" y="577">beads</text>
         <text class="note" x="576" y="599">the old tracker, a few old repos</text>
-      </g>
-
-      <g class="box">
-        <rect x="44" y="700" width="270" height="52" rx="10" />
-        <text class="name" x="179" y="732">Hosted models</text>
       </g>
     </svg>
   </div>
