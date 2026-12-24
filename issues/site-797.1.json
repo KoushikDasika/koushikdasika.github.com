@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-24T00:51:26Z",
@@ -8,8 +8,8 @@
   "labels": [],
   "parent": "site-797",
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "R1 lens and grade: blur, depth of field, glare, grain",
   "type": "task",
-  "updated_at": "2026-12-24T00:51:44Z"
+  "updated_at": "2026-12-24T01:23:59Z"
 }
