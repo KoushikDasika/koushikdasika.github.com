@@ -6,9 +6,15 @@
   "description": "## Why\nThe user, 2026-12-23: \"Make a new blogpost on the realism pass\". The series ends at part 5 with the 1080p render started; the realism pass (epic site-797) is the next chapter.\n\n## Files\n- src/content/blog/the-last-vector-realism.mdx (new, part 6)\n- src/content/blog/the-last-vector*.mdx (series line \"of 6\")\n- public/assets/images/blog/the-last-vector/ (before and after stills), public/assets/images/social/\n\n## Action items\n- Collect a before still of each key frame from the first 1080p final, and an after still as each layer R1 to R6 lands.\n- Write part 6 in the series voice: the user's prompts verbatim, what each layer changed, how the \"nothing moved\" check works, what it cost per frame, honest limits.\n- Update the series line in all parts.\n\n## Verification\n- npm run build and npm test pass; the new page shows the stills and the video.\n\n## Acceptance\n- PR open against master, not merged by the agent.",
   "id": "site-wzy",
   "labels": [],
+  "comments": [
+    {
+      "text": "User: \"When you make the realistic preview\" -\u003e write and open this PR when the realistic preview exists, not before.",
+      "timestamp": "2026-12-24T00:58:41Z"
+    }
+  ],
   "priority": 2,
   "status": "open",
   "title": "Blog: The Last Vector part 6, the realism pass",
   "type": "task",
-  "updated_at": "2026-12-24T00:58:33Z"
+  "updated_at": "2026-12-24T00:58:41Z"
 }
