@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-24T12:07:44Z",
+  "description": "New post for a friend who asked for an architecture diagram: tmux, HoorayHarness, Tailscale, the agents, beads and beadwork. Diagram in light and dark.",
+  "id": "site-oc3",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: how my AI dev setup fits together (architecture diagram)",
+  "type": "task",
+  "updated_at": "2026-12-24T12:07:44Z"
+}
