@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-24T00:35:25Z",
   "created": "2026-12-24T00:20:03Z",
   "description": "## Why\nThe user watched previews 4 to 6 of The Last Vector on the evening of day two and asked for the blog to be updated with the latest preview (\"Ok update the blogpost with this\"). The series stops at the third preview.\n\n## Files\n- src/content/blog/the-last-vector-almost-perfect.mdx (new, part 5)\n- src/content/blog/the-last-vector.mdx, -night.mdx, -notes.mdx, -day-two.mdx (series line, newest preview at the top of part one)\n- public/assets/videos/, public/assets/images/blog/the-last-vector/, public/assets/images/social/\n\n## Action items\n- Add part 5 covering the evening: notes after previews 3 to 6, measuring the scene, splicing changed frames, the sixth preview.\n- Put the sixth preview at the top of part one; update lengths and the series line in all parts.\n\n## Verification\n- npm run build passes; the new page and part one show the new video.\n\n## Acceptance\n- PR open against master, not merged.",
   "id": "site-1m6",
@@ -13,8 +14,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: The Last Vector part 5, the sixth preview",
   "type": "task",
-  "updated_at": "2026-12-24T00:26:29Z"
+  "updated_at": "2026-12-24T00:35:25Z"
 }
