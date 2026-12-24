@@ -18,8 +18,8 @@ I didn't have one, and two of those things do the same job. Here it is.
 <SetupDiagram />
 
 If you only remember one thing, make it the ticket. Claude Code and
-[HoorayHarness](/blog/hooray-harness) mostly don't talk to each other. One writes a ticket,
-the other picks it up.
+[HoorayHarness](/blog/hooray-harness) mostly don't talk to each other. They share the
+tickets. Either one can make a ticket, and the harness picks it up and gets it built.
 
 ## What each piece does
 
@@ -33,7 +33,8 @@ the other picks it up.
   and lets me talk to them from the Claude app on my phone. That way in doesn't need
   Tailscale.
 - **HoorayHarness** is the coding harness I built. It runs as a background service, so it
-  doesn't need tmux. It has its own chat and ticket board, and it runs the work loop.
+  doesn't need tmux. It has its own chat and ticket board, so it makes tickets too, and it
+  runs the work loop that gets them done.
 - **The worker agents** do the coding. The harness starts one per ticket and gives it its
   own git worktree, so two of them can't edit the same files. Each one runs on a local model
   or a hosted one.
@@ -53,16 +54,13 @@ The names don't help. I'm sorry about the names.
 
 ## One ticket, start to finish
 
-1. I tell Claude Code what I want, from my laptop or my phone.
-2. It writes a ticket into beadwork.
+1. I tell Claude Code or the harness what I want, from my laptop or my phone.
+2. Whichever one I asked writes a ticket into beadwork.
 3. The harness picks up the ticket and makes a worktree for it.
 4. A worker writes the code.
 5. The harness runs the project's checks. If they fail, the worker gets another try.
 6. A second agent, which didn't write the code, reviews it.
 7. The harness opens a pull request on GitHub and closes the ticket.
-
-I can also skip Claude Code and do all of this from the harness, which has its own chat for
-writing tickets. I do both.
 
 If you want to see it under stress, [The Last Vector](/blog/the-last-vector) is this same
 setup making a space battle. It fails at 5:42 in the morning.
