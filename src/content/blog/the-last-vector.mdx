@@ -2,23 +2,15 @@
 title: "The Last Vector: Making My First Blender Animation"
 date: 2026-12-23
 categories: ["AI", "Side Projects", "Game Development"]
-description: "I asked HoorayHarness for a 30-second Blender space battle with million-polygon ships. The agents built it overnight. It also failed overnight, on a 128 KiB limit, while I was asleep. Part one of six."
+description: "I asked my AI agents for a 30-second Blender space battle with a million faces per ship. A little over four days later I had 48.6 seconds, a villain and a cliffhanger. Part one of six."
 image: "/assets/images/social/the-last-vector-chase.jpg"
 imageAlt: "A pale gunship with blue markings seen from behind with three long blue-white engine flames, tracer fire crossing its deck and a dark flagship with a red gun mouth ahead in the distance"
 ---
 
 import ModelViewer from '@/components/ModelViewer.astro';
 
-*The Last Vector, part 1 of 6: 1, the film · [2, the night it failed](/blog/the-last-vector-night) · [3, then a person watched it](/blog/the-last-vector-notes) · [4, day two](/blog/the-last-vector-day-two) · [5, almost perfect](/blog/the-last-vector-almost-perfect) · [6, making it look real](/blog/the-last-vector-realism)*
-
-Eight days ago I was pleased that a local model could make
-[a barrel](/blog/hooray-harness-blender). On Saturday evening I asked
-[HoorayHarness](/blog/hooray-harness) a slightly bigger question. Prompts in this post
-are verbatim, typos included.
-
-> Are you Able to animate scenes using blender?
-
-Then I told it what I wanted.
+Last week I was happy that a local model could make
+[a barrel](/blog/hooray-harness-blender). On Saturday evening I asked for a space war.
 
 > Can we make a few 1 million polygon models and then animate a space battle between 2
 > sides. Lets have a story line with a hero that's hopelessly outnumbered but with
@@ -29,7 +21,7 @@ Then, in case there was any doubt about the number:
 
 > One million faces.
 
-This is the film, rendered at 1080p.
+Here's what I had a little over four days later.
 
 <video
   controls
@@ -42,60 +34,51 @@ This is the film, rendered at 1080p.
   <source src="/assets/videos/last-vector-realism-1080p.mp4" type="video/mp4" />
 </video>
 
-That is 1,166 frames, 48.6 seconds, 1920x1080 at 64 samples. It rendered in 77
-minutes. The last thing done to it was a pass to make it look more real, and that pass
-is the subject of [part six](/blog/the-last-vector-realism).
+AI agents built it, running in [HoorayHarness](/blog/hooray-harness). My part was typing
+notes. I quote them all through this series, typos and all.
 
-This used to be one long post. Then I sent this.
+Here's what I did, in six parts:
 
-> Update the blogpost. Perhaps make it a bit more terse OR split into multiple posts
-
-I got both. This part is the film and the ships.
-[Part two](/blog/the-last-vector-night) is the night it failed.
-[Part three](/blog/the-last-vector-notes) is what happened when a person watched it.
-[Part four](/blog/the-last-vector-day-two) is day two, which has a triangle in it.
+1. **The film and the ships.** You're here.
+2. **[The night it failed](/blog/the-last-vector-night).** The worker gave up at 5:42 in
+   the morning, and it left me one line to go on.
+3. **[Then a person watched it](/blog/the-last-vector-notes).** I couldn't tell which
+   ship was the hero.
+4. **[Day two](/blog/the-last-vector-day-two).** The hero passed all 44,402 checks. It was
+   in two pieces.
+5. **[Almost perfect](/blog/the-last-vector-almost-perfect).** The villain gave the order
+   to fire with his elbow.
+6. **[Making it look real](/blog/the-last-vector-realism).** There was one rule: nothing
+   moves. Then a ship moved 400 meters.
 
 ## The story
 
-It's called The Last Vector. I asked for thirty seconds. The finished film is 48.6:
-1,166 frames at 24 frames a second. The stills in this section are frames of it,
-scaled down from 1920x1080 to 1600 wide.
-
-A lone gunship is close to the camera, pale with a blue stripe. The camera pulls back.
-Then two short shots. The pilot sits in the cockpit, calm, with one hand out on the
-console. The villain stands at the window of the flagship's bridge, behind a hologram
-table, with a lackey at a console.
-
-The chase. The hero takes fire and a plate is shot off. Two escorts come after it from
-behind.
+A lone gunship is up against a flagship and its escorts. The pilot is calm. The villain
+has a bridge, a hologram table and a lackey. The hero takes fire, loses a plate and
+picks up two escorts on its tail.
 
 ![The gunship seen from behind, pale and grimy with blue markings, with three long blue-white engine flames. A dark flagship with red markings and a round red gun mouth is small in the top left, and another dark ship is at the right edge. An orange tracer streaks across the gunship's deck and three more cross the lower left of the frame](/assets/images/blog/the-last-vector/final-0200.jpg)
 
-Then the cunning part. It slips between the two escorts, which puts all three of them
-in front of the flagship's gun. A thin, broken red line reaches out from the gun and
-hunts around the hero while the gun charges. In the cockpit a warning light comes on,
-and the pilot scrambles. On the bridge the villain orders the shot with one pointed
-finger. The hero rolls a quarter turn, up and across.
+Then comes the cunning part. The hero slips between the two escorts, which puts all three
+of them in front of the flagship's gun. A thin red targeting line hunts for the hero
+while the gun charges. The pilot scrambles. The villain points one finger to order the
+shot, and the hero rolls out of the way.
 
 ![A wide view from behind the fight. The gunship is in the middle of the frame, rolled onto its side and blurred with speed, with a blue-white flame behind it. A broken line of red dashes runs down from the flagship's glowing gun at the top right and passes beside the gunship. Dark red escorts with orange engines are spread around the frame](/assets/images/blog/the-last-vector/final-0458.jpg)
 
-The line holds on the place the hero just left. The gun goes dark for a moment. Then
-the beam fires down that line, past the hero, and both escorts die on it. On the
-bridge the crew look on.
+The beam goes right past the hero and takes out both escorts.
 
-The hero flies out through the wreckage, turns around and charges its railgun. The
-pilot has one hand on the stick and the other in a fist. The villain beckons with one
-finger. Then his crew snap round. A jump gate has opened beyond both ships. Two
-figures watch from a bridge in shadow, and something far bigger comes through. Cut to
-black before anyone fires, and then a card: TO BE CONTINUED.
+The hero flies through the wreckage, turns around and charges its railgun. The villain
+beckons with one finger. Then a jump gate opens beyond both ships, and something far
+bigger comes through. Cut to black before anyone fires.
 
 ![A round blue gate seen head-on, with a dark warship coming out of it bow-first and filling most of the ring: an eight-sided hull with a pointed prow, long gun barrels reaching forward, a tower with rows of amber windows and small lit windows scattered across the hull. A few distant ships are specks at the right](/assets/images/blog/the-last-vector/final-1060.jpg)
 
-I asked for an implied ending and a cliffhanger. I think it delivered both, mostly by
-adding a larger ship.
+I asked for an implied ending and a cliffhanger. I think I got both, mostly by adding a
+larger ship. I also asked for thirty seconds and got 48.6. Next time I'll ask for a
+minute.
 
-For comparison, here is the second preview, an early cut: 720 frames, thirty seconds,
-960x540 at 24 samples.
+It didn't start out looking like this. Here's an early cut:
 
 <video
   controls
@@ -108,17 +91,14 @@ For comparison, here is the second preview, an early cut: 720 frames, thirty sec
   <source src="/assets/videos/last-vector-preview2-540p.mp4" type="video/mp4" />
 </video>
 
-In that cut the escorts turn round on the spot to join the hero, the pilot and the
-villain are toys, and the larger ship is an outline. How it got from there to the film
-at the top is in [part three](/blog/the-last-vector-notes),
-[part four](/blog/the-last-vector-day-two) and
-[part five](/blog/the-last-vector-almost-perfect). The larger ship has a difficult day
-in part four.
+The escorts turn around on the spot, the pilot and the villain are toys, and the larger
+ship is just an outline. The rest of this series is how it got from there to the film at
+the top.
 
 ## A million faces a ship
 
-There are three ships. Every one is a Python script with a fixed random seed, so the
-script is the model. Run it again and you get the same ship.
+Every ship is a Python script with a fixed random seed. Run the script again and you get
+the same ship.
 
 <div style={{ overflowX: 'auto' }}>
 
@@ -130,21 +110,14 @@ script is the model. Run it again and you get the same ship.
 
 </div>
 
-Two of the three land a little under a million. I have decided not to file a ticket.
+Two of the three land a little under a million. I've decided not to file a ticket.
 
-The escort appears six times in the battle. Counting every copy, the finished scene
-has 8,774,762 faces. Counting each mesh once, it is 3,663,008. Nothing was rigged in
-the first cut and nothing is now. The whole animation is objects moving on keyframes,
-the people included.
+The escort shows up six times in the battle. Counting every copy, the finished scene has
+8,774,762 faces. Nothing is rigged. The whole animation is objects moving on keyframes,
+people included.
 
-A two-million-triangle model is not something to send to your phone, so the ones below
-are reduced: 19% of the triangles, parts merged by material, flat-shaded. They are
-stand-ins. The full models are the `.blend` files underneath.
-
-The meshes are the ones from the first preview. What changed after it is the surface:
-wear, grime and hull markings, pale blue on the hero and red on the other two. The web
-models carry that as plain colour and leave out the roughness and fine bump of the
-real surface.
+You don't want a two-million-triangle model on your phone, so these are cut down to 19%
+of the triangles, with simpler surfaces.
 
 <ModelViewer
   src="/assets/models/blog/last-vector/web/hero.glb"
@@ -159,7 +132,7 @@ real surface.
 <ModelViewer
   src="/assets/models/blog/last-vector/web/escort.glb"
   poster="/assets/images/blog/the-last-vector/model-escort.jpg"
-  alt="The escort as a 3D model: a narrow dark grey hull with a long spike of a nose and swept wings, with bright red panels along the spine and on the wings"
+  alt="The escort as a 3D model: a narrow dark gray hull with a long spike of a nose and swept wings, with bright red panels along the spine and on the wings"
   size="7.3 MB"
   orbit="40deg 65deg 78%"
 >
@@ -169,55 +142,34 @@ real surface.
 <ModelViewer
   src="/assets/models/blog/last-vector/web/flagship.glb"
   poster="/assets/images/blog/the-last-vector/model-flagship.jpg"
-  alt="The flagship as a 3D model: a broad grey hull split down the middle, with a round glowing emitter at the nose, a raised bridge block with an orange window and a mast, and a red band across the hull near the stern"
+  alt="The flagship as a 3D model: a broad gray hull split down the middle, with a round glowing emitter at the nose, a raised bridge block with an orange window and a mast, and a red band across the hull near the stern"
   size="6.9 MB"
   orbit="40deg 65deg 78%"
 >
   The flagship, 700 m. Web version: 378,398 triangles of the original 1,991,604.
 </ModelViewer>
 
-The real ones, for Blender:
+The full versions, for Blender:
 
 - [last_vector_hero.blend](/assets/models/blog/last-vector/last_vector_hero.blend) (17.3 MB)
 - [last_vector_escort.blend](/assets/models/blog/last-vector/last_vector_escort.blend) (24.2 MB)
 - [last_vector_flagship.blend](/assets/models/blog/last-vector/last_vector_flagship.blend) (19.2 MB)
-- [last_vector_battle.blend](/assets/models/blog/last-vector/last_vector_battle.blend) (38.5 MB), the whole film scene: 8,071 objects, frames 1 to 1,166
+- [last_vector_battle.blend](/assets/models/blog/last-vector/last_vector_battle.blend) (38.5 MB), the whole film: 8,071 objects, 1,166 frames
 
-The scene file is compressed harder than Blender compresses its own, to get it under
-60 MB. Blender opens it as it is, and saving it from Blender takes it back to about
-75 MB. It has only been opened in Blender 5.3.1.
+They've only been opened in Blender 5.3.1. If you save the battle scene from Blender, it
+grows to about 75 MB.
 
 ## Who did the work
 
-HoorayHarness ran it as a ticket. A Claude Sonnet worker wrote the ship scripts, the
-scene and the animation. A Claude Code session sat above it. That session fixed the
-harness when the harness was the problem, looked at frames, sent lists of fixes back
-down and ran the renders. In these posts it is the overseeing session.
+Two agents did. A Claude Sonnet worker inside HoorayHarness wrote the ships, the scene
+and the animation. A Claude Code session supervised. It looked at frames, sent back lists
+of fixes, ran the renders, and fixed the harness when the harness was the problem. I'll
+call them the worker and the supervisor.
 
-All of it happened on the DGX Spark in my house. The Spark is ARM and the harness's
-Blender 5.3.1 is an x86 build, so Blender ran through the FEX emulator. The sandbox it
-ran in couldn't see the GPU, so Cycles rendered on the CPU. An emulated, CPU-only
-renderer is a strange thing to point nine million faces at. For the first night it was
-the one I had. That changes in [part three](/blog/the-last-vector-notes).
+It all ran on the DGX Spark in my house. The Spark is ARM and the harness's copy of
+Blender was built for x86, so Blender ran in an emulator, with no GPU. That's a strange
+thing to point nine million faces at. On the first night, it's what I had.
 
-I also asked how long this would take.
-
-> How long would it take to make this
-
-> For you, how long would it take?
-
-The answer was a little over four days, and very little of that was rendering.
-
-## The honest limits
-
-The film at the top is the finished one. The ships are procedural, and so is the dirt
-on them: it is all shader nodes. The people are mannequins with visors. There is no
-sound. [Part six](/blog/the-last-vector-realism) has the full list of what is still
-fake.
-
-The harness fixes this film needed were open pull requests when this post first went
-up. They are merged now.
-
-Next time I'll ask for a minute.
+It went about how you'd expect.
 
 Next: [part two, the night it failed](/blog/the-last-vector-night).
