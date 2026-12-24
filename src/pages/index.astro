@@ -18,7 +18,7 @@ const techStack = {
   'Frameworks': ['Phoenix', 'React', 'Node.js', 'Ruby on Rails'],
   'Infrastructure': ['AWS', 'Kubernetes', 'Docker', 'Terraform', 'EKS'],
   'Data': ['PostgreSQL', 'MongoDB', 'DynamoDB', 'Kafka', 'Elasticsearch', 'OpenSearch', 'Redis'],
-  'Practices': ['Event Sourcing', 'CI/CD', 'Agile', 'Infrastructure as Code'],
+  'Practices': ['Event Sourcing', 'CI/CD', 'Agile', 'Infrastructure as Code', 'Domain Driven Design'],
 };
 const overdrive = games.find((game) => game.slug === 'overdrive')!;
 const sideProjects = [
@@ -37,7 +37,7 @@ const sideProjects = [
     text: 'A 48-second space battle, made in Blender by AI agents and my notes.',
   },
 ];
-const interests = ['Baking', 'Running', 'AI/ML'];
+const interests = ['Baking', 'Running', 'Local AI/ML', 'Animation', 'Game Development'];
 ---
 
 <BaseLayout
@@ -108,7 +108,7 @@ const interests = ['Baking', 'Running', 'AI/ML'];
             <p>
               I also love teaching. Earlier in my career, I tutored for years, led CS recitations at
               Rutgers, and even wrote my own 150-page calculus textbook. That instinct to share
-              knowledge still shows up in how I lead — through mentorship, skillshares, and making
+              knowledge still shows up in how I lead through mentorship, skillshares, and making
               sure everyone on the team is growing.
             </p>
           </div>
@@ -122,8 +122,7 @@ const interests = ['Baking', 'Running', 'AI/ML'];
           <p class="text-foreground/80 leading-relaxed">
             At Automatiq, I lead engineering across three product areas — our B2B marketplace,
             Instant Sites (white-label ticketing storefronts), and Payments infrastructure. I'm
-            currently driving our AI-powered feature roadmap, including semantic search, LLM-based
-            catalog enrichment, and MCP server integrations.
+            currently driving our AI-powered feature roadmap and leading integrations with major companies.
           </p>
           <p class="mt-4 text-foreground/80 leading-relaxed">
             Beyond shipping features, I focus on the fundamentals that make teams effective:
@@ -159,7 +158,7 @@ const interests = ['Baking', 'Running', 'AI/ML'];
 
         <!-- Tech -->
         <section>
-          <h2 class="text-2xl font-bold tracking-tight mb-4">Tech Stack</h2>
+          <h2 class="text-2xl font-bold tracking-tight mb-4">Tech Stack (Before LLMs)</h2>
           <div class="space-y-4">
             {Object.entries(techStack).map(([category, items]) => (
               <div>
