@@ -12,7 +12,7 @@
     "test:browser": "node scripts/pixel-fill-browser.mjs"
   },
   "dependencies": {
-    "@astrojs/mdx": "^4.2.0",
+    "@astrojs/mdx": "^8.2.1",
     "@astrojs/react": "^4.2.0",
     "@google/model-viewer": "^4.4.0",
     "@radix-ui/react-navigation-menu": "^1.2.14",
@@ -21,7 +21,7 @@
     "@radix-ui/react-switch": "^1.2.6",
     "@radix-ui/react-tabs": "^1.1.13",
     "@tailwindcss/vite": "^4.1.0",
-    "astro": "^5.7.0",
+    "astro": "^7.5.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.503.0",
