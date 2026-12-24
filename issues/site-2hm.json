@@ -2,13 +2,14 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-24T12:39:44Z",
   "created": "2026-12-24T12:27:09Z",
   "description": "Local model now runs 2 slots of 512K. Drop the Qwen mention from the setup post.",
   "id": "site-2hm",
   "labels": [],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: setup post, new local model slots and no Qwen mention",
   "type": "task",
-  "updated_at": "2026-12-24T12:27:18Z"
+  "updated_at": "2026-12-24T12:39:44Z"
 }
