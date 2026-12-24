@@ -2,6 +2,7 @@
   "assignee": "",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-24T04:36:47Z",
   "created": "2026-12-24T00:51:26Z",
   "description": "## Why\nExplosions, engine plumes and the beam are scaled glowing shapes.\n\n## Files\n- assets/models/last_vector_battle/last_vector_battle.py and the last_vector_* model scripts it loads\n- reports/blender/last_vector/PROGRESS.md\n\n## Action items\n- Volumetric fire and smoke for the explosions and volumetric engine plumes, on the same timing and in the same places.\n- The destroyed escorts break into real pieces that follow the existing debris paths.\n- The beam keeps its width and timing; it may gain a soft scatter.\n\n## Verification\n- Scene check passes. The operator's per-frame matrix comparison against the 1080p final's scene shows no mover changed, the cut list is the same and the film is 1,057 frames.\n- Before and after stills of the key frames are on the preview page.\n\n## Acceptance\n- The user has seen the key frames. No 1080p render without the user's go.",
   "id": "site-797.4",
@@ -14,7 +15,7 @@
     }
   ],
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "title": "R4 effects: volumetric fire, plumes and wreckage",
   "type": "task",
   "updated_at": "2026-12-24T04:36:47Z"
