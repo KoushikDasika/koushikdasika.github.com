@@ -36,8 +36,8 @@ tickets. Either one can make a ticket, and the harness picks it up and gets it b
   doesn't need tmux. It has its own chat and ticket board, so it makes tickets too, and it
   runs the work loop that gets them done.
 - **The worker agents** do the coding. The harness starts one per ticket and gives it its
-  own git worktree, so two of them can't edit the same files. Each one runs on a local model
-  or a hosted one.
+  own git worktree, so two of them can't edit the same files. Each one runs on the
+  local model or a hosted one.
 - **beadwork** holds the tickets. They live on a branch in the project's own git repo.
 - **beads** is what I used before beadwork.
 
@@ -51,6 +51,27 @@ the worktrees. Every worker gets its own, and from inside one, beads couldn't fi
 database. beadwork keeps the tickets in git, and every worktree already shares that.
 
 The names don't help. I'm sorry about the names.
+
+## The model in the box
+
+The Spark runs its own model, so some of the thinking never leaves the house. Right now
+that's Mistral 5 Nano. It has 95 billion parameters. That's the Nano.
+
+- **llama.cpp** serves it, and it starts when the machine does.
+- It takes up about half of the Spark's memory, which the CPU and GPU share.
+- It writes about 31 tokens a second. That's the median of 679 replies since December 20.
+- It can hold 256K tokens of context, but it only takes one request at a time. If two
+  workers want it, one waits.
+- It runs in a sandbox that can't reach the internet.
+
+It isn't fast, but it doesn't have a usage limit. The harness can use this one or a hosted
+one. I swap the local model a lot. Earlier this month it was Qwen 4.
+
+## Where the setup lives
+
+All of the settings are in one dotfiles repo: the terminal, the editor, the agents and the
+model server. On a new machine, one script puts most of it back. It also means that when I
+lose track of how this works, there's one place to look. Then a friend asks for a diagram.
 
 ## One ticket, start to finish
 
