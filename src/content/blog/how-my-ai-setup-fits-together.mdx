@@ -1,0 +1,66 @@
+---
+title: "How My AI Coding Setup Fits Together"
+date: 2026-12-24T12:00:00Z
+categories: ["AI", "Side Projects", "Software Engineering"]
+description: "A friend lost track of how tmux, HoorayHarness, Tailscale, the agents, beads and beadwork connect. Here's the diagram, and what happens to one ticket on its way through."
+---
+
+import SetupDiagram from '@/components/SetupDiagram.astro';
+
+A friend asked me this:
+
+> do you have an arch diagram of the whole system by chance? between tmux, hooray,
+> tailscale, and the agents (and beads and beadwork?) I've lost track of how it all fit
+> together
+
+I didn't have one, and two of those things do the same job. Here it is.
+
+<SetupDiagram />
+
+If you only remember one thing, make it the ticket. Claude Code and
+[HoorayHarness](/blog/hooray-harness) mostly don't talk to each other. One writes a ticket,
+the other picks it up.
+
+## What each piece does
+
+- **Tailscale** is a private network between my own devices. It's how my laptop and phone
+  reach the DGX Spark at my house when I'm not there. No agents run on it. It's the road.
+- **tmux** keeps a terminal open on the Spark after I disconnect. Claude Code runs in there,
+  so closing my laptop doesn't stop it.
+- **Claude Code** is where I talk through what I want. It writes the tickets, checks the
+  results, and fixes the harness when the harness is the problem. I can reach it from the
+  terminal, or from the Claude app on my phone, which doesn't need Tailscale.
+- **HoorayHarness** is the coding harness I built. It runs as a background service, so it
+  doesn't need tmux. It has its own chat and ticket board, and it runs the work loop.
+- **The worker agents** do the coding. The harness starts one per ticket and gives it its
+  own git worktree, so two of them can't edit the same files. Each one runs on a local model
+  or a hosted one.
+- **beadwork** holds the tickets. They live on a branch in the project's own git repo.
+- **beads** is what I used before beadwork.
+
+## Why there are two trackers
+
+There's really only one. I moved to beadwork in October, and a few old repos still have
+their beads.
+
+beads kept its tickets in a database, with a server I had to run. The bigger problem was
+the worktrees. Every worker gets its own, and from inside one, beads couldn't find the
+database. beadwork keeps the tickets in git, and every worktree already shares that.
+
+The names don't help. I'm sorry about the names.
+
+## One ticket, start to finish
+
+1. I tell Claude Code what I want, from my laptop or my phone.
+2. It writes a ticket into beadwork.
+3. The harness picks up the ticket and makes a worktree for it.
+4. A worker writes the code.
+5. The harness runs the project's checks. If they fail, the worker gets another try.
+6. A second agent, which didn't write the code, reviews it.
+7. The harness opens a pull request on GitHub and closes the ticket.
+
+I can also skip Claude Code and do all of this from the harness, which has its own chat for
+writing tickets. I do both.
+
+If you want to see it under stress, [The Last Vector](/blog/the-last-vector) is this same
+setup making a space battle. It fails at 5:42 in the morning.

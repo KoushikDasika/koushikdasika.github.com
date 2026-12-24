@@ -1,0 +1,177 @@
+---
+// How the tmux / HoorayHarness / Tailscale / beadwork setup fits together.
+// Inline SVG on the theme's CSS variables, so one drawing serves light and dark.
+---
+
+<figure class="setup-diagram my-8 rounded-xl border border-border bg-card p-4 sm:p-6">
+  <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Architecture diagram, scrolls sideways on small screens">
+    <svg
+      viewBox="0 0 760 760"
+      role="img"
+      aria-label="My laptop and phone reach the DGX Spark two ways. Tailscale leads to the HoorayHarness web page and to a terminal in tmux. The Claude app leads to Claude Code, which runs inside tmux. Claude Code writes tickets into beadwork. HoorayHarness picks up ready tickets and starts one worker agent per ticket. The workers use a local or hosted model, and finished work goes to GitHub as a pull request. Beads is the old tracker that beadwork replaced."
+    >
+      <defs>
+        <marker id="setup-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 0 10 5 0 10z" class="head" />
+        </marker>
+      </defs>
+
+      <rect class="machine" x="20" y="206" width="720" height="432" rx="14" />
+      <text class="zone" x="327" y="234" text-anchor="middle">DGX Spark, at my house</text>
+
+      <g class="edges" marker-end="url(#setup-arrow)">
+        <path d="M290 74V118" />
+        <path d="M596 74V118" />
+        <path d="M179 162V254" />
+        <path d="M475 162V254" />
+        <path d="M640 162V276" />
+        <path d="M596 348V410" />
+        <path d="M436 432H375V312H316" />
+        <path d="M179 348V410" />
+        <path d="M179 484V544" />
+        <path d="M314 462H375V682" />
+      </g>
+      <path class="old" d="M596 544V486" marker-end="url(#setup-arrow)" />
+
+      <g class="labels">
+        <text x="189" y="194">web page</text>
+        <text x="485" y="194">terminal</text>
+        <text x="650" y="194">chat</text>
+        <text x="606" y="384">writes tickets</text>
+        <text x="189" y="384">one per ticket</text>
+        <text x="189" y="519">thinks with</text>
+        <text x="606" y="519">replaced by</text>
+        <text x="385" y="663">pull request</text>
+        <text x="375" y="376" class="mid cut">ready tickets</text>
+      </g>
+
+      <g class="box">
+        <rect x="44" y="22" width="672" height="52" rx="10" />
+        <text class="name" x="380" y="54">My laptop and phone</text>
+
+        <rect x="44" y="120" width="492" height="42" rx="21" />
+        <text class="name" x="290" y="147">Tailscale</text>
+
+        <rect x="556" y="120" width="160" height="42" rx="21" />
+        <text class="name" x="636" y="147">Claude app</text>
+      </g>
+
+      <g class="box main">
+        <rect x="44" y="256" width="270" height="92" rx="10" />
+        <text class="name" x="179" y="296">HoorayHarness</text>
+        <text class="note" x="179" y="320">chat, ticket board, work loop</text>
+      </g>
+
+      <rect class="tmux" x="436" y="256" width="280" height="92" rx="10" />
+      <text class="zone" x="450" y="276">tmux</text>
+
+      <g class="box">
+        <rect x="506" y="278" width="196" height="56" rx="8" />
+        <text class="name" x="604" y="302">Claude Code</text>
+        <text class="note" x="604" y="321">plans and supervises</text>
+
+        <rect x="44" y="412" width="270" height="72" rx="10" />
+        <text class="name" x="179" y="443">Worker agents</text>
+        <text class="note" x="179" y="465">each in its own git worktree</text>
+
+        <rect x="436" y="412" width="280" height="72" rx="10" />
+        <text class="name" x="576" y="443">beadwork</text>
+        <text class="note" x="576" y="465">tickets, on a branch in each repo</text>
+
+        <rect x="44" y="546" width="270" height="72" rx="10" />
+        <text class="name" x="179" y="577">A model</text>
+        <text class="note" x="179" y="599">local llama.cpp, or a hosted one</text>
+      </g>
+
+      <g class="box faded">
+        <rect x="436" y="546" width="280" height="72" rx="10" />
+        <text class="name" x="576" y="577">beads</text>
+        <text class="note" x="576" y="599">the old tracker, a few old repos</text>
+      </g>
+
+      <g class="box">
+        <rect x="235" y="684" width="280" height="52" rx="10" />
+        <text class="name" x="375" y="716">GitHub</text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="mt-3 text-sm text-muted-foreground text-center italic">
+    Two ways in at the top, tickets in the middle, pull requests out the bottom.
+  </figcaption>
+</figure>
+
+<style>
+  svg {
+    display: block;
+    width: 100%;
+    min-width: 600px;
+    height: auto;
+    font-family: inherit;
+  }
+  text {
+    fill: var(--foreground);
+  }
+  .box rect {
+    fill: var(--card);
+    stroke: var(--muted-foreground);
+    stroke-width: 1.5;
+  }
+  .main rect {
+    fill: var(--secondary);
+    stroke: var(--primary);
+    stroke-width: 2;
+  }
+  .faded rect {
+    stroke-dasharray: 5 4;
+  }
+  .machine {
+    fill: var(--muted);
+    fill-opacity: 0.5;
+    stroke: var(--border);
+  }
+  .tmux {
+    fill: none;
+    stroke: var(--muted-foreground);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 4;
+  }
+  .name {
+    font-size: 17px;
+    font-weight: 600;
+    text-anchor: middle;
+  }
+  .note {
+    font-size: 14px;
+    text-anchor: middle;
+    fill: var(--muted-foreground);
+  }
+  .zone {
+    font-size: 14px;
+    font-weight: 600;
+    fill: var(--muted-foreground);
+  }
+  .edges path,
+  .old {
+    fill: none;
+    stroke: var(--foreground);
+    stroke-width: 1.5;
+  }
+  .old {
+    stroke: var(--muted-foreground);
+    stroke-dasharray: 5 4;
+  }
+  .head {
+    fill: var(--foreground);
+  }
+  .labels text {
+    font-size: 14px;
+  }
+  .labels .mid {
+    text-anchor: middle;
+  }
+  .labels .cut {
+    paint-order: stroke;
+    stroke: var(--card);
+    stroke-width: 8px;
+  }
+</style>
