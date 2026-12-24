@@ -2,6 +2,7 @@
   "assignee": "",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-24T05:21:46Z",
   "created": "2026-12-24T00:51:26Z",
   "description": "## Why\nThe pilot, commander, crew and strangers are simple solids of a few hundred faces in nearly bare rooms. They are the least realistic thing in the film.\n\n## Files\n- assets/models/last_vector_battle/last_vector_battle.py and the last_vector_* model scripts it loads\n- reports/blender/last_vector/PROGRESS.md\n\n## Action items\n- Smooth suits on the existing joints, so every pose and gesture carries over: helmets, gloves with separate fingers, folds at the joints, no gaps at shoulders, elbows, wrists, hips or knees in any shot.\n- The commander's cape as cloth-like geometry that does not need a simulation cache.\n- Cockpit and both bridges: instrument panels, seats with harnesses, lit screens, cabling, structural ribs.\n- The rods over the pilot's head stay gone; faces stay hidden.\n\n## Verification\n- Scene check passes. The operator's per-frame matrix comparison against the 1080p final's scene shows no mover changed, the cut list is the same and the film is 1,057 frames.\n- Before and after stills of the key frames are on the preview page.\n\n## Acceptance\n- The user has seen the key frames. No 1080p render without the user's go.",
   "id": "site-797.5",
@@ -14,7 +15,7 @@
     }
   ],
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "title": "R5 people and sets: smooth suits, instruments, screens",
   "type": "task",
   "updated_at": "2026-12-24T05:21:46Z"
