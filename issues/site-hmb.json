@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-24T01:28:11Z",
@@ -7,7 +7,7 @@
   "id": "site-hmb",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Blog: the 1080p render replaces the preview in The Last Vector",
   "type": "task",
   "updated_at": "2026-12-24T01:28:11Z"
