@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-24T12:36:58Z",
+  "description": "Edit hooray-harness.mdx from the feature list. Replace the two icon previews with recorded videos of the theme animations, captured from the isolated e2e app in new chats.",
+  "id": "site-xnj",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: rewrite the HoorayHarness post with real theme videos",
+  "type": "task",
+  "updated_at": "2026-12-24T12:36:58Z"
+}
