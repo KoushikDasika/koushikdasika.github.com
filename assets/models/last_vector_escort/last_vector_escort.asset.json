@@ -1,0 +1,29 @@
+{
+  "animations": [],
+  "blender": "5.3.1",
+  "collision": "none",
+  "dimensions": {
+    "x": 54.0954,
+    "y": 8.4425,
+    "z": 120.0
+  },
+  "materials": [
+    "escort_brushed_metal",
+    "escort_ceramic_armor",
+    "escort_ceramic_dark",
+    "escort_ceramic_light",
+    "escort_engine_emissive",
+    "escort_engine_glow",
+    "escort_engine_mid",
+    "escort_heat_darkened"
+  ],
+  "name": "last_vector_escort",
+  "previews": [
+    "reports/blender/last_vector_escort/turntable.png"
+  ],
+  "source": "last_vector_escort.py",
+  "source_sha256": "56087853b2b373b438495c86f81cab97957f720eb228dbec9e7aca8ef8176320",
+  "triangles": 1998800,
+  "units": "m",
+  "up": "+Y"
+}
