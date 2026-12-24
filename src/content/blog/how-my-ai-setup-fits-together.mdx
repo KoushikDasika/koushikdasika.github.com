@@ -33,28 +33,14 @@ tickets. Either one can make a ticket, and the harness picks it up and gets it b
   and lets me talk to them from the Claude app on my phone. That way in doesn't need
   Tailscale.
 - **HoorayHarness** is the coding harness I built. It runs as a background service, so it
-  doesn't need tmux. It has a web app and a terminal UI. It makes tickets too, and it runs
-  the work loop that gets them done.
+  doesn't need tmux. I can open its web app on my laptop or my phone, where it's installed
+  as a PWA, or use its TUI in a terminal. It makes tickets too, and it runs the work loop
+  that gets them done.
 - **The worker agents** do the coding. The harness starts one per ticket and gives it its
   own git worktree, so two of them can't edit the same files. Each one runs on a
   local model, an Anthropic model or an OpenAI model.
 - **beadwork** holds the tickets. They live on a branch in the project's own git repo.
 - **beads** is what I used before beadwork.
-
-## Two ways to use the harness
-
-- **The web app** has the chat, the ticket board and a page for watching the workers. I can
-  open it on my laptop or my phone, over Tailscale. It's also a PWA, so on my phone it's
-  installed like any other app, with its own icon. The icon is a smiling sun.
-- **The TUI** is the same harness in a terminal. I run `hooray` in a project folder and pick
-  up where I left off.
-
-They share the same conversations. I can start one in the terminal, get up, and keep going
-from my phone. If I close both, the work keeps running on the Spark.
-
-It does more than run tickets. A chat can hand pieces of a job to up to five teammates, it
-remembers things about each project between chats, and I can stop or steer a worker partway
-through.
 
 ## Why there are two trackers
 
