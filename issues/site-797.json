@@ -3,12 +3,12 @@
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-24T00:51:26Z",
-  "description": "",
+  "description": "## Why\nThe user, 2026-12-23, after the 1080p render of The Last Vector was started: \"Ok after the 1080p render, do these realistic updates.\" The film (1,057 frames, 44.0 s) reads as a toy: flat one-colour materials, no lens effects, glowing shapes for fire, blocky people in bare rooms.\n\n## Goal\nMake the film look more realistic without changing what happens in it. Every empty, camera and light keeps its position on every frame; the cut list and the 1,057 frames stay; only looks change (lens, materials, light, effects, model detail).\n\n## Rules for every child\n- Activity is frozen. The operator compares every mover's world matrix on every frame against the scene of the first 1080p final (snapshot snap17). Any difference fails the round.\n- Fully scripted. No downloaded or licensed models or textures.\n- Each layer: three look-test stills first, then the operator's key frames go on the preview page before any film render.\n- No 1080p render until the user says go.\n\n## Order\nR1 lens and grade, R2 ship surfaces, R3 light and environment, R4 effects, R5 people and sets, R6 ship detail and the gate ship.",
   "id": "site-797",
   "labels": [],
   "priority": 2,
   "status": "open",
   "title": "The Last Vector: realistic look pass (activity unchanged)",
   "type": "epic",
-  "updated_at": "2026-12-24T00:51:26Z"
+  "updated_at": "2026-12-24T00:51:44Z"
 }
