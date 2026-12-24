@@ -2,13 +2,14 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-24T00:58:41Z",
   "created": "2026-12-24T00:35:25Z",
   "description": "## Why\nThe user asked for the title and link preview of part one to read: The Last Vector: Making my first blender animation.\n\n## Files\n- src/content/blog/the-last-vector.mdx\n\n## Action items\n- Change the title in the frontmatter (the link preview title comes from it).\n\n## Verification\n- npm run build; og:title and twitter:title of /blog/the-last-vector show the new title.\n\n## Acceptance\n- PR open against master.",
   "id": "site-lhk",
   "labels": [],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: retitle The Last Vector part one",
   "type": "task",
-  "updated_at": "2026-12-24T00:35:25Z"
+  "updated_at": "2026-12-24T00:58:41Z"
 }
