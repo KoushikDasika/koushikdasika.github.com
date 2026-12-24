@@ -197,19 +197,23 @@ right call.
 
 809 new objects, nothing moved.
 
-## The preview
+## The film
 
-All six layers and the longer shots, 1,166 frames at 960x540.
+All six layers and the longer shots: 1,166 frames, 48.6 seconds, 1920x1080 at 64 samples.
 
-<video controls preload="none" width="960" height="540"
-  poster="/assets/images/blog/the-last-vector/poster-preview8.jpg"
+<video controls preload="none" width="1920" height="1080"
+  poster="/assets/images/blog/the-last-vector/poster-realism-1080p.jpg"
   style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}>
-  <source src="/assets/videos/last-vector-preview8-540p.mp4" type="video/mp4" />
+  <source src="/assets/videos/last-vector-realism-1080p.mp4" type="video/mp4" />
 </video>
 
-It rendered in 35.7 minutes, 1.8 seconds a frame, on a machine that was also running
-test suites for the harness fixes. The preview before the effects, people and ship
-layers took 1.4 seconds a frame. Six layers of look cost about a third more time.
+It rendered in 77 minutes, 4.0 seconds a frame, on a machine that was also running
+test suites for the harness fixes. The film in [part one](/blog/the-last-vector) took
+60 minutes for 1,057 frames, 3.4 seconds a frame.
+
+The 960x540 preview that came first took 35.7 minutes, 1.8 seconds a frame. The preview
+before the effects, people and ship layers took 1.4. Six layers of look cost about a
+third more time.
 
 The whole pass took about six and a half hours: six layers, one re-time, and
 something sent back on almost every layer.
