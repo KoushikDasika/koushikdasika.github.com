@@ -14,11 +14,15 @@
     {
       "text": "Resume checkpoint 2026-12-23 (after app restart). Worktree .hooray/worktrees/1797732867-514f1fc9 (branch hh/site-y3i, base 201b0a85), nothing committed. Done: hero/escort/flagship scripts at ~1M evaluated faces each (1,000,250 / 998,916 / 995,098; tris 2.00M/2.00M/1.99M), checks + GLB/asset.json exports, stage .blends in public/assets/models/blog/last-vector/ (60 MB), battle scene grown to 888 frames (37 s at 24 fps, scope change from the approved 30 s / 720 frames; needs user sign-off), pilot/villain/lackey/stranger characters, N10 three-tier background fleet, last scene check PASSED 43,243 rules / 8.22M instanced faces (stale: light keys changed after it). Open (see reports/blender/last_vector/PROGRESS.md 'latest step 16'): giant ship still reads as a flat slab (needs pointed prow mesh + on-axis cam_f), N7 grip/relaxed glove proofs, N8 V2-V4, H3 right-hand view, escort/flagship plume proofs, B2 activity schedule, D2 angle table, final scene check, final 1080p produce (GPU, frame_end 888), poster, mp4 at public/assets/last-vector.mp4, battle .blend copy, blog section (drafted in trying-mistral-5.mdx, video/poster missing), site verify, PR. Blocker for this session: the Blender tool is not exposed after the restart, so no run/check/render can continue here.",
       "timestamp": "2026-12-23T16:45:19Z"
+    },
+    {
+      "text": "Resume checkpoint 2026-12-24 (after app restart). Supersedes the 2026-12-23T16:45 checkpoint. Worktree .hooray/worktrees/1797732867-514f1fc9 (branch hh/site-y3i, base 201b0a85), still nothing committed. Work continued on 2026-12-23 up to STATUS 114 in reports/blender/last_vector/PROGRESS.md (last file writes 20:35 local). Film is now 1,166 frames = 48.6 s at 24 fps, longer than the approved 30 s / 720 frames and needs explicit user sign-off. Last scene check PASSED 51,147/51,147 rules, 8,774,762 faces counting every instance; old-film check 0 differ. Final produce args recorded in STATUS 112/113 (1-1166, 1920x1080, 64 spp, GPU, movie). OPEN per STATUS 114: giant ship sharper prow + emergence timing, N7 grip/relaxed frames, escort/flagship plume proofs, H3 scramble/slam frames, N10 proofs + B2 activity, D2 table, docstring length, final scene check, final 1080p produce, poster, mp4, battle .blend copy, blog video/poster, site verify, PR. New untracked: assets/models/last_vector_gate_prow/, reports/blender/lv_gate_test/, reports/blender/lv_probe/ (probe output, do not ship). reports/blender/mistral_railgun_warship/run.json was modified by a probe re-run (adds faces/triangles totals); it belongs to the separate warship work, so keep it out of this PR. Blocker this session: no Blender tool exposed and no blender binary on PATH, so no run/check/render can continue here.",
+      "timestamp": "2026-12-24T09:36:47Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Produce The Last Vector: a 30-second high-detail Blender space battle",
   "type": "feature",
-  "updated_at": "2026-12-23T16:45:19Z"
+  "updated_at": "2026-12-24T09:36:47Z"
 }
