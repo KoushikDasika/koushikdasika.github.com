@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-24T14:02:34Z",
+  "description": "Call out the agent team (roles, lanes, consult, challenge votes) and the session retro. Fix the line that says subagents can collide.",
+  "id": "site-wva",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: add the team and the retro to the HoorayHarness post",
+  "type": "task",
+  "updated_at": "2026-12-24T14:02:34Z"
+}
