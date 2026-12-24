@@ -10,11 +10,15 @@
     {
       "text": "User: \"When you make the realistic preview\" -\u003e write and open this PR when the realistic preview exists, not before.",
       "timestamp": "2026-12-24T00:58:41Z"
+    },
+    {
+      "text": "2026-12-24 03:00: post written (src/content/blog/the-last-vector-realism.mdx), PR open on branch site-wzy/last-vector-realism, not merged. Uses preview 8 (540p). Follow-up: swap in the 1080p render of the realistic film when it is done.",
+      "timestamp": "2026-12-24T07:55:43Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Blog: The Last Vector part 6, the realism pass",
   "type": "task",
-  "updated_at": "2026-12-24T05:50:54Z"
+  "updated_at": "2026-12-24T07:55:43Z"
 }
