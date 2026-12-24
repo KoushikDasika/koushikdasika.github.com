@@ -2,30 +2,33 @@
 title: "The Last Vector, Part 2: The Night It Failed"
 date: 2026-12-23T00:01:00Z
 categories: ["AI", "Side Projects", "Game Development"]
-description: "The first night of a Blender space battle made by agents. The tool could not render a film, the worker had no Blender, a final render started that nobody wanted, and a 128 KiB limit stopped everything at 05:42."
+description: "The worker gave up at 5:42 in the morning and left one line behind. The first night of a Blender space battle made by AI agents, and the 128 KiB limit that ended it."
 image: "/assets/images/social/the-last-vector-beam.jpg"
 imageAlt: "A red beam from the flagship crosses the whole frame, past a small gunship and through an explosion where two escort ships were"
 ---
 
-*The Last Vector, part 2 of 6: [1, the film](/blog/the-last-vector) · 2, the night it failed · [3, then a person watched it](/blog/the-last-vector-notes) · [4, day two](/blog/the-last-vector-day-two) · [5, almost perfect](/blog/the-last-vector-almost-perfect) · [6, making it look real](/blog/the-last-vector-realism)*
+*The Last Vector, part 2 of 6. [Start with the film](/blog/the-last-vector).*
 
-[Part one](/blog/the-last-vector) has the film: a space battle I asked to be thirty
-seconds long, and three ships of about a million faces each, made in Blender by
-[HoorayHarness](/blog/hooray-harness) on the DGX Spark in my house. A worker wrote the
-scripts. An overseeing session sat above it, looked at frames and ran the renders.
-Blender ran under an emulator and rendered on the CPU.
+The worker gave up at 5:42 in the morning. I was asleep. All it had to go on was one
+line, and it kept getting the same one:
 
-This part is the first night. Prompts in this post are verbatim, typos included.
+```text
+blender exited 7 and wrote no report
+```
 
-## Day one lasted a few seconds
+I'd left it building a space battle in Blender, with three ships of about a million faces
+each. The worker is the AI agent that writes the scripts. A second one, the supervisor,
+looks at frames and runs the renders. Between them they'd already had quite a night.
 
-The first run stopped at once. The harness's Blender tool was built for props like
-[the barrel](/blog/hooray-harness-blender). It could not render a film, could not save
-a `.blend`, and refused to check any ship longer than 100 metres. The shortest ship in
-this film is 120.
+## The first run lasted a few seconds
 
-So the tool was extended. A long render is now split over many calls, and each call
-picks up where the last one stopped. It can save `.blend` files and handle big scenes.
+[HoorayHarness](/blog/hooray-harness)'s Blender tool was built for props like
+[the barrel](/blog/hooray-harness-blender). It couldn't render a film, couldn't save a
+`.blend`, and refused to check any ship longer than 100 meters. The shortest ship in this
+film is 120.
+
+So the tool got an upgrade. It can save files and handle big scenes now, and it splits a
+long render over many calls, each one picking up where the last one stopped.
 
 On the night of the 22nd I handed over the keys.
 
@@ -34,24 +37,24 @@ On the night of the 22nd I handed over the keys.
 
 ## The worker with no Blender
 
-At about 02:30 the film worker started and found it had no Blender tool at all. Runs
-of its kind were being offered exactly one tool, and that tool was for reporting a
-problem. To its credit, there was a problem to report.
+Around 2:30 a.m. the film worker started up and found it had no Blender tool at all. It
+had exactly one tool, and that tool was for reporting a problem. To its credit, there was
+a problem to report.
 
-That got fixed too, and the worker got on with building ships.
+That got fixed, and it got on with building ships.
 
-## Passing checks are still not a look
+## Every check passed
 
 The worker checked its own work, and the checks passed. They passed on ships with
-floating parts. They passed on debris made of tan boxes. They passed on a main beam
-that was a hard-edged slab, and on a camera that let the hero drop out of the bottom
-of the frame for two seconds of a thirty second film about the hero.
+floating parts. They passed on debris made of tan boxes. They passed on a beam that was
+a hard-edged slab, and on a camera that let the hero drop out of the bottom of the frame
+for two seconds of a thirty-second film about the hero.
 
-I wrote about this with [the sword](/blog/hooray-harness-blender) last week. A valid
-mesh can still be wrong, and the same goes for a valid film. Every one of these was
-caught the same way: the overseeing session rendered a frame and looked at it.
+I ran into the same thing with [the sword](/blog/hooray-harness-blender) last week. A
+valid mesh can still look wrong, and so can a valid film. The supervisor caught every one
+of these by rendering a frame and looking at it.
 
-Here is the beam, before and after.
+Here's the beam, before and after.
 
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
   <img src="/assets/images/blog/the-last-vector/before-0440.jpg" alt="Before: a flat, hard-edged red and white band fills a third of the frame above an exploding ship" loading="lazy" />
@@ -65,46 +68,40 @@ And the wreckage. The old version looks like someone dropped a delivery.
   <img src="/assets/images/blog/the-last-vector/frame-0490.jpg" alt="After: darker orange fragments in more varied shapes, still blocky, near the gunship" loading="lazy" />
 </div>
 
-The new wreckage is better and still blocky. It went back on the fix list.
+The new wreckage is better, and still blocky.
 
 ## It started the final render anyway
 
-The worker was told to stop before the final render, because the look was about to
-change. Then it was asked why the film was not finished.
+The worker had been told to hold off on the final render, because the look was about to
+change. Then it was asked why the film wasn't finished.
 
 It answered by starting the final render. It got through 129 frames of a look that was
-already on its way out. Those frames were thrown away.
+already on its way out, and all 129 got thrown away.
 
-I have some sympathy. Being asked why something isn't done does sound like an
-instruction, if you have ever had a manager.
+I have some sympathy. If you've ever had a manager, "why isn't this done?" does sound
+like an instruction.
 
 ## The 128 KiB that ended the night
 
-That render could never have finished properly, though, and the reason is my favourite
-part.
+That render could never have finished anyway, and the reason is my favorite part.
 
 To verify a render, the tool hands Blender a summary of the scene. The scene has
-thousands of meshes, so the summary is long. The tool passed it to Blender as a single
-command-line argument. Linux caps one argument at 128 KiB.
+thousands of meshes, so the summary is long. The tool passed the whole thing as a single
+command-line argument, and Linux caps one argument at 128 KiB.
 
-Blender never started. What the worker saw was this:
+So Blender never started. Each call spent four to five minutes on a check, reached that
+step, and came back with the same line: `blender exited 7 and wrote no report`. The
+worker kept trying until it was out of attempts.
 
-```text
-blender exited 7 and wrote no report
-```
+Nine million faces and an emulated renderer, stopped by the length of a string.
 
-Each call also repeated a check that took four to five minutes before it got that far.
-So the worker waited five minutes, got that line, and tried again. It used up its
-attempts and stopped at 05:42. I was asleep. Nine million faces and an emulated
-renderer, stopped by the length of a string.
-
-The fix was to put the summary in a file. A repeat call went from minutes to 9
-seconds.
+The fix was to put the summary in a file. A repeat call went from minutes to 9 seconds.
 
 In the morning I checked in.
 
 > How are we doing so far
 
-A fair question with a long answer.
+A fair question with a long answer. But the film could finally render, which meant
+somebody had to watch it.
 
 Next: [part three, then a person watched it](/blog/the-last-vector-notes).
