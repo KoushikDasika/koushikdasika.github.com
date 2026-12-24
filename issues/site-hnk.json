@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-24T13:38:55Z",
+  "description": "Rewrite for an audience of senior engineers: OTP sessions, work loop limits, curation vs compaction with eval numbers, sandbox.",
+  "id": "site-hnk",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: make the HoorayHarness post technical, for experienced engineers",
+  "type": "task",
+  "updated_at": "2026-12-24T13:38:55Z"
+}
