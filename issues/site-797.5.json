@@ -7,9 +7,15 @@
   "id": "site-797.5",
   "labels": [],
   "parent": "site-797",
+  "comments": [
+    {
+      "text": "R5 built (STATUS 97-101) and accepted: rounded bodies on the same joints, cloth/plate suit materials, mirror visors, cockpit switches and screens, dark panelled bridge. Check vs the R4 scene: only the cockpit seat's own cushions moved (3-6 cm). Pairs on the preview page (look5). Still stylised figures.",
+      "timestamp": "2026-12-24T05:21:46Z"
+    }
+  ],
   "priority": 2,
   "status": "open",
   "title": "R5 people and sets: smooth suits, instruments, screens",
   "type": "task",
-  "updated_at": "2026-12-24T00:51:44Z"
+  "updated_at": "2026-12-24T05:21:46Z"
 }
