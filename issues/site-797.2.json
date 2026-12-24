@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-24T04:36:47Z",
   "created": "2026-12-24T00:51:26Z",
   "description": "## Why\nThe ships are one flat colour per part.\n\n## Files\n- assets/models/last_vector_battle/last_vector_battle.py and the last_vector_* model scripts it loads\n- reports/blender/last_vector/PROGRESS.md\n\n## Action items\n- Procedural materials only (shader nodes, no image files, no geometry change): colour variation from plate to plate, grime in recesses, worn edges, uneven roughness, heat staining by the engines, a few hull markings.\n- Fine surface texture as bump, not faces.\n- All four ship types; the sides stay readable (enemy dark with red, hero pale with a blue stripe).\n\n## Verification\n- Scene check passes. The operator's per-frame matrix comparison against the 1080p final's scene shows no mover changed, the cut list is the same and the film is 1,057 frames.\n- Before and after stills of the key frames are on the preview page.\n\n## Acceptance\n- The user has seen the key frames. No 1080p render without the user's go.",
   "id": "site-797.2",
@@ -18,8 +19,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "R2 ship surfaces: wear, grime, variation",
   "type": "task",
-  "updated_at": "2026-12-24T02:14:21Z"
+  "updated_at": "2026-12-24T04:36:47Z"
 }
