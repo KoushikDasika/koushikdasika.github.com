@@ -2,7 +2,7 @@
 title: "The Last Vector: Making My First Blender Animation"
 date: 2026-12-23
 categories: ["AI", "Side Projects", "Game Development"]
-description: "I asked HoorayHarness for a 30-second Blender space battle with million-polygon ships. The agents built it overnight. It also failed overnight, on a 128 KiB limit, while I was asleep. Part one of five."
+description: "I asked HoorayHarness for a 30-second Blender space battle with million-polygon ships. The agents built it overnight. It also failed overnight, on a 128 KiB limit, while I was asleep. Part one of six."
 image: "/assets/images/social/the-last-vector-chase.jpg"
 imageAlt: "A pale gunship with blue markings seen from behind with three long blue-white engine flames, tracer fire crossing its deck and a dark flagship with a red gun mouth ahead in the distance"
 ---
@@ -36,33 +36,15 @@ This is the film, rendered at 1080p.
   preload="none"
   width="1920"
   height="1080"
-  poster="/assets/images/blog/the-last-vector/poster-1080p.jpg"
+  poster="/assets/images/blog/the-last-vector/poster-realism-1080p.jpg"
   style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
 >
-  <source src="/assets/videos/last-vector-1080p.mp4" type="video/mp4" />
+  <source src="/assets/videos/last-vector-realism-1080p.mp4" type="video/mp4" />
 </video>
 
-That is 1,057 frames, 44 seconds, 1920x1080 at 64 samples, with the day-two changes
-from parts four and five in it. It rendered in 60 minutes. The second preview is below
-it, so you can compare the two.
-
-A later pass made it look more real and gave four rushed shots more time. That
-version is in [part six](/blog/the-last-vector-realism).
-
-<video
-  controls
-  preload="none"
-  width="960"
-  height="540"
-  poster="/assets/images/blog/the-last-vector/cut2-0265.jpg"
-  style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
->
-  <source src="/assets/videos/last-vector-preview2-540p.mp4" type="video/mp4" />
-</video>
-
-{/* TODO(final render): each part has its own social card (image and imageAlt in the frontmatter), cut from the third preview's scene: chase, beam, pilot, gate. Regenerate all four from the final film and recheck each imageAlt. */}
-
-That is the second preview: 720 frames, 960x540 at 24 samples.
+That is 1,166 frames, 48.6 seconds, 1920x1080 at 64 samples. It rendered in 77
+minutes. The last thing done to it was a pass to make it look more real, and that pass
+is the subject of [part six](/blog/the-last-vector-realism).
 
 This used to be one long post. Then I sent this.
 
@@ -75,46 +57,63 @@ I got both. This part is the film and the ships.
 
 ## The story
 
-It's called The Last Vector. The cut in the video is thirty seconds: 720 frames at 24
-frames a second. The stills in this section are from that cut, the second preview.
-
-{/* TODO(final render): this section describes the second preview cut. The final film changes it again: the escorts chase the hero from behind instead of turning round, the targeting line stays dotted until the beam fires, and the pilot and villain are rebuilt. Rewrite the shot descriptions here against the final film and drop the sentence above about the second preview once the stills are replaced. */}
+It's called The Last Vector. I asked for thirty seconds. The finished film is 48.6:
+1,166 frames at 24 frames a second. The stills in this section are frames of it,
+scaled down from 1920x1080 to 1600 wide.
 
 A lone gunship is close to the camera, pale with a blue stripe. The camera pulls back.
-Then two short shots. The pilot in the cockpit looks up, and a tactical display shows
-one blue mark and many red. The villain stands over a hologram table on the flagship's
-bridge, with lackeys at their consoles.
+Then two short shots. The pilot sits in the cockpit, calm, with one hand out on the
+console. The villain stands at the window of the flagship's bridge, behind a hologram
+table, with a lackey at a console.
 
-The chase. The hero takes fire and a plate is shot off.
+The chase. The hero takes fire and a plate is shot off. Two escorts come after it from
+behind.
 
-![The pale gunship with a blue stripe seen from behind, its engines glowing blue-white. A dark flagship with red markings and a glowing round emitter is small in the top left. Two orange streaks of fire cross the frame and a blurred orange shape fills the bottom left corner](/assets/images/blog/the-last-vector/cut2-0200.jpg)
+![The gunship seen from behind, pale and grimy with blue markings, with three long blue-white engine flames. A dark flagship with red markings and a round red gun mouth is small in the top left, and another dark ship is at the right edge. An orange tracer streaks across the gunship's deck and three more cross the lower left of the frame](/assets/images/blog/the-last-vector/final-0200.jpg)
 
-Then the cunning part. It slips between two escorts. A dotted red line grows from the
-flagship's gun to the hero and blinks faster. On the bridge the villain raises an arm
-and drops the hand. In the cockpit a lock light comes on, and the pilot scrambles and
-slams the stick over. The hero fires its side thrusters and goes about 200 metres
-sideways in 11 frames, with a roll.
+Then the cunning part. It slips between the two escorts, which puts all three of them
+in front of the flagship's gun. A thin, broken red line reaches out from the gun and
+hunts around the hero while the gun charges. In the cockpit a warning light comes on,
+and the pilot scrambles. On the bridge the villain orders the shot with one pointed
+finger. The hero rolls a quarter turn, up and across.
 
-![The gunship banked over, with long pale blue jets firing from its side. A thin red line comes in from the right edge of the frame, past a dark red escort, and ends in empty space beside the gunship. Another escort is small in the distance above](/assets/images/blog/the-last-vector/cut2-0420.jpg)
+![A wide view from behind the fight. The gunship is in the middle of the frame, rolled onto its side and blurred with speed, with a blue-white flame behind it. A broken line of red dashes runs down from the flagship's glowing gun at the top right and passes beside the gunship. Dark red escorts with orange engines are spread around the frame](/assets/images/blog/the-last-vector/final-0458.jpg)
 
-The beam fires down the line the hero just left, and both escorts die on it. On the
-bridge the lackeys turn to look at the villain.
+The line holds on the place the hero just left. The gun goes dark for a moment. Then
+the beam fires down that line, past the hero, and both escorts die on it. On the
+bridge the crew look on.
 
-The hero flies through the wreckage, turns around and charges its railgun. Then a jump
-gate opens behind the flagship, and there is something far bigger in it. Cut to black
-before anyone fires.
+The hero flies out through the wreckage, turns around and charges its railgun. The
+pilot has one hand on the stick and the other in a fist. The villain beckons with one
+finger. Then his crew snap round. A jump gate has opened beyond both ships. Two
+figures watch from a bridge in shadow, and something far bigger comes through. Cut to
+black before anyone fires, and then a card: TO BE CONTINUED.
 
-![A round blue gate with the black outline of a long ship across it and a row of orange lights along the ship's side. The edge of the flagship is in the top right. At the bottom of the frame are the glowing blue tip of the gunship and a drifting slab of red wreckage](/assets/images/blog/the-last-vector/cut2-0700.jpg)
-
-{/* TODO(final render): every cut2-NNNN.jpg in this post is a 960x540 frame of the second preview. In this section, replace each with a final 1080p frame of the same shot (the frame numbers will have moved in the re-cut), check every alt text still matches, and add a line here giving their resolution. In parts two, three and four, the before-, frame-, cut2- and day2- stills are evidence of what the film looked like at the time: leave those as they are. */}
+![A round blue gate seen head-on, with a dark warship coming out of it bow-first and filling most of the ring: an eight-sided hull with a pointed prow, long gun barrels reaching forward, a tower with rows of amber windows and small lit windows scattered across the hull. A few distant ships are specks at the right](/assets/images/blog/the-last-vector/final-1060.jpg)
 
 I asked for an implied ending and a cliffhanger. I think it delivered both, mostly by
 adding a larger ship.
 
-The working cut has moved on from this one. It is 44 seconds now. The escorts chase the
-hero, the pilot and the villain are new models, and the larger ship has had a difficult
-day. All of that is in [part four](/blog/the-last-vector-day-two) and
-[part five](/blog/the-last-vector-almost-perfect).
+For comparison, here is the second preview, an early cut: 720 frames, thirty seconds,
+960x540 at 24 samples.
+
+<video
+  controls
+  preload="none"
+  width="960"
+  height="540"
+  poster="/assets/images/blog/the-last-vector/cut2-0265.jpg"
+  style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
+>
+  <source src="/assets/videos/last-vector-preview2-540p.mp4" type="video/mp4" />
+</video>
+
+In that cut the escorts turn round on the spot to join the hero, the pilot and the
+villain are toys, and the larger ship is an outline. How it got from there to the film
+at the top is in [part three](/blog/the-last-vector-notes),
+[part four](/blog/the-last-vector-day-two) and
+[part five](/blog/the-last-vector-almost-perfect). The larger ship has a difficult day
+in part four.
 
 ## A million faces a ship
 
@@ -133,52 +132,60 @@ script is the model. Run it again and you get the same ship.
 
 Two of the three land a little under a million. I have decided not to file a ticket.
 
-The escort appears six times in the battle. Counting every copy, the scene had
-9,054,892 faces. Counting each mesh once, it was 3,065,214. In the first cut nothing
-was rigged. The whole animation was objects moving on keyframes.
+The escort appears six times in the battle. Counting every copy, the finished scene
+has 8,774,762 faces. Counting each mesh once, it is 3,663,008. Nothing was rigged in
+the first cut and nothing is now. The whole animation is objects moving on keyframes,
+the people included.
 
 A two-million-triangle model is not something to send to your phone, so the ones below
-are reduced: a quarter of the triangles, parts merged by material, flat-shaded. They
-are stand-ins. The full models are the `.blend` files underneath. All of them are the
-ships as they were in the first preview, before they were recoloured.
+are reduced: 19% of the triangles, parts merged by material, flat-shaded. They are
+stand-ins. The full models are the `.blend` files underneath.
 
-{/* TODO(final render): the numbers in this section and the models below are from the first-preview ships. The second cut recoloured them (enemy dark with red markings, hero pale with a blue stripe) and added cockpit and bridge shots. Once the ship scripts are final, re-copy the three .blend files, regenerate the web GLBs and their posters, re-measure the face and triangle counts and file sizes here and in the table above, recheck the three alt texts, and drop the sentence above about the first preview. */}
+The meshes are the ones from the first preview. What changed after it is the surface:
+wear, grime and hull markings, pale blue on the hero and red on the other two. The web
+models carry that as plain colour and leave out the roughness and fine bump of the
+real surface.
 
 <ModelViewer
   src="/assets/models/blog/last-vector/web/hero.glb"
   poster="/assets/images/blog/the-last-vector/model-hero.jpg"
-  alt="The hero gunship as a 3D model: a long pale wedge with a channel down its spine and a pod on each side near the back"
-  size="6.7 MB"
+  alt="The hero gunship as a 3D model: a long pale wedge, streaked and grimy, with pale blue blocks and stripes on its plates, a channel down its spine and a pod on each side near the back"
+  size="7.1 MB"
   orbit="40deg 65deg 78%"
 >
-  The hero, 180 m. Web version: 500,566 triangles of the original 2,002,348.
+  The hero, 180 m. Web version: 380,438 triangles of the original 2,002,348.
 </ModelViewer>
 
 <ModelViewer
   src="/assets/models/blog/last-vector/web/escort.glb"
   poster="/assets/images/blog/the-last-vector/model-escort.jpg"
-  alt="The escort as a 3D model: a narrow grey hull with a long spike of a nose and swept red wings"
+  alt="The escort as a 3D model: a narrow dark grey hull with a long spike of a nose and swept wings, with bright red panels along the spine and on the wings"
   size="7.3 MB"
   orbit="40deg 65deg 78%"
 >
-  The escort, 120 m. Web version: 499,688 triangles of the original 1,998,800.
+  The escort, 120 m. Web version: 379,764 triangles of the original 1,998,800.
 </ModelViewer>
 
 <ModelViewer
   src="/assets/models/blog/last-vector/web/flagship.glb"
   poster="/assets/images/blog/the-last-vector/model-flagship.jpg"
-  alt="The flagship as a 3D model: a broad grey hull split down the middle, with a round glowing emitter at the nose, a raised bridge block and a mast"
-  size="6.4 MB"
+  alt="The flagship as a 3D model: a broad grey hull split down the middle, with a round glowing emitter at the nose, a raised bridge block with an orange window and a mast, and a red band across the hull near the stern"
+  size="6.9 MB"
   orbit="40deg 65deg 78%"
 >
-  The flagship, 700 m. Web version: 498,030 triangles of the original 1,991,604.
+  The flagship, 700 m. Web version: 378,398 triangles of the original 1,991,604.
 </ModelViewer>
 
 The real ones, for Blender:
 
-- [last_vector_hero.blend](/assets/models/blog/last-vector/last_vector_hero.blend) (17.2 MB)
+- [last_vector_hero.blend](/assets/models/blog/last-vector/last_vector_hero.blend) (17.3 MB)
 - [last_vector_escort.blend](/assets/models/blog/last-vector/last_vector_escort.blend) (24.2 MB)
 - [last_vector_flagship.blend](/assets/models/blog/last-vector/last_vector_flagship.blend) (19.2 MB)
+- [last_vector_battle.blend](/assets/models/blog/last-vector/last_vector_battle.blend) (38.5 MB), the whole film scene: 8,071 objects, frames 1 to 1,166
+
+The scene file is compressed harder than Blender compresses its own, to get it under
+60 MB. Blender opens it as it is, and saving it from Blender takes it back to about
+75 MB. It has only been opened in Blender 5.3.1.
 
 ## Who did the work
 
@@ -199,18 +206,17 @@ I also asked how long this would take.
 
 > For you, how long would it take?
 
-The answer so far is four days and counting, and very little of that was rendering.
+The answer was a little over four days, and very little of that was rendering.
 
 ## The honest limits
 
-The 1080p render at the top is the first one. The ships are procedural and plain, with
-flat materials and no textures. There is no sound. A pass to make it look more real
-comes next.
+The film at the top is the finished one. The ships are procedural, and so is the dirt
+on them: it is all shader nodes. The people are mannequins with visors. There is no
+sound. [Part six](/blog/the-last-vector-realism) has the full list of what is still
+fake.
 
 The harness fixes this film needed were open pull requests when this post first went
 up. They are merged now.
-
-{/* TODO(final render): recheck the sentence about the ships' look, and the "in the first cut nothing was rigged" line further up, against the final models and film. */}
 
 Next time I'll ask for a minute.
 
