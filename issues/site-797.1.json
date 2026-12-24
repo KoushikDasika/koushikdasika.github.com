@@ -11,11 +11,15 @@
     {
       "text": "Built 20:35 (STATUS 85): motion blur keyed per shot (0.05-0.3), depth of field on the 12 close-up cameras, compositor Bloom (threshold 6, strength 0.8), 4 percent grain. Activity check: 1,914 movers on 1,057 frames, none changed. Two fixes sent with R2: bloom wash at frame 680, blur fan on the rays at 493.",
       "timestamp": "2026-12-24T01:38:43Z"
+    },
+    {
+      "text": "Built (STATUS 85-87) and checked: activity unchanged vs the 1080p scene (1,914 movers, 1,057 frames). Bloom wash at 680 and the ray fan at 493 fixed. Pairs on the preview page. Scripts in hooray_animation at dcb40f9.",
+      "timestamp": "2026-12-24T02:14:21Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "R1 lens and grade: blur, depth of field, glare, grain",
   "type": "task",
-  "updated_at": "2026-12-24T01:38:43Z"
+  "updated_at": "2026-12-24T02:14:21Z"
 }
