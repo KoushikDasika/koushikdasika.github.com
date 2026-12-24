@@ -1,12 +1,12 @@
 ---
 // The harness's work loop. Two of its steps can send the work back to step 3.
 const steps = [
-  { title: 'Make a copy', text: 'The ticket gets its own copy of the code, so it can’t step on mine.' },
-  { title: 'Look it up', text: 'It checks what it already knows about the project.' },
-  { title: 'Write the change', text: 'An agent does the work.' },
-  { title: 'Run the tests', text: 'If they fail, the agent gets the errors and tries again, up to a limit.' },
-  { title: 'Get a second opinion', text: 'A second agent, with no memory of writing any of it, reviews the change. It can send it back.' },
-  { title: 'Open a pull request', text: 'Now it’s my turn to look.' },
+  { title: 'Check out', text: 'Each ticket gets its own branch in its own git worktree, away from my checkout.' },
+  { title: 'Recall', text: 'It searches the project’s memory for the ticket’s title and description.' },
+  { title: 'Execute', text: 'An agent works the ticket until it says it’s done, or says it’s blocked.' },
+  { title: 'Verify', text: 'Format, compile, lint, test. A failure goes back to the agent with the output.' },
+  { title: 'Review', text: 'It commits, and a fresh read-only agent reviews the diff. Findings go back, too.' },
+  { title: 'Publish', text: 'It pushes, opens the pull request, and closes the ticket. Then it’s my turn.' },
 ];
 ---
 

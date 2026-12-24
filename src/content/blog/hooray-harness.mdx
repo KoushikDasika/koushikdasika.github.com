@@ -2,7 +2,7 @@
 title: "HoorayHarness: Pure Vibes, Actual Guardrails"
 date: 2026-12-03
 categories: ["AI", "Side Projects", "Software Engineering"]
-description: "I vibe coded my own AI coding harness. It turns tickets into pull requests, remembers my projects, and lets Santa fly over my chat box."
+description: "I vibe coded my own AI coding harness in Elixir. How the work loop, the verify chain, context curation, and memory hooks keep the agents honest. Also, Santa."
 image: "/assets/images/blog/hooray-harness/christmas.jpg"
 imageAlt: "A new HoorayHarness chat in the Christmas theme. Santa's sleigh and reindeer fly over a snowy village drawn across the bottom of the page."
 ---
@@ -10,81 +10,190 @@ imageAlt: "A new HoorayHarness chat in the Christmas theme. Santa's sleigh and r
 import ThemeVideo from '@/components/ThemeVideo.astro';
 import TicketFlow from '@/components/TicketFlow.astro';
 
-This is what happens when I start a new chat in my coding tool.
+This is what happens when I start a new chat in my harness.
 
 <ThemeVideo theme="christmas" />
 
 That's Santa, nine reindeer, and one present down every chimney. Then it all clears out and I ask it to fix a bug.
 
-The tool is called HoorayHarness, and it's **pure vibe coded**. It's an AI coding tool, built with AI. Somewhere in there is a snake eating its own tail, except the snake also wants permission to run a shell command.
+It's called HoorayHarness, and it's **pure vibe coded**: an AI coding harness built by AI coding agents. It's about 2,000 commits since August, 750 Elixir modules, and 600 test files. Somewhere in there is a snake eating its own tail, except the snake also wants permission to run a shell command.
 
-## What it does
+This post is about the parts that keep the snake in line.
 
-A model can write code. But it needs something around it to hand it the files, run its commands, keep it on task, and check its work. That's a harness, and I wanted my own.
+## The runtime
 
-It runs on my machine, and I bring the model: a local one, Anthropic's, OpenAI's by signing in with a ChatGPT account, or Claude Code. Every chat can use a different one.
+It's an Elixir app. Phoenix LiveView does the web UI, Ratatui does the terminal UI, [Jido](https://github.com/agentjido/jido) runs the agent loop, and Postgres holds what has to survive a restart.
 
-- **I can use it from anywhere.** There's a web app, which I also have installed on my phone, and there's a terminal app. Both can be open on the same conversation, and if I close them both, it keeps working.
-- **I can see what it's doing.** Every command, every file change, and how full its memory is getting. I can pause it, stop it, or line up the next message.
-- **It can call for help.** A chat can hand work to as many as five teammates. I can look in on any of them, or steer one that's headed the wrong way.
-- **It remembers.** It can save what it learns about a project and look it up the next time. It still forgets things. So do I.
-- **It takes plugins.** It loads Claude-style plugins and skills, and it connects to outside tools over MCP.
+Each chat is one BEAM process. It owns the agent, runs one turn at a time, queues whatever I type in the meantime, and is the only thing that writes the transcript. The browser and the terminal are just PubSub subscribers. So I can start something at my desk, close the laptop, and pick it up on my phone. The process never noticed I left.
 
-There's also `hooray -p`, for when I want an answer in a script and don't want to talk about it.
+The model is a setting on each chat: llama.cpp on my own box, any OpenAI-compatible endpoint, Anthropic's API, a ChatGPT login, or the `claude` CLI as a backend. A chat can also hand work to as many as five subagents, each with its own context window. They can't spawn more. They do share a filesystem, so splitting up the work so they don't collide is on you.
 
-So far I've used it to make [a game](/blog/hooray-harness-godot), [a barrel](/blog/hooray-harness-blender), [a treasure chest](/blog/hooray-harness-trellis), and [a 48-second space battle](/blog/the-last-vector).
+## The work loop
 
-## "Done!" is not a test result
-
-Models love to tell you they're done. So the part I care about most is the part that doesn't take their word for it.
-
-When I run a ticket, it goes like this:
+Models love to tell you they're done. The work loop treats that as a claim, not a result.
 
 <TicketFlow />
 
-It doesn't merge. If the reviewer still isn't happy, the pull request says so, and the ticket stays open for me.
+An agent step ends with `CONTINUE: <what's left>`, `BLOCKED: <what must change>`, or anything else, which counts as "I'm done" and sends it to verify. "Blocked" gets challenged twice before the loop believes it. If three `CONTINUE` steps in a row change no files and land no tool calls, the run stops and asks for me.
 
-There's a catch: **the checks have to exist.** If a project has no tests, there's nothing to run. The harness tells me it skipped that step. It doesn't pretend the code is fine.
+### The verify chain
 
-There are limits on what an agent can touch, too. Commands run in a sandbox, and I pick how much an agent has to ask before it does something. None of that is perfect, so I still read the commands.
+Verify is a list of commands, cheapest first, and the first failure goes back to the agent with its output. If a project doesn't list any, the loop works them out from the stack. This is the harness's own list:
 
-## What makes it different
+```sh
+mix format --check-formatted
+mix compile --warnings-as-errors
+mix credo --strict
+mix hooray.lint.unused            # public functions nothing calls
+mix usage_rules.sync --check
+bash e2e/scripts/lint.sh
+mix hooray.lint.bmu               # complexity, cycles, layer violations
+bbyu check --base origin/main     # are the new tests any good?
+mix test
+```
 
-Plenty of tools let you chat with a model. These four parts are what make this one mine. The lemonade stand in the pictures is made up, but the screens are real.
+If the branch touches the web UI, Playwright runs after that.
 
-### Personas
+A few rules make it hard to cheat:
 
-![The personas page: a grid of cards, each with a name, a one-line job and the tools it can use.](/assets/images/blog/hooray-harness/personas.jpg)
+- **The agent can't edit its own exam.** The commands live in a config file, but the loop runs the copy I approved. An agent that changes `mix test` to `true` gets a diff in front of me and nothing else.
+- **A rerun never turns red into green.** If a test fails in the full suite and passes alone, verify still fails. If it also fails at the merge base, the run stops and says the base is broken. Unless the run changed that test, it gets its own bug ticket.
+- **Retries run out.** A run gets seven verify checks, total.
+- **Full suites wait their turn.** They take a machine-wide `flock`, so a few worktrees don't all run everything at once.
 
-A persona is a job. Each one has its own instructions, its own tools, and its own rules about when to ask me first. The planner can read all my code but only write plans. The devil's advocate can't change a thing. It's just there to argue.
+### Who tests the tests
 
-I can switch personas in the middle of a chat, and the conversation carries over. It comes with a bunch of them, including a database expert, a Blender artist, and a guitar coach. I can write my own, too.
+Agents write a lot of tests, and a green suite only means something if the tests do. That's what the `bbyu` line is for. It's [BobsYourUncle](/blog/bobsyouruncle), my tool for measuring test suites. Its sibling on the line above is [BobsMyUncle](https://github.com/johnkabler/BobsMyUncle), which does the same kind of thing for code structure.
 
-### Seeing what the model sees
+`bbyu check` runs before `mix test` and compares the branch to its base. It looks for tests that assert nothing, sleeps, reads of the wall clock, and writes outside a temp directory. It also catches the classic agent move, which is weakening a test until it passes. A new high or medium finding fails verify. Old ones don't, so an agent is never stuck cleaning up a mess it didn't make.
+
+It's all static rules. No model runs, so it's fast and it can't be sweet-talked.
+
+### Review and publish
+
+Once verify passes, the loop commits, and a fresh agent reviews the diff. It gets the diff and the ticket, not the conversation, so the author can't talk it into anything. It's read-only, and no setting turns it off. Findings go back to the author and through verify again, for up to four rounds.
+
+If the reviewer still objects after the last round, a run I started from a chat stops and waits for me. A background run opens the PR with the objections in the description and leaves the ticket open.
+
+Publishing is idempotent. The push, the PR, the ticket comment, and the close each leave a receipt in Postgres. Kill the app halfway through, and it picks up where it left off without opening a second PR.
+
+The catch: **the checks have to exist.** With no commands and no stack it recognizes, the change goes through unverified. The run says so, and the reviewer is told.
+
+### The sandbox
+
+Every command an agent runs goes through bubblewrap on Linux or Seatbelt on macOS. It can write to its project and not much else. It gets a scratch `$HOME`, so there's no `~/.ssh`, no `gh` login, and no Docker socket. `.env` files are unreadable. If the sandbox can't start, the command doesn't run.
+
+On Linux there's no network, either, except through a proxy with an allowlist: GitHub, Hex, and npm by default. That's not airtight. If an agent can reach GitHub, it can push data to GitHub. I'd rather know that than pretend.
+
+## Context curation
+
+When an agent goes off the rails, my first question is what was in its context. So there's a panel for it: every message with its token count, the tool schemas, the raw provider messages, and how close the chat is to compaction. I can rewrite or delete any message except the system prompt.
 
 ![The context panel: the full history on the left with four messages crossed out, and what was sent to the model on the right, starting with a short brief.](/assets/images/blog/hooray-harness/context.jpg)
 
-A model only knows what you send it, and most tools never show you what that is. This one does. I can open up any chat and see every message, how much room it takes, and how close the chat is to full. If something in there is wrong or useless, I can edit it or delete it.
+The crossed-out part is curation, and it's my favorite idea in here.
 
-It can also clean up after itself. After a while, a long chat is mostly old files the model already read. So another model picks what still matters, crosses out the rest, and leaves a short note about what's missing. Nothing gets thrown away. If the agent needs something back, it can go get it.
+Most of a long chat is old tool output: files the agent read, tests it ran, searches it already summed up in a reply. The usual fix is compaction, and the harness does that by default. At 80% of the window it drops old tool output, dedupes repeated file reads, and pays for an LLM summary only if that wasn't enough. It works, but what it drops is gone.
 
-That last part is called curation. It's still off by default, because I'm still testing it.
+Curation never rewrites anything. The server keeps the full history, and each request sends a **view** of it.
 
-### The board
+### Picking a view
+
+Every five turns, a separate model call gets an index of the whole history, one line per message, plus the last two turns in full. The index looks like this:
+
+```text
+1 t1 user text 7tok: What does this project do?
+2 t1 assistant tool_call read_file, read_file, read_file 72tok:
+3 t1 tool tool_result read_file 47tok: {"ok":true,"result":{"output":"# Lemonade...
+6 t1 assistant text 40tok: It's a lemonade stand that sets its own prices...
+```
+
+It answers with three things: what I'm after right now, the IDs to keep, and a short brief for the main model. The harness adds a list of what got left out, so the agent knows what it's missing:
+
+```text
+Left out to keep this conversation short: messages 2-5.
+Recall a call's id to read it and its output again:
+turn 1: [2] read_file README.md, read_file lib/lemonade/pricing.ex, ...
+```
+
+If the agent needs one of those back, it calls `recall` with the ID, or with a phrase to search for.
+
+### Not trusting the curator, either
+
+The curator is a model, so its answer is only a proposal. Before a view is used, code checks it:
+
+- The last two turns are always there, whole.
+- A tool call and its results stay together or go together. Providers reject one without the other.
+- No two user messages end up side by side, because some providers require the roles to alternate.
+- The view still matches the history it was built from.
+
+If a view fails, a version with no model in it takes over: keep the recent turns whole, and for older ones keep the question and the answer but drop the tool calls in between. If that fails too, the request just sends everything.
+
+Curation runs in the background, so no turn ever waits on it.
+
+### The prompt cache
+
+This is the part that's easy to get wrong. If you re-pick the context on every request, you throw away the provider's prompt cache every time, and you can end up paying more to send less.
+
+So the view only changes when a curation lands. In between, the tools, the system prompt, the brief, and the kept messages are the same bytes on every call, and only the new turns get added to the end. The curator's own prompt works the same way: the index goes out in fixed blocks of 100 messages, and a full block never changes.
+
+### Does it work?
+
+Sort of. I replayed three long sessions, 190k to 454k tokens each, and asked questions whose answers were buried in the old tool output:
+
+| What the model got | Tokens sent | Answered |
+| --- | --- | --- |
+| Compacted history | 9k to 25k | 0% |
+| Rules only, with `recall` | 12k to 30k | 22% |
+| Curated view | 8k to 17k | 17% |
+| Curated view, with `recall` | 8k to 17k | 22% |
+
+It beats compaction, which got none of them. But the run before this one, with different questions, scored 78% on that last row. That's three sessions, a handful of questions, and a lot of noise, so I don't trust either number yet.
+
+The failure is interesting, though. The answer is always one `recall` away. The model just doesn't always know there's something worth recalling.
+
+There's a cost, too. On a long chat, the curator reads tens of thousands of tokens of index every time it runs, and with a local model that's competing with the chat itself. So it's behind a flag, and it's off by default.
+
+## Memory hooks
+
+Curation handles one chat. Memory is what carries over to the next one. It's stored in MemPalace, with a separate wing for each repo, so one project's lessons don't leak into another.
+
+Agents are bad at remembering to remember, so most of it hangs off the lifecycle:
+
+| When | What happens |
+| --- | --- |
+| A work run starts | It searches memory for the ticket's title and description. |
+| A work run publishes | It saves a one-line record of the ticket and the files it touched. |
+| Every request | The project's scratchpad goes into the prompt. |
+| A ticket closes, a session ends, or a chat is about to compact | A side model rewrites the scratchpad. |
+| A chat compacts | The summary gets saved, away from the project's own notes. |
+| Every N messages, if I turn it on | The harness asks the agent to save any decisions it hasn't. |
+
+The scratchpad is the one I'd steal. It's 2,000 characters of running notes under four headings: In flight, Decided, Next, and Gotchas. Every new chat starts out knowing what the last one was in the middle of. It's rewritten right before compaction, while the details are still there.
+
+The agent can also save things itself: a decision, a rule I gave it, or a trap it fell into. If the memory server is down, the write waits in a Postgres outbox and goes out later. And every search result comes with a line saying these are old notes, and that my instructions and the actual repo win.
+
+## Personas
+
+![The personas page: a grid of cards, each with a name, a one-line job and the tools it can use.](/assets/images/blog/hooray-harness/personas.jpg)
+
+A persona is a system prompt, a none/read/write level for every tool, a set of skills, a permission mode, and sometimes a directory it can't write outside of. `plan` reads the whole repo but only writes under `docs/plans/`. `devils_advocate` gets `glob`, `grep`, and `read_file`, and its whole job is to argue with me.
+
+`/persona <name>` switches in the middle of a chat. Same session, same history, and the next turn runs under the new rules. The shipped ones are Markdown files in the repo. If I edit one, only the fields I changed are stored, so the rest keep getting updates.
+
+## The board and the code view
 
 ![The board: made-up lemonade stand tickets in Open, In progress and Blocked columns, under a box for describing new work.](/assets/images/blog/hooray-harness/board.jpg)
 
-Every project gets a board. I describe what I want in plain English, or just say it out loud, and it drafts the tickets for me to approve. If one ticket is waiting on another, it moves itself to Blocked. When a ticket's ready, I press play and an agent gets to work.
-
-There's a notepad, too, for the thoughts that aren't tickets yet.
-
-### The code view
+The board is a view over [beadwork](https://github.com/jallum/beadwork), which keeps tickets on a branch in the project's own git repo. An agent on the command line sees the same tickets I do. Blocked is read-only, because it comes from the dependency graph. I can describe work in plain English and get draft tickets to approve, or press play on one and send it through the loop. (The lemonade stand is made up. The screens are real.)
 
 ![The code view: a change to the lemonade stand's prices, with line 8 selected and a comment about it ready to send to an agent.](/assets/images/blog/hooray-harness/code.jpg)
 
-I can read the files on any branch, see what changed, and check on the pull request, all without leaving the app. When I don't like a line, I click it, say why, and send it to an agent to fix. For the small stuff, I just edit it right there.
+The code view is Monaco pointed at any branch: the files, the diff against the default branch, and the GitHub PR. I select a line, leave a comment, and send it to a session as a fix request. It's code review where the author answers right away and never gets defensive.
 
-It works on my phone, so I can review code from the couch.
+I can edit there, too, and saving makes a commit. If the branch isn't checked out anywhere, it builds that commit with a temporary index, `commit-tree`, and an `update-ref` against the tip I was looking at. No checkout gets touched, and if the branch moved while I was typing, the save is refused.
+
+It all works on a phone, so I can review code from the couch.
 
 ## And then there are the themes
 
@@ -106,7 +215,7 @@ Those three are my favorites. There's also Factorio, DOOM, Cyberpunk 2077, Death
 
 A theme changes the colors, the logo, and the icon, and the terminal app gets the colors too. The show plays once and gets out of the way. It stays off on phones, and if you've told your computer you don't like motion, it won't play at all.
 
-I recorded these with the harness's own test suite. The tests open the real app in a real browser, with a fake model and a made-up project. That way, checking a button doesn't cost me tokens, and filming Santa doesn't show you my chats.
+I recorded these with the harness's own Playwright suite. It boots the real app against a scripted fake model and a throwaway repo, with every test in its own database transaction. The recorder pauses the page's animations and steps them one frame at a time, so the video is a steady 60fps no matter how busy the machine is. And filming Santa doesn't show you my chats.
 
 ## Why build it
 
@@ -114,4 +223,6 @@ I wrote before that [coding was never the hard part](/blog/coding-was-never-the-
 
 If you want to see where it sits next to everything else I use, I drew a picture: [How My AI Coding Setup Fits Together](/blog/how-my-ai-setup-fits-together).
 
-So that's my coding tool. It has vibes. It has checks. It has a police helicopter.
+I've used it to make [a game](/blog/hooray-harness-godot), [a treasure chest](/blog/hooray-harness-trellis), and [a 48-second space battle](/blog/the-last-vector).
+
+So that's my harness. It has vibes. It has checks. It has a police helicopter.
