@@ -7,9 +7,15 @@
   "id": "site-797.3",
   "labels": [],
   "parent": "site-797",
+  "comments": [
+    {
+      "text": "Built (STATUS 87): nebula in the world shader and three event suns (beam, gate, rail charge). No planet limb (worker's call). Empty-sky mean 2-6 of 255. Activity unchanged. Pairs on the preview page.",
+      "timestamp": "2026-12-24T02:14:21Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "R3 light and environment: reflections and bounce",
   "type": "task",
-  "updated_at": "2026-12-24T01:58:16Z"
+  "updated_at": "2026-12-24T02:14:21Z"
 }
