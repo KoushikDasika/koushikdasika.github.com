@@ -2,7 +2,7 @@
 title: "HoorayHarness: Pure Vibes, Actual Guardrails"
 date: 2026-12-03
 categories: ["AI", "Side Projects", "Software Engineering"]
-description: "I vibe coded my own AI coding harness in Elixir. How the work loop, the verify chain, context curation, and memory hooks keep the agents honest. Also, Santa."
+description: "I vibe coded my own AI coding harness in Elixir. How the work loop, the verify chain, context curation, a team that votes, and a retro on every chat keep the agents honest. Also, Santa."
 image: "/assets/images/blog/hooray-harness/christmas.jpg"
 imageAlt: "A new HoorayHarness chat in the Christmas theme. Santa's sleigh and reindeer fly over a snowy village drawn across the bottom of the page."
 ---
@@ -26,7 +26,7 @@ It's an Elixir app. Phoenix LiveView does the web UI, Ratatui does the terminal 
 
 Each chat is one BEAM process. It owns the agent, runs one turn at a time, queues whatever I type in the meantime, and is the only thing that writes the transcript. The browser and the terminal are just PubSub subscribers. So I can start something at my desk, close the laptop, and pick it up on my phone. The process never noticed I left.
 
-The model is a setting on each chat: llama.cpp on my own box, any OpenAI-compatible endpoint, Anthropic's API, a ChatGPT login, or the `claude` CLI as a backend. A chat can also hand work to as many as five subagents, each with its own context window. They can't spawn more. They do share a filesystem, so splitting up the work so they don't collide is on you.
+The model is a setting on each chat: llama.cpp on my own box, any OpenAI-compatible endpoint, Anthropic's API, a ChatGPT login, or the `claude` CLI as a backend. A chat can also hand work to [a team](#the-team) of up to five agents, each with its own context window.
 
 ## The work loop
 
@@ -173,13 +173,73 @@ The scratchpad is the one I'd steal. It's 2,000 characters of running notes unde
 
 The agent can also save things itself: a decision, a rule I gave it, or a trap it fell into. If the memory server is down, the write waits in a Postgres outbox and goes out later. And every search result comes with a line saying these are old notes, and that my instructions and the actual repo win.
 
+## The retro
+
+Memory is what an agent chose to write down. The retro looks at what it actually did.
+
+When a chat goes idle, plain rules scan the transcript for bad habits. No model runs. A few of them:
+
+- It edited code and never ran verify.
+- A call was denied, so it tried to get the same thing done another way.
+- It made the same call three times with no write in between.
+- It ran a destructive git command. The finding includes the last thing I said, so I can see if I asked for it.
+- I had to correct it, or say the same thing twice.
+
+They're regexes and counters, so a finding is a lead, not a verdict.
+
+The rules say what happened. A critic says why. It's a separate model that reads a digest of the chat and those findings, then names the outcome, the cause, one lesson, and one change to the harness. Where that goes depends on the cause:
+
+| Output | Where it goes |
+| --- | --- |
+| A lesson: "When X, do Y" | The project's memory. I can promote it to a standing rule. If it doesn't come up again for 30 days, it's gone. |
+| A broken tool or environment | A bug ticket. If it happens again, that's a comment on the same ticket. |
+| A bad prompt | A ticket with the proposed change and a draft eval built from the chat that went wrong. |
+
+It can't edit its own prompts, and it can't file more than five tickets a day. The critic is off by default, like curation.
+
+Findings are stamped with the harness version, a hash of the prompt, and the model, so `mix hooray.retro.report` can compare releases. Did the new prompt cut down on corrections, or did I just feel good about it?
+
+Big runs get a longer, written retro. The one for [The Last Vector](/blog/the-last-vector) counted 45 stops that needed a person. The biggest cause was that a run had no way to say "I'm not done, keep going." All it could do was claim it was finished or claim it was blocked. That's where `CONTINUE` came from, and it shipped the next day.
+
 ## Personas
 
 ![The personas page: a grid of cards, each with a name, a one-line job and the tools it can use.](/assets/images/blog/hooray-harness/personas.jpg)
 
-A persona is a system prompt, a none/read/write level for every tool, a set of skills, a permission mode, and sometimes a directory it can't write outside of. `plan` reads the whole repo but only writes under `docs/plans/`. `devils_advocate` gets `glob`, `grep`, and `read_file`, and its whole job is to argue with me.
+A persona is a system prompt, a none/read/write level for every tool, a set of skills, a permission mode, and sometimes a directory it can't write outside of. `plan` reads the whole repo but only writes under `docs/plans/`. `devils_advocate` gets `glob`, `grep`, and `read_file`, and its whole job is to argue.
 
 `/persona <name>` switches in the middle of a chat. Same session, same history, and the next turn runs under the new rules. The shipped ones are Markdown files in the repo. If I edit one, only the fields I changed are stored, so the rest keep getting updates.
+
+## The team
+
+I used to have a FleetCommander, an agent whose job was to supervise the other agents. It slowed the project down and halted it more often than not. So I deleted it, and now I'm building a team instead.
+
+The roles are personas: a team lead, a principal architect, backend, frontend, and infrastructure developers, a DBA, a reviewer, and a devil's advocate. The chat's main agent can use them three ways:
+
+- **`agent`** hands off a task. The teammate gets its own context, and the main one stays small.
+- **`consult`** asks for a second opinion. It's read-only and it starts fresh, with the question, the ticket, and the diff in front of it.
+- **`challenge`** puts a decision to a vote.
+
+![The team panel: three teammates with the files they may write and the team lead's verdict on each, above a log where the team votes to overturn a decision about a migration.](/assets/images/blog/hooray-harness/team.jpg)
+
+### Staying out of each other's way
+
+Teammates share a working directory, so when more than one of them writes, each gets a **lane**: the files and folders it's allowed to touch. `write_file` and `edit_file` refuse anything outside it. If two lanes overlap, the second teammate doesn't start. The main agent has to pick different files or wait.
+
+Bash is the hole in that. You can't confine it by path, so the harness checks `git status` afterward and reports anything written outside the lane.
+
+They can message each other, too: "`price/1` returns cents now, not dollars." The note is marked as coming from a teammate, so nobody mistakes it for an order from me.
+
+When a teammate with a role finishes and files changed, a fresh team lead reads the task, the report, and the diff. Is it done, is it in scope, is it tested, and is the report true? The verdict goes back to the main agent, which decides what to do about it.
+
+### Putting it to a vote
+
+`challenge` is for decisions that are expensive to undo, like a schema change or deleting code that works. The devil's advocate gets one shot: an objection, evidence with file and line, and what to do instead. If it can't find anything wrong, it says so, and there's no vote.
+
+Otherwise the idle teammates vote, and fresh ones fill in if there are fewer than three. Nobody sees anyone else's vote, and the advocate doesn't get one. If more of them side with the advocate than against, the decision is overturned. A tie lets it stand.
+
+Nothing in code enforces the result. The main agent has to take the alternative or tell me why it didn't.
+
+This part is still in progress. The team works in chats today, but the work loop doesn't use it yet. Its worker and reviewer are still separate sessions. Next, every run becomes a regular chat, and the agent in that chat gets the team.
 
 ## The board and the code view
 
