@@ -2,14 +2,14 @@
 title: "The Last Vector: Thirty Seconds of Space Battle"
 date: 2026-12-23
 categories: ["AI", "Side Projects", "Game Development"]
-description: "I asked HoorayHarness for a 30-second Blender space battle with million-polygon ships. The agents built it overnight. It also failed overnight, on a 128 KiB limit, while I was asleep. Part one of four."
+description: "I asked HoorayHarness for a 30-second Blender space battle with million-polygon ships. The agents built it overnight. It also failed overnight, on a 128 KiB limit, while I was asleep. Part one of five."
 image: "/assets/images/social/the-last-vector-chase.jpg"
 imageAlt: "A grey and blue gunship seen from behind with three long blue engine flames, tracer fire passing it and a red flagship ahead in the distance"
 ---
 
 import ModelViewer from '@/components/ModelViewer.astro';
 
-*The Last Vector, part 1 of 4: 1, the film · [2, the night it failed](/blog/the-last-vector-night) · [3, then a person watched it](/blog/the-last-vector-notes) · [4, day two](/blog/the-last-vector-day-two)*
+*The Last Vector, part 1 of 5: 1, the film · [2, the night it failed](/blog/the-last-vector-night) · [3, then a person watched it](/blog/the-last-vector-notes) · [4, day two](/blog/the-last-vector-day-two) · [5, almost perfect](/blog/the-last-vector-almost-perfect)*
 
 Eight days ago I was pleased that a local model could make
 [a barrel](/blog/hooray-harness-blender). On Saturday evening I asked
@@ -36,15 +36,15 @@ This is the newest cut I can show you.
   preload="none"
   width="960"
   height="540"
-  poster="/assets/images/blog/the-last-vector/poster-preview3.jpg"
+  poster="/assets/images/blog/the-last-vector/poster-preview6.jpg"
   style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
 >
-  <source src="/assets/videos/last-vector-preview3-540p.mp4" type="video/mp4" />
+  <source src="/assets/videos/last-vector-preview6-540p.mp4" type="video/mp4" />
 </video>
 
-That is the third preview: 983 frames, 41 seconds, 960x540 at 24 samples, with the
-day-two changes from part four in it. The second preview is below it, so you can
-compare the two.
+That is the sixth preview: 1,057 frames, 44 seconds, 960x540 at 24 samples, with the
+day-two changes from parts four and five in it. The second preview is below it, so you
+can compare the two.
 
 <video
   controls
@@ -116,9 +116,10 @@ before anyone fires.
 I asked for an implied ending and a cliffhanger. I think it delivered both, mostly by
 adding a larger ship.
 
-The working cut has moved on from this one. It is 41 seconds now. The escorts chase the
+The working cut has moved on from this one. It is 44 seconds now. The escorts chase the
 hero, the pilot and the villain are new models, and the larger ship has had a difficult
-day. All of that is in [part four](/blog/the-last-vector-day-two).
+day. All of that is in [part four](/blog/the-last-vector-day-two) and
+[part five](/blog/the-last-vector-almost-perfect).
 
 ## A million faces a ship
 
@@ -207,8 +208,8 @@ The answer so far is four days and counting, and very little of that was renderi
 
 ## The honest limits
 
-The film is not finished. The third preview is a 960x540 draft, and the 1080p render
-has not started. The ships are procedural and plain, with flat materials and no textures. There is no sound.
+The film is not finished. The sixth preview is a 960x540 draft, and the 1080p render
+started on the evening of day two. The ships are procedural and plain, with flat materials and no textures. There is no sound.
 
 The harness fixes this film needed were open pull requests when this post first went
 up. They are merged now.
