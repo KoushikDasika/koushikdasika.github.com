@@ -59,14 +59,13 @@ The Spark runs its own model, so some of the thinking never leaves the house. Ri
 that's Mistral 5 Nano. It has 95 billion parameters. That's the Nano.
 
 - **llama.cpp** serves it, and it starts when the machine does.
-- It takes up about half of the Spark's memory, which the CPU and GPU share.
+- It takes up a big chunk of the Spark's memory, which the CPU and GPU share.
 - It writes about 31 tokens a second. That's the median of 679 replies since December 20.
-- It can hold 256K tokens of context, but it only takes one request at a time. If two
+- It takes two requests at a time, with up to 512K tokens of context each. If three
   workers want it, one waits.
 - It runs in a sandbox that can't reach the internet.
 
-It isn't fast, but it doesn't have a usage limit. I swap it out a lot. Earlier this month
-it was Qwen 4.
+It isn't fast, but it doesn't have a usage limit.
 
 The harness isn't tied to it, either. It also works with Anthropic's models, and with
 OpenAI's by signing in with a ChatGPT account, so there's no API key for that one. I can
