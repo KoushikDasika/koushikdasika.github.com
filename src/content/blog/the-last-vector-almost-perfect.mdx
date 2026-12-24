@@ -1,0 +1,178 @@
+---
+title: "The Last Vector, Part 5: Almost Perfect"
+date: 2026-12-23T00:04:00Z
+categories: ["AI", "Side Projects", "Game Development"]
+description: "The evening of day two on a Blender space battle made by agents. Three more previews, a villain who pointed with his elbow, a rod of light I caused myself, and a way to re-render 143 frames instead of 1,057."
+image: "/assets/images/social/the-last-vector-gun.jpg"
+imageAlt: "A close view of the flagship's round red gun mouth, with pale rays pulling in to a white point at the end of a thin white targeting line"
+---
+
+*The Last Vector, part 5 of 5: [1, the film](/blog/the-last-vector) · [2, the night it failed](/blog/the-last-vector-night) · [3, then a person watched it](/blog/the-last-vector-notes) · [4, day two](/blog/the-last-vector-day-two) · 5, almost perfect*
+
+[Part four](/blog/the-last-vector-day-two) ended on the third preview. I watched it and
+kept typing. Prompts in this post are verbatim, typos included.
+
+Every still here is a 960x540 frame of the sixth preview, which is at the end.
+
+## Hands
+
+> The heros handmovement is choppy. Make it smoother
+
+> Make the heros hand move less distance so it's not so jarring
+
+The pilot is now posed on every frame of his panic, and no move carries a hand far.
+The rods over his head are gone too. They were canopy struts. They read as rods.
+
+## A quarter of a barrel roll
+
+In the third preview the hero dodged the beam with a side thruster.
+
+> Instead of side thruster, have the hero do a barrel roll to dodge. Hes in space and
+> going fast in motion so it needs to make sensee
+
+It did a full roll. That was the fourth preview: 1,037 frames, 43.2 seconds, 24 minutes
+to render.
+
+> Also instead of a full barrel roll, we only need a quarter. A full roll looks silly.
+
+## Rendering 143 frames instead of 1,057
+
+A quarter roll changes about forty frames. The other thousand were already rendered.
+
+> Are we able to splice the previous render and only rerender the changed frames?
+
+The overseeing session wrote a fingerprint of the scene for every frame: where each
+object is, which camera is live, every light and material value. Frames whose
+fingerprint matches the last render are linked from it. The rest are rendered.
+
+The first try said 586 frames had changed. The roll had lost a full turn, and that
+moved numbers in the last decimal place all the way down the timeline. With a
+tolerance it was 38 frames, 452 to 489.
+
+> Good that'll make iterations a lot faster
+
+It did. The sixth preview rendered 143 of its 1,057 frames. The last fix in this post
+needed one.
+
+## The elbow
+
+The villain orders the shot. He used to do it with a flat raised arm.
+
+> Make the villains hand bend a little so it doesn't look like a ww2 salute
+
+Then:
+
+> The bad guy looks like hes ordering to fire with his elbow instead of finger
+
+![The commander on the red-lit bridge of the flagship, seen from the side, with his right arm straight out and one finger pointing forward. A crewman sits at a console below him](/assets/images/blog/the-last-vector/p6-0440.jpg)
+
+He points now. His other gesture took longer.
+
+> Also bad guys come on gesture was better in preview 3
+
+> Gahhhh its almost perfect! The bad guy is still wagging his hand sideways instead of
+> saying come on with this pointer finger like preview 3
+
+The worker had put the arm back where it was in preview three, and the positions
+matched. So the overseeing session measured the hand instead of looking at it. The
+forearm was rolled, which put the finger hinge upright. A finger that hinges sideways
+wags.
+
+> He needs to beckon with the pointer finger
+
+![The commander faces the camera between two red pillars with his fist held out at shoulder height and one finger curled back toward himself](/assets/images/blog/the-last-vector/p6-0768.jpg)
+
+## The rod of light
+
+> We dont have the heros ship charging its counterfire near the end before the 3rd
+> party comes in
+
+> The ship turns but we dont see his beam charge
+
+The charge was in the scene. Its keys were still on the old thirty-second clock,
+spread over frames 596 to 920. Its shot is 72 frames long. The worker re-keyed it and
+built it up: pulses along the rails and a ball of light at the bow.
+
+> Check the heros gun firing. It seems like there's a rod of light over the top of the
+> ship
+
+That one was the overseeing session's fault. Its brief had said the light "must show
+above the rails", and the worker did as it was told. The light went down into the
+slot. A thin streak was still left over the bow, and measuring found the slot's
+segments climbing toward the bow when they should have dropped. It was a sign error.
+
+![The pale bow of the gunship in the lower left with a white ball of light in a blue halo at the tip of its railgun. The dark flagship is in the distance beyond it](/assets/images/blog/the-last-vector/p6-0680.jpg)
+
+## Something missing
+
+That made the fifth preview.
+
+> Hooray!! It's almost perfect!! What ideas do you have to ease the transition of the
+> scene of when the hero dodges and the badguys ship fires? Its a bit of a jarring cut.
+> It feels like there's something missing or a transition we need to add
+
+It gave me four ideas. I took them one message at a time.
+
+> Add 1 and 2
+
+> Add 3 too
+
+> And 4
+
+Twenty frames went in. The targeting line holds on the place the hero just left. A
+close-up of the gun pulls its glow in to a point and goes dark for two frames. The beam
+goes past the hero. The pilot flinches in red light. Then the side view opens on the
+tail of a flash. The cut is 1,057 frames now, 44.0 seconds.
+
+![A close view of the flagship's round red gun mouth. Pale rays pull in to a white point on a thin white targeting line that runs to the bottom left corner](/assets/images/blog/the-last-vector/p6-0493.jpg)
+
+> The camera is too zoomed after the escort blows up. We only see some of the carnage
+
+![A red beam with a white core runs from the flagship at the right edge across the frame and through an orange burst of wreckage. The gunship is above the beam and two escorts are below it](/assets/images/blog/the-last-vector/p6-0530.jpg)
+
+Both shots after the hit are framed wider now.
+
+One of the twenty frames was a full white card before the beam.
+
+> Cut out the bright white flash frame before the firing
+
+That was a two-line change and one rendered frame.
+
+## Faster
+
+> Are we fixing the issues much more quickly now?
+
+Yes. A note now takes one round of 4 to 10 minutes when the brief is narrow and has
+numbers in it that were measured from the built scene. "Make it like preview three"
+did not fix the gesture. "The finger hinge is upright" did, in one round.
+
+The worker still stops and reports that it is done while a new note sits unread in its
+queue. That happened on almost every round this evening, and the overseeing session
+resumed it by hand each time. It is on the list for the retro.
+
+## The sixth preview
+
+1,057 frames, 44.0 seconds, 960x540 at 24 samples. The scene check passes 44,698 of
+44,698 rules.
+
+<video
+  controls
+  preload="none"
+  width="960"
+  height="540"
+  poster="/assets/images/blog/the-last-vector/poster-preview6.jpg"
+  style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}
+>
+  <source src="/assets/videos/last-vector-preview6-540p.mp4" type="video/mp4" />
+</video>
+
+Then I sent this.
+
+> Ok update the blogpost with this. The start the 1080p render
+
+So this is the update. The 1080p render started at 19:24 on day two, at 64 samples,
+and it is taking a little over three seconds a frame.
+
+{/* TODO(final render): replace the paragraph above with the measured result (total time, seconds per frame), and say where the finished film is. */}
+
+The finished film will go at the top of [part one](/blog/the-last-vector).
