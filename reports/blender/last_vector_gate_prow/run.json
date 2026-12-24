@@ -1,0 +1,52 @@
+{
+  "objects": [
+    {
+      "name": "giant_prow_armor_mesh",
+      "type": "MESH",
+      "dimensions": [
+        63.9959,
+        25.1768,
+        28.4918
+      ],
+      "materials": [
+        "giant_prow_armor"
+      ],
+      "vertices": 760,
+      "faces": 728,
+      "triangles": 1496
+    },
+    {
+      "name": "giant_prow_frame_mesh",
+      "type": "MESH",
+      "dimensions": [
+        106.5,
+        27.4,
+        47.2
+      ],
+      "materials": [
+        "giant_prow_frame"
+      ],
+      "vertices": 1580,
+      "faces": 1434,
+      "triangles": 3092
+    },
+    {
+      "name": "giant_tower_windows",
+      "type": "MESH",
+      "dimensions": [
+        5.6437,
+        8.35,
+        10.42
+      ],
+      "materials": [
+        "amber_warning"
+      ],
+      "vertices": 248,
+      "faces": 186,
+      "triangles": 372
+    }
+  ],
+  "actions": [],
+  "faces": 2348,
+  "triangles": 4960
+}

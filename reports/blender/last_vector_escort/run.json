@@ -1,0 +1,3202 @@
+{
+  "objects": [
+    {
+      "name": "escort_heat_darkened_000",
+      "type": "MESH",
+      "dimensions": [
+        6.883,
+        12.4923,
+        5.0571
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 490,
+      "faces": 488,
+      "triangles": 976
+    },
+    {
+      "name": "escort_heat_darkened_001",
+      "type": "MESH",
+      "dimensions": [
+        3.6007,
+        22.0453,
+        3.6007
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 434,
+      "faces": 432,
+      "triangles": 864
+    },
+    {
+      "name": "escort_heat_darkened_002",
+      "type": "MESH",
+      "dimensions": [
+        5.3276,
+        22.0453,
+        6.0257
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 672,
+      "faces": 670,
+      "triangles": 1340
+    },
+    {
+      "name": "escort_heat_darkened_003",
+      "type": "MESH",
+      "dimensions": [
+        5.3276,
+        22.0453,
+        6.0257
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 672,
+      "faces": 670,
+      "triangles": 1340
+    },
+    {
+      "name": "escort_heat_darkened_004",
+      "type": "MESH",
+      "dimensions": [
+        4.556,
+        29.3938,
+        4.3172
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 712,
+      "faces": 710,
+      "triangles": 1420
+    },
+    {
+      "name": "escort_heat_darkened_005",
+      "type": "MESH",
+      "dimensions": [
+        5.9247,
+        29.3938,
+        6.7422
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 1022,
+      "faces": 1020,
+      "triangles": 2040
+    },
+    {
+      "name": "escort_heat_darkened_006",
+      "type": "MESH",
+      "dimensions": [
+        5.9247,
+        29.3938,
+        6.7422
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 1022,
+      "faces": 1020,
+      "triangles": 2040
+    },
+    {
+      "name": "escort_heat_darkened_007",
+      "type": "MESH",
+      "dimensions": [
+        4.556,
+        24.2498,
+        4.4825
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 612,
+      "faces": 610,
+      "triangles": 1220
+    },
+    {
+      "name": "escort_heat_darkened_008",
+      "type": "MESH",
+      "dimensions": [
+        5.5848,
+        24.2498,
+        6.9075
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 882,
+      "faces": 880,
+      "triangles": 1760
+    },
+    {
+      "name": "escort_heat_darkened_009",
+      "type": "MESH",
+      "dimensions": [
+        5.5848,
+        24.2498,
+        6.9075
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 882,
+      "faces": 880,
+      "triangles": 1760
+    },
+    {
+      "name": "escort_ceramic_dark_010",
+      "type": "MESH",
+      "dimensions": [
+        3.5524,
+        12.3454,
+        1.6591
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 3002,
+      "faces": 3000,
+      "triangles": 6000
+    },
+    {
+      "name": "escort_ceramic_armor_011",
+      "type": "MESH",
+      "dimensions": [
+        2.0464,
+        10.1462,
+        1.3718
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 1658,
+      "faces": 1656,
+      "triangles": 3312
+    },
+    {
+      "name": "escort_ceramic_light_012",
+      "type": "MESH",
+      "dimensions": [
+        2.6764,
+        13.6606,
+        1.4249
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 2450,
+      "faces": 2448,
+      "triangles": 4896
+    },
+    {
+      "name": "escort_ceramic_light_013",
+      "type": "MESH",
+      "dimensions": [
+        1.2323,
+        2.3167,
+        0.2293
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 690,
+      "faces": 688,
+      "triangles": 1376
+    },
+    {
+      "name": "escort_brushed_metal_014",
+      "type": "MESH",
+      "dimensions": [
+        3.036,
+        7.6529,
+        2.2026
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 5524,
+      "faces": 5522,
+      "triangles": 11044
+    },
+    {
+      "name": "escort_heat_darkened_015",
+      "type": "MESH",
+      "dimensions": [
+        2.2938,
+        0.2939,
+        0.5091
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 226,
+      "faces": 224,
+      "triangles": 448
+    },
+    {
+      "name": "escort_heat_darkened_016",
+      "type": "MESH",
+      "dimensions": [
+        2.4804,
+        0.2939,
+        0.5091
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 242,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_ceramic_light_017",
+      "type": "MESH",
+      "dimensions": [
+        2.692,
+        11.3292,
+        1.147
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 2172,
+      "faces": 2170,
+      "triangles": 4340
+    },
+    {
+      "name": "escort_heat_darkened_018",
+      "type": "MESH",
+      "dimensions": [
+        1.6996,
+        2.6168,
+        0.5311
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 1594,
+      "faces": 1592,
+      "triangles": 3184
+    },
+    {
+      "name": "escort_ceramic_dark_019",
+      "type": "MESH",
+      "dimensions": [
+        2.5706,
+        10.4323,
+        1.1159
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2130,
+      "faces": 2128,
+      "triangles": 4256
+    },
+    {
+      "name": "escort_ceramic_armor_020",
+      "type": "MESH",
+      "dimensions": [
+        2.6266,
+        12.6562,
+        1.1011
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2530,
+      "faces": 2528,
+      "triangles": 5056
+    },
+    {
+      "name": "escort_ceramic_armor_021",
+      "type": "MESH",
+      "dimensions": [
+        1.5172,
+        2.0696,
+        0.1696
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 718,
+      "faces": 716,
+      "triangles": 1432
+    },
+    {
+      "name": "escort_ceramic_dark_022",
+      "type": "MESH",
+      "dimensions": [
+        2.6271,
+        9.1432,
+        1.0287
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 1890,
+      "faces": 1888,
+      "triangles": 3776
+    },
+    {
+      "name": "escort_ceramic_dark_023",
+      "type": "MESH",
+      "dimensions": [
+        1.5257,
+        1.8114,
+        0.1396
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 690,
+      "faces": 688,
+      "triangles": 1376
+    },
+    {
+      "name": "escort_ceramic_light_024",
+      "type": "MESH",
+      "dimensions": [
+        2.7125,
+        11.3151,
+        2.8654
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 1936,
+      "faces": 1934,
+      "triangles": 3868
+    },
+    {
+      "name": "escort_ceramic_light_025",
+      "type": "MESH",
+      "dimensions": [
+        2.9291,
+        10.2468,
+        2.8204
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 1982,
+      "faces": 1980,
+      "triangles": 3960
+    },
+    {
+      "name": "escort_ceramic_armor_026",
+      "type": "MESH",
+      "dimensions": [
+        2.5048,
+        10.6048,
+        2.5771
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2058,
+      "faces": 2056,
+      "triangles": 4112
+    },
+    {
+      "name": "escort_brushed_metal_027",
+      "type": "MESH",
+      "dimensions": [
+        2.8556,
+        10.6028,
+        2.1184
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 7642,
+      "faces": 7640,
+      "triangles": 15280
+    },
+    {
+      "name": "escort_heat_darkened_028",
+      "type": "MESH",
+      "dimensions": [
+        2.366,
+        0.2939,
+        0.5032
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 242,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_heat_darkened_029",
+      "type": "MESH",
+      "dimensions": [
+        2.4282,
+        0.2939,
+        0.5032
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 242,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_ceramic_armor_030",
+      "type": "MESH",
+      "dimensions": [
+        2.5309,
+        11.4285,
+        2.5412
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2210,
+      "faces": 2208,
+      "triangles": 4416
+    },
+    {
+      "name": "escort_ceramic_armor_031",
+      "type": "MESH",
+      "dimensions": [
+        2.4801,
+        9.9389,
+        2.4181
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 1944,
+      "faces": 1942,
+      "triangles": 3884
+    },
+    {
+      "name": "escort_ceramic_light_032",
+      "type": "MESH",
+      "dimensions": [
+        2.677,
+        9.9675,
+        4.1597
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 2520,
+      "faces": 2518,
+      "triangles": 5036
+    },
+    {
+      "name": "escort_ceramic_armor_033",
+      "type": "MESH",
+      "dimensions": [
+        2.1241,
+        8.4671,
+        4.6498
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2346,
+      "faces": 2344,
+      "triangles": 4688
+    },
+    {
+      "name": "escort_ceramic_light_034",
+      "type": "MESH",
+      "dimensions": [
+        1.9093,
+        10.778,
+        5.0885
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 3160,
+      "faces": 3158,
+      "triangles": 6316
+    },
+    {
+      "name": "escort_ceramic_armor_035",
+      "type": "MESH",
+      "dimensions": [
+        1.5224,
+        12.3014,
+        5.5864
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3814,
+      "faces": 3812,
+      "triangles": 7624
+    },
+    {
+      "name": "escort_ceramic_dark_036",
+      "type": "MESH",
+      "dimensions": [
+        0.857,
+        8.8783,
+        5.8117
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2914,
+      "faces": 2912,
+      "triangles": 5824
+    },
+    {
+      "name": "escort_ceramic_dark_037",
+      "type": "MESH",
+      "dimensions": [
+        0.6128,
+        8.0765,
+        5.936
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2808,
+      "faces": 2806,
+      "triangles": 5612
+    },
+    {
+      "name": "escort_ceramic_armor_038",
+      "type": "MESH",
+      "dimensions": [
+        0.6551,
+        11.4611,
+        6.1101
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3914,
+      "faces": 3912,
+      "triangles": 7824
+    },
+    {
+      "name": "escort_ceramic_armor_039",
+      "type": "MESH",
+      "dimensions": [
+        0.5621,
+        7.557,
+        6.1719
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2690,
+      "faces": 2688,
+      "triangles": 5376
+    },
+    {
+      "name": "escort_ceramic_armor_040",
+      "type": "MESH",
+      "dimensions": [
+        0.5144,
+        9.3715,
+        6.1727
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3302,
+      "faces": 3300,
+      "triangles": 6600
+    },
+    {
+      "name": "escort_ceramic_dark_041",
+      "type": "MESH",
+      "dimensions": [
+        1.7666,
+        7.6139,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 1400,
+      "faces": 1398,
+      "triangles": 2796
+    },
+    {
+      "name": "escort_ceramic_dark_042",
+      "type": "MESH",
+      "dimensions": [
+        3.673,
+        9.3543,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2556,
+      "faces": 2554,
+      "triangles": 5108
+    },
+    {
+      "name": "escort_ceramic_dark_043",
+      "type": "MESH",
+      "dimensions": [
+        5.2657,
+        10.4677,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 3600,
+      "faces": 3598,
+      "triangles": 7196
+    },
+    {
+      "name": "escort_ceramic_armor_044",
+      "type": "MESH",
+      "dimensions": [
+        5.9943,
+        8.5178,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3360,
+      "faces": 3358,
+      "triangles": 6716
+    },
+    {
+      "name": "escort_ceramic_armor_045",
+      "type": "MESH",
+      "dimensions": [
+        6.7951,
+        12.2324,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 5024,
+      "faces": 5022,
+      "triangles": 10044
+    },
+    {
+      "name": "escort_ceramic_dark_046",
+      "type": "MESH",
+      "dimensions": [
+        6.9556,
+        12.2734,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 5234,
+      "faces": 5232,
+      "triangles": 10464
+    },
+    {
+      "name": "escort_ceramic_light_047",
+      "type": "MESH",
+      "dimensions": [
+        7.0574,
+        7.9985,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 3594,
+      "faces": 3592,
+      "triangles": 7184
+    },
+    {
+      "name": "escort_ceramic_armor_048",
+      "type": "MESH",
+      "dimensions": [
+        7.127,
+        7.33,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3348,
+      "faces": 3346,
+      "triangles": 6692
+    },
+    {
+      "name": "escort_ceramic_armor_049",
+      "type": "MESH",
+      "dimensions": [
+        7.128,
+        11.0704,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 4742,
+      "faces": 4740,
+      "triangles": 9480
+    },
+    {
+      "name": "escort_brushed_metal_050",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.0925
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 782,
+      "faces": 780,
+      "triangles": 1560
+    },
+    {
+      "name": "escort_brushed_metal_051",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.2101
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 810,
+      "faces": 808,
+      "triangles": 1616
+    },
+    {
+      "name": "escort_brushed_metal_052",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.3277
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 838,
+      "faces": 836,
+      "triangles": 1672
+    },
+    {
+      "name": "escort_brushed_metal_053",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.4452
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 866,
+      "faces": 864,
+      "triangles": 1728
+    },
+    {
+      "name": "escort_brushed_metal_054",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.5628
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 894,
+      "faces": 892,
+      "triangles": 1784
+    },
+    {
+      "name": "escort_brushed_metal_055",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.6765
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_056",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.7206
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_057",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.7647
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_058",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.8088
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 950,
+      "faces": 948,
+      "triangles": 1896
+    },
+    {
+      "name": "escort_brushed_metal_059",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.8529
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 950,
+      "faces": 948,
+      "triangles": 1896
+    },
+    {
+      "name": "escort_brushed_metal_060",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.897
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 950,
+      "faces": 948,
+      "triangles": 1896
+    },
+    {
+      "name": "escort_brushed_metal_061",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.9411
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 978,
+      "faces": 976,
+      "triangles": 1952
+    },
+    {
+      "name": "escort_brushed_metal_062",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.9852
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 978,
+      "faces": 976,
+      "triangles": 1952
+    },
+    {
+      "name": "escort_brushed_metal_063",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        4.0293
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 978,
+      "faces": 976,
+      "triangles": 1952
+    },
+    {
+      "name": "escort_brushed_metal_064",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        4.0733
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_brushed_metal_065",
+      "type": "MESH",
+      "dimensions": [
+        1.0288,
+        0.1837,
+        4.1151
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_brushed_metal_066",
+      "type": "MESH",
+      "dimensions": [
+        1.0288,
+        0.1837,
+        4.1151
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_brushed_metal_067",
+      "type": "MESH",
+      "dimensions": [
+        1.0288,
+        0.1837,
+        4.1151
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_ceramic_dark_068",
+      "type": "MESH",
+      "dimensions": [
+        3.5524,
+        12.3454,
+        1.6591
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 3002,
+      "faces": 3000,
+      "triangles": 6000
+    },
+    {
+      "name": "escort_ceramic_dark_069",
+      "type": "MESH",
+      "dimensions": [
+        1.7931,
+        7.8852,
+        1.292
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 1338,
+      "faces": 1336,
+      "triangles": 2672
+    },
+    {
+      "name": "escort_heat_darkened_070",
+      "type": "MESH",
+      "dimensions": [
+        1.1255,
+        3.0568,
+        0.592
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 1146,
+      "faces": 1144,
+      "triangles": 2288
+    },
+    {
+      "name": "escort_ceramic_armor_071",
+      "type": "MESH",
+      "dimensions": [
+        2.691,
+        14.9966,
+        1.4773
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2666,
+      "faces": 2664,
+      "triangles": 5328
+    },
+    {
+      "name": "escort_brushed_metal_072",
+      "type": "MESH",
+      "dimensions": [
+        3.1792,
+        14.0907,
+        2.3879
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 9884,
+      "faces": 9882,
+      "triangles": 19764
+    },
+    {
+      "name": "escort_heat_darkened_073",
+      "type": "MESH",
+      "dimensions": [
+        2.2691,
+        0.2939,
+        0.5091
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 226,
+      "faces": 224,
+      "triangles": 448
+    },
+    {
+      "name": "escort_heat_darkened_074",
+      "type": "MESH",
+      "dimensions": [
+        2.4902,
+        0.2939,
+        0.5032
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 242,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_ceramic_armor_075",
+      "type": "MESH",
+      "dimensions": [
+        2.544,
+        8.0586,
+        1.0927
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 1640,
+      "faces": 1638,
+      "triangles": 3276
+    },
+    {
+      "name": "escort_ceramic_dark_076",
+      "type": "MESH",
+      "dimensions": [
+        2.6003,
+        12.9812,
+        1.1407
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2610,
+      "faces": 2608,
+      "triangles": 5216
+    },
+    {
+      "name": "escort_ceramic_dark_077",
+      "type": "MESH",
+      "dimensions": [
+        1.489,
+        2.0886,
+        0.1698
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 718,
+      "faces": 716,
+      "triangles": 1432
+    },
+    {
+      "name": "escort_ceramic_dark_078",
+      "type": "MESH",
+      "dimensions": [
+        2.6267,
+        7.6778,
+        1.0598
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 1650,
+      "faces": 1648,
+      "triangles": 3296
+    },
+    {
+      "name": "escort_ceramic_armor_079",
+      "type": "MESH",
+      "dimensions": [
+        2.6271,
+        9.3652,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 1930,
+      "faces": 1928,
+      "triangles": 3856
+    },
+    {
+      "name": "escort_heat_darkened_080",
+      "type": "MESH",
+      "dimensions": [
+        1.7567,
+        2.6526,
+        0.5198
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 1462,
+      "faces": 1460,
+      "triangles": 2920
+    },
+    {
+      "name": "escort_brushed_metal_081",
+      "type": "MESH",
+      "dimensions": [
+        2.8553,
+        9.8973,
+        2.32
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 6070,
+      "faces": 6068,
+      "triangles": 12136
+    },
+    {
+      "name": "escort_heat_darkened_082",
+      "type": "MESH",
+      "dimensions": [
+        1.8043,
+        0.2939,
+        0.5091
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 194,
+      "faces": 192,
+      "triangles": 384
+    },
+    {
+      "name": "escort_heat_darkened_083",
+      "type": "MESH",
+      "dimensions": [
+        2.0515,
+        0.2939,
+        0.5091
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 210,
+      "faces": 208,
+      "triangles": 416
+    },
+    {
+      "name": "escort_ceramic_armor_084",
+      "type": "MESH",
+      "dimensions": [
+        3.0116,
+        11.7975,
+        2.8826
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2286,
+      "faces": 2284,
+      "triangles": 4568
+    },
+    {
+      "name": "escort_ceramic_armor_085",
+      "type": "MESH",
+      "dimensions": [
+        2.4865,
+        8.463,
+        2.55
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 1678,
+      "faces": 1676,
+      "triangles": 3352
+    },
+    {
+      "name": "escort_brushed_metal_086",
+      "type": "MESH",
+      "dimensions": [
+        2.9135,
+        12.4304,
+        2.1939
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 8978,
+      "faces": 8976,
+      "triangles": 17952
+    },
+    {
+      "name": "escort_heat_darkened_087",
+      "type": "MESH",
+      "dimensions": [
+        2.3513,
+        0.2939,
+        0.5032
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 242,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_heat_darkened_088",
+      "type": "MESH",
+      "dimensions": [
+        2.4248,
+        0.2939,
+        0.5032
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 242,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_ceramic_armor_089",
+      "type": "MESH",
+      "dimensions": [
+        2.5341,
+        10.917,
+        2.5491
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2134,
+      "faces": 2132,
+      "triangles": 4264
+    },
+    {
+      "name": "escort_ceramic_dark_090",
+      "type": "MESH",
+      "dimensions": [
+        2.4801,
+        10.9882,
+        2.4181
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2134,
+      "faces": 2132,
+      "triangles": 4264
+    },
+    {
+      "name": "escort_ceramic_dark_091",
+      "type": "MESH",
+      "dimensions": [
+        3.3127,
+        13.1966,
+        4.3652
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 3402,
+      "faces": 3400,
+      "triangles": 6800
+    },
+    {
+      "name": "escort_ceramic_dark_092",
+      "type": "MESH",
+      "dimensions": [
+        2.4819,
+        10.6046,
+        4.8655
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2994,
+      "faces": 2992,
+      "triangles": 5984
+    },
+    {
+      "name": "escort_ceramic_dark_093",
+      "type": "MESH",
+      "dimensions": [
+        1.1429,
+        7.7475,
+        5.1819
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 2430,
+      "faces": 2428,
+      "triangles": 4856
+    },
+    {
+      "name": "escort_ceramic_armor_094",
+      "type": "MESH",
+      "dimensions": [
+        1.1993,
+        8.4236,
+        5.5247
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2698,
+      "faces": 2696,
+      "triangles": 5392
+    },
+    {
+      "name": "escort_ceramic_light_095",
+      "type": "MESH",
+      "dimensions": [
+        0.9957,
+        11.3036,
+        5.8248
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 3618,
+      "faces": 3616,
+      "triangles": 7232
+    },
+    {
+      "name": "escort_ceramic_armor_096",
+      "type": "MESH",
+      "dimensions": [
+        0.6244,
+        9.0035,
+        5.9632
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3072,
+      "faces": 3070,
+      "triangles": 6140
+    },
+    {
+      "name": "escort_ceramic_armor_097",
+      "type": "MESH",
+      "dimensions": [
+        0.6059,
+        7.5281,
+        6.0783
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2690,
+      "faces": 2688,
+      "triangles": 5376
+    },
+    {
+      "name": "escort_ceramic_armor_098",
+      "type": "MESH",
+      "dimensions": [
+        0.588,
+        8.0307,
+        6.1715
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 2826,
+      "faces": 2824,
+      "triangles": 5648
+    },
+    {
+      "name": "escort_ceramic_dark_099",
+      "type": "MESH",
+      "dimensions": [
+        0.5144,
+        11.0204,
+        6.1727
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 3778,
+      "faces": 3776,
+      "triangles": 7552
+    },
+    {
+      "name": "escort_ceramic_armor_100",
+      "type": "MESH",
+      "dimensions": [
+        1.6279,
+        6.9878,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 1216,
+      "faces": 1214,
+      "triangles": 2428
+    },
+    {
+      "name": "escort_ceramic_armor_101",
+      "type": "MESH",
+      "dimensions": [
+        3.9841,
+        11.5801,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3252,
+      "faces": 3250,
+      "triangles": 6500
+    },
+    {
+      "name": "escort_ceramic_armor_102",
+      "type": "MESH",
+      "dimensions": [
+        5.3389,
+        9.7308,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 3402,
+      "faces": 3400,
+      "triangles": 6800
+    },
+    {
+      "name": "escort_ceramic_armor_103",
+      "type": "MESH",
+      "dimensions": [
+        6.317,
+        11.527,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 4540,
+      "faces": 4538,
+      "triangles": 9076
+    },
+    {
+      "name": "escort_ceramic_light_104",
+      "type": "MESH",
+      "dimensions": [
+        6.7763,
+        6.867,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 3104,
+      "faces": 3102,
+      "triangles": 6204
+    },
+    {
+      "name": "escort_ceramic_dark_105",
+      "type": "MESH",
+      "dimensions": [
+        6.9151,
+        10.5243,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 4464,
+      "faces": 4462,
+      "triangles": 8924
+    },
+    {
+      "name": "escort_ceramic_light_106",
+      "type": "MESH",
+      "dimensions": [
+        7.0541,
+        10.9724,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 4742,
+      "faces": 4740,
+      "triangles": 9480
+    },
+    {
+      "name": "escort_ceramic_dark_107",
+      "type": "MESH",
+      "dimensions": [
+        7.1271,
+        7.9442,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 3594,
+      "faces": 3592,
+      "triangles": 7184
+    },
+    {
+      "name": "escort_ceramic_armor_108",
+      "type": "MESH",
+      "dimensions": [
+        7.128,
+        10.725,
+        1.0288
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 4660,
+      "faces": 4658,
+      "triangles": 9316
+    },
+    {
+      "name": "escort_brushed_metal_109",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.0925
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 782,
+      "faces": 780,
+      "triangles": 1560
+    },
+    {
+      "name": "escort_brushed_metal_110",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.2101
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 810,
+      "faces": 808,
+      "triangles": 1616
+    },
+    {
+      "name": "escort_brushed_metal_111",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.3277
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 838,
+      "faces": 836,
+      "triangles": 1672
+    },
+    {
+      "name": "escort_brushed_metal_112",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.4452
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 866,
+      "faces": 864,
+      "triangles": 1728
+    },
+    {
+      "name": "escort_brushed_metal_113",
+      "type": "MESH",
+      "dimensions": [
+        1.0392,
+        0.1837,
+        3.5628
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 894,
+      "faces": 892,
+      "triangles": 1784
+    },
+    {
+      "name": "escort_brushed_metal_114",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.6765
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_115",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.7206
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_116",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.7647
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_117",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.8088
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 950,
+      "faces": 948,
+      "triangles": 1896
+    },
+    {
+      "name": "escort_brushed_metal_118",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.8529
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 950,
+      "faces": 948,
+      "triangles": 1896
+    },
+    {
+      "name": "escort_brushed_metal_119",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.897
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 950,
+      "faces": 948,
+      "triangles": 1896
+    },
+    {
+      "name": "escort_brushed_metal_120",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.9411
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 978,
+      "faces": 976,
+      "triangles": 1952
+    },
+    {
+      "name": "escort_brushed_metal_121",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        3.9852
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 978,
+      "faces": 976,
+      "triangles": 1952
+    },
+    {
+      "name": "escort_brushed_metal_122",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        4.0293
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 978,
+      "faces": 976,
+      "triangles": 1952
+    },
+    {
+      "name": "escort_brushed_metal_123",
+      "type": "MESH",
+      "dimensions": [
+        1.0303,
+        0.1837,
+        4.0733
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_brushed_metal_124",
+      "type": "MESH",
+      "dimensions": [
+        1.0288,
+        0.1837,
+        4.1151
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_brushed_metal_125",
+      "type": "MESH",
+      "dimensions": [
+        1.0288,
+        0.1837,
+        4.1151
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_brushed_metal_126",
+      "type": "MESH",
+      "dimensions": [
+        1.0288,
+        0.1837,
+        4.1151
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 1006,
+      "faces": 1004,
+      "triangles": 2008
+    },
+    {
+      "name": "escort_brushed_metal_127",
+      "type": "MESH",
+      "dimensions": [
+        2.9541,
+        74.601,
+        4.2844
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 59900,
+      "faces": 59898,
+      "triangles": 119796
+    },
+    {
+      "name": "escort_brushed_metal_128",
+      "type": "MESH",
+      "dimensions": [
+        0.4409,
+        74.2192,
+        4.9346
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 13690,
+      "faces": 13688,
+      "triangles": 27376
+    },
+    {
+      "name": "escort_brushed_metal_129",
+      "type": "MESH",
+      "dimensions": [
+        0.4409,
+        74.2192,
+        4.9346
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 13690,
+      "faces": 13688,
+      "triangles": 27376
+    },
+    {
+      "name": "escort_brushed_metal_130",
+      "type": "MESH",
+      "dimensions": [
+        2.1269,
+        28.1339,
+        2.1346
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 49260,
+      "faces": 49258,
+      "triangles": 98516
+    },
+    {
+      "name": "escort_heat_darkened_131",
+      "type": "MESH",
+      "dimensions": [
+        1.6363,
+        6.0535,
+        1.7667
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 10496,
+      "faces": 10494,
+      "triangles": 20988
+    },
+    {
+      "name": "escort_engine_glow_132",
+      "type": "MESH",
+      "dimensions": [
+        1.1758,
+        0.2205,
+        1.4697
+      ],
+      "materials": [
+        "escort_engine_glow"
+      ],
+      "vertices": 280,
+      "faces": 278,
+      "triangles": 556
+    },
+    {
+      "name": "escort_ceramic_light_133",
+      "type": "MESH",
+      "dimensions": [
+        11.1958,
+        11.6105,
+        1.0875
+      ],
+      "materials": [
+        "escort_ceramic_light"
+      ],
+      "vertices": 7220,
+      "faces": 7218,
+      "triangles": 14436
+    },
+    {
+      "name": "escort_heat_darkened_134",
+      "type": "MESH",
+      "dimensions": [
+        7.8935,
+        11.995,
+        2.3415
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 20260,
+      "faces": 20258,
+      "triangles": 40516
+    },
+    {
+      "name": "escort_ceramic_dark_135",
+      "type": "MESH",
+      "dimensions": [
+        16.4071,
+        13.0802,
+        1.0876
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 11192,
+      "faces": 11190,
+      "triangles": 22380
+    },
+    {
+      "name": "escort_heat_darkened_136",
+      "type": "MESH",
+      "dimensions": [
+        13.1305,
+        13.4794,
+        2.3464
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 35818,
+      "faces": 35816,
+      "triangles": 71632
+    },
+    {
+      "name": "escort_ceramic_armor_137",
+      "type": "MESH",
+      "dimensions": [
+        21.6083,
+        13.0802,
+        1.0876
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 14456,
+      "faces": 14454,
+      "triangles": 28908
+    },
+    {
+      "name": "escort_heat_darkened_138",
+      "type": "MESH",
+      "dimensions": [
+        18.3489,
+        13.4861,
+        2.344
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 48956,
+      "faces": 48954,
+      "triangles": 97908
+    },
+    {
+      "name": "escort_brushed_metal_139",
+      "type": "MESH",
+      "dimensions": [
+        7.8764,
+        2.9394,
+        3.4538
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 5780,
+      "faces": 5778,
+      "triangles": 11556
+    },
+    {
+      "name": "escort_brushed_metal_140",
+      "type": "MESH",
+      "dimensions": [
+        15.5188,
+        2.9394,
+        3.4538
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 10190,
+      "faces": 10188,
+      "triangles": 20376
+    },
+    {
+      "name": "escort_brushed_metal_141",
+      "type": "MESH",
+      "dimensions": [
+        2.8948,
+        31.1165,
+        2.8897
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 64264,
+      "faces": 64262,
+      "triangles": 128524
+    },
+    {
+      "name": "escort_heat_darkened_142",
+      "type": "MESH",
+      "dimensions": [
+        0.9525,
+        19.2415,
+        1.2573
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 26114,
+      "faces": 26112,
+      "triangles": 52224
+    },
+    {
+      "name": "escort_brushed_metal_143",
+      "type": "MESH",
+      "dimensions": [
+        6.6779,
+        4.4091,
+        2.3515
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 5376,
+      "faces": 5374,
+      "triangles": 10748
+    },
+    {
+      "name": "escort_engine_mid_144",
+      "type": "MESH",
+      "dimensions": [
+        2.0576,
+        0.1837,
+        2.0576
+      ],
+      "materials": [
+        "escort_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_ceramic_armor_145",
+      "type": "MESH",
+      "dimensions": [
+        11.1958,
+        11.6105,
+        1.0875
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 7220,
+      "faces": 7218,
+      "triangles": 14436
+    },
+    {
+      "name": "escort_heat_darkened_146",
+      "type": "MESH",
+      "dimensions": [
+        7.8803,
+        12.0124,
+        2.3367
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 20236,
+      "faces": 20234,
+      "triangles": 40468
+    },
+    {
+      "name": "escort_ceramic_dark_147",
+      "type": "MESH",
+      "dimensions": [
+        16.4071,
+        13.0802,
+        1.0876
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 11192,
+      "faces": 11190,
+      "triangles": 22380
+    },
+    {
+      "name": "escort_heat_darkened_148",
+      "type": "MESH",
+      "dimensions": [
+        13.1087,
+        13.4968,
+        2.358
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 34986,
+      "faces": 34984,
+      "triangles": 69968
+    },
+    {
+      "name": "escort_ceramic_armor_149",
+      "type": "MESH",
+      "dimensions": [
+        21.6083,
+        13.0802,
+        1.0876
+      ],
+      "materials": [
+        "escort_ceramic_armor"
+      ],
+      "vertices": 14456,
+      "faces": 14454,
+      "triangles": 28908
+    },
+    {
+      "name": "escort_heat_darkened_150",
+      "type": "MESH",
+      "dimensions": [
+        18.3572,
+        13.5031,
+        2.369
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 48988,
+      "faces": 48986,
+      "triangles": 97972
+    },
+    {
+      "name": "escort_brushed_metal_151",
+      "type": "MESH",
+      "dimensions": [
+        7.8764,
+        2.9394,
+        3.4538
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 5780,
+      "faces": 5778,
+      "triangles": 11556
+    },
+    {
+      "name": "escort_brushed_metal_152",
+      "type": "MESH",
+      "dimensions": [
+        15.5188,
+        2.9394,
+        3.4538
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 10190,
+      "faces": 10188,
+      "triangles": 20376
+    },
+    {
+      "name": "escort_brushed_metal_153",
+      "type": "MESH",
+      "dimensions": [
+        2.9063,
+        31.1098,
+        2.8949
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 64240,
+      "faces": 64238,
+      "triangles": 128476
+    },
+    {
+      "name": "escort_heat_darkened_154",
+      "type": "MESH",
+      "dimensions": [
+        0.9654,
+        19.2571,
+        1.2495
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 26266,
+      "faces": 26264,
+      "triangles": 52528
+    },
+    {
+      "name": "escort_brushed_metal_155",
+      "type": "MESH",
+      "dimensions": [
+        6.6779,
+        4.4091,
+        2.3515
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 5376,
+      "faces": 5374,
+      "triangles": 10748
+    },
+    {
+      "name": "escort_engine_mid_156",
+      "type": "MESH",
+      "dimensions": [
+        2.0576,
+        0.1837,
+        2.0576
+      ],
+      "materials": [
+        "escort_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_ceramic_dark_157",
+      "type": "MESH",
+      "dimensions": [
+        18.3711,
+        5.8787,
+        7.4218
+      ],
+      "materials": [
+        "escort_ceramic_dark"
+      ],
+      "vertices": 12912,
+      "faces": 12910,
+      "triangles": 25820
+    },
+    {
+      "name": "escort_heat_darkened_158",
+      "type": "MESH",
+      "dimensions": [
+        18.2048,
+        1.4851,
+        7.2012
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 54256,
+      "faces": 54254,
+      "triangles": 108508
+    },
+    {
+      "name": "escort_brushed_metal_159",
+      "type": "MESH",
+      "dimensions": [
+        4.9969,
+        5.1439,
+        4.9969
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_heat_darkened_160",
+      "type": "MESH",
+      "dimensions": [
+        5.1491,
+        0.4409,
+        5.1491
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "escort_heat_darkened_161",
+      "type": "MESH",
+      "dimensions": [
+        5.4546,
+        0.4409,
+        5.4546
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "escort_brushed_metal_162",
+      "type": "MESH",
+      "dimensions": [
+        1.391,
+        3.0496,
+        0.1764
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_163",
+      "type": "MESH",
+      "dimensions": [
+        1.2749,
+        3.0496,
+        0.8304
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_164",
+      "type": "MESH",
+      "dimensions": [
+        0.8304,
+        3.0496,
+        1.2749
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_165",
+      "type": "MESH",
+      "dimensions": [
+        0.1764,
+        3.0496,
+        1.391
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_166",
+      "type": "MESH",
+      "dimensions": [
+        0.8304,
+        3.0496,
+        1.2749
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_167",
+      "type": "MESH",
+      "dimensions": [
+        1.2749,
+        3.0496,
+        0.8304
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_168",
+      "type": "MESH",
+      "dimensions": [
+        1.391,
+        3.0496,
+        0.1764
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_169",
+      "type": "MESH",
+      "dimensions": [
+        1.2749,
+        3.0496,
+        0.8304
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_170",
+      "type": "MESH",
+      "dimensions": [
+        0.8304,
+        3.0496,
+        1.2749
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_171",
+      "type": "MESH",
+      "dimensions": [
+        0.1764,
+        3.0496,
+        1.391
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_172",
+      "type": "MESH",
+      "dimensions": [
+        0.8304,
+        3.0496,
+        1.2749
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_brushed_metal_173",
+      "type": "MESH",
+      "dimensions": [
+        1.2749,
+        3.0496,
+        0.8304
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 922,
+      "faces": 920,
+      "triangles": 1840
+    },
+    {
+      "name": "escort_engine_glow_174",
+      "type": "MESH",
+      "dimensions": [
+        2.6013,
+        0.1837,
+        2.6013
+      ],
+      "materials": [
+        "escort_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_engine_mid_175",
+      "type": "MESH",
+      "dimensions": [
+        1.9788,
+        0.1837,
+        1.9788
+      ],
+      "materials": [
+        "escort_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_engine_emissive_176",
+      "type": "MESH",
+      "dimensions": [
+        1.1543,
+        0.1837,
+        1.1543
+      ],
+      "materials": [
+        "escort_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_brushed_metal_177",
+      "type": "MESH",
+      "dimensions": [
+        3.5273,
+        3.6742,
+        3.5272
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_heat_darkened_178",
+      "type": "MESH",
+      "dimensions": [
+        4.0431,
+        0.4409,
+        4.0431
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "escort_heat_darkened_179",
+      "type": "MESH",
+      "dimensions": [
+        4.1304,
+        0.4409,
+        4.1304
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "escort_brushed_metal_180",
+      "type": "MESH",
+      "dimensions": [
+        1.1044,
+        2.0943,
+        0.1764
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_181",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_182",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_183",
+      "type": "MESH",
+      "dimensions": [
+        0.1764,
+        2.0943,
+        1.1044
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_184",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_185",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_186",
+      "type": "MESH",
+      "dimensions": [
+        1.1044,
+        2.0943,
+        0.1764
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_187",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_188",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_189",
+      "type": "MESH",
+      "dimensions": [
+        0.1764,
+        2.0943,
+        1.1044
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_190",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_191",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_engine_glow_192",
+      "type": "MESH",
+      "dimensions": [
+        1.793,
+        0.1837,
+        1.793
+      ],
+      "materials": [
+        "escort_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_engine_mid_193",
+      "type": "MESH",
+      "dimensions": [
+        1.3968,
+        0.1837,
+        1.3968
+      ],
+      "materials": [
+        "escort_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_engine_emissive_194",
+      "type": "MESH",
+      "dimensions": [
+        0.8148,
+        0.1837,
+        0.8148
+      ],
+      "materials": [
+        "escort_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_brushed_metal_195",
+      "type": "MESH",
+      "dimensions": [
+        3.5273,
+        3.6742,
+        3.5273
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 240,
+      "faces": 240,
+      "triangles": 480
+    },
+    {
+      "name": "escort_heat_darkened_196",
+      "type": "MESH",
+      "dimensions": [
+        4.0431,
+        0.4409,
+        4.0431
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "escort_heat_darkened_197",
+      "type": "MESH",
+      "dimensions": [
+        4.1304,
+        0.4409,
+        4.1304
+      ],
+      "materials": [
+        "escort_heat_darkened"
+      ],
+      "vertices": 128,
+      "faces": 128,
+      "triangles": 256
+    },
+    {
+      "name": "escort_brushed_metal_198",
+      "type": "MESH",
+      "dimensions": [
+        1.1044,
+        2.0943,
+        0.1764
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_199",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_200",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_201",
+      "type": "MESH",
+      "dimensions": [
+        0.1764,
+        2.0943,
+        1.1044
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_202",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_203",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_204",
+      "type": "MESH",
+      "dimensions": [
+        1.1044,
+        2.0943,
+        0.1764
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_205",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_206",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_207",
+      "type": "MESH",
+      "dimensions": [
+        0.1764,
+        2.0943,
+        1.1044
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_208",
+      "type": "MESH",
+      "dimensions": [
+        0.6872,
+        2.0943,
+        1.0269
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_brushed_metal_209",
+      "type": "MESH",
+      "dimensions": [
+        1.0269,
+        2.0943,
+        0.6872
+      ],
+      "materials": [
+        "escort_brushed_metal"
+      ],
+      "vertices": 670,
+      "faces": 668,
+      "triangles": 1336
+    },
+    {
+      "name": "escort_engine_glow_210",
+      "type": "MESH",
+      "dimensions": [
+        1.793,
+        0.1837,
+        1.793
+      ],
+      "materials": [
+        "escort_engine_glow"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_engine_mid_211",
+      "type": "MESH",
+      "dimensions": [
+        1.3968,
+        0.1837,
+        1.3968
+      ],
+      "materials": [
+        "escort_engine_mid"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    },
+    {
+      "name": "escort_engine_emissive_212",
+      "type": "MESH",
+      "dimensions": [
+        0.8148,
+        0.1837,
+        0.8148
+      ],
+      "materials": [
+        "escort_engine_emissive"
+      ],
+      "vertices": 96,
+      "faces": 50,
+      "triangles": 188
+    }
+  ],
+  "actions": [],
+  "faces": 1000026,
+  "triangles": 2001020
+}

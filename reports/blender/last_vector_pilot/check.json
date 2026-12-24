@@ -1,0 +1,5308 @@
+{
+  "rules": [
+    {
+      "rule": "faces",
+      "object": "pilot_hips",
+      "value": 432,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_hips",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_hips",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_hips",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_hips",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_hips",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_hips",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_hips",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_hips",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_hips",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_hips",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_chest_body",
+      "value": 624,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_chest_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_chest_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_chest_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_chest_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_chest_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_chest_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_chest_body",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_chest_body",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_chest_body",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_chest_body",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_neck",
+      "value": 240,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_neck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_neck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_neck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_neck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_neck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_neck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_neck",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_neck",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_neck",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_neck",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_collar",
+      "value": 336,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_collar",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_collar",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_collar",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_collar",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_collar",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_collar",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_collar",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_collar",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_collar",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_collar",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_belt",
+      "value": 200,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_belt",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_belt",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_belt",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_belt",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_belt",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_belt",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_belt",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_belt",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_belt",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_belt",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_belt_buckle",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_belt_buckle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_belt_buckle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_belt_buckle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_belt_buckle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_belt_buckle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_belt_buckle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_belt_buckle",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_belt_buckle",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_belt_buckle",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_belt_buckle",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_chest_plate",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_chest_plate",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_chest_plate",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_chest_plate",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_chest_plate",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_chest_plate",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_chest_plate",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_chest_plate",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_chest_plate",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_chest_plate",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_chest_plate",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_chest_stripe",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_chest_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_chest_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_chest_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_chest_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_chest_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_chest_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_chest_stripe",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_chest_stripe",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_chest_stripe",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_chest_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_chest_light",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_chest_light",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_chest_light",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_chest_light",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_chest_light",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_chest_light",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_chest_light",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_chest_light",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_chest_light",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_chest_light",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_chest_light",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_harness_l",
+      "value": 10,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_harness_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_harness_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_harness_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_harness_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_harness_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_harness_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_harness_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_harness_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_harness_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_harness_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_harness_r",
+      "value": 10,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_harness_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_harness_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_harness_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_harness_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_harness_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_harness_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_harness_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_harness_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_harness_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_harness_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_helmet",
+      "value": 960,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_helmet",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_helmet",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_helmet",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_helmet",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_helmet",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_helmet",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_helmet",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_helmet",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_helmet",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_helmet",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_visor",
+      "value": 440,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_visor",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_visor",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_visor",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_visor",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_visor",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_visor",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_visor",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_visor",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_visor",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_visor",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_ear_pod_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_ear_pod_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_ear_pod_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_ear_pod_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_ear_pod_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_ear_pod_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_ear_pod_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_ear_pod_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_ear_pod_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_ear_pod_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_ear_pod_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_ear_pod_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_ear_pod_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_ear_pod_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_ear_pod_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_ear_pod_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_ear_pod_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_ear_pod_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_ear_pod_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_ear_pod_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_ear_pod_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_ear_pod_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_crown_stripe",
+      "value": 34,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_crown_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_crown_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_crown_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_crown_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_crown_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_crown_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_crown_stripe",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_crown_stripe",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_crown_stripe",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_crown_stripe",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_helmet_vent_0",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_helmet_vent_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_helmet_vent_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_helmet_vent_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_helmet_vent_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_helmet_vent_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_helmet_vent_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_helmet_vent_0",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_helmet_vent_0",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_helmet_vent_0",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_helmet_vent_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_helmet_vent_1",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_helmet_vent_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_helmet_vent_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_helmet_vent_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_helmet_vent_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_helmet_vent_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_helmet_vent_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_helmet_vent_1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_helmet_vent_1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_helmet_vent_1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_helmet_vent_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_helmet_vent_2",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_helmet_vent_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_helmet_vent_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_helmet_vent_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_helmet_vent_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_helmet_vent_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_helmet_vent_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_helmet_vent_2",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_helmet_vent_2",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_helmet_vent_2",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_helmet_vent_2",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_shoulder_l",
+      "value": 308,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_shoulder_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_shoulder_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_shoulder_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_shoulder_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_shoulder_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_shoulder_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_shoulder_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_shoulder_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_shoulder_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_shoulder_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_upper_arm_l",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_upper_arm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_upper_arm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_upper_arm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_upper_arm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_upper_arm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_upper_arm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_upper_arm_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_upper_arm_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_upper_arm_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_upper_arm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_elbow_l",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_elbow_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_elbow_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_elbow_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_elbow_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_elbow_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_elbow_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_elbow_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_elbow_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_elbow_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_elbow_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_forearm_l",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_forearm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_forearm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_forearm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_forearm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_forearm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_forearm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_forearm_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_forearm_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_forearm_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_forearm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_forearm_guard_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_forearm_guard_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_forearm_guard_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_forearm_guard_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_forearm_guard_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_forearm_guard_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_forearm_guard_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_forearm_guard_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_forearm_guard_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_forearm_guard_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_forearm_guard_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_shoulder_pad_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_shoulder_pad_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_shoulder_pad_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_shoulder_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_glove_cuff_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_glove_cuff_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_glove_cuff_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_glove_cuff_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_glove_cuff_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_glove_cuff_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_glove_cuff_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_glove_cuff_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_glove_cuff_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_glove_cuff_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_glove_cuff_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_palm_l",
+      "value": 168,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_palm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_palm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_palm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_palm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_palm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_palm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_palm_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_palm_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_palm_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_palm_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_block_l",
+      "value": 168,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_block_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_block_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_block_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_block_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_block_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_block_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_block_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_block_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_block_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_block_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_groove_l_-1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_groove_l_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_groove_l_0",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_groove_l_0",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_groove_l_0",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_groove_l_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_groove_l_1",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_groove_l_1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_groove_l_1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_groove_l_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_thumb_l",
+      "value": 112,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_thumb_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_thumb_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_thumb_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_thumb_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_thumb_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_thumb_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_thumb_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_thumb_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_thumb_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_thumb_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_arm_stripe_l",
+      "value": 140,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_arm_stripe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_arm_stripe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_arm_stripe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_arm_stripe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_arm_stripe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_arm_stripe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_arm_stripe_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_arm_stripe_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_arm_stripe_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_arm_stripe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_shoulder_r",
+      "value": 308,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_shoulder_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_shoulder_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_shoulder_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_shoulder_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_shoulder_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_shoulder_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_shoulder_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_shoulder_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_shoulder_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_shoulder_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_upper_arm_r",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_upper_arm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_upper_arm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_upper_arm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_upper_arm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_upper_arm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_upper_arm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_upper_arm_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_upper_arm_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_upper_arm_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_upper_arm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_elbow_r",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_elbow_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_elbow_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_elbow_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_elbow_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_elbow_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_elbow_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_elbow_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_elbow_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_elbow_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_elbow_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_forearm_r",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_forearm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_forearm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_forearm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_forearm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_forearm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_forearm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_forearm_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_forearm_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_forearm_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_forearm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_forearm_guard_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_forearm_guard_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_forearm_guard_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_forearm_guard_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_forearm_guard_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_forearm_guard_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_forearm_guard_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_forearm_guard_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_forearm_guard_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_forearm_guard_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_forearm_guard_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_shoulder_pad_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_shoulder_pad_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_shoulder_pad_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_shoulder_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_glove_cuff_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_glove_cuff_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_glove_cuff_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_glove_cuff_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_glove_cuff_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_glove_cuff_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_glove_cuff_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_glove_cuff_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_glove_cuff_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_glove_cuff_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_glove_cuff_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_palm_r",
+      "value": 168,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_palm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_palm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_palm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_palm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_palm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_palm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_palm_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_palm_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_palm_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_palm_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_block_r",
+      "value": 168,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_block_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_block_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_block_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_block_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_block_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_block_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_block_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_block_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_block_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_block_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_groove_r_-1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_groove_r_-1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_groove_r_0",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_groove_r_0",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_groove_r_0",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_groove_r_0",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_finger_groove_r_1",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_finger_groove_r_1",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_finger_groove_r_1",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_finger_groove_r_1",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_thumb_r",
+      "value": 112,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_thumb_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_thumb_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_thumb_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_thumb_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_thumb_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_thumb_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_thumb_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_thumb_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_thumb_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_thumb_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_thigh_mesh_l",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_thigh_mesh_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_thigh_mesh_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_thigh_mesh_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_knee_l",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_knee_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_knee_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_knee_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_knee_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_knee_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_knee_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_knee_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_knee_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_knee_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_knee_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_calf_l",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_calf_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_calf_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_calf_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_calf_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_calf_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_calf_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_calf_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_calf_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_calf_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_calf_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_thigh_plate_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_thigh_plate_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_thigh_plate_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_thigh_plate_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_thigh_plate_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_thigh_plate_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_thigh_plate_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_thigh_plate_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_thigh_plate_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_thigh_plate_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_thigh_plate_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_knee_pad_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_knee_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_knee_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_knee_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_knee_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_knee_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_knee_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_knee_pad_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_knee_pad_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_knee_pad_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_knee_pad_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_boot_shaft_l",
+      "value": 196,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_boot_shaft_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_boot_shaft_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_boot_shaft_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_boot_shaft_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_boot_shaft_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_boot_shaft_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_boot_shaft_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_boot_shaft_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_boot_shaft_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_boot_shaft_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_boot_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_boot_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_boot_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_boot_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_boot_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_boot_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_boot_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_boot_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_boot_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_boot_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_boot_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_boot_toe_l",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_boot_toe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_boot_toe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_boot_toe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_boot_toe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_boot_toe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_boot_toe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_boot_toe_l",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_boot_toe_l",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_boot_toe_l",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_boot_toe_l",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_thigh_mesh_r",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_thigh_mesh_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_thigh_mesh_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_thigh_mesh_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_knee_r",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_knee_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_knee_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_knee_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_knee_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_knee_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_knee_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_knee_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_knee_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_knee_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_knee_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_calf_r",
+      "value": 252,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_calf_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_calf_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_calf_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_calf_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_calf_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_calf_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_calf_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_calf_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_calf_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_calf_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_thigh_plate_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_thigh_plate_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_thigh_plate_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_thigh_plate_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_thigh_plate_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_thigh_plate_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_thigh_plate_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_thigh_plate_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_thigh_plate_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_thigh_plate_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_thigh_plate_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_knee_pad_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_knee_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_knee_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_knee_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_knee_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_knee_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_knee_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_knee_pad_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_knee_pad_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_knee_pad_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_knee_pad_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_boot_shaft_r",
+      "value": 196,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_boot_shaft_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_boot_shaft_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_boot_shaft_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_boot_shaft_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_boot_shaft_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_boot_shaft_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_boot_shaft_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_boot_shaft_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_boot_shaft_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_boot_shaft_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_boot_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_boot_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_boot_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_boot_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_boot_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_boot_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_boot_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_boot_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_boot_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_boot_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_boot_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "faces",
+      "object": "pilot_boot_toe_r",
+      "value": 192,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "degenerate_faces",
+      "object": "pilot_boot_toe_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_vertices",
+      "object": "pilot_boot_toe_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "loose_edges",
+      "object": "pilot_boot_toe_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "non_manifold_edges",
+      "object": "pilot_boot_toe_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "boundary_edges",
+      "object": "pilot_boot_toe_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "flipped_faces",
+      "object": "pilot_boot_toe_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "unapplied_scale",
+      "object": "pilot_boot_toe_r",
+      "value": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "limit": [
+        1,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "rule": "unapplied_rotation",
+      "object": "pilot_boot_toe_r",
+      "value": 0.0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "material_slots",
+      "object": "pilot_boot_toe_r",
+      "value": 1,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "image_without_uv",
+      "object": "pilot_boot_toe_r",
+      "value": 0,
+      "limit": 0,
+      "pass": true
+    },
+    {
+      "rule": "meshes",
+      "object": "asset",
+      "value": 62,
+      "limit": 1,
+      "pass": true
+    },
+    {
+      "rule": "triangles",
+      "object": "asset",
+      "value": 27844,
+      "limit": 200000,
+      "pass": true
+    },
+    {
+      "rule": "face_budget",
+      "object": "asset",
+      "value": 13922,
+      "limit": 100000,
+      "pass": true
+    },
+    {
+      "rule": "largest_dimension_m",
+      "object": "asset",
+      "value": 1.8104,
+      "limit": [
+        0.01,
+        100.0
+      ],
+      "pass": true
+    }
+  ],
+  "objects": 62,
+  "faces": 13922,
+  "triangles": 27844
+}
