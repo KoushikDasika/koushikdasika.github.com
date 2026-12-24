@@ -18,11 +18,15 @@
     {
       "text": "Resume checkpoint 2026-12-24 (after app restart). Supersedes the 2026-12-23T16:45 checkpoint. Worktree .hooray/worktrees/1797732867-514f1fc9 (branch hh/site-y3i, base 201b0a85), still nothing committed. Work continued on 2026-12-23 up to STATUS 114 in reports/blender/last_vector/PROGRESS.md (last file writes 20:35 local). Film is now 1,166 frames = 48.6 s at 24 fps, longer than the approved 30 s / 720 frames and needs explicit user sign-off. Last scene check PASSED 51,147/51,147 rules, 8,774,762 faces counting every instance; old-film check 0 differ. Final produce args recorded in STATUS 112/113 (1-1166, 1920x1080, 64 spp, GPU, movie). OPEN per STATUS 114: giant ship sharper prow + emergence timing, N7 grip/relaxed frames, escort/flagship plume proofs, H3 scramble/slam frames, N10 proofs + B2 activity, D2 table, docstring length, final scene check, final 1080p produce, poster, mp4, battle .blend copy, blog video/poster, site verify, PR. New untracked: assets/models/last_vector_gate_prow/, reports/blender/lv_gate_test/, reports/blender/lv_probe/ (probe output, do not ship). reports/blender/mistral_railgun_warship/run.json was modified by a probe re-run (adds faces/triangles totals); it belongs to the separate warship work, so keep it out of this PR. Blocker this session: no Blender tool exposed and no blender binary on PATH, so no run/check/render can continue here.",
       "timestamp": "2026-12-24T09:36:47Z"
+    },
+    {
+      "text": "Film finished and live: site PRs #93, #94, #95 merged, all six blog parts deployed. The harness run 1797732867-514f1fc9 for this ticket is still held (needs_human) with its worktree; the owner decides whether to cancel it, then this ticket can close.",
+      "timestamp": "2026-12-24T11:04:17Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Produce The Last Vector: a 30-second high-detail Blender space battle",
   "type": "feature",
-  "updated_at": "2026-12-24T09:36:47Z"
+  "updated_at": "2026-12-24T11:04:17Z"
 }
