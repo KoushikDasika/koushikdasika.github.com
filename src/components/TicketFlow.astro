@@ -1,0 +1,62 @@
+---
+// The harness's work loop. Two of its steps can send the work back to step 3.
+const steps = [
+  { title: 'Make a copy', text: 'The ticket gets its own copy of the code, so it can’t step on mine.' },
+  { title: 'Look it up', text: 'It checks what it already knows about the project.' },
+  { title: 'Write the change', text: 'An agent does the work.' },
+  { title: 'Run the tests', text: 'If they fail, the agent gets the errors and tries again, up to a limit.' },
+  { title: 'Get a second opinion', text: 'A second agent, with no memory of writing any of it, reviews the change. It can send it back.' },
+  { title: 'Open a pull request', text: 'Now it’s my turn to look.' },
+];
+---
+
+<div class="flow">
+  <ol>
+    {steps.map(({ title, text }, i) => (
+      <li class:list={{ write: i === 2, done: i === 5 }}>
+        <span class="number" aria-hidden="true">{i + 1}</span>
+        <div class="card"><strong>{title}</strong><span>{text}</span></div>
+      </li>
+    ))}
+  </ol>
+  <div class="loop tests" aria-hidden="true"><span>tests fail</span></div>
+  <div class="loop review" aria-hidden="true"><span>needs work</span></div>
+</div>
+
+<style>
+  /* Six rows of one height, so the loops can find the middle of each. */
+  .flow { --gutter: 2rem; --loop: oklch(0.6 0.17 45); display: grid; grid-template-columns: minmax(0, 1fr) var(--gutter) var(--gutter); grid-template-rows: repeat(6, minmax(0, 1fr)); margin: 2rem 0; }
+  :global(.dark) .flow { --loop: oklch(0.78 0.15 65); }
+  ol { display: grid; grid-area: 1 / 1 / 7 / 2; grid-template-rows: subgrid; margin: 0; padding: 0; list-style: none; }
+  li { position: relative; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: 0.875rem; align-items: center; margin: 0; padding: 0.375rem 0; }
+  li:not(:last-child)::after { content: ''; position: absolute; top: 50%; left: calc(1.25rem - 1px); width: 2px; height: 100%; background: var(--border); }
+  .number { position: relative; z-index: 1; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 2px solid var(--primary); border-radius: 9999px; font-weight: 700; color: var(--foreground); background: var(--background); }
+  .card { display: flex; flex-direction: column; justify-content: center; align-self: stretch; padding: 0.625rem 1rem; border: 1px solid var(--border); border-radius: 0.75rem; line-height: 1.45; background: var(--card); }
+  .card strong { font-size: 1.0625rem; }
+  .card span { font-size: 0.9375rem; color: var(--muted-foreground); }
+  .write .card { border: 2px solid var(--loop); }
+  .done .number { color: var(--primary-foreground); background: var(--primary); }
+  .done .card { border: 2px solid var(--primary); background: var(--accent); }
+
+  /* Each loop runs from the middle of its step back up to step 3. */
+  .loop { position: relative; }
+  .loop::before { content: ''; position: absolute; left: 0.5rem; right: 0.375rem; border: 2px solid var(--loop); border-left: 0; border-radius: 0 0.75rem 0.75rem 0; }
+  .loop::after { content: ''; position: absolute; left: 0.25rem; border: 0.375rem solid transparent; border-right: 0.5rem solid var(--loop); border-left: 0; transform: translateY(calc(-50% + 1px)); }
+  .tests { grid-area: 3 / 2 / 5 / 3; }
+  .tests::before { top: calc(25% + 0.75rem); bottom: 25%; }
+  .tests::after { top: calc(25% + 0.75rem); }
+  .review { grid-area: 3 / 2 / 6 / 4; }
+  .review::before { top: calc(100% / 6 - 0.5rem); bottom: calc(100% / 6); }
+  .review::after { top: calc(100% / 6 - 0.5rem); }
+  .loop span { position: absolute; top: 50%; right: 0.375rem; padding: 0.375rem 0; font-size: 0.8125rem; font-weight: 600; line-height: 1; white-space: nowrap; writing-mode: vertical-rl; color: var(--loop); background: var(--background); transform: translate(calc(50% - 1px), -50%); }
+  .tests span { top: calc(50% + 0.375rem); }
+
+  @media (max-width: 40rem) {
+    .flow { --gutter: 1.375rem; }
+    li { grid-template-columns: 2rem minmax(0, 1fr); gap: 0.625rem; }
+    li:not(:last-child)::after { left: calc(1rem - 1px); }
+    .number { width: 2rem; height: 2rem; }
+    .card { padding: 0.5rem 0.75rem; }
+    .card span { font-size: 0.875rem; }
+  }
+</style>

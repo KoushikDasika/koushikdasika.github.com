@@ -9,6 +9,7 @@ imageAlt: "A new HoorayHarness chat in the Christmas theme. Santa's sleigh and r
 
 import ThemeVideo from '@/components/ThemeVideo.astro';
 import ThemeVideoGrid from '@/components/ThemeVideoGrid.astro';
+import TicketFlow from '@/components/TicketFlow.astro';
 
 This is what happens when I start a new chat in my coding tool.
 
@@ -42,12 +43,7 @@ Models love to tell you they're done. So the part I care about most is the part 
 
 When I run a ticket, it goes like this:
 
-1. It gets its own copy of the code, so it can't step on mine.
-2. It looks up what it already knows about the project.
-3. An agent writes the change.
-4. The tests run. If they fail, the agent gets the errors and tries again, up to a limit.
-5. A second agent, with no memory of writing any of it, reviews the change. It can send it back.
-6. It opens a pull request.
+<TicketFlow />
 
 It doesn't merge. If the reviewer still isn't happy, the pull request says so, and the ticket stays open for me.
 
