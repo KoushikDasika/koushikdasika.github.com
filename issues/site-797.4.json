@@ -7,9 +7,15 @@
   "id": "site-797.4",
   "labels": [],
   "parent": "site-797",
+  "comments": [
+    {
+      "text": "R4 built and accepted (STATUS 91-96): plate hit is a fire volume, escort deaths are soft surface shells (volumes cost 4-28 s/frame at 540p, cut back to 1.2-4.3), plumes fade along their length, torn wreck + shards, beam sheath at constant width. Flagship wear redone dark (closes the R2 nit). Pairs on the preview page (look4).",
+      "timestamp": "2026-12-24T04:36:47Z"
+    }
+  ],
   "priority": 2,
   "status": "open",
   "title": "R4 effects: volumetric fire, plumes and wreckage",
   "type": "task",
-  "updated_at": "2026-12-24T00:51:44Z"
+  "updated_at": "2026-12-24T04:36:47Z"
 }
