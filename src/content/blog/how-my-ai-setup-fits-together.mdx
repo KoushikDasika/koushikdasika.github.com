@@ -1,0 +1,92 @@
+---
+title: "How My AI Coding Setup Fits Together"
+date: 2026-12-24T12:00:00Z
+categories: ["AI", "Side Projects", "Software Engineering"]
+description: "My buddy Clive lost track of how tmux, HoorayHarness, Tailscale, the agents, beads and beadwork connect. Here's the diagram, and what happens to one ticket on its way through."
+---
+
+import SetupDiagram from '@/components/SetupDiagram.astro';
+
+My buddy Clive asked me this:
+
+> do you have an arch diagram of the whole system by chance? between tmux, hooray,
+> tailscale, and the agents (and beads and beadwork?) I've lost track of how it all fit
+> together
+
+I didn't have one, and two of those things do the same job. Here it is.
+
+<SetupDiagram />
+
+If you only remember one thing, make it the ticket. Claude Code and
+[HoorayHarness](/blog/hooray-harness) mostly don't talk to each other. They share the
+tickets. Either one can make a ticket, and the harness picks it up and gets it built.
+
+## What each piece does
+
+- **Tailscale** is a private network between my own devices. It's how my laptop and phone
+  reach the DGX Spark at my house when I'm not there. No agents run on it. It's the road.
+- **tmux** keeps a terminal open on the Spark after I disconnect. Claude Code and Claude RC
+  run in there, so closing my laptop doesn't stop them.
+- **Claude Code** is where I talk through what I want. It writes the tickets, checks the
+  results, and fixes the harness when the harness is the problem.
+- **Claude RC** is Claude Code's remote control. It starts Claude Code sessions on the Spark
+  and lets me talk to them from the Claude app on my phone. That way in doesn't need
+  Tailscale.
+- **HoorayHarness** is the coding harness I built. It runs as a background service, so it
+  doesn't need tmux. I can open its web app on my laptop or my phone, where it's installed
+  as a PWA, or use its TUI in a terminal. It makes tickets too, and it runs the work loop
+  that gets them done.
+- **The worker agents** do the coding. The harness starts one per ticket and gives it its
+  own git worktree, so two of them can't edit the same files. Each one runs on a
+  local model, an Anthropic model or an OpenAI model.
+- **beadwork** holds the tickets. They live on a branch in the project's own git repo.
+- **beads** is what I used before beadwork.
+
+## Why there are two trackers
+
+There's really only one. I moved to beadwork in October, and a few old repos still have
+their beads.
+
+beads kept its tickets in a database, with a server I had to run. The bigger problem was
+the worktrees. Every worker gets its own, and from inside one, beads couldn't find the
+database. beadwork keeps the tickets in git, and every worktree already shares that.
+
+The names don't help. I'm sorry about the names.
+
+## The model in the box
+
+The Spark runs its own model, so some of the thinking never leaves the house. Right now
+that's Mistral 5 Nano. It has 95 billion parameters. That's the Nano.
+
+- **llama.cpp** serves it, and it starts when the machine does.
+- It takes up about half of the Spark's memory, which the CPU and GPU share.
+- It writes about 31 tokens a second. That's the median of 679 replies since December 20.
+- It can hold 256K tokens of context, but it only takes one request at a time. If two
+  workers want it, one waits.
+- It runs in a sandbox that can't reach the internet.
+
+It isn't fast, but it doesn't have a usage limit. I swap it out a lot. Earlier this month
+it was Qwen 4.
+
+The harness isn't tied to it, either. It also works with Anthropic's models, and with
+OpenAI's by signing in with a ChatGPT account, so there's no API key for that one. I can
+pick a different model for each chat.
+
+## Where the setup lives
+
+All of the settings are in one dotfiles repo: the terminal, the editor, the agents and the
+model server. On a new machine, one script puts most of it back. It also means that when I
+lose track of how this works, there's one place to look. Then Clive asks for a diagram.
+
+## One ticket, start to finish
+
+1. I tell Claude Code or the harness what I want, from my laptop or my phone.
+2. Whichever one I asked writes a ticket into beadwork.
+3. The harness picks up the ticket and makes a worktree for it.
+4. A worker writes the code.
+5. The harness runs the project's checks. If they fail, the worker gets another try.
+6. A second agent, which didn't write the code, reviews it.
+7. The harness opens a pull request and closes the ticket.
+
+If you want to see it under stress, [The Last Vector](/blog/the-last-vector) is this same
+setup making a space battle. It fails at 5:42 in the morning.
