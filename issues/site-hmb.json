@@ -2,13 +2,14 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-24T01:40:04Z",
   "created": "2026-12-24T01:28:11Z",
   "description": "## Why\nThe user, 2026-12-23, after the first 1080p render finished: \"Replace the preview video in the blogpost with this render\".\n\n## Files\n- src/content/blog/the-last-vector.mdx, src/content/blog/the-last-vector-almost-perfect.mdx\n- public/assets/videos/last-vector-1080p.mp4, public/assets/images/blog/the-last-vector/poster-1080p.jpg\n\n## Action items\n- Part one opens on the 1080p render in place of the sixth preview; its text and limits say so.\n- Part five gives the measured render time and points to part one.\n\n## Verification\n- npm run build and npm test pass; the built page serves the 1080p video.\n\n## Acceptance\n- PR open against master, not merged by the agent.",
   "id": "site-hmb",
   "labels": [],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: the 1080p render replaces the preview in The Last Vector",
   "type": "task",
-  "updated_at": "2026-12-24T01:28:11Z"
+  "updated_at": "2026-12-24T01:40:04Z"
 }
