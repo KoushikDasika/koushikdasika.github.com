@@ -1,0 +1,241 @@
+---
+title: "The Last Vector, Part 6: Making It Look Real"
+date: 2026-12-24T00:06:00Z
+categories: ["AI", "Side Projects", "Game Development"]
+description: "A look pass on a Blender space battle made by agents, under one rule: nothing may move. Six layers, a check that compares every object on every frame, and the night a re-time quietly moved a ship 400 metres."
+image: "/assets/images/social/the-last-vector-realism.jpg"
+imageAlt: "The flagship's gun charging, before and after the realism pass: a flat glowing red disc on the left, a recessed barrel of dark rings on the right"
+---
+
+*The Last Vector, part 6 of 6: [1, the film](/blog/the-last-vector) · [2, the night it failed](/blog/the-last-vector-night) · [3, then a person watched it](/blog/the-last-vector-notes) · [4, day two](/blog/the-last-vector-day-two) · [5, almost perfect](/blog/the-last-vector-almost-perfect) · 6, making it look real*
+
+[Part five](/blog/the-last-vector-almost-perfect) ended with the 1080p render. While
+it rendered I asked a question I thought was idle. Prompts in this post are verbatim,
+typos included.
+
+> Hypothetically speaking, what would you do if i asked you to make it more realistic
+> visually, keeping all activity etc the same
+
+> What about more detailed models?
+
+The answer was a list of six layers: lens and grade, ship surfaces, light, effects,
+people and sets, ship detail. An hour later it stopped being hypothetical.
+
+> Ok after the 1080p render, do these realistic updates. Then do the hoorayharness updates
+
+Every pair below is the same frame before the pass on the left and after on the right,
+960x540 at 32 samples.
+
+## The rule: nothing moves
+
+I had spent a day getting a villain to beckon with the correct finger. I did not want
+a lighting change to move his elbow.
+
+So the worker got one rule for the whole pass. It may add objects, swap meshes and
+change materials. It may not touch a transform key, a cut, a lens or the frame range.
+
+Rules are cheap. The check is what holds. After every layer the scene is built from the
+script, and every empty, camera and light is compared with the 1080p film's scene on
+every frame. That is 1,914 objects on 1,057 frames. A layer that moves anything fails.
+
+Layers one to three passed with nothing changed.
+
+## Layer 1: lens and grade
+
+Motion blur with a shutter set per shot, depth of field on the twelve close-up
+cameras, a bloom, and 4% film grain that changes every frame. It costs almost nothing
+to render: 1.2 to 1.9 seconds a frame, about what it was.
+
+![The hero ship in the chase, before and after the lens layer: the after frame has soft motion blur on the tracer fire and a faint bloom on the engines](/assets/images/blog/the-last-vector/look-0173.jpg)
+
+It broke one frame. The seven rays that close in on the flagship's gun turned into a
+fan of about twelve spokes.
+
+The worker could not find why. Rendering that frame four ways did: as it was, with
+motion blur off, with depth of field off, with the bloom off. Only motion blur off
+gave seven clean rays. The rays jump from pose to pose each frame, and the blur was
+smearing each one between two poses. The fix was one line per ray: no motion blur on
+objects that step.
+
+## Layers 2 and 3: surfaces and light
+
+Every hull got plate-to-plate shade variation, dirt streaks drawn along its length,
+worn edges, heat staining at the engines and a few markings. It is all shader nodes.
+The face count did not change.
+
+![The hero ship from behind, before and after: flat pale plates on the left, streaked and stained plates of slightly different shades on the right](/assets/images/blog/the-last-vector/look-0045.jpg)
+
+The first version was too faint to see at film size. The second was right on the hero
+and wrong on the flagship, which came out in blotchy red camouflage. The third put the
+flagship back to a dark hull with crisp panels, only used.
+
+Light was a dim teal and rose nebula in the sky, so the metal has something to reflect
+and the shadow sides are no longer cut out of black. The limit I set was that empty sky
+stays under 12 out of 255. It measures 2 to 6. Space is still black.
+
+## An interruption: the cuts were too fast
+
+I was watching the 1080p film while this went on.
+
+> Take another critical eye to the dodge and shot scenes. The frames of the firing,
+> explosion, and lookibg at the hero are way too fast cuts for humans. These frames need
+> to be extended so they're not so jarring
+
+I was right, and the cut list showed how right. Between the dodge and the explosion
+there were five cuts in under four seconds. The gun close-up was 8 frames. So was the
+shot of the beam passing him. The pilot got 12. That is a third of a second, a third of
+a second and half a second.
+
+Four shots got longer: the gun 8 to 30 frames, the beam 8 to 36, the pilot 12 to 36,
+the escort's death 25 to 60. The film went from 1,057 frames to 1,166, which is 48.6
+seconds.
+
+![Three frames of the gun close-up, as they look after the whole pass: rays closing in on the gun mouth, the mouth gone dark with only thin red rings showing, and the flare as it fires](/assets/images/blog/the-last-vector/k6-gun.jpg)
+
+The gun now takes a breath before it fires. The mouth goes dark for six frames.
+
+This was the one change in the pass that was allowed to move things, and only inside
+those shots. So the check ran with a frame map: the old film's frames up to the stretch
+against the same frames of the new one, and everything after it against the new film
+109 frames later.
+
+It failed. Background ships were up to 100 metres from where they had been. Four
+escorts were 31 metres off. The bridge crew were typing differently.
+
+The worker fixed it and reported its own check passing, with no curve more than 1% off.
+My check said it was now worse. The ship that comes through the gate at the end was 400
+metres from its mark, in a shot nobody had asked to change.
+
+Both were true. The gate ship sits about 40,000 metres from the origin, and 1% of
+40,000 is 400. A relative tolerance had hidden exactly the error it was there to catch.
+
+The second attempt had an absolute tolerance and still passed while being wrong. It
+compared the film after the re-time with the film just before it, and by then "just
+before" was no longer the film I had approved. Along the way the worker had rewritten
+the code behind the earlier, approved re-times too.
+
+What fixed it was giving the worker the truth to test against. I saved where 180
+objects are on 45 frames of the approved film, 8,100 samples, and a function that
+compares the built scene with them in about three seconds. The worker's scene failed
+2,432 of them. One round later it failed none, and the check now runs inside every
+build.
+
+The full comparison agrees. Outside the four shots, the only things that differ are the
+beam switching off earlier, which I asked for, and the crew's arms by under a
+centimetre while the bridge is off screen.
+
+Somewhere in here I also asked this.
+
+> Why are the models scripts and not obj files or something like that? Wouldnt that be
+> more performant?
+
+The scripts are the source and a saved Blender file is what gets rendered. The whole
+film builds from its script in 14 seconds. A full preview takes 25 minutes. Scripts
+cost me 14 seconds a change, and they are the reason "nothing moved" can be checked at
+all.
+
+## Layer 4: effects
+
+The explosions, engine plumes and the beam were hard-edged meshes with glow paint.
+
+The first version made every explosion a real volume of fire. It looked better and it
+cost 4 to 28 seconds a frame where the same frames had taken 1.4. At 1080p that is
+hours. Now the one close explosion is a real volume, and the distant escort deaths are
+nested soft shells of fire at 1.2 to 4.3 seconds a frame.
+
+![The escort's death, before and after: a hard orange ball on the left, soft layered fire with torn hull pieces and small shards on the right](/assets/images/blog/the-last-vector/look-0620.jpg)
+
+The plumes went wrong once on the way, into solid white glowing tubes. They are
+translucent and blue again, white only at the nozzle.
+
+## Layer 5: people and sets
+
+The people were boxes in flat plastic, sitting in rooms made of a few slabs.
+
+![The pilot in his cockpit, before and after: box limbs and a slab seat on the left, rounded limbs with seams, harness straps, a mirror visor and a console with switches on the right](/assets/images/blog/the-last-vector/look-0090.jpg)
+
+The limbs are rounded on the same joints, so every pose is as it was. The check found
+four things moved by this layer, all of them cushions of the pilot's seat, by 3 to 6
+centimetres.
+
+![The commander ordering the shot, before and after: flat red walls on the left, dark panelled metal lit by red strips on the right. His pointing arm is in the same place](/assets/images/blog/the-last-vector/look-0440.jpg)
+
+They still read as stylised figures. They no longer read as toys.
+
+## Layer 6: ship detail
+
+The last layer was the one I had asked about by name: more detailed models.
+
+The flagship's gun was the worst offender. It is the most looked-at object in the
+film and its mouth was a flat red disc. It is now a barrel you can see into: dark
+metal rings with light in the gaps between them, an iris at the back, emitter pods
+and fins round the rim.
+
+![The flagship's gun charging, before and after: a flat glowing red disc on the left, a recessed barrel of dark rings with thin glowing gaps on the right](/assets/images/blog/the-last-vector/look-0325.jpg)
+
+The first version came back wrong in a way the check could not see, because nothing
+had moved. The rings glowed pink, the mouth read as a dartboard, and the six dark
+frames before the shot were no longer dark. Measured as the mean grey of the mouth
+on the middle of the hold: 88 before the layer, 120 after it.
+
+I sent the numbers back with the note. The fixed version reads 51.
+
+The hero got hatches, vents and pipes along its flanks. The ship that comes through
+the gate at the end got windows, masts with amber strobes and lit bays, so it has a
+size now.
+
+![The gate ship coming through, before and after: a dark plain hull with one row of windows on the left, clusters of lit windows across the hull on the right](/assets/images/blog/the-last-vector/look-1060.jpg)
+
+That layer also needed one round back. The deck trenches on the gate ship were
+1,300 metre bars that stuck out past its hull like oars. The hero's new fittings
+were pale blocks with bright windows that read as stickers. Both were plain in one
+still.
+
+The escorts got nothing. At the size they appear, their engine plumes cover the
+parts that would have changed. The worker said so and skipped them, which was the
+right call.
+
+809 new objects, nothing moved.
+
+## The preview
+
+All six layers and the longer shots, 1,166 frames at 960x540.
+
+<video controls preload="none" width="960" height="540"
+  poster="/assets/images/blog/the-last-vector/poster-preview8.jpg"
+  style={{ display: 'block', width: '100%', height: 'auto', margin: '1.5rem 0', borderRadius: '0.75rem' }}>
+  <source src="/assets/videos/last-vector-preview8-540p.mp4" type="video/mp4" />
+</video>
+
+It rendered in 35.7 minutes, 1.8 seconds a frame, on a machine that was also running
+test suites for the harness fixes. The preview before the effects, people and ship
+layers took 1.4 seconds a frame. Six layers of look cost about a third more time.
+
+The whole pass took about six and a half hours: six layers, one re-time, and
+something sent back on almost every layer.
+
+## What is still fake
+
+- The people. They are rounded now, and they are still mannequins with visors where
+  faces would be. I asked for masks instead of faces early on, and it still shows.
+- The ships are better models. They are still models. Nothing on them was designed
+  by someone who knows where a hatch goes.
+- The far explosions are shells of fire, not fire. Only the close one is a volume.
+- The gate is a disc with a swirl on it.
+- There is no sound.
+
+"Realistic" was the wrong word for what I asked for. What I got is the same film,
+shot with a real lens, on used ships, with smoke in the explosions. That turned out
+to be what I wanted.
+
+## What I would keep
+
+The rule and the check. "Change the look, move nothing" is a sentence. It only
+became true when something compared every object on every frame and printed the
+ones that had moved.
+
+The check also has to hold the truth itself. Twice the worker checked its own work
+against its own idea of what the film had been, and passed. Once it was handed the
+approved film as a table of numbers, it fixed the problem in one round.
+
+That is going into the harness, so the next film can check itself.
