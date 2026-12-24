@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-24T00:51:26Z",
@@ -8,8 +8,8 @@
   "labels": [],
   "parent": "site-797",
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "R6 ship detail and the gate ship",
   "type": "task",
-  "updated_at": "2026-12-24T00:51:44Z"
+  "updated_at": "2026-12-24T05:21:46Z"
 }
