@@ -1,5 +1,5 @@
 {
-  "assignee": "Koushik Dasika",
+  "assignee": "",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-18T15:09:37Z",
@@ -15,8 +15,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "open",
   "title": "The redesigned engine bank floats behind the ship. nozzle(-49, ...) ends at x=-45, and its surrounding braces end near x=-45.5, while the main hull begins at x=-43 and the outboard hulls at x=-40. No geometry connects the engines to those hulls. Grouping disconnected components by material passes the mesh checks but does not make the machinery structurally integrated.",
   "type": "task",
-  "updated_at": "2026-12-23T04:34:19Z"
+  "updated_at": "2026-12-25T17:43:16Z"
 }
