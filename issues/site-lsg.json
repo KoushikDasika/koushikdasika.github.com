@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-26T23:31:50Z",
+  "description": "Add an Animations tab to the nav, an /animations index with a card per film, and an /animations/\u003cslug\u003e page that frames a film's browser player. First entries: Awakened in darkness (player at /play/awakened-in-darkness/, added by site-dx3) and The Last Vector (watched in its blog post). Rides on the site-dx3 branch and PR #124 because it links to that page.",
+  "id": "site-lsg",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Animations: a tab that lists the films, like Games",
+  "type": "task",
+  "updated_at": "2026-12-26T23:31:50Z"
+}
