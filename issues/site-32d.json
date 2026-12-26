@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-26T01:49:21Z",
+  "description": "The owner asked to remove the subtitle (the frontmatter description shown under the title on the blog index and in link previews) from src/content/blog/hooray-ringfall.mdx, and to ship it as a pull request. The description field is optional in the collection schema; without it the blog index shows no subtitle and the page's meta description falls back to the site default.",
+  "id": "site-32d",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: remove the subtitle from the Hooray Ringfall post",
+  "type": "task",
+  "updated_at": "2026-12-26T01:49:21Z"
+}
