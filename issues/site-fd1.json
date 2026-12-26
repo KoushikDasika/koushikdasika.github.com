@@ -6,9 +6,15 @@
   "description": "Copy edit src/content/blog/hooray-ringfall.mdx (live, PRs #114 and #115). The owner wants it more exciting and the boring process bits cut: the 'There is no game yet' opening, the 'That picture is a mockup' paragraph, the Godot version mix-up, and anything else in that vein. Keep every image, keep quoted prompts verbatim, invent no game features. Ship as a PR.",
   "id": "site-fd1",
   "labels": [],
+  "comments": [
+    {
+      "text": "PR: https://github.com/KoushikDasika/koushikdasika.github.com/pull/116",
+      "timestamp": "2026-12-26T01:57:21Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Blog: make the Hooray Ringfall post exciting instead of a documentary",
   "type": "task",
-  "updated_at": "2026-12-26T01:55:20Z"
+  "updated_at": "2026-12-26T01:57:21Z"
 }
