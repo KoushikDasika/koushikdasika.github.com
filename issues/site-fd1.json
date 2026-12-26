@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-26T01:55:20Z",
@@ -7,7 +7,7 @@
   "id": "site-fd1",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Blog: make the Hooray Ringfall post exciting instead of a documentary",
   "type": "task",
   "updated_at": "2026-12-26T01:55:20Z"
