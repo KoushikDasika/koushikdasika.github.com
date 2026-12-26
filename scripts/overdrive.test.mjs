@@ -8,7 +8,7 @@ import { gamePrompts } from '../src/lib/game-prompts.ts';
 
 // Test a fresh production build, not stale files left by a previous preview.
 before(() => {
-  execFileSync(process.execPath, ['node_modules/astro/astro.js', 'build'], {
+  execFileSync(process.execPath, ['node_modules/astro/bin/astro.mjs', 'build'], {
     stdio: 'pipe', timeout: 120_000,
   });
 });
