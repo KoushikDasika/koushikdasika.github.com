@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-26T23:22:30Z",
+  "description": "Add the browser player for the Awakened in darkness pixel-art film (from hooray_animation/awakened_in_darkness, PR KoushikDasika/hooray_animation#12) as a static page at public/play/awakened-in-darkness/, the same ten files as the artifact page: index.html, src/*.js, src/scenes/*.js, data/bands.js. No song file: the page plays silent unless the visitor picks their own copy. Nothing links to it yet.",
+  "id": "site-dx3",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Play: add the Awakened in darkness pixel film player",
+  "type": "task",
+  "updated_at": "2026-12-26T23:22:30Z"
+}
