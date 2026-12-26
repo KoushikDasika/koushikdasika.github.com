@@ -10,11 +10,15 @@
     {
       "text": "Fix committed on branch site-yn7/astro-7-content-layer (d00848fa), pushed, no PR opened. npm run build: 30 pages; npm test: 13 pass. Blog URLs unchanged.",
       "timestamp": "2026-12-26T01:06:01Z"
+    },
+    {
+      "text": "Shipped inside PR #114 (first commit d00848fa). No separate PR.",
+      "timestamp": "2026-12-26T01:22:40Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Fix the site build on Astro 7: move the blog collection to the content layer",
   "type": "bug",
-  "updated_at": "2026-12-26T01:06:01Z"
+  "updated_at": "2026-12-26T01:22:40Z"
 }
