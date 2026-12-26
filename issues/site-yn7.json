@@ -6,9 +6,15 @@
   "description": "The Deploy to GitHub Pages workflow has failed on master since the Dependabot group bump (#111, 2026-12-24) took Astro from 5 to 7. Astro 7 refuses the legacy content config: [LegacyContentConfigError] Found legacy content config file in src/content/config.ts. Move it to src/content.config.ts with a glob loader, use post.id where pages used post.slug, and render(post) where they used post.render(). URLs must not change (/blog/\u003cfile name without extension\u003e).",
   "id": "site-yn7",
   "labels": [],
+  "comments": [
+    {
+      "text": "Fix committed on branch site-yn7/astro-7-content-layer (d00848fa), pushed, no PR opened. npm run build: 30 pages; npm test: 13 pass. Blog URLs unchanged.",
+      "timestamp": "2026-12-26T01:06:01Z"
+    }
+  ],
   "priority": 2,
   "status": "open",
   "title": "Fix the site build on Astro 7: move the blog collection to the content layer",
   "type": "bug",
-  "updated_at": "2026-12-26T01:04:29Z"
+  "updated_at": "2026-12-26T01:06:01Z"
 }
