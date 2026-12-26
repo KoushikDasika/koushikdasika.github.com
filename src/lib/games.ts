@@ -226,7 +226,7 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build: you can fly and shoot, but the enemies, the missiles and the sound are still to come.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build: you can fly, shoot and fire missiles, but the enemies and most of the sound are still to come.',
     goal: 'Pick a ship, then dodge the rocks. Skim close to one at speed to refill your turbo.',
     touch: [
       'Tap SHAKEDOWN for three gates and three buoys to shoot, THE CROSSING for the whole map, or ATLAS to look around all 11 regions',
@@ -235,7 +235,8 @@ export const games: Game[] = [
       'Hold FIRE, TURBO or BRAKE with your right thumb; Realistic flight adds THRUST, and BRAKE becomes STOP',
       'Fly within 15 m of a rock at speed to refill the turbo tank',
       'For nonstop turbo, add ?nonstop=1 to the full-screen address, then tap TURBO',
-      'Tap AUTO to fire by itself when a target is in your sights; SEEKER does nothing yet',
+      'Tap AUTO to fire by itself when a target is in your sights',
+      'Keep a target near your nose until the lock reaches 100%, then tap SEEKER to fire a missile; NEXT TARGET picks another one',
       'Tap the pause button at the top right to stop',
       'Not tested on a real phone yet, so expect rough edges',
     ],
@@ -244,6 +245,7 @@ export const games: Game[] = [
       'P changes the paint on the ship select screen',
       'Steer with the mouse or the arrow keys; click to capture the mouse, Escape to let it go',
       'Hold F or the mouse button to fire',
+      'Keep a target near your nose until the lock reaches 100%, then press E or right-click to fire a missile; Tab picks the next target',
       'A / D to roll, W / S for throttle, Space to brake',
       'M switches between Assisted and Realistic flight; Realistic has no drag, so you keep sliding: W thrusts, S fires the reverse thrusters, Space brings you to a stop',
       'Hold Shift for turbo; N turns nonstop turbo on or off, and then each tap of Shift starts or stops it',

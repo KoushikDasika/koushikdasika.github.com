@@ -3,13 +3,13 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_games
-- Source commit: `b0a6e55`, on hooray_games branch `hh/hooray-r-zbo.68` (PR #151): the finished step 19 of a 44-step build (PR #150), plus realistic flight (PR #149) and the reverse thrusters.
-- What works in this build: flight in two modes (Assisted, and Realistic with momentum, reverse thrusters and a stop), turbo and its refill by skimming rocks, nonstop turbo, shields and hull, the pulse laser with its heat, breaking rock and ice, pickups, the four ships with their paint, the on-screen list of keys, the Shakedown (three gates and three buoys), the Crossing (675 km) and the Atlas.
-- What does not exist yet: missiles and a choice of guns (the beam lance and the mass driver exist but no menu fits them), enemies, contracts, sound, a settings screen (the models of the drone, the raider and the ace are in the pack but nothing uses them), and the scenery of the Graveyard, Kesh Trench, the Forge and the Storm Deck.
+- Source commit: `167a287`, on hooray_games branch `main` (the merge of PR #151): the finished step 20 of a 44-step build (PR #152), plus realistic flight (PR #149) and the reverse thrusters (PR #151).
+- What works in this build: flight in two modes (Assisted, and Realistic with momentum, reverse thrusters and a stop), turbo and its refill by skimming rocks, nonstop turbo, shields and hull, the pulse laser with its heat, targeting, locks and seeker missiles, the lock and missile warnings with their beep, breaking rock and ice, pickups, the four ships with their paint, the on-screen list of keys, the Shakedown (three gates, three buoys and a training buoy that fires dummy missiles), the Crossing (675 km) and the Atlas.
+- What does not exist yet: a choice of weapons (the beam lance, the mass driver, swarm rockets and torpedoes exist but no menu fits them), enemies, contracts, sound beyond the warning beep, a settings screen (the models of the drone, the raider and the ace are in the pack but nothing uses them), and the scenery of the Graveyard, Kesh Trench, the Forge and the Storm Deck.
 - Project: `games/ringfall/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the project's `Web` preset, as a release export, on the Compatibility renderer.
-- Source acquisition: the pack below is the exact file the game's own browser tests ran against at that commit.
+- Source acquisition: exported from a clean checkout of that commit with the steps below. The game's own browser tests then ran against this exact file.
 
 ## Reproduction
 
@@ -30,8 +30,8 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 ## Artifact
 
-- Pack: `index.pck`, **3,383,392 bytes**.
-- SHA-256: `99c4e27ba58e6191534efc8b176a9761850ee03be25260741efca0cb824e49dc`.
+- Pack: `index.pck`, **3,427,836 bytes**.
+- SHA-256: `34a23b4b21585bacbd3b0cf671692c3477fc3eca267371f0027505d4597c3696`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/ringfall/`.
 - The catalogue cover, `/assets/images/games/ringfall.jpg`, is a crop of a screenshot of the first early build (`0308656`) in the Outer Ring.
@@ -39,7 +39,7 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 ## Verification and scope
 
 - **Game browser tests:** the game's own Playwright suite passed against this exact pack, 3 of 3 journeys.
-- **Game unit and integration tests:** passed at the same commit.
-- **Staged copy:** flown from the site's own files in Chromium on a desktop GPU (NVIDIA GB10) at 1600x900 with all four ships, braking in Assisted, then reversing, turning sideways, burning turbo and stopping in Realistic, with no console errors and no failed requests. Frame time was 16.7 ms in open space and up to 22 ms deep in the rings. The site's own pages were opened at 1280x860, 440x956 and 956x440, with no errors.
+- **Game unit and integration tests:** 390 of 390 passed at `d844d53`, whose files are the same as this commit's.
+- **Staged copy:** flown from the site's own files in Chromium on a desktop GPU (NVIDIA GB10) at 1600x900 with all four ships in both flight modes, and locked onto by the training buoy in two of them, with no console errors and no failed requests. Frame time was 16.7 ms. The site's own pages were opened at 1280x860, 440x956 and 956x440, with no errors.
 - **Website:** see the pull request for `npm test` and `npm run build`.
 - **Not verified:** frame rate, thumb comfort and feel on a physical phone.
