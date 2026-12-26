@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awakened in darkness</title>
+<meta name="claude:search" content="A pixel-art animated film, 8 minutes long, drawn live in the browser to accompany the song Awakened In Darkness by Ascend The Helix. Press play to watch, scrub the timeline, or jump between chapters; choose your own copy of the song to hear it in sync. Dark sci-fi war story about a soldier rebuilt in a tube until the rebuild center runs out. Also called a music video, lyric animation or pixel animatic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* One dark world, by choice: the film is night, fire and monitor light. Layout: the screen, then its transport bar, then chapters, then notes. */
+  :root {
+    color-scheme: dark;
+    --ink: #05060a;        /* page */
+    --panel: #0d1322;      /* bars and cards */
+    --line: #22304f;       /* rules and borders */
+    --text: #c9d3e6;       /* body text */
+    --dim: #7f8fb0;        /* secondary text */
+    --cyan: #39e6d6;       /* the center's light: controls, focus */
+    --amber: #ffb433;      /* his visor: the one accent */
+    --display: "Silkscreen", "Courier New", monospace;
+    --body: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--ink); color: var(--text); font: 14px/1.6 var(--body); }
+  main { max-width: 992px; margin: 0 auto; padding: 20px 16px 48px; display: grid; gap: 14px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+  h1 { font: 700 22px/1.2 var(--display); letter-spacing: 0.04em; margin: 0; color: #f2f4f8; text-wrap: balance; }
+  header p { margin: 0; color: var(--dim); }
+  .stage { position: relative; background: #000; outline: 1px solid var(--line); line-height: 0; }  /* 960 wide at full width: exactly 3 screen pixels per film pixel */
+  canvas { width: 100%; height: auto; aspect-ratio: 16 / 9; image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
+  .stage:fullscreen { outline: 0; display: grid; place-items: center; }
+  .stage:fullscreen canvas { width: min(100vw, 177.78vh); }
+  #bigplay { position: absolute; inset: 0; margin: auto; width: 132px; height: 52px; font: 700 18px var(--display); color: var(--ink); background: var(--amber); border: 0; cursor: pointer; }
+  #bigplay[hidden] { display: none; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; background: var(--panel); border: 1px solid var(--line); padding: 8px 10px; }
+  button, .file { font: 500 13px var(--body); color: var(--text); background: transparent; border: 1px solid var(--line); padding: 6px 12px; cursor: pointer; }
+  button:hover, .file:hover { border-color: var(--cyan); color: #fff; }
+  button:focus-visible, input:focus-visible, .file:focus-within, a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+  #play { min-width: 74px; color: var(--ink); background: var(--cyan); border-color: var(--cyan); font-weight: 500; }
+  #time { font-variant-numeric: tabular-nums; color: var(--dim); min-width: 96px; }
+  .seek { position: relative; flex: 1 1 260px; min-width: 0; height: 24px; display: grid; align-items: center; }
+  #seek { width: 100%; margin: 0; accent-color: var(--amber); }
+  #ticks { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; pointer-events: none; }
+  #ticks i { position: absolute; width: 1px; height: 4px; background: var(--dim); }
+  #chapters { display: flex; flex-wrap: wrap; gap: 6px; }
+  #chapters button { padding: 4px 9px; font-size: 12px; color: var(--dim); }
+  #chapters button[aria-current="true"] { color: var(--ink); background: var(--amber); border-color: var(--amber); }
+  #chapters span { font-variant-numeric: tabular-nums; opacity: 0.7; margin-right: 6px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  section { background: var(--panel); border: 1px solid var(--line); padding: 14px 16px; }
+  h2 { font: 700 13px var(--display); letter-spacing: 0.08em; color: var(--cyan); margin: 0 0 8px; }
+  section p { margin: 0 0 10px; max-width: 65ch; }
+  section p:last-child { margin-bottom: 0; }
+  a { color: var(--amber); }
+  .file { display: inline-block; position: relative; }
+  .file input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+  #sound { color: var(--dim); }
+  @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Awakened in darkness</h1>
+    <p>A pixel film for the song by Ascend The Helix. 8:08, 320 x 180, 24 frames a second.</p>
+  </header>
+
+  <div class="stage" id="stage">
+    <canvas id="screen" width="320" height="180" aria-label="The film"></canvas>
+    <button id="bigplay" type="button">Play</button>
+  </div>
+
+  <div class="bar">
+    <button id="play" type="button">Play</button>
+    <span id="time">0:00 / 8:08</span>
+    <div class="seek"><input id="seek" type="range" min="0" max="488.3" step="0.05" value="0" aria-label="Position in the film"><div id="ticks"></div></div>
+    <button id="full" type="button">Full screen</button>
+  </div>
+
+  <nav id="chapters" aria-label="Chapters"></nav>
+
+  <div class="cards">
+    <section>
+      <h2>SOUND</h2>
+      <p id="sound">The page does not carry the song. Choose your own copy and the film follows it; without one it plays silent on its own clock.</p>
+      <p><label class="file">Choose the song file<input id="song" type="file" accept="audio/*,video/webm,video/mp4"></label></p>
+      <p>Or play it <a href="https://music.youtube.com/watch?v=hNSfJloRsso">on YouTube Music</a> and press Play here on the first note.</p>
+    </section>
+    <section>
+      <h2>STORY</h2>
+      <p>V-417 fights for the blue side. Each time he dies, his mind is sent down a chain of relay masts to Reclamation Center 7, which prints him a new body and sends him back.</p>
+      <p>The red side finds the relays, then the center. Power, biomass and the memory cache run down a little with every rebuild, and the board on the wall shows it. The last rebuild has nothing left to build with. The center keeps retrying anyway.</p>
+      <p>Each time he is brought back he sees home for a moment: the house, his wife, the children. The flashes lose more to damage with every rebuild.</p>
+      <p>The two verses are seen through his eyes, from inside the tube. Everything else is the center's view of him.</p>
+    </section>
+  </div>
+</main>
+
+<script type="module">
+import { Canvas, W, H } from './src/engine.js';
+import { frame, DURATION, FPS } from './src/film.js';
+import { CHAPTERS } from './src/story.js';
+
+const $ = (id) => document.getElementById(id);
+const cv = $('screen'), ctx = cv.getContext('2d'), g = new Canvas(), img = new ImageData(g.buf, W, H);
+const audio = new Audio();
+let hasAudio = false, playing = false, touched = false, base = 0, started = 0, lastFrame = -1;
+
+const fmt = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+const now = () => (hasAudio ? audio.currentTime : playing ? Math.min(DURATION, base + (performance.now() - started) / 1000) : base);
+
+function draw(t) {
+  const f = Math.floor(t * FPS);
+  if (f === lastFrame) return;
+  lastFrame = f;
+  frame(g, f / FPS);
+  ctx.putImageData(img, 0, 0);
+}
+
+function setPlaying(on) {
+  playing = on;
+  $('play').textContent = on ? 'Pause' : 'Play';
+  $('bigplay').hidden = on || now() > 0.05;
+}
+async function play() {
+  touched = true;
+  if (now() >= DURATION - 0.1) seek(0);
+  if (hasAudio) { try { await audio.play(); } catch { hasAudio = false; } }
+  if (!hasAudio) started = performance.now();
+  setPlaying(true);
+}
+function pause() { base = now(); if (hasAudio) audio.pause(); setPlaying(false); }
+function seek(t) {
+  touched = true;
+  t = Math.max(0, Math.min(DURATION, t));
+  base = t; started = performance.now();
+  if (hasAudio) audio.currentTime = t;
+  draw(t); sync(t);
+}
+
+const chapterButtons = CHAPTERS.map(([t, name]) => {
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.innerHTML = `<span>${fmt(t)}</span>${name}`;
+  b.addEventListener('click', () => seek(t));
+  $('chapters').append(b);
+  const tick = document.createElement('i'); tick.style.left = (t / DURATION * 100) + '%'; $('ticks').append(tick);
+  return b;
+});
+function sync(t) {
+  $('time').textContent = `${fmt(t)} / ${fmt(DURATION)}`;
+  if (document.activeElement !== $('seek')) $('seek').value = t;
+  let cur = 0; CHAPTERS.forEach(([s], i) => { if (t >= s) cur = i; });
+  chapterButtons.forEach((b, i) => b.setAttribute('aria-current', i === cur ? 'true' : 'false'));
+}
+
+function loop() {
+  const t = now();
+  if (touched) draw(t);
+  if (playing) { sync(t); if (t >= DURATION || (hasAudio && audio.ended)) pause(); }
+  requestAnimationFrame(loop);
+}
+
+$('play').addEventListener('click', () => (playing ? pause() : play()));
+$('bigplay').addEventListener('click', play);
+cv.addEventListener('click', () => (playing ? pause() : play()));
+$('seek').addEventListener('input', (e) => seek(Number(e.target.value)));
+$('full').addEventListener('click', () => { const s = $('stage'); (document.fullscreenElement ? document.exitFullscreen() : s.requestFullscreen()).catch(() => {}); });
+addEventListener('keydown', (e) => {
+  if (e.target.matches('input, button, a')) return;
+  if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); }
+  if (e.code === 'ArrowRight') seek(now() + 5);
+  if (e.code === 'ArrowLeft') seek(now() - 5);
+});
+
+function useAudio(src, label) {
+  const at = now(), was = playing;
+  if (was) pause();
+  audio.src = src;
+  audio.addEventListener('loadedmetadata', () => { hasAudio = true; audio.currentTime = at; $('sound').textContent = label; if (was) play(); }, { once: true });
+  audio.addEventListener('error', () => { hasAudio = false; }, { once: true });
+}
+$('song').addEventListener('change', (e) => { const f = e.target.files[0]; if (f) useAudio(URL.createObjectURL(f), `Playing with your file: ${f.name}`); });
+// When the page is run from the repository with a copy of the song beside it, use that.
+if (location.protocol.startsWith('http') && /^(localhost|127\.|\[::1\])/.test(location.host)) useAudio('audio/song.webm', 'Playing with audio/song.webm from this folder.');
+
+draw(8.5); lastFrame = -1;    // the title frame to rest on before play
+sync(0);
+loop();
+</script>
+</body>
+</html>
