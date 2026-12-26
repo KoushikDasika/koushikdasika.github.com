@@ -12,6 +12,7 @@ const { game } = Astro.props as { game: Game };
 const src = playUrl(game);
 const prompts = gamePrompts[game.slug] ?? [];
 const promptIntro = promptIntros[game.slug];
+const post = game.post ?? { href: blogPost, label: 'How HoorayHarness built it' };
 const hasSessions = prompts.some((prompt) => prompt.session);
 const sections = [
   { id: 'touch', title: 'On a phone', lines: game.touch },
@@ -53,7 +54,7 @@ const sections = [
             {prompts.length > 0 && (
               <a href="#how-it-was-made" class="text-primary hover:underline">The prompts that made it ↓</a>
             )}
-            <a href={blogPost} class="text-primary hover:underline">How HoorayHarness built it →</a>
+            <a href={post.href} class="text-primary hover:underline">{post.label} →</a>
           </p>
           <p class="mt-4 leading-relaxed">{game.goal}</p>
           {game.controlsDiagram ? (
@@ -113,10 +114,10 @@ const sections = [
           Play full screen ↗
         </a>
         <a
-          href={blogPost}
+          href={post.href}
           class="inline-block mt-4 ml-2 rounded-md border border-border px-3 py-1.5 text-sm font-medium hover:bg-accent transition-colors"
         >
-          How HoorayHarness built it
+          {post.label}
         </a>
       </div>
       <div>

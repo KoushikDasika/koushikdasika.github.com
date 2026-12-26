@@ -2,14 +2,54 @@
 title: "Hooray Ringfall: Building a Sci-Fi Game"
 date: 2026-12-25
 categories: ["AI", "Side Projects", "Game Development"]
-image: "/assets/images/social/ringfall-forge.jpg"
-imageAlt: "A small white and red fighter flying toward a huge black moonlet split by glowing orange cracks, with a ringed gas giant behind"
+image: "/assets/images/social/ringfall-early-build.jpg"
+imageAlt: "A navy and gold twin-engine fighter flying past a giant shard of ice, with thousands of smaller ice blocks and a banded gas giant ahead"
 ---
 
 You're doing 750 meters a second through the rings of a gas giant and the turbo tank is
 almost dry. Want it back fast? Fly closer to the rocks.
 
-That's Hooray Ringfall, the 3D space fighter I'm making. Here's the concept art.
+That's Hooray Ringfall, the 3D space fighter I'm making. There's an early build, and it
+runs in your browser: **[fly it now](/games/ringfall/)**.
+
+![A screenshot from the game: the navy and gold Halberd flying at 725 meters a second past a giant shard of ice, with hundreds of smaller ice blocks around it and a banded gas giant filling the sky ahead](/assets/images/blog/ringfall/flight-outer-ring.jpg)
+
+That's a real screenshot: the ice ring at 725 meters a second.
+
+## Fly the early build
+
+The build is 15 steps into a 44-step plan. You can fly. You can't shoot anything yet.
+
+What works:
+
+- **All four ships**, each with its own speed, handling and shields, and a choice of paint.
+- **The Shakedown.** Three gates and a few rocks, to learn the controls.
+- **The Crossing.** The whole map, 675 km, end to end. On nonstop turbo it takes fifteen
+  minutes, or about eighteen in the Bulwark.
+- **The Atlas.** A look around all 11 regions without flying to them.
+
+What doesn't:
+
+- **Guns and missiles.** The buttons are there. They do nothing.
+- **Enemies.** None yet, so nobody shoots back.
+- **Sound.** It's silent.
+- **The big scenery.** The planet, the moon and both rings are there. The carrier, the
+  wrecks, the canyon, the storm towers and the Forge's fire are not.
+
+![A screenshot of the ship select screen: the Halberd in the middle, with its speed, agility, hull, shield and firepower bars, a row of four ships to choose from and buttons for paint and launch](/assets/images/blog/ringfall/ship-select.jpg)
+
+On a computer, steer with the mouse and hold Shift for turbo. For nonstop turbo, press N,
+then tap Shift. On a phone, your left thumb steers and your right thumb has the turbo and
+the brake. It hasn't been tested on a real phone yet, so tell me if it struggles.
+
+One tip: skim within 15 meters of a rock at speed and you get some turbo back. Hit one
+head-on at full turbo and a Sliver is gone. The Bulwark takes it on the shields.
+
+![A screenshot from the game: the white and red Sliver flying at 749 meters a second between large brown rocks in the Inner Ring, with the dark blue side of the gas giant behind them](/assets/images/blog/ringfall/flight-inner-ring.jpg)
+
+## Where it's headed
+
+From here down it's the plan, and the pictures are concept art unless I say otherwise.
 
 ![A small white and red fighter flying toward a huge black moonlet split by glowing orange cracks, with a wound of molten rock spraying embers and boulders, and a ringed gas giant behind](/assets/images/blog/ringfall/forge.jpg)
 
@@ -23,14 +63,13 @@ inside. You'll fly past it on the way to something worse.
 > missiles, etc.
 
 I typed that into Claude Code. Back came a carrier, four fighters, a pirate fleet and a
-map 675 km long. Hold down turbo the whole way and it still takes fifteen minutes to
-cross.
+map 675 km long. That's fifteen minutes flat out, as ordered.
 
 You fly sorties from the carrier. Pick a ship, pick a contract, launch. Five to twelve
 minutes later you fly home or get towed.
 
-- **Turbo** is three times cruise speed, and the tank lasts six seconds. Skim within 15
-  meters of a rock at speed and it refills. The fastest line is the dangerous one.
+- **Turbo** tops out at 750 meters a second, and a full tank lasts five to eight seconds,
+  depending on the ship. Rocks refill it, so the fastest line is the dangerous one.
 - **Guns:** a pulse laser, a beam lance or a mass driver. Energy burns down shields.
   Kinetic punches through hull.
 - **Ordnance:** seeker missiles, swarm rockets or a torpedo.
@@ -55,7 +94,8 @@ and the rings.
 - **Shade**, 17 m. The stealth striker. If they don't see you coming, your first hit does
   triple damage.
 
-Two are yours from the start. The other two you buy with salvage.
+In the finished game, two are yours from the start and you buy the other two with
+salvage. In the early build, all four are free.
 
 ## Meet the Breakers
 
@@ -143,17 +183,23 @@ them and the lock breaks.
   <img src="/assets/images/blog/ringfall/turbo-states.jpg" alt="The turbo button drawn twice. On the left its ring is part full and it reads 3.7 seconds. On the right the ring is complete and it shows an infinity sign and the word ON" loading="lazy" />
 </div>
 
-Six seconds of turbo wasn't enough for me.
+A few seconds of turbo wasn't enough for me.
 
 > I want the option to have nonstop turbo
 
-So there's a switch for that. No tank, no limit, 750 meters a second until you hit
-something.
+So there's a switch for that. No tank, no limit, flat out until you hit something. It's
+in the early build. On a computer, press N and tap Shift. On a phone, open
+[this link](/play/ringfall/?nonstop=1) and tap TURBO.
+
+Here's the early build on a phone-sized screen, minus the pirates.
+
+![A screenshot of the early build on a phone-sized screen: the Sliver with blue wingtips heading for a gate, a steering stick at the bottom left, and turbo, brake, fire, auto and seeker buttons on the right](/assets/images/blog/ringfall/flight-phone.jpg)
 
 ## Next
 
-Now it gets built. [HoorayHarness](/blog/hooray-harness) has already made
-[Godot games](/blog/hooray-harness-godot), but this one is a lot bigger. It's headed for
-desktop, the browser and phones, with the best graphics saved for desktop.
+[HoorayHarness](/blog/hooray-harness) is building this one, the same way it made my
+[other Godot games](/blog/hooray-harness-godot). It takes one step of the plan at a time,
+writes it, tests it and reviews it before it moves on. The guns are next, then the first
+Breakers, then missiles.
 
-The next time I write about Ringfall, I want to be flying it.
+The next time I write about Ringfall, I want something to be shooting back.
