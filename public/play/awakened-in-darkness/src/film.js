@@ -148,7 +148,7 @@ const SHOTS = [
     exterior(g, lt, t, { damage: 0.06, pwr: 0.82, heat: 0.5, flak: lt > 6, beam: 0 });
     for (let i = 0; i < 3; i++) if (hash(Math.floor(lt * 3), i) < 0.3) g.glow(20 + hash(Math.floor(lt * 3), i, 2) * 120, 114, 22, C.fire, 0.35);
     const a = pulse(lt, 2.5, 4.5, 9, 10.5);
-    if (a > 0) { g.textC('AWAKENED IN DARKNESS', W / 2, 24, C.white, 2, a); g.textC('ASCEND THE HELIX', W / 2, 40, C.fog, 1, a); }
+    if (a > 0) g.textC('AWAKENED IN DARKNESS', W / 2, 24, C.white, 2, a);
     g.fade(ramp(lt, 0.3, 3.5));
   }],
   [11.5, (g, lt, t) => {
