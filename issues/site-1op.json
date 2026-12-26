@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-26T02:00:26Z",
   "created": "2026-12-26T02:00:16Z",
   "description": "The owner asked to drop the subtitle. In src/content/blog/hooray-ringfall.mdx the title becomes 'Hooray Ringfall', without ': Fly Closer to the Rocks'. The URL does not change. Ship as a PR.",
   "id": "site-1op",
@@ -13,7 +14,7 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: title the Ringfall post just 'Hooray Ringfall'",
   "type": "task",
   "updated_at": "2026-12-26T02:00:26Z"
