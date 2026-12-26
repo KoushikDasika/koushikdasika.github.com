@@ -115,7 +115,7 @@ test('Overdrive prompt history is grouped into rounds of iteration', () => {
 });
 
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
-  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill', 'pocket-hole']);
+  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill', 'pocket-hole', 'ringfall']);
   const game = games.find(game => game.slug === 'overdrive');
   assert.equal(game.name, 'Hooray Overdrive');
   assert.equal(game.orientation, 'landscape');

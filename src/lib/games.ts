@@ -21,6 +21,9 @@ export interface Game {
   /** Background behind the cover image and the player frame. */
   background: string;
   stack: string[];
+  /** The post about this game; games without one link to the general
+   * HoorayHarness article. */
+  post?: { href: string; label: string };
 }
 
 export const games: Game[] = [
@@ -217,6 +220,41 @@ export const games: Game[] = [
     orientation: 'portrait',
     background: '#faf5e8',
     stack: ['Godot 4.7', 'GDScript', 'WebAssembly'],
+  },
+  {
+    slug: 'ringfall',
+    name: 'Hooray Ringfall',
+    tagline: 'Early build. Fly the rings of a gas giant.',
+    description:
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build: you can fly, but the guns, the enemies and the sound are still to come.',
+    goal: 'Pick a ship, then dodge the rocks. Skim close to one at speed to refill your turbo.',
+    touch: [
+      'Tap SHAKEDOWN for a short flight through three gates, THE CROSSING for the whole map, or ATLAS to look around all 11 regions',
+      'Tap a ship and a paint color, then FLY',
+      'Steer with the stick under your left thumb; the ship rolls into turns by itself',
+      'Hold TURBO or BRAKE with your right thumb',
+      'Fly within 15 m of a rock at speed to refill the turbo tank',
+      'For nonstop turbo, add ?nonstop=1 to the full-screen address, then tap TURBO',
+      'FIRE, AUTO and SEEKER are on screen but do nothing yet',
+      'Tap the pause button at the top right to stop',
+      'Not tested on a real phone yet, so expect rough edges',
+    ],
+    keyboard: [
+      'Enter starts the highlighted choice; arrow keys move between choices and ships',
+      'P changes the paint on the ship select screen',
+      'Steer with the mouse or the arrow keys; click to capture the mouse, Escape to let it go',
+      'A / D to roll, W / S for throttle, Space to brake',
+      'Hold Shift for turbo; N turns nonstop turbo on or off, and then each tap of Shift starts or stops it',
+      'Fly within 15 m of a rock at speed to refill the turbo tank',
+      'Escape to pause; R or Enter to fly again after a crash or a finish',
+      'A gamepad works too',
+    ],
+    image: '/assets/images/games/ringfall.jpg',
+    imageAlt: 'A navy and gold twin-engine fighter flying past a giant shard of ice, with thousands of smaller ice blocks and a banded gas giant ahead',
+    orientation: 'landscape',
+    background: '#05070d',
+    stack: ['Godot 4.7', 'Blender', 'GDScript', 'WebAssembly'],
+    post: { href: '/blog/hooray-ringfall/', label: 'Read about Ringfall' },
   },
 ];
 
