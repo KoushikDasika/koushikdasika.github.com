@@ -35,7 +35,7 @@ const posts = (await getCollection('blog')).sort(
                 </div>
                 <h2 class="text-xl font-semibold mb-1">
                   <a
-                    href={`/blog/${post.slug}`}
+                    href={`/blog/${post.id}`}
                     class="hover:text-primary transition-colors"
                   >
                     {post.data.title}
@@ -50,7 +50,7 @@ const posts = (await getCollection('blog')).sort(
                   </p>
                 )}
                 <a
-                  href={`/blog/${post.slug}`}
+                  href={`/blog/${post.id}`}
                   class="inline-block mt-3 text-sm text-primary hover:underline underline-offset-4"
                 >
                   Read more →
@@ -77,7 +77,7 @@ const posts = (await getCollection('blog')).sort(
               return (
                 <li>
                   <a
-                    href={`/blog/${post.slug}`}
+                    href={`/blog/${post.id}`}
                     class="text-sm hover:text-primary transition-colors"
                   >
                     {post.data.title}

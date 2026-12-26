@@ -39,7 +39,7 @@ const years = Object.keys(byYear).map(Number).sort((a, b) => b - a);
                 <li class="flex items-baseline gap-4">
                   <span class="text-sm text-muted-foreground w-16 shrink-0">{formatted}</span>
                   <a
-                    href={`/blog/${post.slug}`}
+                    href={`/blog/${post.id}`}
                     class="hover:text-primary transition-colors font-medium"
                   >
                     {post.data.title}
