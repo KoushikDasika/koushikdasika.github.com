@@ -6,9 +6,15 @@
   "description": "The owner wants 'Pictures of a Game That Doesn't Exist Yet' gone from the title of src/content/blog/hooray-ringfall.mdx. New title: 'Hooray Ringfall: Fly Closer to the Rocks'. The URL does not change. Ship as a PR.",
   "id": "site-5qq",
   "labels": [],
+  "comments": [
+    {
+      "text": "PR: https://github.com/KoushikDasika/koushikdasika.github.com/pull/117",
+      "timestamp": "2026-12-26T01:59:26Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Blog: retitle the Hooray Ringfall post",
   "type": "task",
-  "updated_at": "2026-12-26T01:59:20Z"
+  "updated_at": "2026-12-26T01:59:26Z"
 }
