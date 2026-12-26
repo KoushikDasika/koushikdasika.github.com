@@ -10,11 +10,15 @@
     {
       "text": "Committed as a86fa617 on branch site-dx3/awakened-in-darkness-player and pushed; rides in PR #124 with site-dx3. In progress until the PR merges.",
       "timestamp": "2026-12-26T23:36:33Z"
+    },
+    {
+      "text": "PR #124 merged with the player only, so the tab moved to branch site-lsg/animations-tab (from master) with the title card fix; PR #125 open. In progress until it merges.",
+      "timestamp": "2026-12-26T23:39:31Z"
     }
   ],
   "priority": 2,
   "status": "in_progress",
   "title": "Animations: a tab that lists the films, like Games",
   "type": "task",
-  "updated_at": "2026-12-26T23:36:33Z"
+  "updated_at": "2026-12-26T23:39:31Z"
 }
