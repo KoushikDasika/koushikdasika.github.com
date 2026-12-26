@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-26T13:01:50Z",
+  "description": "Add a playable work-in-progress build of Hooray Ringfall (hooray_games 0308656, step 15 of 44, PR #141, not merged yet) at /play/ringfall/ with its page at /games/ringfall, and update the blog post hooray-ringfall.mdx: the game can be flown now, with real screenshots, a play link, and what is not built yet.",
+  "id": "site-0r6",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Games: Hooray Ringfall early build, and the blog post says you can fly it",
+  "type": "task",
+  "updated_at": "2026-12-26T13:01:50Z"
+}
