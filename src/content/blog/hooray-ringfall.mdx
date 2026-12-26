@@ -18,34 +18,43 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 ## Fly the early build
 
-The build is 15 steps into a 44-step plan. You can fly. You can't shoot anything yet.
+The build is on step 16 of a 44-step plan. You can fly, and now you can shoot.
 
 What works:
 
 - **All four ships**, each with its own speed, handling and shields, and a choice of paint.
-- **The Shakedown.** Three gates and a few rocks, to learn the controls.
+- **A pulse laser**, on every ship. Fire for too long and it overheats, then locks up for two
+  seconds. Small rocks crack open and drop ore. Ice shatters, and the shards hurt anything
+  within 40 meters, you included.
+- **The Shakedown.** Three gates to fly through, then three buoys to shoot.
 - **The Crossing.** The whole map, 675 km, end to end. On nonstop turbo it takes fifteen
   minutes, or about eighteen in the Bulwark.
 - **The Atlas.** A look around all 11 regions without flying to them.
 
+![A screenshot of the ship select screen: the Halberd in the middle, with its speed, agility, hull, shield and firepower bars, a row of four ships to choose from and buttons for paint and launch](/assets/images/blog/ringfall/ship-select.jpg)
+
 What doesn't:
 
-- **Guns and missiles.** The buttons are there. They do nothing.
+- **The laser's shots.** You get the flash and the hit, but what's in between is too faint
+  to see well. I'm fixing that next.
+- **The other guns and the missiles.** No beam lance or mass driver yet. The missile button
+  is there. It does nothing.
 - **Enemies.** None yet, so nobody shoots back.
 - **Sound.** It's silent.
 - **The big scenery.** The planet, the moon and both rings are there. The carrier, the
   wrecks, the canyon, the storm towers and the Forge's fire are not.
 
-![A screenshot of the ship select screen: the Halberd in the middle, with its speed, agility, hull, shield and firepower bars, a row of four ships to choose from and buttons for paint and launch](/assets/images/blog/ringfall/ship-select.jpg)
+![A screenshot from the game: the navy and gold Halberd with both guns flashing, big shards of ice flying apart ahead of it in front of the gas giant, and a list of the keyboard controls in the corner](/assets/images/blog/ringfall/flight-ice-shatter.jpg)
 
-On a computer, steer with the mouse and hold Shift for turbo. For nonstop turbo, press N,
-then tap Shift. On a phone, your left thumb steers and your right thumb has the turbo and
-the brake. It hasn't been tested on a real phone yet, so tell me if it struggles.
+On a computer, the controls are listed on the screen, and H shows or hides the list. Steer
+with the mouse. Click to fire, or hold F. Hold Shift for turbo. For nonstop turbo, press N,
+then tap Shift. On a phone, your left thumb steers and your right thumb has the gun, the
+turbo and the brake. It hasn't been tested on a real phone yet, so tell me if it struggles.
 
 One tip: skim within 15 meters of a rock at speed and you get some turbo back. Hit one
 head-on at full turbo and a Sliver is gone. The Bulwark takes it on the shields.
 
-![A screenshot from the game: the white and red Sliver flying at 749 meters a second between large brown rocks in the Inner Ring, with the dark blue side of the gas giant behind them](/assets/images/blog/ringfall/flight-inner-ring.jpg)
+![A screenshot from the game: the white and red Sliver flying at 749 meters a second toward a huge dark rock in the Inner Ring, with dozens of smaller rocks around it and the dark blue side of the gas giant behind them](/assets/images/blog/ringfall/flight-inner-ring.jpg)
 
 ## Where it's headed
 
@@ -81,7 +90,7 @@ and the rings.
 ## Pick your ship
 
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
-  <img src="/assets/images/blog/ringfall/sliver.jpg" alt="Sliver, the interceptor: a slim white and red single-engine fighter with forward-swept wings, small canards and twin canted fins, shown in four views" loading="lazy" />
+  <img src="/assets/images/blog/ringfall/sliver.jpg" alt="Sliver, the interceptor: a slim white and red single-engine fighter with swept-back wings, small canards and twin canted fins, shown in four views" loading="lazy" />
   <img src="/assets/images/blog/ringfall/halberd.jpg" alt="Halberd, the strike fighter: a navy blue and gold twin-boom fighter with two engines, a central cockpit pod, a long gun on each boom and a high tailplane joining the two fins, shown in four views" loading="lazy" />
   <img src="/assets/images/blog/ringfall/bulwark.jpg" alt="Bulwark, the gunship: a wide, armored olive-green ship with a hazard-striped ram prow, a heavy cannon on top, missile pods on stub wings and four engines, shown in four views" loading="lazy" />
   <img src="/assets/images/blog/ringfall/shade.jpg" alt="Shade, the stealth striker: a flat, dark gray faceted flying wing with a sawtooth trailing edge, pale edge lighting and two buried engines with a violet exhaust, shown in four views" loading="lazy" />
@@ -199,7 +208,7 @@ Here's the early build on a phone-sized screen, minus the pirates.
 
 [HoorayHarness](/blog/hooray-harness) is building this one, the same way it made my
 [other Godot games](/blog/hooray-harness-godot). It takes one step of the plan at a time,
-writes it, tests it and reviews it before it moves on. The guns are next, then the first
-Breakers, then missiles.
+writes it, tests it and reviews it before it moves on. The first Breakers are next, then
+missiles.
 
 The next time I write about Ringfall, I want something to be shooting back.
