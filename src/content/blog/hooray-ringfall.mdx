@@ -6,104 +6,40 @@ image: "/assets/images/social/ringfall-forge.jpg"
 imageAlt: "A small white and red fighter flying toward a huge black moonlet split by glowing orange cracks, with a ringed gas giant behind"
 ---
 
-I asked for a 3D space fighter with PS4-level graphics that also runs on a phone. There
-is no game yet. There's a plan, two dozen pictures and a list of everything I changed
-along the way. Every one of those changes cost me one sentence. That's why I asked for
-the pictures before the game.
+You're doing 750 meters a second through the rings of a gas giant and the turbo tank is
+almost dry. Want it back fast? Fly closer to the rocks.
+
+That's Hooray Ringfall, the 3D space fighter I'm making. Here's the concept art.
 
 ![A small white and red fighter flying toward a huge black moonlet split by glowing orange cracks, with a wound of molten rock spraying embers and boulders, and a ringed gas giant behind](/assets/images/blog/ringfall/forge.jpg)
 
-That picture is a mockup. It's a Blender render of a place the game will have, with one
-of the game's ships in it for scale. Nothing in this post is a screenshot of a game.
+That's the Forge, a moonlet 4 km across, torn open by the planet's tides and molten
+inside. You'll fly past it on the way to something worse.
 
-## The ask
+## The pitch
 
-Here's what I typed into Claude Code. Typos are mine, as usual.
+> We need a real sense of grandeur. The map should take atleast 15 minutes to fly across.
+> We should have option to do turbo boost. We should have multiple weapons like a laser,
+> missiles, etc.
 
-> Lets create a high resolution 3D space fighter game. Lets make sure it's atleast ps4
-> level graphics. Lets use blender to create the model files. We will use godot for the
-> game engine.  We should be asteroids to dodge, planetary rings that are made of rocks
-> and ice. We need a real sense of grandeur. The map should take atleast 15 minutes to
-> fly across. We should have option to do turbo boost. We should have multiple weapons
-> like a laser, missiles, etc.  It should be performant so can work on the phones but can
-> also play on computer. Have HoorayHarness build everything but you oversee the work.
-> Before we start work, come to with a plan so we can talk about me hanics and agree on
-> the game loop. We should be able to pick from multiple kinds of ships. After that, you
-> make some blender models so i can agree on the designs. Then I'll say you can build
+I typed that into Claude Code. Back came a carrier, four fighters, a pirate fleet and a
+map 675 km long. Hold down turbo the whole way and it still takes fifteen minutes to
+cross.
 
-The end of that is the part I care about. Plan first. Then pictures. Then
-build. [HoorayHarness](/blog/hooray-harness) can build a
-[Godot game](/blog/hooray-harness-godot) from tickets, but tickets are an expensive
-place to find out I wanted something else.
+You fly sorties from the carrier. Pick a ship, pick a contract, launch. Five to twelve
+minutes later you fly home or get towed.
 
-I also told it this:
+- **Turbo** is three times cruise speed, and the tank lasts six seconds. Skim within 15
+  meters of a rock at speed and it refills. The fastest line is the dangerous one.
+- **Guns:** a pulse laser, a beam lance or a mass driver. Energy burns down shields.
+  Kinetic punches through hull.
+- **Ordnance:** seeker missiles, swarm rockets or a torpedo.
+- **Contracts:** intercept, courier, salvage, strike, bounty, and one blockade to break.
 
-> We have godot 5.3 local
+Not in the mood for a fight? There's a conflict-free mode with no bad guys. It's just you
+and the rings.
 
-It went and looked. The machine has Godot 4.7.2 and Blender 5.3.1. I'd mixed the two up.
-
-> Sorry you're right
-
-## The plan
-
-The plan came back as a document, with a recommendation for every open question. The
-short version:
-
-- **You fly sorties from a carrier** parked outside the rings of a gas giant. A sortie
-  is 5 to 12 minutes: pick a ship and a contract, launch, cross the map to the job, do
-  it, and fly home or get towed.
-- **Four ships**, each built around one trait. Two are free and two are bought with
-  salvage.
-- **Six weapons.** Guns are a pulse laser, a beam lance or a mass driver. Ordnance is
-  seeker missiles, swarm rockets or a torpedo. Energy is better against shields and
-  kinetic is better against hull.
-- **Turbo** is three times cruise speed, 750 meters a second against 250, on a tank
-  that lasts six seconds. Flying within 15 meters of a rock at speed refills it, so the
-  fastest line is the dangerous one.
-- **The enemy** is a pirate outfit called the Breakers, who strip wrecks in the rings.
-- **Six kinds of contract:** intercept, courier, salvage, strike, bounty and the
-  blockade at the far end of the map.
-
-It also told me something I didn't want to hear. My games ship as browser builds, and
-in a browser Godot runs its Compatibility renderer. That renderer has no volumetric
-fog, no screen-space reflections, no decals and no temporal anti-aliasing. PS4-level
-graphics are only on the table for a native desktop build. So the plan is one game at
-three quality levels: native desktop, desktop browser and phone.
-
-It asked me three questions. I answered all three in one message.
-
-> 1. It needs to be an open system. I should have to option for a conflict free mode
-> with no bad guys.
-> 2. Yes native vs browser build is ok. Ok to drop for performance
-> 3. 15 min with turbo
-
-Number 3 doubled the map. The first plan was 225 km, which is 15 minutes at cruise
-speed. Fifteen minutes with turbo is about 450 km.
-
-## The ships
-
-Each ship is a Blender script. Claude handed them out to helper agents, one ship each,
-and rendered a sheet per ship: a three-quarter view, then side, top and front.
-
-The first sheet I saw was the Sliver.
-
-> The plane doesnt look symmetric
-
-It decided the lighting was the problem, since the key light came from one side, and
-evened that out. That wasn't it.
-
-> No it was asymmetric at the bottom
-
-The paint was the problem. The panel lines and wear came from a 3D texture that knew
-nothing about the ship's centerline, so the left and right sides got different
-scratches. The fix was to feed the texture the distance from the centerline, so both
-sides read the same value. The lights got mirrored too. After that the top view
-matched side to side, apart from the red and green wingtip lights, which are meant to
-differ.
-
-Then I asked for speed over polish.
-
-> Give me some fast mockups of the planes, the environments, etc
+## Pick your ship
 
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
   <img src="/assets/images/blog/ringfall/sliver.jpg" alt="Sliver, the interceptor: a slim white and red single-engine fighter with forward-swept wings, small canards and twin canted fins, shown in four views" loading="lazy" />
@@ -114,20 +50,14 @@ Then I asked for speed over polish.
 
 - **Sliver**, 11 m. The interceptor. Small, fast and fragile.
 - **Halberd**, 15 m. The all-rounder, with an engine and a long gun on each boom.
-- **Bulwark**, 22 m. The gunship. Armor, a ram prow and a cannon on the spine.
-- **Shade**, 17 m. The stealth striker. A flying wing with buried engines.
+- **Bulwark**, 22 m. The gunship. Armor, a cannon on the spine and a ram prow that
+  smashes straight through small rocks.
+- **Shade**, 17 m. The stealth striker. If they don't see you coming, your first hit does
+  triple damage.
 
-These are quick renders at 1280×720. Most took between ten seconds and a minute and a
-half on the Spark's GPU. They're good for judging shape, color and mood. They're no
-good for judging fine detail, and I didn't try.
+Two are yours from the start. The other two you buy with salvage.
 
-> Ships are perfect. The asteroids and rocks need better textures in the actual game.
-> What are the enemy ships like
-
-The second sentence went into the plan as a gate. Rock and ice have to look good up close in
-the game itself, and I approve that on in-game screenshots before the rest gets built.
-
-## The other side
+## Meet the Breakers
 
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
   <img src="/assets/images/blog/ringfall/drone.jpg" alt="Breaker drone: a small black block with one large red eye, four hooked cutting prongs with glowing tips arranged in an X around the eye, and a single small red thruster, shown in four views" loading="lazy" />
@@ -138,24 +68,20 @@ the game itself, and I approve that on in-game screenshots before the rest gets 
   <img src="/assets/images/blog/ringfall/smelter.jpg" alt="The Smelter: a kilometer-long dark industrial ship with a glowing furnace mouth between two striped crusher jaws at the bow, smelter stacks along its spine, four tall spires topped with red orbs, and red engines, shown in four views" loading="lazy" />
 </div>
 
-My ships are clean and sleek. The Breakers fly industrial salvage in scorched black and
-rust, with claws and cutters reaching forward. Every light and every engine on a
-Breaker ship is red, so red means enemy. The one exception is the orange-white glow of
-something hot.
+The Breakers are pirates who strip wrecks in the rings, and you're next. They fly
+industrial salvage in scorched black and rust, with claws and cutters reaching forward.
+Every light and every engine they have is red. If it glows red, shoot it.
 
 - **Drone**, 3 m. A mining cutter turned weapon. They come six to ten at a time.
-- **Raider**, 12 m. The one you fight most. It's shaped like an open claw.
-- **Ace.** A named pilot's own raider, and the target of bounty contracts.
-- **Gunboat**, 45 m. A converted ore hauler. The three red hoops are its shield
-  emitters.
-- **Platform.** A beam cannon dug into a ring rock. The ring at the breech lights up
-  before each shot.
+- **Raider**, 12 m. An open claw with engines, and the one you'll fight most.
+- **Ace.** A named pilot in a custom raider, with a price on their head.
+- **Gunboat**, 45 m. A converted ore hauler behind three glowing shield hoops.
+- **Platform.** A beam cannon dug into a ring rock. When the ring at the breech lights
+  up, move.
 - **The Smelter**, 1.2 km. A refinery ship turned warship, and the final boss. You take
-  it apart in order: four shield emitters, twelve turrets, then the engines.
+  it apart piece by piece: four shield emitters, twelve turrets, then the engines.
 
-## The map
-
-The first five regions came out of the plan.
+## 675 kilometers of trouble
 
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '0.5rem' }}>
   <img src="/assets/images/blog/ringfall/divide.jpg" alt="The Divide: a fighter flying above a vast banded ring that curves away to the horizon, with a huge teal and cream gas giant filling the left of the view" loading="lazy" />
@@ -164,97 +90,70 @@ The first five regions came out of the plan.
   <img src="/assets/images/blog/ringfall/umbra.jpg" alt="The Umbra: a fighter with a bright engine glow flying among black silhouetted rocks in front of the dim night side of the gas giant, which has a thin bright rim" loading="lazy" />
 </div>
 
-The Divide is the clear gap between the two rings. The Inner Ring is dense rock and the
-Outer Ring is bright ice. The Umbra is the planet's shadow, where rocks are black
-shapes and your own engine is the brightest thing in view. The far end of the map is
-the Blockade, where the Smelter holds the gap.
+**The Divide** is the clear gap between the two rings: fast, open and nowhere to hide.
+**The Inner Ring** is dense rock. **The Outer Ring** is bright ice. **The Umbra** is the
+planet's shadow, where the rocks are black shapes and your own engine is the brightest
+thing in view.
+
+Come out the other side and you hit **the Blockade**, where the Smelter is waiting.
 
 ![The Sliver flying toward the kilometer-long Smelter, which hangs in front of the gas giant above the ring plane, with a gunboat and two raiders coming out to meet it](/assets/images/blog/ringfall/blockade.jpg)
 
-Then I wanted more.
+I took one look at that and wanted more.
 
 > Lets make multiple exciting space areas like this one
 
-Five more came back.
+The Forge was one of the five that came back. Here are the other four.
 
 ![The Sliver flying down a deep layered canyon on a moon, toward a girder bridge strung with lights, with mining lifts and cabins on the walls and the ringed gas giant filling the sky ahead](/assets/images/blog/ringfall/trench.jpg)
 
-**Kesh Trench** is a canyon on a shepherd moon, about 700 m wide and 500 m deep and
-lined with mining works.
+**Kesh Trench** is a canyon on a shepherd moon, 700 m wide, 500 m deep and lined with
+mining works. Mind the bridge.
 
 ![The Sliver flying into the gap between the two halves of a huge freighter that has been torn in two, with open decks, bent ribs, lit cabins, drifting cargo containers and rocks, a derelict station ring behind, and the pale gas giant filling the background](/assets/images/blog/ringfall/graveyard.jpg)
 
-**The Graveyard** is dead freighters and a broken station that the Breakers are
-stripping. You thread between the two halves of a hull, through its own cargo.
+**The Graveyard** is dead freighters and a broken station, and the Breakers are picking
+it clean. You thread between the two halves of a torn hull, through its own cargo.
 
 ![The Sliver skimming low over a rolling cloud deck toward a gap between enormous anvil-topped storm towers that glow blue-white from lightning inside, with the planet's rings rising as two thin bands into a dark sky](/assets/images/blog/ringfall/stormdeck.jpg)
 
-**The Storm Deck** is the top of the gas giant's own clouds. The storm towers are
-several kilometers tall and lit from inside by lightning.
-
-**The Forge** is the picture at the top of this post: a moonlet 4 km across, torn open
-by the planet's tides and molten inside.
+**The Storm Deck** is the top of the gas giant's own clouds. The storm towers are several
+kilometers tall and lit from inside by lightning.
 
 ![The Sliver approaching the bow of a long pale gray carrier, whose open hangar mouth glows green, past a line of small lit marker buoys. The whole ringed gas giant hangs behind, with a second fighter small in the distance](/assets/images/blog/ringfall/anchorage.jpg)
 
-**The Anchorage** is home. The carrier is about 600 m long and sits outside the rings,
-so this is the one place you see the whole system at once.
+**The Anchorage** is home. The carrier is 600 m long and sits outside the rings, so this
+is the one place you see the whole system at once.
 
 ![The carrier: a long pale gray warship with navy and gold trim, an open hangar mouth lit green at the bow with a marked flight deck inside, a stepped bridge tower with antennas near the stern, three docking arms along each side and blue-white engines at the back, shown in four views](/assets/images/blog/ringfall/carrier.jpg)
 
-## The phone
-
-A game I can't play with my thumbs isn't done, so I asked what my thumbs get.
-
-> What would the controls on the phone look like? I need a mockup for the screen with
-> controls on it
+## All of it on a phone
 
 ![A phone held sideways showing the game from behind the Sliver in a rock field. A steering stick is under the left thumb. Fire, turbo, brake, a missile button and an auto-fire switch are under the right thumb. Shield and hull bars and a radar are at the top left, the contract is at the top center, and next-target and pause buttons are at the top right. A red banner reads ENEMY LOCKING ON YOU, the left edge of the screen glows red, and a red bracket marks a raider 1.2 km away](/assets/images/blog/ringfall/phone-landscape.jpg)
 
-The left thumb steers. The ship rolls into turns and holds cruise speed by itself. The
-right thumb has fire, turbo, brake and missiles. This is a drawing over a render. Nobody
-has held it yet, so the button sizes are a guess until I do.
+Your left thumb steers, and the ship rolls into the turns by itself. Your right thumb
+gets fire, turbo, brake and missiles.
+
+See the red banner? That's a missile lock. It fills over the 1.2 seconds a lock takes,
+and the edge of the screen glows on the side it's coming from. Get a rock between you and
+them and the lock breaks.
 
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.5rem', alignItems: 'center' }}>
   <img src="/assets/images/blog/ringfall/phone-portrait.jpg" alt="The same screen held upright: the game view fills the top two thirds, with the steering stick at the bottom left and fire, turbo, brake and missile buttons at the bottom right" loading="lazy" />
   <img src="/assets/images/blog/ringfall/turbo-states.jpg" alt="The turbo button drawn twice. On the left its ring is part full and it reads 3.7 seconds. On the right the ring is complete and it shows an infinity sign and the word ON" loading="lazy" />
 </div>
 
-Looking at it got three more requests out of me, in two messages.
+Six seconds of turbo wasn't enough for me.
 
 > I want the option to have nonstop turbo
 
-> Target should only be shown when they're bearby. We should have a notification on the
-> hud if a badguy has a lock on us
-
-All three are in the pictures above now. Nonstop turbo is a setting, and the button on the
-right shows what it looks like switched on. The red bracket and the arrows that point
-at enemies off screen only show up inside 3 km. And when something locks onto you, a
-red banner fills over the 1.2 seconds a lock takes, and the edge of the screen glows on
-the side it's coming from.
-
-Nonstop turbo also broke my own rule. At 750 meters a second without stopping, a 450 km
-map takes ten minutes, and I'd said fifteen. So the map grew a second time, to 675 km.
-Claude asked me three times whether that was right. I never answered, so the build will
-assume 675 and keep the number easy to change.
-
-## What the pictures don't prove
-
-- **They aren't the game.** These are path-traced Blender renders. In a browser the
-  game will run on a renderer with no bounce light. The canyon and the molten moonlet will
-  look flatter in the game unless their lighting is baked.
-- **They aren't the game's models.** The scripts were written to make pictures quickly.
-  The game's models get made again as game assets, with triangle budgets.
-- **Nobody has flown anything.** How turbo feels, whether skimming a rock is fun and
-  whether my thumbs reach those buttons are all still open.
-
-What they did was let me say "the plane doesnt look symmetric" while fixing it still
-cost one render.
+So there's a switch for that. No tank, no limit, 750 meters a second until you hit
+something.
 
 ## Next
 
-The next step is tickets, written so that someone with no context can build from them.
-Then HoorayHarness works through them one at a time, each on its own branch with its
-own pull request, while Claude watches and fixes the harness when it trips.
+Now it gets built. [HoorayHarness](/blog/hooray-harness) has already made
+[Godot games](/blog/hooray-harness-godot), but this one is a lot bigger. It's headed for
+desktop, the browser and phones, with the best graphics saved for desktop.
 
-I'll write that up when there's something to fly.
+The next time I write about Ringfall, I want to be flying it.
