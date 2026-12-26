@@ -18,7 +18,7 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 ## Fly the early build
 
-The build is on step 19 of a 44-step plan. You can fly, and you can shoot.
+The build is on step 20 of a 44-step plan. You can fly, and you can shoot.
 
 What works:
 
@@ -26,6 +26,13 @@ What works:
 - **A pulse laser**, on every ship. Fire for too long and it overheats, then locks up for two
   seconds. Small rocks crack open and drop ore. Ice shatters, and the shards hurt anything
   within 40 meters, you included.
+- **Seeker missiles.** Six on each ship, or twelve on the Bulwark, the gunship. Keep a
+  target near your nose and within 2.5 km for 1.2 seconds (0.8 in the Halberd) and the
+  missile locks on. Press E, or tap SEEKER on a phone, and it chases the target by itself.
+- **A lock warning.** Start the Shakedown, a short training flight, and a buoy 620 meters
+  behind you locks on. A red banner fills up, and the edge of the screen glows on the side
+  the lock is coming from. Then the buoy fires a dummy missile. It does no damage, so you
+  can practice dodging.
 - **Realistic flight.** Normally the ship goes where its nose points, and drag slows it
   down. Press M and there's no drag, so you keep sliding. On a phone, it's the FLIGHT button
   on the ship select screen. To slow down, hold S for the reverse thrusters, or spin around
@@ -40,25 +47,32 @@ What works:
 
 What doesn't:
 
-- **The other guns and the missiles.** No beam lance or mass driver yet. The missile button
-  is there. It does nothing.
-- **Enemies.** None yet, so nobody shoots back. Three have finished 3D models (a drone, a
-  raider and an ace), but they aren't in the game.
-- **Sound.** It's silent.
+- **The other weapons.** No beam lance, mass driver, rockets or torpedoes yet.
+- **Missile trails.** Your own missile is a tiny dot that's easy to lose. The next build
+  adds a trail.
+- **Enemies.** None yet. The training buoy is the only thing that shoots at you. Three
+  enemies have finished 3D models (a drone, a raider and an ace), but they aren't in the
+  game.
+- **Sound.** The lock warning beeps. Everything else is silent.
 - **The big scenery.** The planet, the moon and both rings are there. The carrier, the
   wrecks, the canyon, the storm towers and the Forge's fire are not.
 
 ![A screenshot from the game: the navy and gold Halberd firing a thin white laser shot from its right gun into a block of ice that is breaking into chunks, with a moon and the ringed gas giant behind and a list of the keyboard controls in the corner](/assets/images/blog/ringfall/flight-ice-shatter.jpg)
 
 On a computer, the controls are listed on the screen, and H shows or hides the list. Steer
-with the mouse. Click to fire, or hold F. Hold Shift for turbo. For nonstop turbo, press N,
-then tap Shift. On a phone, your left thumb steers and your right thumb has the gun, the
-turbo and the brake. It hasn't been tested on a real phone yet, so tell me if it struggles.
+with the mouse. Click to fire, or hold F. Press E or right-click for a missile, and Tab for
+the next target. Hold Shift for turbo. For nonstop turbo, press N, then tap Shift. On a
+phone, your left thumb steers and your right thumb has the gun, the missiles, the turbo and
+the brake. It hasn't been tested on a real phone yet, so tell me if it struggles.
 
 ![A screenshot from the game in realistic flight: the navy and gold Halberd with two small white flames from its reverse thrusters, pointing away from the gas giant while a marker at the left edge of the screen shows it is still moving that way, with 331 meters a second and a drift of 80 degrees on the gauge](/assets/images/blog/ringfall/flight-realistic.jpg)
 
 That's realistic flight. The nose points one way, and the ship is still sliding toward the
 marker on the left at 331 meters a second.
+
+![A screenshot from the game: the navy and gold Halberd flying toward a banded gas giant while a red banner at the top reads Enemy locking on you, the bottom of the screen glows red, and a red arrow at the lower right shows the source 800 meters away](/assets/images/blog/ringfall/flight-lock-warning.jpg)
+
+And that's a lock from behind. The red arrow points back at the buoy, 800 meters away.
 
 One tip: skim within 15 meters of a rock at speed and you get some turbo back. Hit one
 head-on at full turbo and a Sliver is gone. The Bulwark takes it on the shields.
@@ -192,9 +206,9 @@ is the one place you see the whole system at once.
 Your left thumb steers, and the ship rolls into the turns by itself. Your right thumb
 gets fire, turbo, brake and missiles.
 
-See the red banner? That's a missile lock. It fills over the 1.2 seconds a lock takes,
-and the edge of the screen glows on the side it's coming from. Get a rock between you and
-them and the lock breaks.
+See the red banner? That's a missile lock, and the warning is already in the early build.
+It fills over the 1.2 seconds a lock takes, and the edge of the screen glows on the side
+it's coming from. Get a rock between you and them and the lock breaks.
 
 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.5rem', alignItems: 'center' }}>
   <img src="/assets/images/blog/ringfall/phone-portrait.jpg" alt="The same screen held upright: the game view fills the top two thirds, with the steering stick at the bottom left and fire, turbo, brake and missile buttons at the bottom right" loading="lazy" />
@@ -217,7 +231,7 @@ Here's the early build on a phone-sized screen, minus the pirates.
 
 [HoorayHarness](/blog/hooray-harness) is building this one, the same way it made my [other
 Godot games](/blog/hooray-harness-godot). It takes one step of the plan at a time, writes
-it, tests it and reviews it before it moves on. The first three Breaker models are done.
-Missiles are next, and then the Breakers start flying.
+it, tests it and reviews it before it moves on. The missiles work, and their trail is
+next. Then the first Breakers start flying: drones, raiders and aces.
 
-The next time I write about Ringfall, I want something to be shooting back.
+The next time I write about Ringfall, I want an enemy to be shooting back.
