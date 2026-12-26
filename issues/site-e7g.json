@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-26T01:40:44Z",
+  "description": "The user asked to drop the subtitle on https://koushikdasika.com/blog/hooray-ringfall/ and open a PR. Post: src/content/blog/hooray-ringfall.mdx (added on branch site-53g/ringfall-concepts-post, PR #114). The subtitle is most likely the frontmatter description, rendered under the title by the blog post layout. Remove it from this post's page only. Keep the description in frontmatter for the meta description and social cards, unless the layout has no other way to hide it. Other posts must keep their subtitles. If PR #114 is not merged into master yet, stack this branch on site-53g/ringfall-concepts-post and target that branch. Check the page at 1280 and 390 wide: no subtitle, and the title spacing still looks right. Done when: a PR is open and the rendered post has no subtitle.",
+  "id": "site-e7g",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: drop the subtitle from the Hooray Ringfall post",
+  "type": "task",
+  "updated_at": "2026-12-26T01:40:44Z"
+}
