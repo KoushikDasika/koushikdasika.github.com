@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-26T01:01:27Z",
+  "description": "New post: the plan, the Blender concept mockups (four player ships, the carrier, six enemy ships, ten regions and areas, the phone screen with controls) and the decisions made in chat for Hooray Ringfall, a 3D space fighter. Prompts quoted verbatim. Images under public/assets/images/blog/ringfall/. No game build yet; the post says so.",
+  "id": "site-53g",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: Hooray Ringfall, planning a space fighter in mockups before any code",
+  "type": "task",
+  "updated_at": "2026-12-26T01:01:27Z"
+}
