@@ -194,6 +194,8 @@ def build():
                               (side*18, 19, 3.2), (side*6, 18, 2.4),
                               (side*25, 12, 1.6)):
             frame.nozzle(-49, y, z, radius)
+            # Engine mount: runs from the bell throat into the aft hull sections.
+            frame.tube((-45.5, y, z), (-36, y, z), radius*.8, 32)
             copper.ring((-48.9, y, z), radius*.93, .18)
             blue.tube((-46.7, y, z), (-46.4, y, z), radius*.59, 64)
             for k in range(12):
