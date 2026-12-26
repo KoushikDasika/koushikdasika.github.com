@@ -3,10 +3,9 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_games
-- Source commit: `14766da`, on hooray_games branch `hh/hooray-r-zbo.16`: the third round of step 16 of a 44-step build. PRs #142 and #145 merged the first two rounds. This round is still being worked on, so the commit is not on GitHub yet.
+- Source commit: `60c2397`, on hooray_games branch `hh/hooray-r-zbo.17` (PR #147): step 17 of a 44-step build, on top of the finished step 16 (PR #146).
 - What works in this build: flight, turbo and its refill by skimming rocks, nonstop turbo, shields and hull, the pulse laser with its heat, breaking rock and ice, pickups, the four ships with their paint, the on-screen list of keys, the Shakedown (three gates and three buoys), the Crossing (675 km) and the Atlas (all 11 regions).
-- Known fault: the pulse laser's shots are too faint to see well. The next build changes them.
-- What does not exist yet: missiles and a choice of guns (the beam lance and the mass driver exist but no menu fits them), enemies, contracts, sound, a settings screen, and the scenery of the Graveyard, Kesh Trench, the Forge and the Storm Deck.
+- What does not exist yet: missiles and a choice of guns (the beam lance and the mass driver exist but no menu fits them), enemies, contracts, sound, a settings screen (the drone's model is in the pack but nothing uses it), and the scenery of the Graveyard, Kesh Trench, the Forge and the Storm Deck.
 - Project: `games/ringfall/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the project's `Web` preset, as a release export, on the Compatibility renderer.
@@ -31,8 +30,8 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 ## Artifact
 
-- Pack: `index.pck`, **2,990,280 bytes**.
-- SHA-256: `4772e78cdb2bccc87ea8cada41106c4dadb3240e1187ff1458d0bd4a9fd58de2`.
+- Pack: `index.pck`, **3,055,164 bytes**.
+- SHA-256: `4da707a1a7aa0b2a7481de28a9d343f46316f38ec97a15fc43b786e5d0059a54`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/ringfall/`.
 - The catalogue cover, `/assets/images/games/ringfall.jpg`, is a crop of a screenshot of the first early build (`0308656`) in the Outer Ring.
@@ -41,6 +40,6 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 - **Game browser tests:** the game's own Playwright suite passed against this exact pack, 3 of 3 journeys.
 - **Game unit and integration tests:** passed at the same commit.
-- **Staged copy:** flown from the site's own files in Chromium on a desktop GPU (NVIDIA GB10) at 1600x900, through the rock ring and firing with all four ships, with no console errors and no failed requests while firing. Frame time was 16.7 to 17.4 ms with up to 1,800 rocks drawn.
+- **Staged copy:** flown from the site's own files in Chromium on a desktop GPU (NVIDIA GB10) at 1600x900, firing with all four ships in the Shakedown, with no console errors and no failed requests. Frame time was 16.7 ms. The site's own pages were opened at 1280x860, 440x956 and 956x440, with no errors.
 - **Website:** see the pull request for `npm test` and `npm run build`.
 - **Not verified:** frame rate, thumb comfort and feel on a physical phone.
