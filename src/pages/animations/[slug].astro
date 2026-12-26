@@ -1,0 +1,72 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import { Badge } from '@/components/ui/badge';
+import { animations, playerUrl, type Animation } from '@/lib/animations';
+
+// Only films drawn in the browser get a page here; the others are watched in their blog post.
+export function getStaticPaths() {
+  return animations
+    .filter((animation) => animation.watch.kind === 'player')
+    .map((animation) => ({ params: { slug: animation.slug }, props: { animation } }));
+}
+
+const { animation } = Astro.props as { animation: Animation };
+const src = playerUrl(animation);
+const sound = animation.watch.kind === 'player' ? animation.watch.sound : '';
+---
+
+<BaseLayout
+  title={`${animation.name} — Koushik Dasika`}
+  description={animation.description}
+  image={animation.image}
+  imageAlt={animation.imageAlt}
+>
+  <Header />
+  <main>
+    <div style={`background:${animation.background}`}>
+      <!-- The player is a page of its own with its own controls, so it scrolls inside the frame. -->
+      <iframe
+        src={src}
+        title={animation.name}
+        class="player-frame block border-0 w-full"
+        allow="autoplay; fullscreen"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+    <section class="max-w-5xl mx-auto px-4 py-8 grid gap-6 md:grid-cols-[2fr_1fr]">
+      <div>
+        <a href="/animations" class="text-sm text-muted-foreground hover:text-primary">← All animations</a>
+        <h1 class="text-2xl font-bold tracking-tight mt-2">{animation.name}</h1>
+        <p class="text-sm font-medium text-muted-foreground mt-1">
+          {animation.length} · {animation.tagline}
+        </p>
+        <p class="text-muted-foreground mt-3 leading-relaxed">{animation.description}</p>
+        <a
+          href={src}
+          class="inline-block mt-4 rounded-md border border-border px-3 py-1.5 text-sm font-medium hover:bg-accent transition-colors"
+        >
+          Open on its own page ↗
+        </a>
+      </div>
+      <div>
+        <h2 class="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-2">Sound</h2>
+        <p class="text-sm text-muted-foreground mb-4">{sound}</p>
+        <h2 class="text-sm font-semibold uppercase tracking-wide text-muted-foreground mb-2">Made with</h2>
+        <div class="flex flex-wrap gap-1.5">
+          {animation.stack.map((tech) => <Badge variant="secondary" class="text-xs">{tech}</Badge>)}
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  /* The frame fills the window under the 4rem header. */
+  .player-frame {
+    height: calc(100dvh - 4rem);
+  }
+</style>
