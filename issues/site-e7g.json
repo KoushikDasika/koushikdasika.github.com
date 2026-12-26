@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-26T01:40:44Z",
@@ -7,8 +7,8 @@
   "id": "site-e7g",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Blog: drop the subtitle from the Hooray Ringfall post",
   "type": "task",
-  "updated_at": "2026-12-26T01:40:44Z"
+  "updated_at": "2026-12-26T01:40:57Z"
 }
