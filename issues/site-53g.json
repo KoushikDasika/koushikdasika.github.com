@@ -10,11 +10,15 @@
     {
       "text": "Post committed on branch site-53g/ringfall-concepts-post (6bf64b7e), stacked on site-yn7, pushed, no PR opened. Built and viewed at 1280 and 390 wide: 24 images, none broken.",
       "timestamp": "2026-12-26T01:06:01Z"
+    },
+    {
+      "text": "PR #114 opened against master: https://github.com/KoushikDasika/koushikdasika.github.com/pull/114 . It carries the site-yn7 build fix as its first commit, so one merge fixes the deploy and ships the post.",
+      "timestamp": "2026-12-26T01:22:40Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Blog: Hooray Ringfall, planning a space fighter in mockups before any code",
   "type": "task",
-  "updated_at": "2026-12-26T01:06:01Z"
+  "updated_at": "2026-12-26T01:22:40Z"
 }
