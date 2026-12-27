@@ -6,9 +6,15 @@
   "description": "Put the step 26 build of Hooray Ringfall (with the HUD flicker fix, game PR 159) on the site, and update the post, the games entry and the export receipt.",
   "id": "site-exd",
   "labels": [],
+  "comments": [
+    {
+      "text": "PR #131: https://github.com/KoushikDasika/koushikdasika.github.com/pull/131",
+      "timestamp": "2026-12-27T09:41:01Z"
+    }
+  ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall: step 26 build, the carrier, docking, banking and a steadier HUD",
   "type": "task",
-  "updated_at": "2026-12-27T09:16:30Z"
+  "updated_at": "2026-12-27T09:41:01Z"
 }
