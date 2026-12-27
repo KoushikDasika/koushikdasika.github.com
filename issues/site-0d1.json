@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-27T07:53:25Z",
+  "description": "Carry the film repo's relay map change to the site's copy of the player: the signal stops at the first lost relay and the center is shown loading him from its cache. Three files under public/play/awakened-in-darkness/.",
+  "id": "site-0d1",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Animations: Awakened in darkness, the signal stops at a lost relay",
+  "type": "task",
+  "updated_at": "2026-12-27T07:53:25Z"
+}
