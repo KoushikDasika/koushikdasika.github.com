@@ -226,7 +226,7 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build. Launch from the carrier and work through seven campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. The final boss and most of the sound are still to come.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. Most of the sound and some of the scenery are still to come.',
     goal: 'Launch, dodge the rocks, and dock with the carrier to bank your salvage. Skim close to a rock at speed to refill your turbo.',
     touch: [
       'Tap CAMPAIGN to fly with enemies, FREE FLIGHT to fly without them, or ATLAS to look around all 11 regions',
@@ -238,7 +238,7 @@ export const games: Game[] = [
       'Once docked, tap BANK AND STOP to keep your salvage, or PRESS ON to leave it at risk and earn 1.5 times as much on later pickups',
       'Fly within 15 m of a rock at speed to refill the turbo tank',
       'For nonstop turbo, add ?nonstop=1 to the full-screen address, then tap TURBO',
-      'Tap AUTO to fire by itself when a target is in your sights',
+      'Tap AUTO to fire by itself when a target is in your sights; shots bend toward a target near the crosshair, and its cross turns red when one would',
       'Keep a target near your nose until the lock reaches 100%, then tap SEEKER to fire a missile (with swarm rockets or torpedoes the button says SWARM or TORPEDO, and you don\'t need a lock); NEXT TARGET picks another target',
       'Tap the pause button at the top right to stop',
       'Not tested on a real phone yet, so expect rough edges',
@@ -249,7 +249,7 @@ export const games: Game[] = [
       'On the carrier screen, CONTRACTS has the next campaign contract and two side jobs, and SORTIE has the Shakedown, free roam or the Crossing; FROM picks where you launch from: the carrier, or a relay you lit by finishing a campaign contract and docking; HANGAR is where you change ships, spend salvage and fit weapons; LAUNCH starts the flight',
       'P changes the paint in the hangar\'s SHIPS tab',
       'Steer with the mouse or the arrow keys; click to capture the mouse, Escape to let it go',
-      'Hold F or the mouse button to fire',
+      'Hold F or the mouse button to fire; shots bend toward a target near the crosshair, and its cross turns red when one would',
       'Keep a target near your nose until the lock reaches 100%, then press E or right-click to fire a missile (swarm rockets and torpedoes need no lock); Tab picks the next target',
       'A / D to roll, W / S for throttle, Space to brake',
       'M switches between Assisted and Realistic flight; Realistic has no drag, so you keep sliding: W thrusts, S fires the reverse thrusters, Space brings you to a stop',
