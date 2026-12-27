@@ -150,10 +150,13 @@ function silhouette(g, cx, y, c, grow = 0) {
   }
 }
 
+const HEADROOM = 8;    // pixels above the body's top that a helmet or hair may reach
+
 /**
  * The body in the tube, facing us. `layer` is how far the build has got:
  *   0 nothing, 1 skeleton, 2 muscle, 3 skin and undersuit, 4 armour.
- * A fractional layer prints the next one from the feet up. Returns the y of the print line (or null).
+ * A fractional layer prints the next one from the head down, so a body that is only partly built
+ * always has its head: that is where his mind is written. Returns the y of the print line (or null).
  */
 export function bodyFront(g, cx, y, layer, opt = {}) {
   if (opt.small) return bodySmall(g, cx, y, layer, opt);
@@ -163,8 +166,8 @@ export function bodyFront(g, cx, y, layer, opt = {}) {
   if (whole >= 1) stages[Math.min(4, whole)](g, cx, y, opt);
   let lineY = null;
   if (part > 0 && whole < 4) {
-    lineY = y + 45 - part * 46;
-    g.clip(cx - 14, lineY, 30, 60);
+    lineY = y - 1 + part * 46;
+    g.clip(cx - 14, y - HEADROOM, 30, lineY - (y - HEADROOM));
     g.cy1 = Math.min(g.cy1, save[3]); g.cy0 = Math.max(g.cy0, save[1]);
     stages[whole + 1](g, cx, y, opt);
   }
@@ -197,8 +200,8 @@ function bodySmall(g, cx, y, layer, opt) {
   if (whole >= 1) st[Math.min(4, whole)]();
   let lineY = null;
   if (part > 0 && whole < 4) {
-    lineY = y + 27 - part * 28;
-    g.clip(cx - 8, lineY, 17, 40); g.cy1 = Math.min(g.cy1, save[3]); g.cy0 = Math.max(g.cy0, save[1]);
+    lineY = y - 1 + part * 28;
+    g.clip(cx - 8, y - HEADROOM, 17, lineY - (y - HEADROOM)); g.cy1 = Math.min(g.cy1, save[3]); g.cy0 = Math.max(g.cy0, save[1]);
     st[whole + 1]();
   }
   [g.cx0, g.cy0, g.cx1, g.cy1] = save;

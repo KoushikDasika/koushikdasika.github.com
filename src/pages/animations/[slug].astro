@@ -15,6 +15,7 @@ export function getStaticPaths() {
 const { animation } = Astro.props as { animation: Animation };
 const src = playerUrl(animation);
 const sound = animation.watch.kind === 'player' ? animation.watch.sound : '';
+const video = animation.watch.kind === 'player' ? animation.watch.video : undefined;
 ---
 
 <BaseLayout
@@ -60,6 +61,26 @@ const sound = animation.watch.kind === 'player' ? animation.watch.sound : '';
         </div>
       </div>
     </section>
+
+    {video && (
+      <section class="max-w-5xl mx-auto px-4 pb-12" aria-labelledby="video-heading">
+        <h2 id="video-heading" class="text-xl font-bold tracking-tight">As a video</h2>
+        <p class="text-muted-foreground mt-2 leading-relaxed">{video.note}</p>
+        <!-- Nothing is fetched until the visitor presses play: the file is about 50 MB. -->
+        <video
+          controls
+          playsinline
+          preload="none"
+          width={video.width}
+          height={video.height}
+          poster={animation.image}
+          class="block w-full h-auto mt-4 rounded-xl"
+          style={`background:${animation.background}`}
+        >
+          <source src={video.src} type="video/mp4" />
+        </video>
+      </section>
+    )}
   </main>
   <Footer />
 </BaseLayout>
