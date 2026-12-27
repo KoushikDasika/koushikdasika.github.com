@@ -2,7 +2,7 @@
 // and the center's own map of the relay chain that carries his mind home.
 
 import { W, H, hash, noise, clamp, lerp, mix, ramp, step, smooth } from '../engine.js';
-import { C, BLUE, RED, figure, runPose, aimPose, explosion, fire, smoke, snow } from '../art.js';
+import { C, BLUE, RED, figure, runPose, aimPose, explosion, fire, smoke, snow, SEAHORSE } from '../art.js';
 import { beat } from '../story.js';
 
 export const GROUND = 150;
@@ -235,16 +235,24 @@ export function exterior(g, t, T, o = {}) {
 // ---------- the center's map of the relay chain ----------
 
 const NODES = [[30, 118], [74, 96], [118, 110], [160, 78], [204, 98], [248, 70], [290, 84]];
+const STOP_SHORT = 0.2;    // how far before a lost relay the signal halts, as a share of one hop
+const CACHE_Y = 34;        // top of the memory-store icon, which sits above RC-7 on the map
 
 /**
  * The transfer as the center sees it: his signal hopping mast to mast from the front to RC-7.
- *   go 0..1     how far along the chain the packet has got
+ *   go 0..1     how far along the chain the packet would have got. It cannot pass a lost relay:
+ *               it stops just short of the first one, and nothing reaches RC-7.
  *   dead        array of node indices that have been bombed out
  *   fid 0..1    signal fidelity (the wave under the map turns to noise as it drops)
+ *   cache 0..1  when given, the center is reading him from its memory store instead, this far along
  *   label       line of text at the top
  */
 export function netmap(g, t, o = {}) {
   const fid = o.fid ?? 1, dead = o.dead ?? [], go = o.go ?? 0, col = fid > 0.6 ? C.cyan : fid > 0.3 ? C.amber : C.alarm;
+  // The signal cannot pass a lost relay: it runs as far as the first one and stops just short of it.
+  const lastHop = NODES.length - 1, firstLost = dead.length ? Math.min(...dead) : Infinity;
+  const reach = Math.min(go * lastHop, firstLost - STOP_SHORT), stopped = dead.length > 0 && go * lastHop >= firstLost - STOP_SHORT;
+  const blink = Math.floor(t * 4) % 2 === 0;
   g.rect(0, 0, W, H, 0x040a10);
   for (let x = 0; x < W; x += 16) g.rect(x, 0, 1, 136, 0x0a1a22);
   for (let y = 0; y < 136; y += 16) g.rect(0, y, W, 1, 0x0a1a22);
@@ -253,32 +261,66 @@ export function netmap(g, t, o = {}) {
   const front = o.front ?? 60;
   for (let y = 12; y < 136; y += 3) g.rect(front + noise(y * 0.08, t * 0.2, 14) * 16, y, 2, 2, C.redD);
   g.text('FRONT', front - 6, 14, C.redD);
+  // the links: lit up to the break, a broken stub into a lost relay, and nothing carried beyond it
   for (let i = 0; i + 1 < NODES.length; i++) {
-    const [ax, ay] = NODES[i], [bx, by] = NODES[i + 1], cut = dead.includes(i) || dead.includes(i + 1);
-    const n = 24; for (let k = 0; k <= n; k++) if (k % 2 === 0 || !cut) g.px(lerp(ax, bx, k / n), lerp(ay, by, k / n), cut ? 0x3a1420 : mix(C.cyanDD, col, 0.5));
+    const [ax, ay] = NODES[i], [bx, by] = NODES[i + 1], cut = dead.includes(i) || dead.includes(i + 1), idle = i >= firstLost;
+    const n = 24; for (let k = 0; k <= n; k++) if (cut || idle ? k % 3 === 0 : true) g.px(lerp(ax, bx, k / n), lerp(ay, by, k / n), cut ? C.redD : idle ? C.cyanDD : mix(C.cyanDD, col, 0.5));
   }
   NODES.forEach(([x, y], i) => {
-    const last = i === NODES.length - 1, first = i === 0;
+    const last = i === NODES.length - 1, first = i === 0, idle = i > firstLost;
     if (dead.includes(i)) { g.line(x - 4, y - 4, x + 4, y + 4, C.alarm); g.line(x - 4, y + 4, x + 4, y - 4, C.alarm); g.text('LOST', x - 7, y + 7, C.redD); return; }
-    g.box(x - 4, y - 4, 9, 9, last ? C.white : col); g.rect(x - 1, y - 1, 3, 3, last ? C.white : col);
-    g.text(first ? 'V-417' : last ? 'RC-7' : 'R' + i, x - (first ? 9 : last ? 7 : 3), y + 7, C.fog);
+    const c = last ? (idle && !o.cache ? C.fog : C.white) : idle ? C.cyanD : col;
+    g.box(x - 4, y - 4, 9, 9, c); g.rect(x - 1, y - 1, 3, 3, c);
+    g.text(first ? 'V-417' : last ? 'RC-7' : 'R' + i, x - (first ? 9 : last ? 7 : 3), y + 7, idle && !last ? C.cyanD : C.fog);
   });
-  // the packet
-  const pos = go * (NODES.length - 1), i = Math.min(NODES.length - 2, Math.floor(pos)), f = pos - i;
+  // the packet: white while it travels, red and held at the break once it has nowhere to go
+  const i = Math.min(NODES.length - 2, Math.floor(reach)), f = reach - i;
   const px = lerp(NODES[i][0], NODES[i + 1][0], f), py = lerp(NODES[i][1], NODES[i + 1][1], f);
-  if (go > 0 && go < 1.001) { g.glow(px, py, 12, C.white, 0.9); g.rect(px - 1, py - 1, 3, 3, C.white); for (let k = 1; k < 5; k++) g.px(px - k * 3 * (NODES[i + 1][0] > NODES[i][0] ? 1 : -1), py - k * (NODES[i + 1][1] - NODES[i][1]) / 12, col, 1 - k / 5); }
-  // the wave: the same signal, sent and received
+  if (stopped) {
+    g.glow(px, py, 10, C.alarm, blink ? 0.9 : 0.35); g.rect(px - 1, py - 1, 3, 3, blink ? C.white : C.alarm);
+    g.text('NO ROUTE', px - 22, py - 14, blink ? C.alarm : C.redD);
+  } else if (go > 0 && go < 1.001) {
+    g.glow(px, py, 12, C.white, 0.9); g.rect(px - 1, py - 1, 3, 3, C.white);
+    for (let k = 1; k < 5; k++) g.px(px - k * 3 * (NODES[i + 1][0] > NODES[i][0] ? 1 : -1), py - k * (NODES[i + 1][1] - NODES[i][1]) / 12, col, 1 - k / 5);
+  }
+  if (o.cache !== undefined) cacheFeed(g, t, o.cache);
+  signalPanel(g, t, { fid, col, stopped, blink, label: o.label, bits: o.bits, fromCache: o.cache !== undefined });
+  g.scanlines(0.18);
+}
+
+/**
+ * The center's memory store on the relay map, feeding RC-7: drawn once no signal can arrive, so
+ * he is read out of the cache instead. progress: 0 to 1, how much of him has been read.
+ */
+function cacheFeed(g, t, progress) {
+  const [rx, ry] = NODES[NODES.length - 1], a = ramp(progress, 0, 0.08);
+  g.box(rx - 12, CACHE_Y - 2, 25, 23, C.amberD, a); g.sprite(SEAHORSE, rx - 5, CACHE_Y + 2, { '#': C.amber }, { a });
+  g.text('CACHE', rx - 36, CACHE_Y + 2, C.amber, 1, a);
+  g.text(String(Math.round(progress * 100)).padStart(3, '0') + '%', rx - 36, CACHE_Y + 10, C.amber, 1, a);
+  for (let y = CACHE_Y + 22; y < ry - 5; y += 2) g.px(rx, y, C.amberD, a);
+  for (let k = 0; k < 3; k++) { const y = lerp(CACHE_Y + 22, ry - 6, (t * 1.4 + k / 3) % 1); g.rect(rx - 1, y - 1, 3, 3, C.fire, a); }
+}
+
+/**
+ * The strip under the relay map: the signal as sent, and under it what arrives. Once the signal
+ * has stopped at a lost relay, what arrives is a flat line.
+ * s: { fid 0..1, col, stopped, blink, label, bits (show the bit stream), fromCache }.
+ */
+function signalPanel(g, t, s) {
   g.rect(0, 136, W, 44, 0x02060a); g.rect(0, 136, W, 1, C.cyanDD);
-  const ts = step(t, 12);
+  const ts = step(t, 12), receivedCol = s.stopped ? C.redD : s.col;
   for (let x = 0; x < W; x++) {
     const clean = Math.sin(x * 0.11 + t * 6) * 9 * Math.sin(x * 0.021 + t) + Math.sin(x * 0.31 + t * 9) * 3;
-    const y0 = 158 + clean, y1 = 158 + clean * fid + (hash(x, Math.floor(ts * 12)) - 0.5) * 34 * (1 - fid);
-    g.px(x, y0, C.cyanDD); g.px(x, y1, col);
+    const jitter = hash(x, Math.floor(ts * 12)) - 0.5;
+    g.px(x, 158 + clean, C.cyanDD);
+    g.px(x, s.stopped ? 158 + jitter * 3 : 158 + clean * s.fid + jitter * 34 * (1 - s.fid), receivedCol);
   }
-  g.text('FIDELITY ' + String(Math.round(fid * 100)).padStart(3, ' ') + '%', 4, 140, col);
-  if (o.label) g.text(o.label, 4, 4, C.fog);
-  if (o.bits) {                                             // the stream itself, with the flipped bits showing
-    for (let k = 0; k < 44; k++) { const bad = hash(k, Math.floor(t * 8)) > fid + 0.12; g.text(hash(k, Math.floor(t * 10 + k * 0.1)) < 0.5 ? '0' : '1', 140 + k * 4, 140, bad ? C.alarm : C.cyanD); }
+  if (s.stopped) g.text('SIGNAL LOST', 4, 140, s.blink ? C.alarm : C.redD);
+  else g.text('FIDELITY ' + String(Math.round(s.fid * 100)).padStart(3, ' ') + '%', 4, 140, s.col);
+  if (s.label) g.text(s.label, 4, 4, C.fog);
+  if (s.fromCache) g.text('LOADING V-417 FROM CACHE', 140, 140, C.amber);
+  else if (s.bits && s.stopped) g.text('NOTHING RECEIVED', 140, 140, C.redD);
+  else if (s.bits) {                                        // the stream itself, with the flipped bits showing
+    for (let k = 0; k < 44; k++) { const bad = hash(k, Math.floor(t * 8)) > s.fid + 0.12; g.text(hash(k, Math.floor(t * 10 + k * 0.1)) < 0.5 ? '0' : '1', 140 + k * 4, 140, bad ? C.alarm : C.cyanD); }
   }
-  g.scanlines(0.18);
 }
