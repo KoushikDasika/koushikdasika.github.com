@@ -6,9 +6,15 @@
   "description": "Add a silent 960x540 render of the film (no song) at public/assets/videos/ and show it on the film page under the live player. Carry the film repo's two fixes to the player copy: the body is rebuilt from the head down, and the family is at the door for the whole closing scene.",
   "id": "site-02r",
   "labels": [],
+  "comments": [
+    {
+      "text": "Committed as 43f0170f on site-02r/awakened-video; PR open.",
+      "timestamp": "2026-12-27T14:49:49Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Animations: a silent video of Awakened in darkness, and two fixes to its player",
   "type": "task",
-  "updated_at": "2026-12-27T14:48:36Z"
+  "updated_at": "2026-12-27T14:49:49Z"
 }
