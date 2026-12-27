@@ -3,9 +3,11 @@
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_games
-- Source commit: `04466415` (hooray_games branch `hh/hooray-r-zbo.28`, PR #163): the finished steps 1 to 28 of a 44-step build, with realistic flight, the reverse thrusters, the touch stick fix, the HUD flicker fix (PR #159) and saved flights. It contains everything on `main` at `6b1c8603`.
-- What works in this build: the sortie loop (the carrier's hangar and its menu, the launch, docking, repairs and refills, banking salvage or pressing on at 1.5 times, the sortie summary), a save in the browser (banked salvage, ship, paint, records and flight options, in `localStorage` with a copy in IndexedDB), the flight in progress saved as well and resumed from the title or the hangar, the contract board with Intercept, Courier and Salvage, campaign and free flight, the hangar's shop (the Bulwark and Shade, the beam lance, mass driver, swarm rockets and torpedo, three tiers of each weapon, four upgrades in three levels for each ship) and a loadout for each ship, the Shakedown with its fly home and 100 salvage (10 on a repeat), free roam, the Crossing (675 km) and the Atlas, flight in two modes (Assisted, and Realistic with momentum, reverse thrusters and a stop), turbo and its refill by skimming rocks, nonstop turbo, shields and hull, three guns with their heat, targeting, locks, seeker missiles, swarm rockets and torpedoes with their trails, enemy drones and raiders, which take turns with their missiles, the gunboat (Divide) and the gun platforms (Kesh and the Inner Ring), the lock and missile warnings with their beep, breaking rock and ice, pickups, the four ships with their paint, the on-screen list of keys, and the touch stick. The HUD's arrows, brackets and captions hold their place and fade.
-- What does not exist yet: the ace (its model is in the pack but nothing uses it), the Smelter, contracts other than the first three, wrecks in the Salvage contract's wreck field, lighting relay stations (only the carrier's dock is lit), sound beyond the warning beep, a settings screen, and the scenery of the Graveyard, Kesh Trench, the Forge and the Storm Deck.
+- Source commit: `a78bd51e` (hooray_games branch `hh/hooray-r-zbo.29-fixes`): the finished steps 1 to 28 of a 44-step build, and step 29 with the faults found by flying it fixed. Its game code contains everything on `main` at `252317c4`.
+- What works in this build: everything in the step 28 build (the sortie loop with launching, docking, banking and pressing on; the save, with the flight in progress resumed from the title or the hangar; the shop, upgrades and loadouts; the Shakedown, free roam, the Crossing (675 km) and the Atlas; Assisted and Realistic flight; the guns, missiles, enemies, lock warnings and touch controls), and new in step 29: the eight-contract campaign with its briefings (contracts 1 to 7 can be flown; the eighth, the Blockade, cannot be taken yet), Strike and Bounty contracts, the named aces, relay stations that light when a campaign contract is docked and are start points and docks from then on, larger patrols farther out, and wreckage in the Salvage contract's wreck field.
+- Fixed in this build: resuming a flight inside a ring (or launching from a relay there) drew no rock for over a second while every rock was solid. The step 28 build had this fault.
+- Known fault: in a computer window narrower than about 1,160 px, the one-line key list that shows 20 seconds into a flight covers the speed readout. H opens the full list, which does not.
+- What does not exist yet: the Smelter and the Blockade, sound beyond the warning beep, a settings screen, and the scenery of the Graveyard, Kesh Trench, the Forge and the Storm Deck.
 - Project: `games/ringfall/game`.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the project's `Web` preset, as a release export, on the Compatibility renderer.
@@ -30,8 +32,8 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 
 ## Artifact
 
-- Pack: `index.pck`, **5,474,388 bytes**.
-- SHA-256: `d3e16790c0841b92c200fadecdb9406bba8d27c67a2dc1f76bb601b71b4dbdd4`.
+- Pack: `index.pck`, **5,505,696 bytes**.
+- SHA-256: `d026a1b7d5794e2c41aac3f52ebb276c66094d0945e5d1200a9a1d08dbe20fad`.
 - Engine executable URL: `/play/engine/godot`.
 - Main pack: `index.pck`, relative to `/play/ringfall/`.
 - The catalogue cover, `/assets/images/games/ringfall.jpg`, is a crop of a screenshot of the first early build (`0308656`) in the Outer Ring.
@@ -39,10 +41,10 @@ The staging script rewrites only the engine and pack URLs and their byte sizes i
 ## Verification and scope
 
 - **Game browser tests:** the game's own Playwright suite passed against this exact pack, 3 of 3 journeys.
-- **Game unit and integration tests:** 768 of 768 passed on this game code.
-- **The shop:** in this game code at 1280x720 in Chromium on a desktop GPU (NVIDIA GB10), starting with 5,000 salvage: bought the Bulwark, two weapons and four upgrades, fitted one, flew, reloaded the page mid-flight and resumed with the same upgraded hull and shield. The hangar's four tabs were also opened by touch at 440x956, 956x440 and 375x667. No errors.
-- **The new weapons:** the beam lance, mass driver, swarm rockets and torpedo were each fitted and fired in the Shakedown.
-- **Older saves:** a Bulwark picked on the build that was live before this one is kept, and a flight left open in the Shade on the step 27 build resumes in this exact pack.
+- **Game unit and integration tests:** 829 of 829 passed on this game code.
+- **Strike and Bounty:** the campaign's Strike at Kesh and Bounty in the Inner Ring were flown in Chromium on a desktop GPU (NVIDIA GB10), the Strike from 4 km out on its covered side, the Bounty with a page reload and RESUME FLIGHT halfway. No errors. The game's own tests win the Strike in a Halberd and the Bounty in a Shade in at least 6 of 10 seeds, and fly contracts 1 to 7 back to back on one save.
+- **Menus:** the contract board and the briefings were looked at in 1280x720, 956x440, 440x956 and 375x667, at four points of the campaign. Nothing is cut off.
+- **Older saves:** a save from the step 28 build with bought ships, weapons and upgrades, and a Salvage contract left half done, loads and resumes in this exact pack.
 - **Staged copy:** opened from the site's own files at 1280x860, 440x956 and 956x440, with no errors.
 - **Website:** see the pull request for `npm test` and `npm run build`.
 - **Not verified:** frame rate, thumb comfort and feel on a physical phone.
