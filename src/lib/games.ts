@@ -226,7 +226,7 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build: you can fight drones and raiders with lasers and missiles, or turn the enemies off and just fly. The final boss, the contracts and most of the sound are still to come.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build: you can fight drones, raiders, a gunboat and gun platforms, or turn the enemies off and just fly. The final boss, the contracts and most of the sound are still to come.',
     goal: 'Pick a ship, then dodge the rocks. Skim close to one at speed to refill your turbo.',
     touch: [
       'Tap SHAKEDOWN for three gates and three drones to shoot, THE CROSSING for the whole map, or ATLAS to look around all 11 regions',
