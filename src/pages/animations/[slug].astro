@@ -64,9 +64,32 @@ const sound = animation.watch.kind === 'player' ? animation.watch.sound : '';
   <Footer />
 </BaseLayout>
 
+<script>
+  // Where the browser cannot give the player true full screen (an iPhone cannot), the player
+  // asks for the whole window instead: `html.filling` lays its frame over this page.
+  const frame = document.querySelector<HTMLIFrameElement>('iframe.player-frame');
+  window.addEventListener('message', (event) => {
+    if (event.origin !== location.origin || event.source !== frame?.contentWindow) return;
+    if (event.data?.type !== 'player-fill') return;
+    document.documentElement.classList.toggle('filling', Boolean(event.data.on));
+  });
+</script>
+
 <style>
   /* The frame fills the window under the 4rem header. */
   .player-frame {
     height: calc(100dvh - 4rem);
+  }
+
+  /* Filling: the frame has the whole window, over the header, and the page does not scroll. */
+  :global(html.filling),
+  :global(html.filling body) {
+    overflow: hidden;
+  }
+  :global(html.filling) .player-frame {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    height: 100dvh;
   }
 </style>
