@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-27T07:53:25Z",
   "created": "2026-12-27T03:32:21Z",
   "description": "The player's Full screen button calls requestFullscreen on the stage. iPhone Safari has no full screen for a page element, so the call throws and nothing happens. Fix: the player falls back to covering its page, and asks a page that frames it for the whole window; /animations/\u003cslug\u003e answers by laying the frame over the page.",
   "id": "site-cuv",
@@ -13,8 +14,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Animations: the Awakened in darkness full screen button does nothing on an iPhone",
   "type": "bug",
-  "updated_at": "2026-12-27T03:34:13Z"
+  "updated_at": "2026-12-27T07:53:25Z"
 }
