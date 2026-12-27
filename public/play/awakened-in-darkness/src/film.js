@@ -226,8 +226,10 @@ const SHOTS = [
 
   // ---- 2:00 "signal transmission": the reds find the relay chain ----
   [T.signal, (g, lt, t) => { battle(g, lt, t, { die: 0.9, kind: 'shot', mast: 226, scroll0: 3300, upTime: 1.2, wear: 0.15, walk: 0.3 + lt * 0.03, mastHit: 4.4 }); log(g, lt, [[1.1, 'VESSEL 0414 EXPIRED', C.alarm], [4.9, 'RELAY 3 LOST', C.alarm]]); }],
-  [T.signal + 6.6, (g, lt, t) => netmap(g, lt, { go: smooth(lt, 0, 5.4) * 0.62, fid: keys(lt, [[0, 0.95], [2, 0.8], [5.6, 0.66]]), dead: lt > 0.5 ? [3] : [], front: 60 + lt * 5, label: 'CEREBRAL TRANSFER   REROUTING', bits: true })],
-  [T.lost, (g, lt, t) => netmap(g, lt, { go: 0.62 + smooth(lt, 0, 6) * 0.3, fid: keys(lt, [[0, 0.66], [3, 0.45], [6, 0.31]]), dead: lt > 2.4 ? [3, 5] : [3], front: 88 + lt * 9, label: 'CEREBRAL TRANSFER   PACKET LOSS', bits: true })],
+  // Relay 3 is gone, so the signal gets as far as the break and stops there: it never reaches the center.
+  [T.signal + 6.6, (g, lt, t) => netmap(g, lt, { go: smooth(lt, 0, 3.8) * 0.5, fid: keys(lt, [[0, 0.95], [2, 0.8], [3.6, 0.66]]), dead: lt > 0.5 ? [3] : [], front: 60 + lt * 5, label: lt < 3.5 ? 'CEREBRAL TRANSFER   REROUTING' : 'CEREBRAL TRANSFER   NO ROUTE PAST R3', bits: true })],
+  // With nothing arriving, the center starts reading him out of its memory cache instead.
+  [T.lost, (g, lt, t) => netmap(g, lt, { go: 0.5, fid: 0.66, dead: lt > 2.4 ? [3, 5] : [3], front: 88 + lt * 9, cache: lt > 0.9 ? ramp(lt, 0.9, 6) * 0.74 : undefined, label: lt > 0.9 ? 'CEREBRAL TRANSFER   FAILED. SOURCE: CACHE' : 'CEREBRAL TRANSFER   NO ROUTE PAST R3', bits: true })],
 
   // ---- 2:19 "plummeting down": the bomb ----
   [T.plummet, (g, lt, t) => {
