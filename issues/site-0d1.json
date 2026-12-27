@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-27T08:25:49Z",
   "created": "2026-12-27T07:53:25Z",
   "description": "Carry the film repo's relay map change to the site's copy of the player: the signal stops at the first lost relay and the center is shown loading him from its cache. Three files under public/play/awakened-in-darkness/.",
   "id": "site-0d1",
@@ -13,8 +14,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Animations: Awakened in darkness, the signal stops at a lost relay",
   "type": "task",
-  "updated_at": "2026-12-27T07:54:31Z"
+  "updated_at": "2026-12-27T08:25:49Z"
 }
