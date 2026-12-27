@@ -430,7 +430,8 @@ const SHOTS = [
 
   // ---- 6:48 "sounds and sights I know": the memory builds a world around him ----
   [T.sights, (g, lt, t) => {
-    memHome(g, lt + 20, { wait: ramp(lt, 30, 33) });
+    // The three are at the door for the whole scene; his wife starts to wave as he walks up.
+    memHome(g, lt + 20, { wait: lerp(0.5, 1, ramp(lt, 30, 33)) });
     const img = g.grab(), r = keys(lt, [[0, 0], [1, 0.04], [19, 0.36], [27, 1.15]]);
     const fx = keys(lt, [[0, 160], [4, 160], [19, 150], [27, 150], [39.5, 180]]);
     const hillY = (x) => 132 - Math.sin(clamp((x - 60) / 300) * Math.PI) * 26 + 4;

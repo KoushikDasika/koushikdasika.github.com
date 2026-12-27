@@ -68,7 +68,7 @@ function person(g, x, y, h, body, legs, t, o = {}) {
 /**
  * Home, the one memory that survives whole enough to build on: the house on the hill at sunset,
  * the tree with the swing, and his wife and two children at the door. Full frame.
- *   wait 0..1  the three come out and stand waiting     wind  time for the grass
+ *   wait 0..1  0 hides the three; above 0 they stand at the door; above 0.6 his wife waves
  */
 export function memHome(g, t, o = {}) {
   g.vgrad(0, 0, W, 70, 0x3a2a6a, 0xf08a50); g.vgrad(0, 70, W, 50, 0xf08a50, 0xffd27a);

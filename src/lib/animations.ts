@@ -13,7 +13,9 @@ export interface Animation {
   /** Where the film is watched. A film drawn live in the browser has a player
    * page under /play, which this site frames at /animations/<slug>. A rendered
    * film is a video in its blog post. */
-  watch: { kind: 'player'; sound: string } | { kind: 'post'; href: string };
+  watch:
+    | { kind: 'player'; sound: string; video?: { src: string; width: number; height: number; note: string } }
+    | { kind: 'post'; href: string };
 }
 
 export const animations: Animation[] = [
@@ -33,6 +35,13 @@ export const animations: Animation[] = [
       kind: 'player',
       sound:
         'The page does not carry the song. Choose your own copy under Sound and the film follows it; without one it plays silent.',
+      // The same film as a file, for a browser that would rather play a video than draw it.
+      video: {
+        src: '/assets/videos/awakened-in-darkness-540p.mp4',
+        width: 960,
+        height: 540,
+        note: 'The same film as a video file. It has no sound: the song is not included.',
+      },
     },
   },
   {
