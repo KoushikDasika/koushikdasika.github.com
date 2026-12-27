@@ -226,12 +226,12 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build. Launch from the carrier, fight drones, raiders, a gunboat and gun platforms, and get your salvage home. Or fly with no enemies at all. The final boss, the contracts and most of the sound are still to come.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build. Launch from the carrier, take a contract, fight drones, raiders, a gunboat and gun platforms, and get your salvage home. Or fly with no enemies at all. The final boss, the shop and most of the sound are still to come.',
     goal: 'Launch, dodge the rocks, and dock with the carrier to bank your salvage. Skim close to a rock at speed to refill your turbo.',
     touch: [
       'Tap CAMPAIGN to fly with enemies, FREE FLIGHT to fly without them, or ATLAS to look around all 11 regions',
       'In the hangar, tap SHIP to change your ship, its paint or its FLIGHT mode: Assisted (goes where the nose points) or Realistic (keeps sliding)',
-      'Tap SORTIE to pick the Shakedown (three gates, then three drones to shoot), free roam or the Crossing (the whole map), then tap LAUNCH',
+      'Tap CONTRACTS to pick one of three jobs, or SORTIE for the Shakedown (three gates, then three drones to shoot), free roam or the Crossing (the whole map), then tap LAUNCH',
       'Steer with your left thumb: drag the stick, or press a side of its ring; the ship rolls into turns by itself',
       'Hold FIRE, TURBO or BRAKE with your right thumb; Realistic flight adds THRUST, and BRAKE becomes STOP',
       'To dock, get within 400 m of the hangar, face it, slow to under 150 m/s and hold DOCK for 1 second',
@@ -246,7 +246,7 @@ export const games: Game[] = [
     keyboard: [
       'Enter starts the highlighted choice; arrow keys move between choices and ships',
       'CAMPAIGN has enemies; FREE FLIGHT has none',
-      'In the hangar, SORTIE picks the Shakedown, free roam or the Crossing; SHIP changes your ship; LAUNCH starts the flight',
+      'In the hangar, CONTRACTS picks one of three jobs, and SORTIE the Shakedown, free roam or the Crossing; SHIP changes your ship; LAUNCH starts the flight',
       'P changes the paint on the ship select screen',
       'Steer with the mouse or the arrow keys; click to capture the mouse, Escape to let it go',
       'Hold F or the mouse button to fire',
