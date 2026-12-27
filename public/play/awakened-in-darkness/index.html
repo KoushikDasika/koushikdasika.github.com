@@ -31,6 +31,18 @@
   canvas { width: 100%; height: auto; aspect-ratio: 16 / 9; image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
   .stage:fullscreen { outline: 0; display: grid; place-items: center; }
   .stage:fullscreen canvas { width: min(100vw, 177.78vh); }
+  /* Fill: full screen where the browser has none to give (an iPhone, or a frame that is refused it).
+     The stage covers the page instead. */
+  html.fill, html.fill body { overflow: hidden; }
+  html.fill .stage { position: fixed; inset: 0; z-index: 10; outline: 0; display: grid; place-items: center; }
+  html.fill canvas { width: min(100vw, 177.78dvh); }
+  #exitfill { display: none; position: absolute; top: 10px; right: 10px; line-height: 1.2; background: rgba(5, 7, 13, 0.72); }
+  html.fill #exitfill { display: block; }
+  /* A phone held upright: the film lies on its side, so it fills the screen when the phone is turned. */
+  @media (orientation: portrait) and (pointer: coarse) {
+    html.fill .stage { inset: auto; top: 50%; left: 50%; width: 100dvh; height: 100vw; transform: translate(-50%, -50%) rotate(90deg); }
+    html.fill canvas { width: min(100dvh, 177.78vw); }
+  }
   #bigplay { position: absolute; inset: 0; margin: auto; width: 132px; height: 52px; font: 700 18px var(--display); color: var(--ink); background: var(--amber); border: 0; cursor: pointer; }
   #bigplay[hidden] { display: none; }
   .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; background: var(--panel); border: 1px solid var(--line); padding: 8px 10px; }
@@ -69,6 +81,7 @@
   <div class="stage" id="stage">
     <canvas id="screen" width="320" height="180" aria-label="The film"></canvas>
     <button id="bigplay" type="button">Play</button>
+    <button id="exitfill" type="button">Exit full screen</button>
   </div>
 
   <div class="bar">
@@ -166,8 +179,25 @@ $('play').addEventListener('click', () => (playing ? pause() : play()));
 $('bigplay').addEventListener('click', play);
 cv.addEventListener('click', () => (playing ? pause() : play()));
 $('seek').addEventListener('input', (e) => seek(Number(e.target.value)));
-$('full').addEventListener('click', () => { const s = $('stage'); (document.fullscreenElement ? document.exitFullscreen() : s.requestFullscreen()).catch(() => {}); });
+
+// Full screen. An iPhone has no full screen for a page element, and a frame can be refused it, so
+// the fallback is "fill": the stage covers this page, and a page that frames this one is asked to
+// give the frame its whole window.
+const root = document.documentElement;
+const filling = () => root.classList.contains('fill');
+function setFill(on) {
+  root.classList.toggle('fill', on);
+  if (parent !== window) parent.postMessage({ type: 'player-fill', on }, '*');
+}
+async function toggleFull() {
+  if (filling()) return setFill(false);
+  if (document.fullscreenElement) return document.exitFullscreen();
+  try { await $('stage').requestFullscreen(); } catch { setFill(true); }
+}
+$('full').addEventListener('click', toggleFull);
+$('exitfill').addEventListener('click', () => setFill(false));
 addEventListener('keydown', (e) => {
+  if (e.code === 'Escape' && filling()) return setFill(false);
   if (e.target.matches('input, button, a')) return;
   if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); }
   if (e.code === 'ArrowRight') seek(now() + 5);
