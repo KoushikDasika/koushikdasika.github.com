@@ -226,12 +226,13 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build: you can fly, shoot and fire missiles, but the enemies and most of the sound are still to come.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to cross it on nonstop turbo. This is an early build: you can fight drones and raiders with lasers and missiles, or turn the enemies off and just fly. The final boss, the contracts and most of the sound are still to come.',
     goal: 'Pick a ship, then dodge the rocks. Skim close to one at speed to refill your turbo.',
     touch: [
-      'Tap SHAKEDOWN for three gates and three buoys to shoot, THE CROSSING for the whole map, or ATLAS to look around all 11 regions',
+      'Tap SHAKEDOWN for three gates and three drones to shoot, THE CROSSING for the whole map, or ATLAS to look around all 11 regions',
+      'Tap ENEMIES to turn them on or off',
       'Tap a ship and a paint color; tap FLIGHT to pick Assisted (goes where the nose points) or Realistic (keeps sliding); then tap FLY',
-      'Steer with the stick under your left thumb; the ship rolls into turns by itself',
+      'Steer with your left thumb: drag the stick, or press a side of its ring; the ship rolls into turns by itself',
       'Hold FIRE, TURBO or BRAKE with your right thumb; Realistic flight adds THRUST, and BRAKE becomes STOP',
       'Fly within 15 m of a rock at speed to refill the turbo tank',
       'For nonstop turbo, add ?nonstop=1 to the full-screen address, then tap TURBO',
@@ -242,6 +243,7 @@ export const games: Game[] = [
     ],
     keyboard: [
       'Enter starts the highlighted choice; arrow keys move between choices and ships',
+      'The ENEMIES button on the title screen turns enemies on or off',
       'P changes the paint on the ship select screen',
       'Steer with the mouse or the arrow keys; click to capture the mouse, Escape to let it go',
       'Hold F or the mouse button to fire',
