@@ -20,10 +20,9 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 The build has 42 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
 things shoot back. The final boss is in, so the campaign has an ending, and the game has
-sound. New in this build: the Storm Deck, the last place that was missing from the map.
-The guns are quieter too. In the build before this one they were loud enough to distort.
-The game also draws less in its busiest places, to go easier on phones. Nobody has
-measured that on a real phone yet.
+sound. Every place on the map is in. New in this build: the turbo never runs out on the
+Crossing, the flight across the whole map, and that flight takes about six minutes
+instead of fifteen.
 
 What works:
 
@@ -41,8 +40,8 @@ What works:
   campaign the way down stays shut until you've destroyed the Smelter. In free flight and
   the Crossing it's open from the start.
 - **Lighter on phones.** Every place on the map has a budget for how much the game may
-  draw there. The game's tests fly the eight busiest places. Before this build, four of
-  them were over budget on the setting phones use. Now all eight are under. Far-off
+  draw there. The game's tests fly the eight busiest places. Four of them used to be
+  over budget on the setting phones use. Now all eight are under. Far-off
   enemies and wrecks are drawn as simpler shapes. The big places, like the Forge and the
   Smelter, load in the background once you're within 30 km. If a phone still falls behind,
   the game draws fewer distant rocks until it catches up. A new option in SETTINGS, on the
@@ -179,7 +178,9 @@ What works:
   They make its shield, and nothing else on it takes damage until all three are gone.
 - **No enemies, if you'd rather.** Pick FREE FLIGHT on the title screen instead of CAMPAIGN,
   and there are none anywhere. There's no campaign either: the contract board has Courier,
-  Salvage and the Shakedown, and every relay is already lit.
+  Salvage and the Shakedown, and every relay is already lit. That makes it the quick way
+  to see the rest of the map. On the carrier screen, press FROM until it names the place
+  you want, then press LAUNCH.
 - **A lock warning.** Between the first two gates of the Shakedown, a training buoy locks on
   to you. A red banner fills up, and the edge of the screen glows on the side the lock is
   coming from. Then the buoy fires a dummy missile. It does no damage, so you can practice
@@ -193,17 +194,20 @@ What works:
   flight), then home to the carrier. It pays 100 salvage the first time and 10 after that.
 - **Free roam.** Launch and go wherever you like, except inside the moon. In an earlier
   build I backed into it and the whole thing disappeared. It's solid now.
-- **The Crossing.** The whole map, 675 km, end to end. Your top speed here is held to 750
-  meters a second, so it takes fifteen minutes on nonstop turbo, or about eighteen in the
-  Bulwark.
+- **The Crossing.** The whole map, 675 km, end to end. The turbo never runs out here. Tap
+  it once and it stays on. The ship builds to 2,000 meters a second, the same top speed as
+  everywhere else, so the trip takes about six minutes. Fly it about a kilometer above
+  the rings. Down in the rocks at that speed, an automated pilot in the game's tests
+  crashed on four flights out of five, and it knows where every rock is. A kilometer up,
+  it finished all five.
 - **The Atlas.** A look around all 11 regions, and inside the Trench, without flying
   there.
 - **Sound.** Guns, missiles, explosions and an engine that climbs in pitch as you speed
   up. There are three pieces of music: one for quiet flying, one for the far rings and one
   for a fight. A program builds all 45 sounds. Nothing was recorded or downloaded. Your
   browser keeps the game silent until your first key press, click or tap. Press V to turn
-  the sound off or back on, and the game remembers which you picked. This build turns
-  everything down. With the trigger held, the guns used to peak at more than twice what a
+  the sound off or back on, and the game remembers which you picked. Everything has been
+  turned down. With the trigger held, the guns used to peak at more than twice what a
   browser can play. Now they measure at under half. Nobody has listened to it yet.
 - **Settings.** Press SETTINGS on the title screen, the carrier screen or the pause menu.
   It has six tabs. You can change any key or gamepad button, switch the touch controls
@@ -274,6 +278,16 @@ red bracket, off my left wing. I missed.
 
 What doesn't:
 
+- **The Crossing is one six-minute flight.** No mission should have more than three
+  minutes of flying between two points. The Crossing is twice that with no stop. It will
+  be cut into eleven legs.
+- **The radar doesn't show height.** An enemy above you and one at your own height look
+  the same on it. Marks for above and below are being built.
+- **The menus don't say what anything is.** Nothing on the title screen tells you that
+  CAMPAIGN is eight contracts flown in order, or that FREE FLIGHT lets you start anywhere.
+  The carrier screen offers the Shakedown first every time. FROM, the button that picks
+  where you start, is small, and it doesn't look like a list of places. New menus are
+  being built.
 - **The Storm Deck is closer to its concept art, but not all the way.** The concept art,
   under "675 kilometers of trouble", has a few huge storm towers, each wider than it is
   tall, over rolling cloud. The towers were rebuilt. There are a few of them now, as in
@@ -301,7 +315,7 @@ What doesn't:
 On a computer, the controls are listed on the screen, and H shows or hides the list. Steer
 with the mouse. Click to fire, or hold F. Press Q for your next gun, E or right-click for a
 missile, and Tab for the next target. Hold Shift for turbo. For nonstop turbo, press N, then
-tap Shift. V turns the sound off and on. If you don't like a key, change it in SETTINGS.
+tap Shift. On the Crossing it's nonstop already. V turns the sound off and on. If you don't like a key, change it in SETTINGS.
 
 ![A screenshot of the settings screen: six tabs named Flight, Controls, Display, Sound, Accessibility and Data, with Sound open. Master volume is at 100%, Music at 70%, Effects at 100% and Warnings at 100%, each with a minus and a plus button, and Mute is off](/assets/images/blog/ringfall/settings.jpg)
 
@@ -546,14 +560,46 @@ So there's a switch for that. No tank, no limit, flat out until you hit somethin
 in the early build. On a computer, press N and tap Shift. On a phone, turn it on in
 SETTINGS, on the FLIGHT tab, and tap TURBO.
 
-Then I played it. Fifteen minutes is fine for a crossing. It's a long commute.
+Then I played it. Fifteen minutes was fine for a crossing. It was a long commute.
 
 > Increase max speed cap to 2k m/s
 
 > 15 min crossing but all the major things should be reachable in 5 minutes
 
-So the Crossing still takes fifteen minutes. The Smelter, the last fight of the campaign,
-takes about five.
+So the top speed went up to 2,000 meters a second everywhere but the Crossing. The
+Crossing stayed at 750 and kept its fifteen minutes. The Smelter, the last fight of the
+campaign, came down to about five.
+
+Then I flew the Crossing on my phone with the nonstop switch off. I had 0.6 seconds of
+turbo left, I was doing 250 meters a second, and there were 662.8 km to go. I typed this:
+
+> This is not fun. We'd have to fly for a long time across the map and it's not infinite turbo
+
+So the Crossing stopped using the tank. Tap TURBO once and it stays on to the far
+end.
+
+It was still one fifteen-minute flight, though. Then I typed this:
+
+> The crossing shouldnt require flying across the map in the first mission. Missions should require at most 3 minutes flying point to point. We can have a total flying duration of 10 minutes but they need to be broken up.
+
+That's planned now. The Crossing will be eleven legs, relay to relay, and you'll be able
+to dock at any relay and pick it up from there later. It isn't in this build.
+
+Then I went back to the top speed:
+
+> We had a 2kms/s max. Make that uniform throughout
+
+> No need to expand distances to compensate
+
+So the Crossing builds to 2,000 meters a second now, like every other flight. The map is
+the same 675 km, which makes it about six minutes end to end. That one is in this build.
+
+I also typed this:
+
+> Additionally, while the tracking of the drones are much improved. If the drones are on a different plan above or below, it's hard to spot them. Perhaps either the map is 3D or we have better indicators of a drone/enemy on the map when they're within 2k
+
+The radar is flat. A drone above or below you gets the same dot as one at your own height.
+That's being fixed too. Each enemy on the radar will get a mark for above or below.
 
 Here's the early build on a phone-sized screen, with no pirates in sight.
 
@@ -583,4 +629,6 @@ it, tests it and reviews it before it moves on. Every place on the map is in the
 The plan has two steps left. The first, a sharper picture for a version you can
 download, is under way. Then comes a last round of balancing. A second lane of work runs
 alongside. It built the sound and the settings screen, turned the guns down, reworked
-how the Trench looks and rebuilt the storm towers. Now it's working on them again.
+how the Trench looks and rebuilt the storm towers. Now it's working on them again. A third
+lane is rebuilding the menus, and a fourth is putting height on the radar. Shorter
+missions come after the menus.
