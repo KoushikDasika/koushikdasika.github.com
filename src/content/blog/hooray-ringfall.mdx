@@ -18,13 +18,23 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 ## Fly the early build
 
-The build has 38 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
+The build has 40 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
 things shoot back. The final boss is in, so the campaign has an ending, and the game has
-sound. New in this build: the Forge, a moonlet with a chasm you can fly down. The carrier
-now docks you by itself, and there's a settings screen.
+sound. New in this build: Kesh Trench, a canyon 40 km long on the gas giant's moon. You
+can fly down all of it.
 
 What works:
 
+- **Kesh Trench.** Kesh is the gas giant's moon. It's 40 km across. Fly out from the
+  carrier for about 170 km and it's 32 km off to your left. A canyon runs 40 km over the
+  top of it, 700 meters wide at the rim and 500 meters deep. A strip of glowing pale blue
+  marks shows the way in. It's near the top of the moon, on the side facing the carrier,
+  so you have to climb to reach it. Inside, you're between walls of layered rock, with
+  bridges overhead and mining lifts bolted to the walls. Fly close to a wall or a bridge
+  and your turbo refills, the same as flying close to a rock. In the campaign, four gun
+  platforms sit on the rim, each one a beam cannon. They can see a ship above the rim.
+  They can't see or hit one below it, so you fly the fourth contract, the Strike at Kesh,
+  inside the canyon. To leave, fly out the far end or climb 2 km above the rim.
 - **The carrier.** You launch from its hangar, and you dock there to finish a flight. Two
   rows of lights, a kilometer and a half long, lead to the hangar. Fly in between them and
   an autopilot takes over: it slows you down, lines you up and flies you in. You don't
@@ -162,7 +172,8 @@ What works:
 - **The Crossing.** The whole map, 675 km, end to end. Your top speed here is held to 750
   meters a second, so it takes fifteen minutes on nonstop turbo, or about eighteen in the
   Bulwark.
-- **The Atlas.** A look around all 11 regions without flying to them.
+- **The Atlas.** A look around all 11 regions, and inside the Trench, without flying
+  there.
 - **Sound.** Guns, missiles, explosions and an engine that climbs in pitch as you speed
   up. There are three pieces of music: one for quiet flying, one for the far rings and one
   for a fight. A program builds all 45 sounds. Nothing was recorded or downloaded. Your
@@ -240,9 +251,18 @@ What doesn't:
 - **The guns are too loud.** Hold the trigger and the sound peaks at more than twice what
   a browser can play, so it distorts. Turbo does the same, a little. A fix that turns the
   sound down is on the way. Until then, turn Effects down in SETTINGS, on the SOUND tab.
-- **The rest of the big scenery.** The planet, the moon, both rings, the carrier, the
-  Graveyard's wrecks and the Forge are there. The canyon on the moon is modeled but not in
-  the game yet. The storm towers are being modeled now.
+- **The Storm Deck.** It's the top of the gas giant's clouds, and it's the one place on
+  the map that isn't in the game yet. Its storm towers are modeled, and the step that puts
+  them in is running now.
+- **The Trench is plainer than its concept art.** The concept art, under "675 kilometers
+  of trouble", has stepped walls, yellow lifts and lit cabins. In the game the walls are
+  flatter, the lifts are dark and the cabins are hard to spot. A second round of work on
+  how it looks is planned.
+- **Nobody has flown the Trench by hand yet.** An automated pilot in the game's tests
+  flies all 40 km of it and wins the Kesh contract from below the rim. That isn't the same
+  as a person finding the way in.
+- **The game doesn't save inside the Trench.** Close the tab in there and you resume from
+  the last save, back out in the rings.
 
 ![A screenshot from the game: the navy and gold Halberd firing a thin white laser shot from its right gun into a block of ice that is breaking into chunks, with a moon and the ringed gas giant behind and a list of the keyboard controls in the corner](/assets/images/blog/ringfall/flight-ice-shatter.jpg)
 
@@ -312,6 +332,16 @@ is 150 meters wide. You can fly through it.
 
 This is the Forge, 482 km out. The glowing wound is the chasm you can fly down, and the
 stream on the left is the hot rock pouring out of it.
+
+![A screenshot of the Atlas view of Kesh: a gray cratered moon in front of the banded gas giant and its rings, with a thin dark line running over the top of the moon and a short strip of pale blue marks where the line begins](/assets/images/blog/ringfall/flight-kesh.jpg)
+
+This is Kesh. The thin dark line over the top is the Trench, and the pale blue strip is
+the way in.
+
+![A screenshot of the Atlas view inside Kesh Trench: a canyon between two walls of layered tan and gray rock, a string of amber lamps along each wall, rubble on a pale floor, a girder bridge crossing ahead, and the blue gas giant filling the sky above the rim](/assets/images/blog/ringfall/flight-trench.jpg)
+
+And this is the Trench from 60 meters above the floor. The bridge ahead crosses 250 meters
+above the floor.
 
 ![A screenshot from the game: the dark gray Shade flying past a rust and black beam cannon that stands on a big gray rock, with a red aiming line running from the cannon to the ship and a red banner at the top that reads Beam charging](/assets/images/blog/ringfall/platform-charging.jpg)
 
@@ -433,7 +463,7 @@ The Forge was one of the five that came back. Here are the other four.
 ![The Sliver flying down a deep layered canyon on a moon, toward a girder bridge strung with lights, with mining lifts and cabins on the walls and the ringed gas giant filling the sky ahead](/assets/images/blog/ringfall/trench.jpg)
 
 **Kesh Trench** is a canyon on a shepherd moon, 700 m wide, 500 m deep and lined with
-mining works. Mind the bridge.
+mining works. Mind the bridge. It's in the early build now, plainer than this.
 
 ![The Sliver flying into the gap between the two halves of a huge freighter that has been torn in two, with open decks, bent ribs, lit cabins, drifting cargo containers and rocks, a derelict station ring behind, and the pale gas giant filling the background](/assets/images/blog/ringfall/graveyard.jpg)
 
@@ -510,7 +540,8 @@ the [games page](/games/).
 
 [HoorayHarness](/blog/hooray-harness) is building this one, the same way it made my [other
 Godot games](/blog/hooray-harness-godot). It takes one step of the plan at a time, writes
-it, tests it and reviews it before it moves on. The canyon on the moon comes next: Kesh
-Trench, a run between rock walls with a bridge across it. A second lane of work runs
-alongside. It built the sound and the settings screen, and now it's modeling the storm
-towers for the far end of the map.
+it, tests it and reviews it before it moves on. The Storm Deck comes next: the top of the
+gas giant's clouds, with storm towers to fly between. After that the plan has three steps
+left: making it run faster on phones, a sharper picture for a version you can download,
+and a last round of balancing. A second lane of work runs alongside. It built the sound
+and the settings screen, and now it's making the guns quieter.
