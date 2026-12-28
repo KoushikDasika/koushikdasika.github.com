@@ -22,11 +22,15 @@
     {
       "text": "Update 4 pushed at 8:40 AM on 2026-12-28 (commit 6468cb11 on PR 141): the rebuilt storm towers (game ticket hooray-r-zbo.115, game PR 184). Game source 652b6713, pack dc5b32da (14,746,568 bytes). Checks on this pack: 1,173 game tests and 3 browser journeys; sound, an older save resuming, the three Atlas views; the staged site's touch flight, stick, page, icon and full-screen checks; npm test 13 of 13 and a 33-page build after the last edit. The post's Storm Deck picture is retaken and its limits say what is still off (flat disks under the towers, slab-on-post far towers, flat cloud). A writer reviewed the changed prose.",
       "timestamp": "2026-12-28T13:41:11Z"
+    },
+    {
+      "text": "PR 141 merged 2026-12-28 13:43Z (squash 15e21856) and deployed. Live check: pack dc5b32da (14,746,568 bytes) is served, the post shows the rebuilt-towers text, the game page launches at phone size in both orientations, the stick steers all four ways, 0 console errors. Next update starts a fresh branch from origin/master with a new PR.",
+      "timestamp": "2026-12-28T13:55:26Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-28T13:41:11Z"
+  "updated_at": "2026-12-28T13:55:26Z"
 }
