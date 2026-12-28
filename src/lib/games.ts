@@ -264,7 +264,7 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to fly all of it in the Crossing. The farthest fight is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. Kesh Trench, a canyon 40 kilometers long on a moon, is new in this build. One place on the map, the Storm Deck, is still to come.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to fly all of it in the Crossing. The final boss is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. The Storm Deck, the cloud tops of the gas giant, is new in this build. Every place on the map is in the game now.',
     goal: 'Launch, dodge the rocks, and dock with the carrier to bank your salvage. Skim close to a rock at speed to refill your turbo.',
     touch: [
       'Tap CAMPAIGN to fly with enemies, FREE FLIGHT to fly without them, or ATLAS to look around all 11 regions and inside Kesh Trench',
@@ -279,6 +279,7 @@ export const games: Game[] = [
       'Once docked, tap BANK AND STOP to keep your salvage, or PRESS ON to leave it at risk and earn 1.5 times as much on later pickups',
       'Fly within 15 m of a rock at speed to refill the turbo tank',
       'To fly Kesh Trench, head for the moon, about 170 km from the carrier and 32 km to the left; enter at the strip of glowing pale blue marks near its top, on the side facing the carrier; leave by the far end or by climbing 2 km above the rim',
+      'To reach the Storm Deck, fly 615 km out from the carrier and through the funnel of cyan beacons; in the campaign the beacons stay red, and the way stays shut, until the Smelter is destroyed',
       'For nonstop turbo, turn it on in SETTINGS under FLIGHT, then tap TURBO',
       'Tap GUN to switch to the next gun you own',
       'Tap AUTO to fire by itself when a target is in your sights; shots bend toward a target near the crosshair, and its cross turns red when one would',
@@ -307,6 +308,7 @@ export const games: Game[] = [
       'Hold Shift for turbo: it builds to 2,000 m/s, and the tank only drains when pirates are near; N turns nonstop turbo on or off, and then each tap of Shift starts or stops it',
       'Fly within 15 m of a rock at speed to refill the turbo tank',
       'To fly Kesh Trench, head for the moon, about 170 km from the carrier and 32 km to the left; enter at the strip of glowing pale blue marks near its top, on the side facing the carrier; leave by the far end or by climbing 2 km above the rim',
+      'To reach the Storm Deck, fly 615 km out from the carrier and through the funnel of cyan beacons; in the campaign the beacons stay red, and the way stays shut, until the Smelter is destroyed',
       'H shows or hides the list of keys on the screen',
       'V turns the sound off or back on, and nothing plays until your first key press or click',
       'The volumes for master, music, effects and warnings are in SETTINGS under SOUND',
