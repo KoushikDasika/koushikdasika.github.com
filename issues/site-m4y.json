@@ -10,11 +10,15 @@
     {
       "text": "Pull request 141 (branch site-m4y/ringfall-kesh-trench, commit b028f639): the early build moves to hooray_games d4423c04 (steps 1 to 38, 40, 41), pack a6a3e63f. Post, game page and receipt updated. Checks in the PR body. Waits for the owner's merge.",
       "timestamp": "2026-12-28T06:44:52Z"
+    },
+    {
+      "text": "4:23 AM 2026-12-28: second update pushed to PR 141's branch (commit b072d580): the Storm Deck (game step 39), the quieter mix (.105) and the Trench's second look pass (.114), from game source 8060baea (a local merge of game PRs 181, 180 and 182). Pack 34ded22a, 14,681,296 bytes. Checks: game tests 1,149 of 1,149 and 3 of 3 journeys; staged site touch flight, page stick, page, icon and full-screen checks; npm test 13 of 13; npm run build 33 pages; held gunfire measured at -7.3 dBFS (was +6.8). PR title is now 'Ringfall: Kesh Trench, the Storm Deck and quieter guns'.",
+      "timestamp": "2026-12-28T09:25:08Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-28T06:44:52Z"
+  "updated_at": "2026-12-28T09:25:08Z"
 }
