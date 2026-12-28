@@ -24,6 +24,44 @@ export interface Game {
   /** The post about this game; games without one link to the general
    * HoorayHarness article. */
   post?: { href: string; label: string };
+  /** Folder under public/ holding the game's own icon set: icon-512.png, icon-192.png,
+   * icon-maskable-512.png and apple-touch-icon.png. A game with one shows it beside its
+   * name, and a phone uses it once the game is added to the home screen. */
+  icon?: string;
+  iconAlt?: string;
+  /** True when the game itself keeps its controls clear of a phone's camera cutout and
+   * home bar. Its page may then draw it right to the edges of the screen. */
+  edgeToEdge?: boolean;
+}
+
+/** What a phone needs to install a game's page: its name, icons and how it opens.
+ * Only games with an icon set have one. */
+export function gameManifest(game: Game) {
+  const icon = (file: string, sizes: string, purpose: 'any' | 'maskable') => ({
+    src: `${game.icon}/${file}`,
+    sizes,
+    type: 'image/png',
+    purpose,
+  });
+  return {
+    id: `/games/${game.slug}/`,
+    name: game.name,
+    short_name: game.name.replace(/^Hooray /, ''),
+    description: game.tagline,
+    start_url: `/games/${game.slug}/`,
+    scope: '/',
+    // Android opens it with no bars at all; an iPhone has no such mode and opens it
+    // as a home screen app, which hides the browser's bars just the same.
+    display: 'fullscreen',
+    orientation: game.orientation,
+    background_color: game.background,
+    theme_color: game.background,
+    icons: [
+      icon('icon-192.png', '192x192', 'any'),
+      icon('icon-512.png', '512x512', 'any'),
+      icon('icon-maskable-512.png', '512x512', 'maskable'),
+    ],
+  };
 }
 
 export const games: Game[] = [
@@ -269,6 +307,9 @@ export const games: Game[] = [
     background: '#05070d',
     stack: ['Godot 4.7', 'Blender', 'GDScript', 'WebAssembly'],
     post: { href: '/blog/hooray-ringfall/', label: 'Read about Ringfall' },
+    icon: '/assets/images/games/icons/ringfall',
+    iconAlt: 'A white and orange fighter with a blue engine flame, flying over a cracked black moon that glows orange from inside',
+    edgeToEdge: true,
   },
 ];
 
