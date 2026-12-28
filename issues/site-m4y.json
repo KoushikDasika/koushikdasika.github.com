@@ -18,11 +18,15 @@
     {
       "text": "6:00 AM 2026-12-28: third update pushed to PR 141's branch (commit f0da2a16): game step 42 (the performance pass and phone tuning) joined to the Storm Deck build. Game source 1562384b (local merge of game PRs 183, 180 and 182; one conflict settled in export_presets.cfg). Pack 2bb4d766, 14,702,056 bytes. Checks: game tests 1,169 of 1,169 and 3 of 3 journeys; staged site touch flight, page stick, page, icon and full-screen checks; npm test 13 of 13; npm run build 33 pages; loudest measured moment -5.9 dBFS. PR title is now 'Ringfall: Kesh Trench, the Storm Deck, quieter guns and phone tuning'.",
       "timestamp": "2026-12-28T11:00:24Z"
+    },
+    {
+      "text": "Update 4 pushed at 8:40 AM on 2026-12-28 (commit 6468cb11 on PR 141): the rebuilt storm towers (game ticket hooray-r-zbo.115, game PR 184). Game source 652b6713, pack dc5b32da (14,746,568 bytes). Checks on this pack: 1,173 game tests and 3 browser journeys; sound, an older save resuming, the three Atlas views; the staged site's touch flight, stick, page, icon and full-screen checks; npm test 13 of 13 and a 33-page build after the last edit. The post's Storm Deck picture is retaken and its limits say what is still off (flat disks under the towers, slab-on-post far towers, flat cloud). A writer reviewed the changed prose.",
+      "timestamp": "2026-12-28T13:41:11Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-28T11:00:24Z"
+  "updated_at": "2026-12-28T13:41:11Z"
 }
