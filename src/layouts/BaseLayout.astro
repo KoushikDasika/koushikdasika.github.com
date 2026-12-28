@@ -78,6 +78,7 @@ const cardUrl = new URL(card, Astro.site).href;
         font-family: 'Inter', system-ui, sans-serif;
       }
     </style>
+    <slot name="head" />
   </head>
   <body class="min-h-screen bg-background text-foreground antialiased">
     <slot />
