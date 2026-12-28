@@ -12,6 +12,9 @@ interface Props {
   /** 'cover' lets the page draw under a phone's camera cutout and home bar. A page that
    * asks for it pads its own content with the safe-area insets. */
   viewportFit?: 'cover';
+  /** A folder under public/ holding favicon-32.png and icon-192.png: the page's own
+   * browser-tab icon, in place of the site's. */
+  tabIcon?: string;
 }
 
 const DEFAULT_IMAGE = '/assets/images/social/default.jpg';
@@ -23,6 +26,7 @@ const {
   imageAlt = 'Koushik Dasika: hacker, builder, engineering leader',
   type = 'website',
   viewportFit,
+  tabIcon,
 } = Astro.props;
 
 // Link previews do not draw SVG, so those pages get the default card.
@@ -46,7 +50,14 @@ const cardUrl = new URL(card, Astro.site).href;
       name="viewport"
       content={`width=device-width, initial-scale=1${viewportFit ? `, viewport-fit=${viewportFit}` : ''}`}
     />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {tabIcon ? (
+      <>
+        <link rel="icon" type="image/png" sizes="32x32" href={`${tabIcon}/favicon-32.png`} />
+        <link rel="icon" type="image/png" sizes="192x192" href={`${tabIcon}/icon-192.png`} />
+      </>
+    ) : (
+      <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    )}
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <meta name="description" content={description} />

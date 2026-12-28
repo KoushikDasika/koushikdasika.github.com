@@ -25,7 +25,7 @@ export interface Game {
    * HoorayHarness article. */
   post?: { href: string; label: string };
   /** Folder under public/ holding the game's own icon set: icon-512.png, icon-192.png,
-   * icon-maskable-512.png and apple-touch-icon.png. A game with one shows it beside its
+   * icon-maskable-512.png, apple-touch-icon.png and favicon-32.png (the browser tab). A game with one shows it beside its
    * name, and a phone uses it once the game is added to the home screen. */
   icon?: string;
   iconAlt?: string;
@@ -264,7 +264,7 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to fly all of it in the Crossing. The farthest fight is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. Most of the sound and some of the scenery are still to come.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and at least fifteen minutes to fly all of it in the Crossing. The farthest fight is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound now. Some of the scenery is still to come.',
     goal: 'Launch, dodge the rocks, and dock with the carrier to bank your salvage. Skim close to a rock at speed to refill your turbo.',
     touch: [
       'Tap CAMPAIGN to fly with enemies, FREE FLIGHT to fly without them, or ATLAS to look around all 11 regions',
@@ -278,7 +278,7 @@ export const games: Game[] = [
       'For nonstop turbo, add ?nonstop=1 to the full-screen address, then tap TURBO',
       'Tap AUTO to fire by itself when a target is in your sights; shots bend toward a target near the crosshair, and its cross turns red when one would',
       'Keep a target near your nose until the lock reaches 100%, then tap SEEKER to fire a missile (with swarm rockets or torpedoes the button says SWARM or TORPEDO, and you don\'t need a lock); NEXT TARGET picks another target',
-      'Tap the pause button at the top right to stop',
+      'Tap the pause button at the top right to stop; MUTE on the pause screen turns the sound off, and nothing plays until your first tap',
       'Not tested on a real phone yet, so expect rough edges',
     ],
     keyboard: [
@@ -298,6 +298,7 @@ export const games: Game[] = [
       'Hold Shift for turbo: it builds to 2,000 m/s, and the tank only drains when pirates are near; N turns nonstop turbo on or off, and then each tap of Shift starts or stops it',
       'Fly within 15 m of a rock at speed to refill the turbo tank',
       'H shows or hides the list of keys on the screen',
+      'V turns the sound off or back on; nothing plays until your first key press or click',
       'Escape to pause; R or Enter to go back to the hangar after a crash or a finish',
       'A gamepad works too',
     ],
