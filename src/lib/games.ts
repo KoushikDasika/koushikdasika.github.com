@@ -249,6 +249,7 @@ export const games: Game[] = [
       'On the carrier screen, CONTRACTS has the next campaign contract and two side jobs, and SORTIE has the Shakedown, free roam or the Crossing; FROM picks where you launch from: the carrier, or a relay you lit by finishing a campaign contract and docking; HANGAR is where you change ships, spend salvage and fit weapons; LAUNCH starts the flight',
       'P changes the paint in the hangar\'s SHIPS tab',
       'Steer with the mouse or the arrow keys; click to capture the mouse, Escape to let it go',
+      'A nudge of the mouse turns the ship, and when your hand stops it flies straight again; C makes the ship keep turning until you move the mouse back; [ and ] make the mouse less or more sensitive',
       'Hold F or the mouse button to fire; shots bend toward a target near the crosshair, and its cross turns red when one would',
       'Keep a target near your nose until the lock reaches 100%, then press E or right-click to fire a missile (swarm rockets and torpedoes need no lock); Tab picks the next target',
       'Q switches to the next gun you own; the panel at the bottom right shows your gun, how many missiles are left, the keys for both and whether you have a lock',
