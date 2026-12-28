@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-28T14:07:55Z",
+  "description": "## Why\nSaving https://koushikdasika.com/games/ringfall/ to an iPhone Home Screen (owner's iPhone 18 Pro Max, 2026-12-28, screenshot) shows a black tile with the letter H. The page's head is right: a link rel=apple-touch-icon to /assets/images/games/icons/ringfall/apple-touch-icon.png (200, image/png, 180x180 RGB), a manifest with 192 and 512 icons (all 200), all direct children of head in a real browser parser. The phone does not use them. The same fault is recorded on the same phone for two other projects: HoorayHarness commit 11da188b7 (2026-12-09: 'The home-screen app came out as iOS's letter icon. iOS asks /apple-touch-icon-precomposed.png before it reads the page's link, and that was a 404') and RecipeBox ticket rb-cqo.45 (2026-12-22: the server log shows the phone asking for /apple-touch-icon.png, /apple-touch-icon-precomposed.png and /favicon.ico at the root). Serving the icon at the root fixed both. This site answers 404 to both root addresses.\n\n## Action\n- Copy public/assets/images/games/icons/ringfall/apple-touch-icon.png byte for byte to public/apple-touch-icon.png and public/apple-touch-icon-precomposed.png.\n- A test that the two root files stay identical to the game's icon and are a 180x180 PNG.\n\n## Known side effect\nA site has one root address, so the phone will show the Ringfall ship for ANY page of koushikdasika.com saved to a Home Screen (today those show a letter). Each game can only have its own Home Screen icon if it lives on its own host name.\n\n## Acceptance\n- /apple-touch-icon.png and /apple-touch-icon-precomposed.png answer 200 image/png with the Ringfall icon on the live site.\n- Owner confirms the ship shows in Add to Home Screen (not verifiable from here: no iPhone).",
+  "id": "site-vff",
+  "labels": [],
+  "priority": 1,
+  "status": "open",
+  "title": "Ringfall: the iPhone Home Screen shows a letter instead of the icon: serve the icon at the site's root addresses",
+  "type": "bug",
+  "updated_at": "2026-12-28T14:07:55Z"
+}
