@@ -26,6 +26,7 @@ const sections = [
   image={game.image}
   imageAlt={game.imageAlt}
   viewportFit={game.edgeToEdge ? 'cover' : undefined}
+  tabIcon={game.icon}
 >
   <Fragment slot="head">
     <!-- Opened from a phone's home screen, the page has no browser bars. An iPhone gives a
@@ -76,14 +77,14 @@ const sections = [
             game.controlsDiagram ? 'max-w-xl' : 'max-w-md',
           ]}
         >
-          <div class="flex items-center gap-3">
+          <div class="flex items-center gap-4">
             {game.icon && (
               <img
                 src={`${game.icon}/icon-192.png`}
                 alt={game.iconAlt ?? ''}
-                width="56"
-                height="56"
-                class="size-14 shrink-0 rounded-[22%] shadow-md"
+                width="88"
+                height="88"
+                class="size-[88px] shrink-0 rounded-[22%] shadow-md"
                 data-game-icon
               />
             )}
