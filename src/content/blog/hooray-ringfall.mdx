@@ -18,10 +18,12 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 ## Fly the early build
 
-The build has 41 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
+The build has 42 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
 things shoot back. The final boss is in, so the campaign has an ending, and the game has
 sound. New in this build: the Storm Deck, the last place that was missing from the map.
 The guns are quieter too. In the build before this one they were loud enough to distort.
+The game also draws less in its busiest places, to go easier on phones. Nobody has
+measured that on a real phone yet.
 
 What works:
 
@@ -36,6 +38,14 @@ What works:
   meters of the cloud tops at 200 meters a second or faster and your turbo refills. In the
   campaign the way down stays shut until you've destroyed the Smelter. In free flight and
   the Crossing it's open from the start.
+- **Lighter on phones.** Every place on the map has a budget for how much the game may
+  draw there. The game's tests fly the eight busiest places. Before this build, four of
+  them were over budget on the setting phones use. Now all eight are under. Far-off
+  enemies and wrecks are drawn as simpler shapes. The big places, like the Forge and the
+  Smelter, load in the background once you're within 30 km. If a phone still falls behind,
+  the game draws fewer distant rocks until it catches up. A new option in SETTINGS, on the
+  DISPLAY tab, holds the game to 30 frames a second instead of the usual 60. The page now
+  shows the game's name and a progress bar while it loads.
 - **Kesh Trench.** Kesh is the gas giant's moon. It's 40 km across. Fly out from the
   carrier for about 170 km and it's 32 km off to your left. A canyon runs 40 km over the
   top of it, 700 meters wide at the rim and 500 meters deep. A strip of glowing pale blue
@@ -276,6 +286,11 @@ What doesn't:
   the Kesh contract from below the rim. That isn't the same as a person finding the way in.
 - **The game doesn't save inside the Trench or on the Storm Deck.** Close the tab in
   either and you resume from the last save, back out in the rings.
+- **Nobody has measured the phone tuning on a real phone.** The numbers come from the
+  game's own tests, run on the machine that builds it. They count how much is drawn, not
+  how fast a phone draws it.
+- **The 30 frames a second option has a fault.** When a phone falls behind, the game stops
+  drawing some distant rocks. With the option on, they never come back.
 
 ![A screenshot from the game: the navy and gold Halberd firing a thin white laser shot from its right gun into a block of ice that is breaking into chunks, with a moon and the ringed gas giant behind and a list of the keyboard controls in the corner](/assets/images/blog/ringfall/flight-ice-shatter.jpg)
 
@@ -561,8 +576,7 @@ the [games page](/games/).
 [HoorayHarness](/blog/hooray-harness) is building this one, the same way it made my [other
 Godot games](/blog/hooray-harness-godot). It takes one step of the plan at a time, writes
 it, tests it and reviews it before it moves on. Every place on the map is in the game.
-The plan has three steps left. The first, making it run faster on phones, is under way.
-Then come a sharper picture for a version you can download and a last round of
-balancing. A second lane of work runs alongside. It built the sound and the settings
-screen, turned the guns down and reworked how the Trench looks. Now it's rebuilding the
-storm towers.
+The plan has two steps left. The first, a sharper picture for a version you can
+download, is under way. Then comes a last round of balancing. A second lane of work runs
+alongside. It built the sound and the settings screen, turned the guns down and reworked
+how the Trench looks. Now it's rebuilding the storm towers.
