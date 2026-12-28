@@ -6,9 +6,15 @@
   "description": "The owner did not see the Ringfall icon on the site after PR #138 (it was 28 px in the games list and 56 px on the game page, and the browser tab kept the site's icon). Show it in the tab on the game's page and in the full-screen game, larger in the list and on the page, and in the blog post. Ship the game build from hooray_games f25403b3 (main at e066ee10 plus the icon commit, pull request #173): the first with sound (step 40).",
   "id": "site-0vh",
   "labels": [],
+  "comments": [
+    {
+      "text": "PR #139: https://github.com/KoushikDasika/koushikdasika.github.com/pull/139",
+      "timestamp": "2026-12-28T02:43:30Z"
+    }
+  ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall: sound in the build, and its icon in the browser tab, the games list and the post",
   "type": "task",
-  "updated_at": "2026-12-28T02:20:53Z"
+  "updated_at": "2026-12-28T02:43:30Z"
 }
