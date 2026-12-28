@@ -26,9 +26,22 @@ const sections = [
   image={game.image}
   imageAlt={game.imageAlt}
 >
+  <Fragment slot="head">
+    <!-- Opened from a phone's home screen, the page has no browser bars. An iPhone gives a
+         web page no other full screen: Safari there has no Fullscreen API for a page. -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content={game.name} />
+  </Fragment>
   <Header />
   <main>
-    <div data-stage class="relative flex justify-center" style={`background:${game.background}`}>
+    <div
+      data-stage
+      data-orientation={game.orientation}
+      class="relative flex justify-center"
+      style={`background:${game.background}`}
+    >
       <!-- The game loads only once the player taps Play: the engine is a 39 MB download. -->
       <iframe
         data-src={src}
@@ -37,6 +50,13 @@ const sections = [
         allow="autoplay; fullscreen; gamepad"
         allowfullscreen
       ></iframe>
+
+      <div data-full-hint hidden class="absolute top-2 left-1/2 -translate-x-1/2 z-10 max-w-[92%]">
+        <p class="flex items-center gap-2 rounded-full bg-black/80 text-white text-xs px-3 py-1.5 shadow-lg">
+          <span>For full screen on an iPhone, tap Share, then Add to Home Screen.</span>
+          <button type="button" data-full-hint-close aria-label="Close" class="font-semibold px-1">✕</button>
+        </p>
+      </div>
 
       <div
         data-intro
@@ -97,6 +117,9 @@ const sections = [
           </button>
           <p class="text-xs text-muted-foreground text-center mt-2">
             The first load downloads about 40 MB.
+          </p>
+          <p data-full-tip hidden class="text-xs text-muted-foreground text-center mt-1">
+            For full screen on an iPhone, tap Share, then Add to Home Screen, and open the game from there.
           </p>
         </div>
       </div>
@@ -206,17 +229,114 @@ const sections = [
   const isPlaying = () => root.classList.contains('playing');
   const frame = () => document.querySelector<HTMLIFrameElement>('iframe[data-src]');
 
+  // On a phone or tablet, playing also takes the whole screen, so the browser's bars go
+  // and a landscape game is not squeezed under them. A browser lets a page ask for
+  // that only from a tap (Chrome, from a turn of the phone too), so the page asks on
+  // Play, when the phone turns to landscape, and on the next touch in the game while
+  // it still wants it. Leaving full screen yourself is respected until the next turn.
+  type Stage = HTMLElement & { webkitRequestFullscreen?: () => Promise<void> | void };
+  type Doc = Document & { webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => void };
+  type Lockable = ScreenOrientation & { lock?: (orientation: string) => Promise<void> };
+  const stage = () => document.querySelector<Stage>('[data-stage]');
+  const touchDevice = window.matchMedia('(pointer: coarse)');
+  const landscape = window.matchMedia('(orientation: landscape)');
+  const fullElement = () => document.fullscreenElement ?? (document as Doc).webkitFullscreenElement ?? null;
+  const canGoFull = () => {
+    const el = stage();
+    return !!el && (typeof el.requestFullscreen === 'function' || typeof el.webkitRequestFullscreen === 'function');
+  };
+  // Opened from the home screen, a page already has the whole screen.
+  const standalone = () =>
+    window.matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches ||
+    (navigator as Navigator & { standalone?: boolean }).standalone === true;
+  let wantFull = false;
+
+  async function goFull() {
+    const el = stage();
+    if (!el || !wantFull || !isPlaying() || fullElement() || !touchDevice.matches) return;
+    try {
+      if (el.requestFullscreen) await el.requestFullscreen({ navigationUI: 'hide' });
+      else if (el.webkitRequestFullscreen) await el.webkitRequestFullscreen();
+      else return;
+      // Holds the game's own orientation while it has the screen. Not every browser can.
+      await (screen.orientation as Lockable | undefined)?.lock?.(el.dataset.orientation ?? 'landscape');
+    } catch {
+      // Refused (no tap behind the request, or no such lock): the game stays in the window.
+    }
+  }
+
+  function leaveFull() {
+    wantFull = false;
+    try {
+      screen.orientation?.unlock?.();
+      if (!fullElement()) return;
+      if (document.exitFullscreen) void document.exitFullscreen();
+      else (document as Doc).webkitExitFullscreen?.();
+    } catch {
+      // Nothing to leave.
+    }
+  }
+
+  // An iPhone's Safari has no way for a page to hide its bars: say once how to get there.
+  const HINT_KEY = 'game-full-hint';
+  const hint = () => document.querySelector<HTMLElement>('[data-full-hint]');
+  const hintNeeded = () => touchDevice.matches && !canGoFull() && !standalone();
+  let hintTimer = 0;
+
+  function hideHint(remember: boolean) {
+    const el = hint();
+    if (!el || el.hidden) return;
+    el.hidden = true;
+    window.clearTimeout(hintTimer);
+    if (remember) {
+      try {
+        localStorage.setItem(HINT_KEY, '1');
+      } catch {
+        // Private browsing: it shows again next time.
+      }
+    }
+  }
+
+  function showHint() {
+    const el = hint();
+    if (!el || !el.hidden || !isPlaying() || !hintNeeded() || !landscape.matches) return;
+    try {
+      if (localStorage.getItem(HINT_KEY)) return;
+    } catch {
+      // No storage: show it.
+    }
+    el.hidden = false;
+    hintTimer = window.setTimeout(() => hideHint(true), 12000);
+  }
+
+  // Touches inside the game do not reach this page's listeners, so the frame gets its own.
+  function watchFrame(game: HTMLIFrameElement) {
+    try {
+      for (const type of ['pointerup', 'touchend']) {
+        game.contentWindow?.addEventListener(type, () => void goFull(), { capture: true, passive: true });
+      }
+    } catch {
+      // A game on another origin: Play and a turn of the phone still ask.
+    }
+  }
+
   function start() {
     const game = frame();
     if (!game || isPlaying()) return;
     root.classList.add('playing');
+    game.addEventListener('load', () => watchFrame(game), { once: true });
     game.src = game.dataset.src ?? '';
     game.focus();
+    wantFull = touchDevice.matches;
+    void goFull();
+    showHint();
   }
 
   function stop() {
     const game = frame();
     if (!game || !isPlaying()) return;
+    leaveFull();
+    hideHint(false);
     // A fresh frame ends the game and its sound, and leaves no history entry of its own.
     const idle = game.cloneNode() as HTMLIFrameElement;
     idle.removeAttribute('src');
@@ -224,6 +344,23 @@ const sections = [
     root.classList.remove('playing');
     document.querySelector<HTMLElement>('[data-play]')?.focus();
   }
+
+  landscape.addEventListener('change', (event) => {
+    if (!isPlaying()) return;
+    if (!event.matches) return hideHint(false);
+    wantFull = touchDevice.matches;
+    void goFull();
+    showHint();
+  });
+  for (const type of ['fullscreenchange', 'webkitfullscreenchange']) {
+    // Left full screen with the browser's own gesture: do not take it back until the next turn.
+    document.addEventListener(type, () => {
+      if (!fullElement() && isPlaying()) wantFull = false;
+    });
+  }
+  document.querySelector('[data-full-hint-close]')?.addEventListener('click', () => hideHint(true));
+  const tip = document.querySelector<HTMLElement>('[data-full-tip]');
+  if (tip) tip.hidden = !hintNeeded();
 
   // A reload while playing comes back to the intro.
   if (history.state?.playing) history.replaceState(null, '');
