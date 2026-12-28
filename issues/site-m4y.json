@@ -14,11 +14,15 @@
     {
       "text": "4:23 AM 2026-12-28: second update pushed to PR 141's branch (commit b072d580): the Storm Deck (game step 39), the quieter mix (.105) and the Trench's second look pass (.114), from game source 8060baea (a local merge of game PRs 181, 180 and 182). Pack 34ded22a, 14,681,296 bytes. Checks: game tests 1,149 of 1,149 and 3 of 3 journeys; staged site touch flight, page stick, page, icon and full-screen checks; npm test 13 of 13; npm run build 33 pages; held gunfire measured at -7.3 dBFS (was +6.8). PR title is now 'Ringfall: Kesh Trench, the Storm Deck and quieter guns'.",
       "timestamp": "2026-12-28T09:25:08Z"
+    },
+    {
+      "text": "6:00 AM 2026-12-28: third update pushed to PR 141's branch (commit f0da2a16): game step 42 (the performance pass and phone tuning) joined to the Storm Deck build. Game source 1562384b (local merge of game PRs 183, 180 and 182; one conflict settled in export_presets.cfg). Pack 2bb4d766, 14,702,056 bytes. Checks: game tests 1,169 of 1,169 and 3 of 3 journeys; staged site touch flight, page stick, page, icon and full-screen checks; npm test 13 of 13; npm run build 33 pages; loudest measured moment -5.9 dBFS. PR title is now 'Ringfall: Kesh Trench, the Storm Deck, quieter guns and phone tuning'.",
+      "timestamp": "2026-12-28T11:00:24Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-28T09:25:08Z"
+  "updated_at": "2026-12-28T11:00:24Z"
 }
