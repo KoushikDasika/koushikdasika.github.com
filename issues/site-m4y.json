@@ -30,11 +30,15 @@
     {
       "text": "Update 5 is pull request #142 (branch site-m4y/ringfall-update-5, commit 9ce5e357): the Ringfall build from hooray_games 66a0c76a (main 36c11372 plus the uniform top speed, game PR 186): nonstop turbo on the Crossing and 2,000 m/s everywhere, about six minutes for the 675 km. Pack 14,746,600 bytes, sha256 0d73b224. Checks: game 3 journeys, 624 unit, 550 integration; site build 33 pages; npm test 13 of 13; staged touch flight, page stick, site, icon (11) and full-screen (12) checks.",
       "timestamp": "2026-12-28T19:57:03Z"
+    },
+    {
+      "text": "Update 6: site pull request 144 (branch site-m4y/ringfall-update-6, commit 243bfa3c), opened 2026-12-28 6:27 PM. Built from hooray_games 544b8619 = main ff9f94c8 (radar height marks, game PR 187) plus the Storm Deck entry fix (game PR 188, open: merge it first or with this). Pack 14,754,904 bytes, sha256 6a4c55b2. Game gates: unit 640, integration 561, journeys 3 of 3. Site: npm test 15 of 15, build 33 pages, touch stick and page checks on the staged copy, a flight left open in the live build resumes. Post: Safari crash on the iPhone (not fixed, not reproduced), 'The Crossing is boring', the fix's history passage; writer-reviewed.",
+      "timestamp": "2026-12-28T23:23:46Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-28T19:57:03Z"
+  "updated_at": "2026-12-28T23:23:46Z"
 }
