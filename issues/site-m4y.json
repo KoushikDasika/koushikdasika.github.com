@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-28T06:18:46Z",
+  "description": "Update the Ringfall build at /play/ringfall and its post with the tree that joins game steps 37 (Kesh and the Trench zone) and 38 (storm towers model) on top of the live build (steps 1-36, 40, 41, automatic docking). Source: game commit d4423c04 (branches hh/hooray-r-zbo.37 and hh/hooray-r-zbo.38 joined; pull requests 175, 178 and 179 not merged to game main yet). New for players: Kesh the moon and the 40 km Trench.",
+  "id": "site-m4y",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
+  "type": "task",
+  "updated_at": "2026-12-28T06:18:46Z"
+}
