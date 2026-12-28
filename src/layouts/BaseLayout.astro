@@ -9,6 +9,9 @@ interface Props {
   image?: string;
   imageAlt?: string;
   type?: 'website' | 'article';
+  /** 'cover' lets the page draw under a phone's camera cutout and home bar. A page that
+   * asks for it pads its own content with the safe-area insets. */
+  viewportFit?: 'cover';
 }
 
 const DEFAULT_IMAGE = '/assets/images/social/default.jpg';
@@ -19,6 +22,7 @@ const {
   image,
   imageAlt = 'Koushik Dasika: hacker, builder, engineering leader',
   type = 'website',
+  viewportFit,
 } = Astro.props;
 
 // Link previews do not draw SVG, so those pages get the default card.
@@ -38,7 +42,10 @@ const cardUrl = new URL(card, Astro.site).href;
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content={`width=device-width, initial-scale=1${viewportFit ? `, viewport-fit=${viewportFit}` : ''}`}
+    />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>

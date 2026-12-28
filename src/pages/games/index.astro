@@ -33,7 +33,17 @@ import { games } from '@/lib/games';
           </div>
 
           <div class="p-5 flex flex-col flex-1">
-            <h2 class="text-lg font-semibold group-hover:text-primary transition-colors">
+            <h2 class="text-lg font-semibold group-hover:text-primary transition-colors flex items-center gap-2">
+              {game.icon && (
+                <img
+                  src={`${game.icon}/icon-192.png`}
+                  alt=""
+                  width="28"
+                  height="28"
+                  class="size-7 shrink-0 rounded-[22%]"
+                  loading="lazy"
+                />
+              )}
               {game.name}
             </h2>
             <p class="text-sm font-medium text-muted-foreground mb-3">{game.tagline}</p>
