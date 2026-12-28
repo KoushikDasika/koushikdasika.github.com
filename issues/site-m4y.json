@@ -26,11 +26,15 @@
     {
       "text": "PR 141 merged 2026-12-28 13:43Z (squash 15e21856) and deployed. Live check: pack dc5b32da (14,746,568 bytes) is served, the post shows the rebuilt-towers text, the game page launches at phone size in both orientations, the stick steers all four ways, 0 console errors. Next update starts a fresh branch from origin/master with a new PR.",
       "timestamp": "2026-12-28T13:55:26Z"
+    },
+    {
+      "text": "Update 5 is pull request #142 (branch site-m4y/ringfall-update-5, commit 9ce5e357): the Ringfall build from hooray_games 66a0c76a (main 36c11372 plus the uniform top speed, game PR 186): nonstop turbo on the Crossing and 2,000 m/s everywhere, about six minutes for the 675 km. Pack 14,746,600 bytes, sha256 0d73b224. Checks: game 3 journeys, 624 unit, 550 integration; site build 33 pages; npm test 13 of 13; staged touch flight, page stick, site, icon (11) and full-screen (12) checks.",
+      "timestamp": "2026-12-28T19:57:03Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-28T13:55:26Z"
+  "updated_at": "2026-12-28T19:57:03Z"
 }
