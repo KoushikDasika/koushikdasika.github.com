@@ -58,11 +58,15 @@
     {
       "text": "Update 11 (2026-12-29 11:40 AM): site pull request 149, branch site-ringfall/update-11, commit 9e127e78 on master 0c56eda5. The storm towers' second round: game 65460381 (game pull request 199, merged). Pack 14,767,388 bytes, sha e9dfde18. Game tests 716 unit, 674 integration, journeys 4 of 4; old saves from updates 9 and 10 resume; npm test 15 of 15; 33 pages; site check clean at three sizes. Not in it: the Crossing's notices (game PR 200, merged after the export), the stage card (game PR 201), the storm sky (hooray-r-zbo.174, being built).",
       "timestamp": "2026-12-29T16:40:42Z"
+    },
+    {
+      "text": "Update 12 (2026-12-29, 12:15 PM): a second commit, 9d6d97d6, on site pull request 149 (branch site-ringfall/update-11). Build from hooray_games d75619a1 (main 4573c8e5 + game pull request 201, the Crossing's card; pull request 200, the notices, is in main). Pack 14,776,028 bytes, sha256 cb86e461...39cc. Game tests 720 unit + 699 integration, journeys 4 of 4 on this file; old save from update 10 resumes; npm test 15 of 15; build 33 pages; page stick and site check clean. Writer round 10 applied. Merge order: game 201, then site 149.",
+      "timestamp": "2026-12-29T17:14:03Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-29T16:40:42Z"
+  "updated_at": "2026-12-29T17:14:03Z"
 }
