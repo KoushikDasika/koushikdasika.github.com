@@ -245,7 +245,8 @@ export function salvage(g, t, img, o = {}) {
 
 // ---------- where he ends up ----------
 
-const GHOST = { dark: C.cyanDD, mid: C.cyanD, light: C.cyan, visor: C.white, gun: 0, under: C.cyanDD, bare: true };
+/** His digital self: no kit (`bare`), and a lit `face` where the visor was so the way he looks is readable. */
+const GHOST = { dark: C.cyanDD, mid: C.cyanD, light: C.cyan, visor: C.white, face: C.white, gun: 0, under: C.cyanDD, bare: true };
 
 /**
  * The empty place a mind lands in when there is no body to put it in: a dark plane of grid lines.
