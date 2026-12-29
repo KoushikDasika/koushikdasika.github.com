@@ -264,14 +264,14 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and about six minutes to fly all of it flat out in the Crossing. The final boss is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. New in this build: the radar shows which enemies are above you and which are below, and you can enter the last region of the Crossing from above the rings. Every place on the map is in the game now.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and about six minutes to fly all of it flat out in the Crossing. The final boss is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. New in this build: the menus say what each choice does and let you pick where you start, and there is a fix for the blank screen in the Storm Deck\'s cloud. Every place on the map is in the game now.',
     goal: 'Launch, dodge the rocks, and dock with the carrier to bank your salvage. Skim close to a rock at speed to refill your turbo.',
     touch: [
       'Tap CAMPAIGN to fly with enemies, FREE FLIGHT to fly without them, or ATLAS to look around all 11 regions and inside Kesh Trench',
-      'HOW TO PLAY, at the top right of the title screen, has seven short pages',
+      'HOW TO PLAY, at the top right of the title screen, has nine short pages',
       'SETTINGS is on the title screen, the carrier screen and the pause menu; it has a left-handed layout and bigger text',
       'Tap HANGAR to spend salvage on ships, weapons and upgrades (fit a new weapon in the LOADOUT tab), or to change your ship, its paint or its FLIGHT mode: Assisted (goes where the nose points) or Realistic (keeps sliding)',
-      'Tap CONTRACTS for the next campaign contract or a side job, or SORTIE for the Shakedown (three gates, then three drones to shoot), free roam or the Crossing (the whole map), then tap LAUNCH; FROM lets you launch from a relay you lit by finishing a campaign contract and docking; in FREE FLIGHT every relay is lit, so tap FROM until it names the place you want',
+      'Tap CONTRACTS for the next campaign mission or a side job, or MISSION to switch between the next mission, free roam, the Crossing (the whole map) and Training (the Shakedown: three gates, then three drones to shoot), then tap LAUNCH; START AT opens the Atlas: step to a place and tap START HERE and your next flight begins there; in the campaign a place opens after you finish the mission the Atlas names and dock, and in FREE FLIGHT every place is open',
       'Steer with your left thumb: drag the stick, or press a side of its ring; the ship rolls into turns by itself',
       'Hold FIRE, TURBO or BRAKE with your right thumb; turbo builds to 2,000 m/s, and the tank only drains when pirates are near; Realistic flight adds THRUST, and BRAKE becomes STOP',
       'To dock at the carrier, fly in between its two rows of lights and the autopilot takes over; brake if the screen tells you to',
@@ -294,7 +294,7 @@ export const games: Game[] = [
     keyboard: [
       'Enter starts the highlighted choice; arrow keys move between choices and ships',
       'CAMPAIGN has enemies; FREE FLIGHT has none',
-      'On the carrier screen, CONTRACTS has the next campaign contract and two side jobs, and SORTIE has the Shakedown, free roam or the Crossing; FROM picks where you launch from: the carrier, or a relay you lit by finishing a campaign contract and docking (in FREE FLIGHT every relay is lit, so FROM starts you anywhere); HANGAR is where you change ships, spend salvage and fit weapons; LAUNCH starts the flight',
+      'On the carrier screen, CONTRACTS has the next campaign mission and two side jobs, and MISSION switches between the next mission, free roam, the Crossing and Training (the Shakedown); START AT opens the Atlas, where START HERE picks where you launch from: the carrier, or a place the campaign has opened (in FREE FLIGHT every place is open); HANGAR is where you change ships, spend salvage and fit weapons; LAUNCH starts the flight',
       'P changes the paint in the hangar\'s SHIPS tab',
       'Steer with the mouse or the arrow keys; click to capture the mouse, Escape to let it go',
       'A nudge of the mouse turns the ship, and when your hand stops it flies straight again; C makes the ship keep turning until you move the mouse back; [ and ] make the mouse less or more sensitive',

@@ -20,9 +20,9 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 The build has 42 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
 things shoot back. The final boss is in, so the campaign has an ending, and the game has
-sound. Every place on the map is in. New in this build: the radar shows which enemies
-are above you and which are below, and you can enter the last region of the Crossing from
-above the rings.
+sound. Every place on the map is in. New in this build: the menus say what each choice
+does and let you pick where you start. It also has fixes for two things I ran into while
+playing on my phone.
 
 What works:
 
@@ -33,9 +33,14 @@ What works:
   standing in it. The big ones are 6.5 to 7 km tall and 8 to 9.5 km across the top. You
   can fly under a tower's top. The air there is clear, and the cloud below is in the
   tower's shadow. A tower flickers for half a second before its lightning goes off. Be
-  within 300 meters when it does and you lose 15 shield. Fly into a tower, or sink into
-  the cloud below, and you can't see, you slow down and you take damage. The campaign
-  puts drone swarms on the deck, and they can't see you in there either. Skim within 15
+  within 300 meters when it does and you lose 15 shield. Fly into a tower and you can't
+  see, you slow down and lightning hits you every two seconds. Sink into the cloud below
+  and the view goes white, then gray as you go deeper. You slow down and your shield
+  drains. A line on the screen says how deep you are and tells you to climb. Once the
+  shield is gone, the cloud lifts you back out. The line and the lift are new. When I
+  flew down into the cloud, the whole screen went blank white. I haven't seen the fix on
+  my phone yet. The campaign
+  puts drone swarms on the deck, and they can't see you in the cloud either. Skim within 15
   meters of the cloud tops at 200 meters a second or faster and your turbo refills. In the
   campaign the way down stays shut until you've destroyed the Smelter. In free flight and
   the Crossing it's open from the start.
@@ -85,7 +90,8 @@ What works:
   can fight it again for 1,500, and side jobs turn up as far out as the Blockade.
 - **Relays.** Every region out there has one, a small dock that starts out dark. Finish a
   campaign contract, dock, and the relay in that region lights up. From then on you can
-  dock at it, or press FROM on the carrier screen to launch from it. A relay has no rows
+  dock at it, or choose it with START AT on the carrier screen to launch from it. A relay
+  has no rows
   of lights to fly between. To dock at one, get within 400 meters, face it, slow to under
   150 meters a second and hold the brake for one second. The fourth contract
   is 167 km from the carrier, about a minute and a half on turbo, and a relay cuts that
@@ -187,8 +193,8 @@ What works:
 - **No enemies, if you'd rather.** Pick FREE FLIGHT on the title screen instead of CAMPAIGN,
   and there are none anywhere. There's no campaign either: the contract board has Courier,
   Salvage and the Shakedown, and every relay is already lit. That makes it the quick way
-  to see the rest of the map. On the carrier screen, press FROM until it names the place
-  you want, then press LAUNCH.
+  to see the rest of the map. On the carrier screen, press START AT, step through the
+  Atlas to the place you want, press START HERE, then press LAUNCH.
 - **A lock warning.** Between the first two gates of the Shakedown, a training buoy locks on
   to you. A red banner fills up, and the edge of the screen glows on the side the lock is
   coming from. Then the buoy fires a dummy missile. It does no damage, so you can practice
@@ -218,6 +224,15 @@ What works:
   the sound off or back on, and the game remembers which you picked. Everything has been
   turned down. With the trigger held, the guns used to peak at more than twice what a
   browser can play. Now they measure at under half. Nobody has listened to it yet.
+- **Menus that say what things are.** On the title screen, CAMPAIGN now says "8 missions ·
+  enemies · pay" under its name, FREE FLIGHT says "No enemies · start anywhere" and ATLAS
+  says "See every place". In the menus, the campaign's eight contracts are now called
+  missions. On the
+  carrier screen, MISSION switches between the next mission, free roam, the Crossing and
+  Training, which is the Shakedown. START AT opens the Atlas. Step to a place and press
+  START HERE, and your next flight begins there. In the campaign, a place you haven't
+  opened yet names the mission that opens it. A short note on the carrier screen says what
+  LAUNCH is about to start.
 - **Settings.** Press SETTINGS on the title screen, the carrier screen or the pause menu.
   It has six tabs. You can change any key or gamepad button, switch the touch controls
   to a left-handed layout, make the text on the flight screen 25% or 50% bigger, turn off
@@ -226,10 +241,14 @@ What works:
 - **A pause menu.** Press Escape, or the pause button on a phone. From there you can
   resume, open the settings, abandon the flight and keep a quarter of the salvage you're
   carrying, or
-  quit to the title and pick the flight up later.
-- **How to play.** Press HOW TO PLAY on the title screen for seven short pages, each with
+  quit to the title and pick the flight up later. Switching apps while the carrier screen
+  was showing used to put the pause menu on top of it and freeze it. That's fixed in this
+  build.
+- **How to play.** Press HOW TO PLAY on the title screen for nine short pages, each with
   a drawing. On your first Shakedown you get hints as you fly, one line at a time. Each
-  one stays until you've done what it says once, and then it never comes back. After that
+  one stays until you've done what it says or ten seconds have passed, and then it never
+  comes back. The ten seconds are new. Before, a hint stayed until you did what it said. I
+  was 41 km from the carrier with the rock-skimming hint still on screen. After that first
   flight the pages open by themselves.
 
 ![A screenshot from the game: the white and red Sliver flying into the carrier's open hangar, a bright tunnel with a blue marked deck, between rows of small buoys with white and green lamps](/assets/images/blog/ringfall/docking.jpg)
@@ -294,18 +313,21 @@ What doesn't:
   report.
 - **The Crossing is boring.** It's about six minutes of flying in a straight line at top
   speed. No mission should have more than three minutes of flying between two points. The
-  Crossing is twice that with no stop. It will be cut into shorter stages. Beyond that,
-  the plan isn't settled.
+  Crossing is twice that with no stop. It's being cut into shorter stages now.
 - **On a phone, two arrows can land on the same spot.** An arrow at the screen's edge
   points to each enemy that's off the screen. The touch buttons take up the right side of
   the screen, so the game can move two of those arrows to the same place beside the BRAKE
   button. Then they overlap, and only one shows its distance. The radar still marks both
   enemies. A fix is planned.
-- **The menus don't say what anything is.** Nothing on the title screen tells you that
-  CAMPAIGN is eight contracts flown in order, or that FREE FLIGHT lets you start anywhere.
-  The carrier screen offers the Shakedown first every time. FROM, the button that picks
-  where you start, is small, and it doesn't look like a list of places. New menus are
-  being built.
+- **Up close, Kesh looks like a big rock, not a moon.** From far away it looks like a
+  cratered moon. Up close the craters turn into soft blobs on a smooth gray sheet, and
+  nothing on the ground tells you how big it is. A new surface is being built.
+- **From above, the Trench looks like a shadow.** I flew low over Kesh and found a
+  straight dark stripe on the ground. That stripe is all the game draws of the Trench
+  from outside. The canyon itself only appears once you fly in. The way in is a lit
+  entrance at one end, 600 meters wide, and nothing points to it. I couldn't find the way
+  in. A marker to the entrance and a start that lines you up with it are being built.
+  After that, the plan is to let you drop in from above anywhere along the Trench's 40 km.
 - **The Storm Deck is closer to its concept art, but not all the way.** The concept art,
   under "675 kilometers of trouble", has a few huge storm towers, each wider than it is
   tall, over rolling cloud. The towers were rebuilt. There are a few of them now, as in
@@ -317,9 +339,12 @@ What doesn't:
   work gave it the stepped walls, the lamps, the yellow lifts and the lit cabins. The gas
   giant above it is still drawn about twice the size it is in the concept art, and the
   far cabins blur into the glow around the bridge.
-- **Nobody has flown the Trench or the Storm Deck by hand yet.** Automated pilots in the
-  game's tests fly all 40 km of the Trench and all 60 km of the Storm Deck, and one wins
-  the Kesh contract from below the rim. That isn't the same as a person finding the way in.
+- **Nobody has flown the Trench or the whole Storm Deck by hand yet.** Automated pilots in
+  the game's tests fly
+  all 40 km of the Trench and all 60 km of the Storm Deck, and one wins the Kesh contract
+  from below the rim. That isn't the same as a person finding the way in. I've been down
+  to the Storm Deck now, long enough to sink into its cloud, but nobody has flown its
+  60 km by hand.
 - **The game doesn't save inside the Trench or on the Storm Deck.** Close the tab in
   either and you resume from the last save, back out in the rings.
 - **Nobody has measured the phone tuning on a real phone.** The numbers come from the
@@ -633,6 +658,30 @@ region, at 615 km, goes in. The game's tests fly in at 1 km and at 9.5 km above 
 and finish the Crossing. I haven't flown it yet. That fix is in this build. So is the
 boring part.
 
+The menus were next. I'd typed this:
+
+> Its also unclear UX how to play the campaign vs free play vs sorties. I've never gotten to the second map before. Its always the same map
+
+Now each choice on the title screen says what it is, and START AT on the carrier screen
+opens the Atlas so you can pick where a flight begins.
+
+Then I went looking around the map and typed four more things in about fifteen minutes:
+
+> The moon feels like a big rock than a moon so it doesn't feel like a planetoid compared to the racer
+
+> When i go to storm crossing and go down onto the floor it goes blank
+
+> The pass close to rock sign doesn't go away
+
+> The trench just looks like a shadow
+
+Two of those have fixes in this build. The blank screen was the game telling me I was
+inside a cloud. It painted the whole screen white, over every button and readout. Now
+the buttons and readouts stay on top, a line says how deep you are, and the cloud turns
+gray as you sink. The sign was a first-flight hint that waited for me to skim a rock. Now
+it leaves after ten seconds. I haven't seen either fix on my phone yet. The moon and the
+Trench are bigger jobs, and work on both has started.
+
 Here's the early build on a phone-sized screen, with no pirates in sight.
 
 ![A screenshot of the early build on a phone-sized screen: the Sliver with blue wingtips heading for a gate, a steering stick at the bottom left, and turbo, brake, fire, auto and seeker buttons on the right](/assets/images/blog/ringfall/flight-phone.jpg)
@@ -662,5 +711,6 @@ The plan has two steps left. The first, a sharper picture for a version you can
 download, is under way. Then comes a last round of balancing. A second lane of work runs
 alongside. It built the sound and the settings screen, turned the guns down, reworked
 how the Trench looks and rebuilt the storm towers. Now it's working on them again. A third
-lane is rebuilding the menus, and a fourth put height on the radar. Shorter missions come
-after the menus.
+lane rebuilt the menus, and a fourth put height on the radar. Four more pieces are being
+built now: the Crossing in shorter stages, a flight recorder for the Safari crash, a
+marker to the Trench, and a new surface for Kesh.
