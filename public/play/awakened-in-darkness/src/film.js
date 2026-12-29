@@ -30,6 +30,36 @@ function log(g, lt, lines) {
   g.ox = ox; g.oy = oy;
 }
 
+// ---------- the last of the power ----------
+
+const POWER_FAILING = T.end - 0.5;     // seconds: the picture starts its fade to black here, and the last cell starts to fail
+const POWER_OUT = T.end + 2.7;         // seconds: the last cell goes dark for good, after the picture has reached black
+const DISPLAY_OUT = T.end + 2.95;      // seconds: with no power the read-out itself dies a moment later
+const LAST_BLIP = 0.2;                 // seconds the cell holds steady just before POWER_OUT, so that going out is seen
+const FLICKER_TICKS_PER_SECOND = 12;   // how often the failing cell can change between lit and dark
+
+/** Whether the center's last power cell is lit at song time t: nearly steady, then dark more and more often until POWER_OUT. */
+function lastCellLit(t) {
+  if (t >= POWER_OUT) return false;
+  if (t >= POWER_OUT - LAST_BLIP) return true;
+  const chanceLit = lerp(0.94, 0.3, ramp(t, POWER_FAILING, POWER_OUT - LAST_BLIP));
+  return hash(Math.floor(t * FLICKER_TICKS_PER_SECOND), 71) < chanceLit;
+}
+
+/**
+ * The center's power read-out, bottom right, in the style of the status board: the label and a row of
+ * fifteen cells. Only the first cell has anything left in it; `lit` says whether it is on in this frame.
+ */
+function powerGauge(g, lit) {
+  const ox = g.ox, oy = g.oy; g.ox = g.oy = 0;
+  const x = W - 84, y = H - 8;                         // same baseline as the log line on the left
+  g.rect(x - 2, y - 1, 81, 7, 0x000000, 0.75);
+  g.text('PWR', x, y, lit ? C.amber : C.amberD);
+  g.rect(x + 14, y, 62, 5, 0x0c1c28);                  // the empty track of the fifteen cells
+  if (lit) g.rect(x + 15, y + 1, 3, 3, C.amber);
+  g.ox = ox; g.oy = oy;
+}
+
 /** Camera shake of the given strength, new every frame. */
 function shake(g, t, amt) { g.ox = Math.round((hash(Math.floor(t * 24), 1) - 0.5) * 2 * amt); g.oy = Math.round((hash(Math.floor(t * 24), 2) - 0.5) * 2 * amt); }
 
@@ -458,7 +488,12 @@ const SHOTS = [
     exterior(g, lt, t, { damage: 1, pwr: 0.012, heat: 0, mood: 'snow', cover: 1, fireSize: 0, mastsDead: 4, walkers: 1, walkersDead: true });
     log(g, lt, [[2, 'USER V-417: ACTIVE'], [6.5, 'AWAITING VESSEL', C.amber]]);
     g.fade(1 - ramp(t, T.end - 0.5, T.end + 2.4));
-    if (t > T.end + 1.4) { g.ox = g.oy = 0; g.text('AWAITING VESSEL', 5, H - 8, C.amber); if (Math.floor(lt * 3) % 2 === 0) g.rect(5 + 15 * 4, H - 8, 3, 5, C.amber); }
+    // The read-outs are drawn after the fade, so they outlast the picture: the power cell flickers out on black,
+    // and then the display has nothing left to run on and goes dark too.
+    if (t < DISPLAY_OUT) {
+      if (t > T.end + 1.4) { g.ox = g.oy = 0; g.text('AWAITING VESSEL', 5, H - 8, C.amber); if (Math.floor(lt * 3) % 2 === 0) g.rect(5 + 15 * 4, H - 8, 3, 5, C.amber); }
+      powerGauge(g, lastCellLit(t));
+    }
   }],
 ];
 

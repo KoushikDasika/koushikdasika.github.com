@@ -72,7 +72,11 @@ export function figure(g, x, y, pose, pal) {
     g.circ(H[0], H[1], 2.6, C.skin); const t = P(hd[0] - 1, hd[1] - 2); g.rect(Math.round(t[0]) - 2, Math.round(t[1]) - 1, 5, 2, C.hair);
   } else {
     g.circ(H[0], H[1], 3, pal.mid);
-    const hl = P(hd[0] - 1, hd[1] - 2); g.rect(Math.round(hl[0]) - 1, Math.round(hl[1]), 3, 1, pal.light);
+    if (pal.face) {
+      // No helmet to catch the light, so the one bright mark on the head is the face, on the side he looks toward.
+      // Without it the helmet highlight below, which sits at the back, is the only mark and reads as a face on backwards.
+      const f0 = P(hd[0] + 1, hd[1] - 1), f1 = P(hd[0] + 3, hd[1] - 1); g.line(f0[0], f0[1], f1[0], f1[1], pal.face, 2);
+    } else { const hl = P(hd[0] - 1, hd[1] - 2); g.rect(Math.round(hl[0]) - 1, Math.round(hl[1]), 3, 1, pal.light); }
     if (pal.crest) { const c0 = P(hd[0] - 1, hd[1] - 3), c1 = P(hd[0] - 2, hd[1] - 6); g.line(c0[0], c0[1], c1[0], c1[1], pal.light, 2); }
     if (!pal.bare) {
       const v0 = P(hd[0] + 1, hd[1] - (pal.crest ? 2 : 1)), v1 = P(hd[0] + 3, hd[1] + (pal.crest ? 1 : 0));
