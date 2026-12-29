@@ -38,11 +38,15 @@
     {
       "text": "Update 7: site pull request 145 (branch site-m4y/ringfall-update-7, commit 48a8985e), built from hooray_games 3b695874 = main df72f686 plus game pull request 191 (open). Pack 14,771,492 bytes. New for players: the menus (MISSION, START AT, START HERE), cloud on the Storm Deck that leaves the readouts up, a hint that leaves after 10 s, no pause over the carrier screen. Checks: npm test 15/15, build 33 pages, page stick both orientations, site check, old save resumes.",
       "timestamp": "2026-12-29T01:18:13Z"
+    },
+    {
+      "text": "Update 8: site pull request 146 (branch site-m4y/ringfall-update-8, commit 98010102), opened 11:37 PM 2026-12-28. Source hooray_games c735ccd3 = main 5de0ec64 merged with the flight recorder (game pull request 193, open: merge it first or together). Pack 15,015,700 bytes, sha 2b311d46. Checks: game journeys 4 of 4, unit 663, integration 609; a flight left open in the live build resumes and docks; npm run build 33 pages; npm test 15 of 15; touch stick through the page in both orientations; pages load at three sizes; served pack size and root icon checked. A writer reviewed the changed prose.",
+      "timestamp": "2026-12-29T04:37:37Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-29T01:18:13Z"
+  "updated_at": "2026-12-29T04:37:37Z"
 }
