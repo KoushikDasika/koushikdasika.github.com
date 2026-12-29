@@ -50,11 +50,15 @@
     {
       "text": "Update 9 pushed as the third commit on site PR 146 (9d07d000, 3:18 AM 2026-12-29): the simplified menus and the way into Kesh Trench, from hooray_games 961d8dd6 (game PRs 194, 196, 195 open; merge them first, in that order). Pack 15,066,688 bytes, sha ec8b32a1. Checks passed: old saves from three builds, build 33 pages, npm test 15/15, page stick both orientations, site check, served pack, root icon. PR 146 MERGEABLE CLEAN.",
       "timestamp": "2026-12-29T08:16:45Z"
+    },
+    {
+      "text": "Update 10 (2026-12-29, 9:45 AM): site pull request 147, branch site-ringfall/update-10, commit c42f791f, from origin/master. Source: hooray_games 82c01501 on hh/hooray-r-zbo.133 (game pull request 198, open: merge it first). Pack 15,097,980 bytes, sha256 d4265040875271e8d76a46102b555f323995639c034beecd43168b90fa3433fb, the file the game's 4 journeys ran against. New for players: the Crossing in ten stages of gates, and missions that start near their work. The old-save check caught the stages throwing away a flight left open in the live build; fixed in 82c01501 before this was opened, and the check now passes (RESUME FLIGHT, hull 224, shield 157, 2 torpedoes). Site: npm test 15 of 15, build 33 pages, page stick and page checks clean. Known faults named in the post and the receipt: the Crossing's notices lie over the next gate (game ticket hooray-r-zbo.172, being built), and the card after a stage has only CONTINUE (hooray-r-zbo.173).",
+      "timestamp": "2026-12-29T14:51:06Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-29T08:16:45Z"
+  "updated_at": "2026-12-29T14:51:06Z"
 }
