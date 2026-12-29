@@ -42,11 +42,15 @@
     {
       "text": "Update 8: site pull request 146 (branch site-m4y/ringfall-update-8, commit 98010102), opened 11:37 PM 2026-12-28. Source hooray_games c735ccd3 = main 5de0ec64 merged with the flight recorder (game pull request 193, open: merge it first or together). Pack 15,015,700 bytes, sha 2b311d46. Checks: game journeys 4 of 4, unit 663, integration 609; a flight left open in the live build resumes and docks; npm run build 33 pages; npm test 15 of 15; touch stick through the page in both orientations; pages load at three sizes; served pack size and root icon checked. A writer reviewed the changed prose.",
       "timestamp": "2026-12-29T04:37:37Z"
+    },
+    {
+      "text": "Update 8 extended (2026-12-29 12:40 AM): commit d9d67038 on site-m4y/ringfall-update-8 adds Kesh's new surface. Source hooray_games a7385c07 (main 0f0c3b13 merged with game PR 194, open). Pack 15,045,472 bytes, sha 5f681841. Checks: old saves from the live build and from the recorder build both resume and dock, errors 0; build 33 pages; page stick both orientations; site check at three sizes; npm test 15/15. Writer review round 2 applied (three Kesh claims corrected). PR 146 retitled; merge game PR 194 first or with it.",
+      "timestamp": "2026-12-29T05:39:03Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-29T04:37:37Z"
+  "updated_at": "2026-12-29T05:39:03Z"
 }
