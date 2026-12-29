@@ -264,7 +264,7 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and about six minutes to fly all of it flat out in the Crossing. The final boss is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. New in this build: on the Crossing the turbo never runs out, and the top speed is the same 2,000 meters a second as everywhere else. Every place on the map is in the game now.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and about six minutes to fly all of it flat out in the Crossing. The final boss is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. New in this build: the radar shows which enemies are above you and which are below, and you can enter the last region of the Crossing from above the rings. Every place on the map is in the game now.',
     goal: 'Launch, dodge the rocks, and dock with the carrier to bank your salvage. Skim close to a rock at speed to refill your turbo.',
     touch: [
       'Tap CAMPAIGN to fly with enemies, FREE FLIGHT to fly without them, or ATLAS to look around all 11 regions and inside Kesh Trench',
@@ -282,6 +282,7 @@ export const games: Game[] = [
       'To reach the Storm Deck, fly 615 km out from the carrier and through the funnel of cyan beacons; in the campaign the beacons stay red, and the way stays shut, until the Smelter is destroyed',
       'For nonstop turbo, turn it on in SETTINGS under FLIGHT, then tap TURBO; on the Crossing it is always on',
       'Tap GUN to switch to the next gun you own',
+      'On the radar, a triangle pointing up is an enemy above you, a triangle pointing down is one below, and a round dot is one near your height',
       'Tap AUTO to fire by itself when a target is in your sights; shots bend toward a target near the crosshair, and its cross turns red when one would',
       'Keep a target near your nose until the lock reaches 100%, then tap SEEKER to fire a missile (with swarm rockets or torpedoes the button says SWARM or TORPEDO, and you don\'t need a lock); NEXT TARGET picks another target',
       'Tap the pause button at the top right for the pause menu: RESUME, SETTINGS and HOW TO PLAY',
@@ -300,6 +301,7 @@ export const games: Game[] = [
       'Hold F or the mouse button to fire; shots bend toward a target near the crosshair, and its cross turns red when one would',
       'Keep a target near your nose until the lock reaches 100%, then press E or right-click to fire a missile (swarm rockets and torpedoes need no lock); Tab picks the next target',
       'Q switches to the next gun you own; the panel at the bottom right shows your gun, how many missiles are left, the keys for both and whether you have a lock',
+      'On the radar, a triangle pointing up is an enemy above you, a triangle pointing down is one below, and a round dot is one near your height',
       'A / D to roll, W / S for throttle, Space to brake',
       'M switches between Assisted and Realistic flight; Realistic has no drag, so you keep sliding: W thrusts, S fires the reverse thrusters, Space brings you to a stop',
       'To dock at the carrier, fly in between its two rows of lights and the autopilot takes over; brake if the screen tells you to',

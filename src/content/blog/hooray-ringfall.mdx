@@ -20,9 +20,9 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 The build has 42 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
 things shoot back. The final boss is in, so the campaign has an ending, and the game has
-sound. Every place on the map is in. New in this build: the turbo never runs out on the
-Crossing, the flight across the whole map, and that flight takes about six minutes
-instead of fifteen.
+sound. Every place on the map is in. New in this build: the radar shows which enemies
+are above you and which are below, and you can enter the last region of the Crossing from
+above the rings.
 
 What works:
 
@@ -156,6 +156,14 @@ What works:
   and a drone that falls 1,200 meters back gives up. On contracts and in free roam the
   groups get bigger the farther out you go, and from the Inner Ring on, one of them can
   have an ace in it.
+- **The radar shows height.** An enemy more than 60 meters above you is a triangle
+  pointing up. One more than 60 meters below is a triangle pointing down. One within
+  60 meters of your height is a round dot. If an enemy is within 2 km, its triangle sits
+  at the end of a short stem. The stem starts at the enemy's place on the flat radar. The
+  farther above or below you the enemy is, the longer the stem, up to a limit. An arrow at
+  the screen's edge points to an enemy that's off the screen. If that enemy is within
+  2 km, the arrow shows the height under the distance. The caption on a selected target
+  reads, for example, "511 m · 90 m ABOVE".
 - **The Graveyard.** A dead freighter lies torn in two, 115 km from the carrier, and you
   can fly through the gap between the halves. A broken station ring hangs behind it, a
   smaller wreck drifts a few kilometers off, and cargo is spilled all around. The third
@@ -199,7 +207,8 @@ What works:
   everywhere else, so the trip takes about six minutes. Fly it about a kilometer above
   the rings. Down in the rocks at that speed, an automated pilot in the game's tests
   crashed on four flights out of five, and it knows where every rock is. A kilometer up,
-  it finished all five.
+  it finished all five. The last region starts at 615 km. Any ship that reaches it goes
+  in, at any height above the rings.
 - **The Atlas.** A look around all 11 regions, and inside the Trench, without flying
   there.
 - **Sound.** Guns, missiles, explosions and an engine that climbs in pitch as you speed
@@ -278,11 +287,20 @@ red bracket, off my left wing. I missed.
 
 What doesn't:
 
-- **The Crossing is one six-minute flight.** No mission should have more than three
-  minutes of flying between two points. The Crossing is twice that with no stop. It will
-  be cut into eleven legs.
-- **The radar doesn't show height.** An enemy above you and one at your own height look
-  the same on it. Marks for above and below are being built.
+- **Safari crashed partway through the Crossing.** I was playing on an iPhone 18 Pro Max.
+  When I reloaded, the flight came back with 365 km to go, because the game saves a
+  flight as it goes. I don't know the cause yet. A flight recorder is being built. It
+  will save the flight's position and the game's memory use, so the next crash leaves a
+  report.
+- **The Crossing is boring.** It's about six minutes of flying in a straight line at top
+  speed. No mission should have more than three minutes of flying between two points. The
+  Crossing is twice that with no stop. It will be cut into shorter stages. Beyond that,
+  the plan isn't settled.
+- **On a phone, two arrows can land on the same spot.** An arrow at the screen's edge
+  points to each enemy that's off the screen. The touch buttons take up the right side of
+  the screen, so the game can move two of those arrows to the same place beside the BRAKE
+  button. Then they overlap, and only one shows its distance. The radar still marks both
+  enemies. A fix is planned.
 - **The menus don't say what anything is.** Nothing on the title screen tells you that
   CAMPAIGN is eight contracts flown in order, or that FREE FLIGHT lets you start anywhere.
   The carrier screen offers the Shakedown first every time. FROM, the button that picks
@@ -582,8 +600,8 @@ It was still one fifteen-minute flight, though. Then I typed this:
 
 > The crossing shouldnt require flying across the map in the first mission. Missions should require at most 3 minutes flying point to point. We can have a total flying duration of 10 minutes but they need to be broken up.
 
-That's planned now. The Crossing will be eleven legs, relay to relay, and you'll be able
-to dock at any relay and pick it up from there later. It isn't in this build.
+That's planned now. The Crossing will be cut into stages, relay to relay, and you'll be
+able to dock at any relay and pick it up from there later. It isn't in this build.
 
 Then I went back to the top speed:
 
@@ -598,8 +616,22 @@ I also typed this:
 
 > Additionally, while the tracking of the drones are much improved. If the drones are on a different plan above or below, it's hard to spot them. Perhaps either the map is 3D or we have better indicators of a drone/enemy on the map when they're within 2k
 
-The radar is flat. A drone above or below you gets the same dot as one at your own height.
-That's being fixed too. Each enemy on the radar will get a mark for above or below.
+The radar was flat. A drone above or below you got the same dot as one at your own height.
+Now an enemy above you is a triangle pointing up, and one below is a triangle pointing
+down. That one is in this build too.
+
+Then I flew the Crossing at the new speed. Safari crashed partway. When I reloaded, the
+flight came back, and I flew on. Afterward I typed this:
+
+> The crossing is literally impossible. When i got to 50km away, it said i was leaving the rings and autopilot made me turn back. Is also bad level design cuz it's so boring. 10 min of just flying straight
+
+The game was wrong, not me. The How to play screen says to climb 1 km clear of the rings
+at top speed. But the only way into the last region was a gap 1.2 km wide on the ring
+plane's center line, and a ship 1 km up missed it. A funnel of beacons marked the gap,
+but no arrow at the screen's edge pointed to it. Now any ship that reaches the last
+region, at 615 km, goes in. The game's tests fly in at 1 km and at 9.5 km above the rings
+and finish the Crossing. I haven't flown it yet. That fix is in this build. So is the
+boring part.
 
 Here's the early build on a phone-sized screen, with no pirates in sight.
 
@@ -630,5 +662,5 @@ The plan has two steps left. The first, a sharper picture for a version you can
 download, is under way. Then comes a last round of balancing. A second lane of work runs
 alongside. It built the sound and the settings screen, turned the guns down, reworked
 how the Trench looks and rebuilt the storm towers. Now it's working on them again. A third
-lane is rebuilding the menus, and a fourth is putting height on the radar. Shorter
-missions come after the menus.
+lane is rebuilding the menus, and a fourth put height on the radar. Shorter missions come
+after the menus.
