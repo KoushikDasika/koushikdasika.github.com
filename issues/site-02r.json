@@ -2,6 +2,7 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2026-12-29T15:47:01Z",
   "created": "2026-12-27T14:48:18Z",
   "description": "Add a silent 960x540 render of the film (no song) at public/assets/videos/ and show it on the film page under the live player. Carry the film repo's two fixes to the player copy: the body is rebuilt from the head down, and the family is at the door for the whole closing scene.",
   "id": "site-02r",
@@ -13,8 +14,8 @@
     }
   ],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Animations: a silent video of Awakened in darkness, and two fixes to its player",
   "type": "task",
-  "updated_at": "2026-12-27T14:49:49Z"
+  "updated_at": "2026-12-29T15:47:01Z"
 }
