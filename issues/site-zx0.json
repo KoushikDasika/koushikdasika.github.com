@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-29T15:47:01Z",
+  "description": "In the film's closing shots the digital figure had no face and the only bright mark on his head was the helmet highlight at the back, so the head read as turned around. The film repo fixes it in src/art.js and src/scenes/mind.js. Copy those two files into public/play/awakened-in-darkness/ and replace the silent 540p video with a re-render.",
+  "id": "site-zx0",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Awakened in darkness: his digital self at the end has a face on the front of his head",
+  "type": "bug",
+  "updated_at": "2026-12-29T15:47:01Z"
+}
