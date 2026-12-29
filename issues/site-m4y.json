@@ -46,11 +46,15 @@
     {
       "text": "Update 8 extended (2026-12-29 12:40 AM): commit d9d67038 on site-m4y/ringfall-update-8 adds Kesh's new surface. Source hooray_games a7385c07 (main 0f0c3b13 merged with game PR 194, open). Pack 15,045,472 bytes, sha 5f681841. Checks: old saves from the live build and from the recorder build both resume and dock, errors 0; build 33 pages; page stick both orientations; site check at three sizes; npm test 15/15. Writer review round 2 applied (three Kesh claims corrected). PR 146 retitled; merge game PR 194 first or with it.",
       "timestamp": "2026-12-29T05:39:03Z"
+    },
+    {
+      "text": "Update 9 pushed as the third commit on site PR 146 (9d07d000, 3:18 AM 2026-12-29): the simplified menus and the way into Kesh Trench, from hooray_games 961d8dd6 (game PRs 194, 196, 195 open; merge them first, in that order). Pack 15,066,688 bytes, sha ec8b32a1. Checks passed: old saves from three builds, build 33 pages, npm test 15/15, page stick both orientations, site check, served pack, root icon. PR 146 MERGEABLE CLEAN.",
+      "timestamp": "2026-12-29T08:16:45Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Ringfall site build: Kesh and the Trench (game steps 37 and 38)",
   "type": "task",
-  "updated_at": "2026-12-29T05:39:03Z"
+  "updated_at": "2026-12-29T08:16:45Z"
 }
