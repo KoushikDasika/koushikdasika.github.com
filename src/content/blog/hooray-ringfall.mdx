@@ -20,9 +20,9 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 The build has 42 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
 things shoot back. The final boss is in, so the campaign has an ending, and the game has
-sound. Every place on the map is in. New in this build: the menus say what each choice
-does and let you pick where you start. It also has fixes for two things I ran into while
-playing on my phone.
+sound. Every place on the map is in. New in this build: a flight recorder. If the browser
+closes the page in the middle of a flight, the title screen says so the next time you open
+the game, and a report shows where you were.
 
 What works:
 
@@ -123,6 +123,14 @@ What works:
   the page. So is the flight you were in the middle of. Press RESUME FLIGHT on the title
   screen and it comes back paused, contract and all, with no enemies close by. The exception
   is the Smelter: resume that fight and it's back to full strength.
+- **A flight recorder.** Every five seconds of flight, the game writes down where you are
+  and how much memory it's using. If the browser closes the page while you're flying, the
+  title screen says so next time: "The page closed during your last flight", with how far
+  along you were and which region you were in. Press REPORT beside it for the details: the
+  last thing the game did, your speed, and the memory and frame rate at the end. COPY
+  puts the report on the clipboard. Press REPORT before you start a new flight, and press
+  COPY before you close it. The line and its button go away once you've opened the report
+  or launched, and for now nothing else opens it. The game keeps the last three crashes.
 - **Turbo that gets you places.** Hold Shift, or TURBO on a phone, and the ship jumps to
   750 meters a second. Keep holding and it reaches 2,000 about ten seconds in. In free
   roam and on contracts, it costs nothing from the tank while no pirates are near. The
@@ -308,12 +316,17 @@ What doesn't:
 
 - **Safari crashed partway through the Crossing.** I was playing on an iPhone 18 Pro Max.
   When I reloaded, the flight came back with 365 km to go, because the game saves a
-  flight as it goes. I don't know the cause yet. A flight recorder is being built. It
-  will save the flight's position and the game's memory use, so the next crash leaves a
-  report.
+  flight as it goes. I don't know the cause yet, and nothing in this build fixes it. What's
+  new is the flight recorder, so the next crash leaves a report. I haven't seen it on my
+  phone yet, and nobody has tried its COPY button in Safari.
+- **The menus are still confusing.** I couldn't work out how to pick one of the campaign's
+  eight missions, or how to move on to the next one. A simpler set is being built. The
+  title screen will offer the campaign, free flight and the Crossing. The campaign will
+  show all eight missions in a list. A NEXT MISSION button will come up when you finish
+  one. One CUSTOMIZE SHIP button, on the title screen too, will open the hangar.
 - **The Crossing is boring.** It's about six minutes of flying in a straight line at top
   speed. No mission should have more than three minutes of flying between two points. The
-  Crossing is twice that with no stop. It's being cut into shorter stages now.
+  Crossing is twice that with no stop. Work on cutting it into shorter stages has started.
 - **On a phone, two arrows can land on the same spot.** An arrow at the screen's edge
   points to each enemy that's off the screen. The touch buttons take up the right side of
   the screen, so the game can move two of those arrows to the same place beside the BRAKE
@@ -326,7 +339,7 @@ What doesn't:
   straight dark stripe on the ground. That stripe is all the game draws of the Trench
   from outside. The canyon itself only appears once you fly in. The way in is a lit
   entrance at one end, 600 meters wide, and nothing points to it. I couldn't find the way
-  in. A marker to the entrance and a start that lines you up with it are being built.
+  in. A marker to the entrance and a start that lines you up with it are partly built.
   After that, the plan is to let you drop in from above anywhere along the Trench's 40 km.
 - **The Storm Deck is closer to its concept art, but not all the way.** The concept art,
   under "675 kilometers of trouble", has a few huge storm towers, each wider than it is
@@ -334,7 +347,7 @@ What doesn't:
   the concept art, and the big ones are wider than they are tall. But each one stands on a
   flat disk that lies on the cloud like a plate, the far ones look like slabs on posts,
   and all of them are the same plain gray. The cloud below is still nearly flat. Another
-  round of work on the towers is under way.
+  round of work on the towers has started.
 - **The Trench is closer to its concept art, but not all the way.** A second round of
   work gave it the stepped walls, the lamps, the yellow lifts and the lit cabins. The gas
   giant above it is still drawn about twice the size it is in the concept art, and the
@@ -682,6 +695,31 @@ gray as you sink. The sign was a first-flight hint that waited for me to skim a 
 it leaves after ten seconds. I haven't seen either fix on my phone yet. The moon and the
 Trench are bigger jobs, and work on both has started.
 
+The new menus weren't enough. After playing with them I typed this:
+
+> The menu needs an overhaul and simplification. I dont know how to pick and advance the 8 levels of the canpaign.
+
+This time there was a mockup to tap through before anything was built. I sent it back
+twice:
+
+> Mockup needs upgrades/customization on the main screen
+
+> The upgrades button and ship and paint button lead to the same menu so should be consolidated to customize ship
+
+Then:
+
+> Menu looks good. Ship it
+
+Those menus are being built now. They aren't in this build.
+
+The Safari crash got a flight recorder. This is what I'd typed after the crash:
+
+> I played the crossing but it crashed about 2/3 of the way there on the iPhone
+
+The recorder doesn't fix the crash. Every five seconds it writes down where the ship is
+and how much memory the game is using, so after the next crash a report says where it
+happened and what the game was doing. That one is in this build.
+
 Here's the early build on a phone-sized screen, with no pirates in sight.
 
 ![A screenshot of the early build on a phone-sized screen: the Sliver with blue wingtips heading for a gate, a steering stick at the bottom left, and turbo, brake, fire, auto and seeker buttons on the right](/assets/images/blog/ringfall/flight-phone.jpg)
@@ -710,7 +748,9 @@ it, tests it and reviews it before it moves on. Every place on the map is in the
 The plan has two steps left. The first, a sharper picture for a version you can
 download, is under way. Then comes a last round of balancing. A second lane of work runs
 alongside. It built the sound and the settings screen, turned the guns down, reworked
-how the Trench looks and rebuilt the storm towers. Now it's working on them again. A third
-lane rebuilt the menus, and a fourth put height on the radar. Four more pieces are being
-built now: the Crossing in shorter stages, a flight recorder for the Safari crash, a
-marker to the Trench, and a new surface for Kesh.
+how the Trench looks and rebuilt the storm towers. A third
+lane rebuilt the menus, and a fourth put height on the radar. The flight recorder for the
+Safari crash is in this build. Being built now: the simpler menus and a new surface for
+Kesh. Waiting their turn: the Crossing in shorter stages, a marker to the Trench and
+another round on the storm towers. I asked for fewer pieces of work to run at once,
+because I thought running so many was slowing things down.

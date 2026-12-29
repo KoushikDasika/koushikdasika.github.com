@@ -264,7 +264,7 @@ export const games: Game[] = [
     name: 'Hooray Ringfall',
     tagline: 'Early build. Fly the rings of a gas giant.',
     description:
-      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and about six minutes to fly all of it flat out in the Crossing. The final boss is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. New in this build: the menus say what each choice does and let you pick where you start, and there is a fix for the blank screen in the Storm Deck\'s cloud. Every place on the map is in the game now.',
+      'Four ships. Two rings, one of rock and one of ice. 675 kilometers end to end, and about six minutes to fly all of it flat out in the Crossing. The final boss is about five minutes from the carrier. This is an early build. Launch from the carrier and work through eight campaign contracts. Fight drones, raiders, aces, a gunboat and gun platforms. Then take apart the final boss, a warship 1.2 kilometers long. Get your salvage home and spend it on ships, weapons and upgrades. Or fly with no enemies at all. It has sound, and a settings screen for the volume, the controls and the size of the text. New in this build: a flight recorder. If the browser closes the page in the middle of a flight, the title screen says so next time, and a report shows where you were. Every place on the map is in the game now.',
     goal: 'Launch, dodge the rocks, and dock with the carrier to bank your salvage. Skim close to a rock at speed to refill your turbo.',
     touch: [
       'Tap CAMPAIGN to fly with enemies, FREE FLIGHT to fly without them, or ATLAS to look around all 11 regions and inside Kesh Trench',
@@ -286,6 +286,7 @@ export const games: Game[] = [
       'Tap AUTO to fire by itself when a target is in your sights; shots bend toward a target near the crosshair, and its cross turns red when one would',
       'Keep a target near your nose until the lock reaches 100%, then tap SEEKER to fire a missile (with swarm rockets or torpedoes the button says SWARM or TORPEDO, and you don\'t need a lock); NEXT TARGET picks another target',
       'Tap the pause button at the top right for the pause menu: RESUME, SETTINGS and HOW TO PLAY',
+      'If the browser closes the page in the middle of a flight, the title screen says so next time; tap REPORT before you launch a new flight, then COPY to put the report on the clipboard',
       'On the pause menu, ABANDON SORTIE keeps a quarter of the salvage you are carrying, and QUIT TO TITLE keeps the flight so you can resume it',
       'The volumes for master, music, effects and warnings, and MUTE, are in SETTINGS under SOUND',
       'Nothing plays until your first tap',
@@ -315,6 +316,7 @@ export const games: Game[] = [
       'V turns the sound off or back on, and nothing plays until your first key press or click',
       'The volumes for master, music, effects and warnings are in SETTINGS under SOUND',
       'Escape opens the pause menu: RESUME, SETTINGS, HOW TO PLAY and FULL SCREEN',
+      'If the browser closes the page in the middle of a flight, the title screen says so next time; press REPORT before you launch a new flight, then COPY to put the report on the clipboard',
       'On the pause menu, ABANDON SORTIE keeps a quarter of the salvage you are carrying, and QUIT TO TITLE keeps the flight so you can resume it',
       'SETTINGS is on the title screen, the carrier screen and the pause menu; it changes any key or gamepad button, the mouse and stick sensitivity, the picture quality and the size of the HUD text',
       'R or Enter goes back to the hangar after a crash or a finish',
