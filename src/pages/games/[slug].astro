@@ -19,7 +19,8 @@ const sections = [
   { id: 'keyboard', title: 'With a keyboard', lines: game.keyboard ?? [] },
 ];
 // A game that teaches itself gives no goal and no control lists (Ringfall has its own
-// HOW TO PLAY pages): its page is then the name, the hook and Play.
+// HOW TO PLAY pages): its page is then the name, the hook and Play. The card before Play
+// shows the hook where the goal would be, so the hook is on the first screen.
 const instructions = Boolean(game.goal || game.controlsDiagram || sections.some((section) => section.lines.length > 0));
 ---
 
@@ -77,7 +78,7 @@ const instructions = Boolean(game.goal || game.controlsDiagram || sections.some(
         <div
           class:list={[
             'w-full my-auto rounded-2xl border border-border bg-card text-card-foreground shadow-xl p-5 sm:p-6',
-            game.controlsDiagram ? 'max-w-xl' : 'max-w-md',
+            game.controlsDiagram || !instructions ? 'max-w-xl' : 'max-w-md',
           ]}
         >
           <div class="flex items-center gap-4">
@@ -102,7 +103,11 @@ const instructions = Boolean(game.goal || game.controlsDiagram || sections.some(
             )}
             <a href={post.href} class="text-primary hover:underline">{post.label} →</a>
           </p>
-          {game.goal && <p class="mt-4 leading-relaxed">{game.goal}</p>}
+          {game.goal ? (
+            <p class="mt-4 leading-relaxed">{game.goal}</p>
+          ) : (
+            <p class="mt-4 leading-relaxed text-pretty" data-hook>{game.description}</p>
+          )}
           {!instructions ? null : game.controlsDiagram ? (
             <div class="mt-4" data-controls>
               <a href={game.controlsDiagram.src} class="block" data-kind="touch" data-controls-diagram>

@@ -144,6 +144,11 @@ test('Ringfall\'s page leaves out the how-to-play instructions', () => {
   assert.doesNotMatch(page, / data-(controls|kind="(touch|keyboard)")/, 'no control lists');
   assert.ok(page.includes('data-play'), 'Play is still there');
   assert.ok(page.includes(game.description), 'and so is the hook');
+  // Owner, later the same morning: "Put the hook on the game page too". It was only under the
+  // game, a scroll away, so the card before Play shows it where another game's goal goes.
+  const card = page.match(/<p[^>]* data-hook[^>]*>([^<]*)<\/p>/);
+  assert.equal(card?.[1], game.description, 'the hook is in the card before Play');
+  assert.ok(!read('dist/games/overdrive/index.html').includes('data-hook'), 'a game with a goal shows its goal there');
   // The other games keep theirs.
   assert.ok(read('dist/games/pixel-fill/index.html').includes('How to play'));
   assert.ok(read('dist/games/overdrive/index.html').includes('data-all-controls'));
