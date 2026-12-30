@@ -130,6 +130,25 @@ test('Ringfall has a two-line hook for a description, not a list of what each bu
   assert.doesNotMatch(game.description, /this build|the build before|new in/i);
 });
 
+test('Ringfall\'s page leaves out the how-to-play instructions', () => {
+  // Owner, 2026-12-30, about /games/ringfall/: "Leave out the how to play instructions". The page
+  // had a goal and about 30 lines of controls for each device, in the card before Play and again
+  // under the game. The game teaches itself: it has its own HOW TO PLAY pages.
+  const game = games.find(game => game.slug === 'ringfall');
+  assert.equal(game.goal, undefined);
+  assert.equal(game.touch, undefined);
+  assert.equal(game.keyboard, undefined);
+  const page = read('dist/games/ringfall/index.html');
+  assert.ok(!page.includes('How to play'), 'no How to play section');
+  // As attributes: the page's stylesheet still names data-kind, for the other games.
+  assert.doesNotMatch(page, / data-(controls|kind="(touch|keyboard)")/, 'no control lists');
+  assert.ok(page.includes('data-play'), 'Play is still there');
+  assert.ok(page.includes(game.description), 'and so is the hook');
+  // The other games keep theirs.
+  assert.ok(read('dist/games/pixel-fill/index.html').includes('How to play'));
+  assert.ok(read('dist/games/overdrive/index.html').includes('data-all-controls'));
+});
+
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
   assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill', 'pocket-hole', 'ringfall']);
   const game = games.find(game => game.slug === 'overdrive');

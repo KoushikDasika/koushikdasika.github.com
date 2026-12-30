@@ -15,9 +15,12 @@ const promptIntro = promptIntros[game.slug];
 const post = game.post ?? { href: blogPost, label: 'How HoorayHarness built it' };
 const hasSessions = prompts.some((prompt) => prompt.session);
 const sections = [
-  { id: 'touch', title: 'On a phone', lines: game.touch },
-  { id: 'keyboard', title: 'With a keyboard', lines: game.keyboard },
+  { id: 'touch', title: 'On a phone', lines: game.touch ?? [] },
+  { id: 'keyboard', title: 'With a keyboard', lines: game.keyboard ?? [] },
 ];
+// A game that teaches itself gives no goal and no control lists (Ringfall has its own
+// HOW TO PLAY pages): its page is then the name, the hook and Play.
+const instructions = Boolean(game.goal || game.controlsDiagram || sections.some((section) => section.lines.length > 0));
 ---
 
 <BaseLayout
@@ -99,8 +102,8 @@ const sections = [
             )}
             <a href={post.href} class="text-primary hover:underline">{post.label} →</a>
           </p>
-          <p class="mt-4 leading-relaxed">{game.goal}</p>
-          {game.controlsDiagram ? (
+          {game.goal && <p class="mt-4 leading-relaxed">{game.goal}</p>}
+          {!instructions ? null : game.controlsDiagram ? (
             <div class="mt-4" data-controls>
               <a href={game.controlsDiagram.src} class="block" data-kind="touch" data-controls-diagram>
                 <img src={game.controlsDiagram.src} alt={game.controlsDiagram.alt} class="w-full h-auto rounded-xl" />
@@ -166,6 +169,7 @@ const sections = [
           {post.label}
         </a>
       </div>
+      {instructions && (
       <div>
         {game.controlsDiagram ? (
           <details class="text-sm text-muted-foreground" data-all-controls>
@@ -195,6 +199,7 @@ const sections = [
           </>
         )}
       </div>
+      )}
     </section>
 
     {prompts.length > 0 && (
