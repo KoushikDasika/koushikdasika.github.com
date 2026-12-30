@@ -23,8 +23,9 @@ export interface Game {
   background: string;
   stack: string[];
   /** The post about this game; games without one link to the general
-   * HoorayHarness article. */
-  post?: { href: string; label: string };
+   * HoorayHarness article. `null` is for a game HoorayHarness did not build and that
+   * has no post of its own: its page then shows no such link. */
+  post?: { href: string; label: string } | null;
   /** Folder under public/ holding the game's own icon set: icon-512.png, icon-192.png,
    * icon-maskable-512.png, apple-touch-icon.png and favicon-32.png (the browser tab). A game with one shows it beside its
    * name, and a phone uses it once the game is added to the home screen. */
@@ -276,6 +277,38 @@ export const games: Game[] = [
     post: { href: '/blog/hooray-ringfall/', label: 'Read about Ringfall' },
     icon: '/assets/images/games/icons/ringfall',
     iconAlt: 'A white and orange fighter with a blue engine flame, flying over a cracked black moon that glows orange from inside',
+    edgeToEdge: true,
+  },
+  {
+    slug: 'night-heron',
+    name: 'Night Heron',
+    tagline: 'Early build. Spar as a ninja on a marsh deck at dusk.',
+    description:
+      'One ninja. Sword, staff, heavy blade. Sparring dummies glow red, then strike. Fight endless waves on a lantern-lit deck.',
+    goal: 'Beat wave after wave of sparring dummies, and watch for the red glow before each one strikes.',
+    // Four lines each: the owner asked for simple controls (2026-12-30). A phone has no
+    // Block button; the ninja blocks by himself.
+    touch: [
+      'Slide your left thumb to run; the camera follows by itself',
+      'Tap the big ring to attack, three taps for a combo; hold it for a heavy blow',
+      'The small rings dodge, jump and throw a star',
+      "Tap the weapon's name to change weapon; the ninja blocks strikes from the front by himself",
+    ],
+    keyboard: [
+      'W A S D to move, mouse to look',
+      'Left click attacks, three in a row for a combo; right click is a heavy blow',
+      'Space jumps, Shift dodges, F throws a star',
+      '1, 2 and 3 change weapon; H shows every control',
+    ],
+    image: '/assets/images/games/night-heron.jpg',
+    imageAlt: 'A ninja in black armour and a white headband facing two pale sparring dummies on a dark wooden deck lit by lanterns, with reeds and a lake at dusk behind',
+    orientation: 'landscape',
+    background: '#05070d',
+    stack: ['Godot 4.7', 'Blender', 'GDScript', 'WebAssembly'],
+    // Not built by HoorayHarness, and no post yet: no "how it was built" link.
+    post: null,
+    icon: '/assets/images/games/icons/night-heron',
+    iconAlt: 'A black samurai helmet with two swept horns, a white headband and a glowing red visor line',
     edgeToEdge: true,
   },
 ];

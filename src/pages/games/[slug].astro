@@ -12,7 +12,8 @@ const { game } = Astro.props as { game: Game };
 const src = playUrl(game);
 const prompts = gamePrompts[game.slug] ?? [];
 const promptIntro = promptIntros[game.slug];
-const post = game.post ?? { href: blogPost, label: 'How HoorayHarness built it' };
+// A game marked `post: null` was not built by HoorayHarness and has no post: no link.
+const post = game.post === null ? null : (game.post ?? { href: blogPost, label: 'How HoorayHarness built it' });
 const hasSessions = prompts.some((prompt) => prompt.session);
 const sections = [
   { id: 'touch', title: 'On a phone', lines: game.touch ?? [] },
@@ -101,7 +102,7 @@ const instructions = Boolean(game.goal || game.controlsDiagram || sections.some(
             {prompts.length > 0 && (
               <a href="#how-it-was-made" class="text-primary hover:underline">The prompts that made it ↓</a>
             )}
-            <a href={post.href} class="text-primary hover:underline">{post.label} →</a>
+            {post && <a href={post.href} class="text-primary hover:underline">{post.label} →</a>}
           </p>
           {game.goal ? (
             <p class="mt-4 leading-relaxed">{game.goal}</p>
@@ -167,12 +168,14 @@ const instructions = Boolean(game.goal || game.controlsDiagram || sections.some(
         >
           Play full screen ↗
         </a>
-        <a
-          href={post.href}
-          class="inline-block mt-4 ml-2 rounded-md border border-border px-3 py-1.5 text-sm font-medium hover:bg-accent transition-colors"
-        >
-          {post.label}
-        </a>
+        {post && (
+          <a
+            href={post.href}
+            class="inline-block mt-4 ml-2 rounded-md border border-border px-3 py-1.5 text-sm font-medium hover:bg-accent transition-colors"
+          >
+            {post.label}
+          </a>
+        )}
       </div>
       {instructions && (
       <div>
