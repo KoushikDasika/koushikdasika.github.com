@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2026-12-30T18:45:52Z",
+  "description": "Why: the owner, 2026-12-30, about the new game in hooray_games (games/nightheron): \"Make a build for the site. Make sure the visuals arent blocked by the controls. Keep the controls simple\".\n\nAction items: stage the Web export with scripts/add-godot-game.mjs as public/play/night-heron/ with an export receipt; add the entry to src/lib/games.ts with a cover picture and an icon set; add the slug to the list the site test holds.\n\nVerification: npm test; the game page and the play page load from a local build.\n\nThe game side is hooray_games ticket hooray-r-m41.",
+  "id": "site-re1",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Games: add the Night Heron early build (a 3D ninja sandbox)",
+  "type": "task",
+  "updated_at": "2026-12-30T18:45:52Z"
+}
