@@ -1,5 +1,5 @@
 {
-  "assignee": "",
+  "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
   "created": "2026-12-30T22:17:49Z",
@@ -7,7 +7,7 @@
   "id": "site-jjn",
   "labels": [],
   "priority": 2,
-  "status": "open",
+  "status": "in_progress",
   "title": "Games: Night Heron update 2 (six buttons, block and roll, combos, four ninpo, drops)",
   "type": "task",
   "updated_at": "2026-12-30T22:17:49Z"
