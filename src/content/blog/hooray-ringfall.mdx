@@ -20,11 +20,14 @@ That's a real screenshot: the ice ring at 725 meters a second.
 
 The build has 42 of the plan's 44 steps in it. You can fly, you can shoot, and plenty of
 things shoot back. The final boss is in, so the campaign has an ending, and the game has
-sound. Every place on the map is in. New in this build: giant rocks don't pop up out of
-nowhere anymore. The biggest ones show from 20 km away and grow as you get closer. Relays
-dock your ship the way the carrier does, with rows of lights to fly between and no button to
-hold. And the brake brings the ship to a complete stop. The last build made the canyon you
-see within 3 km of Kesh Trench the one you fly into. The one before it let you drop in from
+sound. Every place on the map is in. New in this build: a fix for what probably crashed
+Safari on my phone partway through the Crossing. In a desktop browser test, the game was
+making about a million small graphics objects over one Crossing, and a browser keeps lists
+of those that never shrink. Now it makes about 48,000. Nothing was measured on the phone,
+and I haven't flown this build yet. In the last build giant rocks stopped popping up out of
+nowhere, relays got rows of lights to fly between with no button to hold, and the brake
+started bringing the ship to a complete stop. The build before that made the canyon you see
+within 3 km of Kesh Trench the one you fly into. The one before it let you drop in from
 above, anywhere along the Trench's 40 km. Until then it was a dark stripe with one way in,
 at one end. The build before that gave the storm towers on the Storm Deck a second round of
 work. The big ones rise out of the cloud on wide, lumpy feet now. The old ones stood on flat
@@ -426,12 +429,14 @@ red bracket, off my left wing. I missed.
 What doesn't:
 
 - **Safari crashed partway through the Crossing.** I was playing on an iPhone 18 Pro Max.
-  When I reloaded, the flight came back with 365 km to go, because the game saves a
-  flight as it goes. I don't know the cause yet, and nothing in this build fixes it. It does
-  have a flight recorder now, so the next crash leaves a report. I haven't seen it on my
-  phone yet, and nobody has tried its COPY button in Safari.
-- **I haven't flown this build's fixes yet.** The game's tests dock at relays, stop the ship
-  and fly past the giant rocks at top speed.
+  When I reloaded, the flight came back with 365 km to go, because the game saves a flight
+  as it goes. This build fixes a likely cause. It was found and measured in a desktop
+  browser, not on the phone, so it isn't proven. I haven't flown the Crossing on the phone
+  since the crash. If the page still dies, the flight recorder leaves a report. I haven't
+  seen the recorder on my phone yet, and nobody has tried its COPY button in Safari.
+- **The newest fixes are checked by tests only.** The game's tests dock at relays, stop the
+  ship and fly past the giant rocks at top speed. Another test flies the whole Crossing in a
+  desktop browser and counts the graphics objects the page makes.
 - **I haven't flown the new Crossing.** It used to be about six minutes of flying in a
   straight line, and I called it boring. Now it's ten stages of gates. The game's tests fly
   all ten. They can't tell me whether it's fun. The build's own reviews of the test pictures
@@ -860,6 +865,20 @@ The recorder doesn't fix the crash. Every five seconds it writes down where the 
 and how much memory the game is using, so after the next crash a report says where it
 happened and what the game was doing. That one is in this build.
 
+A likely cause turned up later. A test flew the whole Crossing in a desktop browser, at my
+phone's screen size. The game was building the instruments on screen (the radar, the
+crosshair, the arrows) from scratch on every frame, 70 to 120 small graphics objects each
+time. Over one Crossing, about 11,100 frames, that works out to about a million, and a
+browser keeps lists of those that never shrink. The page's own memory grew from 17 MB at 100
+km to 62 MB at 650 km. About twenty screens that weren't showing, like the pause menu and
+the settings, each cost a pass of drawing on every frame too. Now each shape is built once
+and reused, and a hidden screen costs nothing. The instruments look the same as before.
+Flown again, this time with the graphics chip slowed to behave like a phone's, the same
+flight makes 48,451 objects, counted this time, and the page's memory is 14 MB at 100 km and
+19 MB at 650 km. Video memory at the end of the Crossing is 93 MB, down from 230 MB. None of
+this was measured on the phone, and it isn't proven to be what crashed Safari. I haven't
+flown the Crossing on the phone since the crash, and I haven't flown this build.
+
 The moon got a new surface too. I'd said it felt like a big rock. Up close it was a
 smooth gray sheet with nothing on it to judge size by. Now there are craters of every
 size, boulders, lit pads and masts, and a readout that says how high you are. That's in
@@ -952,9 +971,9 @@ plan has two steps left. The first, a sharper picture for a version you can down
 under way. Then comes a last round of balancing. A second lane of work runs alongside. It
 built the sound and the settings screen, turned the guns down, reworked how the Trench looks
 and rebuilt the storm towers. A third lane rebuilt the menus, and a fourth put height on the
-radar. The flight recorder for the Safari crash is in this build, and so are Kesh's new
-surface, the simpler menus, a marker to the Trench, the Crossing in ten stages, its new
-card, the second round on the storm towers and two rounds on the Trench from above. Being
-built now: a storm sky over the Storm Deck, with cloud from horizon to horizon, lightning
-and wind. I asked for fewer pieces of work to run at once, because I thought running so many
-was slowing things down.
+radar. The flight recorder for the Safari crash is in this build, with a fix for a likely
+cause of that crash, and so are Kesh's new surface, the simpler menus, a marker to the
+Trench, the Crossing in ten stages, its new card, the second round on the storm towers and
+two rounds on the Trench from above. Being built now: a storm sky over the Storm Deck, with
+cloud from horizon to horizon, lightning and wind. I asked for fewer pieces of work to run
+at once, because I thought running so many was slowing things down.
