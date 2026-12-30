@@ -114,6 +114,22 @@ test('Overdrive prompt history is grouped into rounds of iteration', () => {
   assert.ok(racing.includes('HoorayHarness built this game with its Godot persona'));
 });
 
+test('Ringfall has a two-line hook for a description, not a list of what each build changed', () => {
+  // Owner, 2026-12-30: "Change the game description on this page and the /games/ page to a
+  // 2 line marketing hook like hooray overdrive". It had grown to 2,500 characters, one
+  // "new in this build" at a time. Build notes go in the blog post and the export receipt.
+  const game = games.find(game => game.slug === 'ringfall');
+  // 122 characters set in two lines on a computer, on /games/ and on the game's own page.
+  assert.ok(game.description.length <= 125, `a two-line hook, got ${game.description.length} chars`);
+  assert.match(game.description, /pirates/i);
+  assert.match(game.description, /four ships/i);
+  assert.match(game.description, /nine contracts/i);
+  assert.match(game.description, /675 kilometers/);
+  assert.match(game.description, /flagship/);
+  assert.match(game.description, /dragon/);
+  assert.doesNotMatch(game.description, /this build|the build before|new in/i);
+});
+
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
   assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill', 'pocket-hole', 'ringfall']);
   const game = games.find(game => game.slug === 'overdrive');
