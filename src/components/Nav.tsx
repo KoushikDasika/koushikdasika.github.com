@@ -12,7 +12,6 @@ import { cn } from '@/lib/utils';
 const links = [
   { href: '/', label: 'Home' },
   { href: '/blog', label: 'Blog' },
-  { href: '/blog/archives', label: 'Archives' },
   { href: '/games', label: 'Games' },
   { href: '/animations', label: 'Animations' },
   { href: 'https://github.com/KoushikDasika', label: 'GitHub', external: true },
