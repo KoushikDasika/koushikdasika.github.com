@@ -6,9 +6,15 @@
   "description": "Why: the owner, 2026-12-30, about the new game in hooray_games (games/nightheron): \"Make a build for the site. Make sure the visuals arent blocked by the controls. Keep the controls simple\".\n\nAction items: stage the Web export with scripts/add-godot-game.mjs as public/play/night-heron/ with an export receipt; add the entry to src/lib/games.ts with a cover picture and an icon set; add the slug to the list the site test holds.\n\nVerification: npm test; the game page and the play page load from a local build.\n\nThe game side is hooray_games ticket hooray-r-m41.",
   "id": "site-re1",
   "labels": [],
+  "comments": [
+    {
+      "text": "Site PR #163 open: https://github.com/KoushikDasika/koushikdasika.github.com/pull/163 (commit 5e78a54d). Stages the pack of hooray_games d65397d5 (game PR #226). npm test 18/18. Close when the owner merges.",
+      "timestamp": "2026-12-30T21:03:59Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Games: add the Night Heron early build (a 3D ninja sandbox)",
   "type": "task",
-  "updated_at": "2026-12-30T18:45:52Z"
+  "updated_at": "2026-12-30T21:03:59Z"
 }
