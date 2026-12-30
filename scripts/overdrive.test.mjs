@@ -155,7 +155,7 @@ test('Ringfall\'s page leaves out the how-to-play instructions', () => {
 });
 
 test('Overdrive has an accurate free starting-loadout entry and honest device controls', () => {
-  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill', 'pocket-hole', 'ringfall']);
+  assert.deepEqual(games.map(game => game.slug), ['hooray-racing', 'sunbreak', 'catch-the-coin', 'overdrive', 'pixel-fill', 'pocket-hole', 'ringfall', 'night-heron']);
   const game = games.find(game => game.slug === 'overdrive');
   assert.equal(game.name, 'Hooray Overdrive');
   assert.equal(game.orientation, 'landscape');
@@ -549,4 +549,67 @@ test('Pocket Hole stages the verified pack on the unchanged shared engine', () =
   assert.equal(playUrl(game), '/play/pocket-hole/');
   assert.ok(fs.existsSync(`public${game.image}`), 'cover image exists');
   assert.ok(game.description.length <= 360, `catchy description, got ${game.description.length} chars`);
+});
+
+test('Night Heron stages the tested pack on the unchanged shared engine, with simple touch controls', () => {
+  // Exported from games/nightheron/game at hooray_games commit
+  // d65397d5d32a6bd98516a256e445862aee3fb0e4 (PR #226) with Godot 4.7.2; the receipt records how.
+  const directory = 'public/play/night-heron';
+  const html = read(`${directory}/index.html`);
+  const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
+  assert.equal(config.executable, '/play/engine/godot');
+  assert.equal(config.mainPack, 'index.pck');
+  assert.deepEqual(config.gdextensionLibs, []);
+  assert.ok(html.includes('<script src="/play/engine/godot.js"></script>'));
+  assert.ok(html.includes('const GODOT_THREADS_ENABLED = false;'), 'single-threaded export shell');
+  assert.ok(html.includes('viewport-fit=cover'), 'the game page draws to the edges of a phone');
+  const pack = fs.readFileSync(`${directory}/index.pck`);
+  assert.equal(digest(pack), '517fd103b8efe43ebd9556cda87418983a290db003af70fbff8303c81e33b7df');
+  assert.equal(config.fileSizes['index.pck'], pack.length);
+  assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
+  for (const ext of ['.js', '.wasm', '.audio.worklet.js', '.audio.position.worklet.js']) {
+    assert.equal(fs.existsSync(`${directory}/index${ext}`), false, 'no duplicate engine');
+  }
+  const receipt = read(`${directory}/export-receipt.md`);
+  assert.ok(receipt.includes('d65397d5d32a6bd98516a256e445862aee3fb0e4'), 'pinned source provenance');
+  assert.ok(receipt.includes(digest(pack)), 'receipt identifies this artifact');
+  assert.match(receipt, /Not tested:\*\* a real phone, Safari/, 'the receipt says what nobody has tried');
+  const entries = readPack(pack);
+  assert.ok(entries.includes('project.binary'));
+  assert.ok(entries.includes('scenes/main.tscn.remap'));
+  for (const script of ['core/touch/touch_layout', 'core/touch/floating_stick', 'presentation/ui/touch_controls', 'presentation/web/web_look']) {
+    assert.ok(entries.includes(`scripts/${script}.gdc`), `runtime script: ${script}`);
+  }
+  // The browser build ships the lighter models only.
+  for (const model of ['heron/heron', 'dummy/dummy', 'weapons/plume', 'weapons/longreed', 'weapons/greatbill', 'weapons/star']) {
+    assert.ok(entries.includes(`assets/models/web/${model}.glb.import`), `web model: ${model}`);
+  }
+  for (const name of entries) {
+    assert.ok(!/(^|\/)(addons|tests|e2e|reports|build|tools)\//.test(name), `unexpected shipped resource: ${name}`);
+    assert.ok(!/^assets\/models\/(heron|dummy|weapons)\//.test(name), `a full-size model is in the pack: ${name}`);
+  }
+  const game = games.find(entry => entry.slug === 'night-heron');
+  assert.equal(game.name, 'Night Heron');
+  assert.equal(playUrl(game), '/play/night-heron/');
+  assert.equal(game.orientation, 'landscape');
+  assert.equal(game.edgeToEdge, true);
+  assert.ok(fs.existsSync(`public${game.image}`), 'cover image exists');
+  for (const file of ['icon-512.png', 'icon-192.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png']) {
+    assert.ok(fs.statSync(`public${game.icon}/${file}`).size > 0, `icon: ${file}`);
+  }
+  assert.ok(game.description.length <= 125, `a two-line hook, got ${game.description.length} chars`);
+  assert.doesNotMatch(game.description, /this build|new in/i);
+  // Owner, 2026-12-30: "Keep the controls simple" and "Maybe have the character block by default".
+  assert.ok(game.touch.length <= 4 && game.keyboard.length <= 4, 'short control lists');
+  assert.match(game.touch.join(' '), /blocks .*by himself/i);
+  assert.doesNotMatch(game.touch.join(' '), /block button|hold to block/i);
+  const page = read('dist/games/night-heron/index.html');
+  assert.ok(page.includes('data-src="/play/night-heron/"'), 'the game loads only when Play is pressed');
+  assert.ok(page.includes('viewport-fit=cover'));
+  assert.ok(page.includes(`${game.icon}/apple-touch-icon.png`));
+  assert.ok(read('dist/games/index.html').includes('href="/games/night-heron"'), 'listed on /games/');
+  // HoorayHarness did not build this one, so its page must not say it did.
+  assert.equal(game.post, null);
+  assert.doesNotMatch(page, /HoorayHarness/);
+  assert.match(read('dist/games/pocket-hole/index.html'), /How HoorayHarness built it/, 'the other games keep their link');
 });
