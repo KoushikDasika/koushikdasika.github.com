@@ -6,9 +6,15 @@
   "description": "Why: the owner, 2026-12-30, after playing the first build: separate Quick and Heavy buttons, Block as a button, Block plus a direction rolls, combos, unlimited stars, four ninpo on limited charges, dummies sometimes drop health or a ninpo charge. Game ticket: hooray_games hooray-r-h5b.\n\nAction items: stage the new Web export with scripts/add-godot-game.mjs; update the control lists in src/lib/games.ts, the pack hash in the site test and the export receipt.\n\nVerification: npm test; the game page and the play page load from a local build.",
   "id": "site-jjn",
   "labels": [],
+  "comments": [
+    {
+      "text": "Site PR #164 open: https://github.com/KoushikDasika/koushikdasika.github.com/pull/164. Close when the owner merges.",
+      "timestamp": "2026-12-31T01:25:54Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Games: Night Heron update 2 (six buttons, block and roll, combos, four ninpo, drops)",
   "type": "task",
-  "updated_at": "2026-12-30T22:17:49Z"
+  "updated_at": "2026-12-31T01:25:54Z"
 }
