@@ -553,7 +553,7 @@ test('Pocket Hole stages the verified pack on the unchanged shared engine', () =
 
 test('Night Heron stages the tested pack on the unchanged shared engine, with simple touch controls', () => {
   // Exported from games/nightheron/game at hooray_games commit
-  // d65397d5d32a6bd98516a256e445862aee3fb0e4 (PR #226) with Godot 4.7.2; the receipt records how.
+  // f624dd2798aee1add749246c7856682645970678 (PR #227) with Godot 4.7.2; the receipt records how.
   const directory = 'public/play/night-heron';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
@@ -564,20 +564,20 @@ test('Night Heron stages the tested pack on the unchanged shared engine, with si
   assert.ok(html.includes('const GODOT_THREADS_ENABLED = false;'), 'single-threaded export shell');
   assert.ok(html.includes('viewport-fit=cover'), 'the game page draws to the edges of a phone');
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), '517fd103b8efe43ebd9556cda87418983a290db003af70fbff8303c81e33b7df');
+  assert.equal(digest(pack), 'e8674269b2c6717ec586159da26651780c53827170490c76e52855eba61e66bc');
   assert.equal(config.fileSizes['index.pck'], pack.length);
   assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
   for (const ext of ['.js', '.wasm', '.audio.worklet.js', '.audio.position.worklet.js']) {
     assert.equal(fs.existsSync(`${directory}/index${ext}`), false, 'no duplicate engine');
   }
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('d65397d5d32a6bd98516a256e445862aee3fb0e4'), 'pinned source provenance');
+  assert.ok(receipt.includes('f624dd2798aee1add749246c7856682645970678'), 'pinned source provenance');
   assert.ok(receipt.includes(digest(pack)), 'receipt identifies this artifact');
   assert.match(receipt, /Not tested:\*\* a real phone, Safari/, 'the receipt says what nobody has tried');
   const entries = readPack(pack);
   assert.ok(entries.includes('project.binary'));
   assert.ok(entries.includes('scenes/main.tscn.remap'));
-  for (const script of ['core/touch/touch_layout', 'core/touch/floating_stick', 'presentation/ui/touch_controls', 'presentation/web/web_look']) {
+  for (const script of ['core/touch/touch_layout', 'core/touch/floating_stick', 'core/moves/move_book', 'core/ninpo/ninpo_book', 'presentation/ui/touch_controls', 'presentation/web/web_look']) {
     assert.ok(entries.includes(`scripts/${script}.gdc`), `runtime script: ${script}`);
   }
   // The browser build ships the lighter models only.
@@ -599,10 +599,16 @@ test('Night Heron stages the tested pack on the unchanged shared engine, with si
   }
   assert.ok(game.description.length <= 125, `a two-line hook, got ${game.description.length} chars`);
   assert.doesNotMatch(game.description, /this build|new in/i);
-  // Owner, 2026-12-30: "Keep the controls simple" and "Maybe have the character block by default".
   assert.ok(game.touch.length <= 4 && game.keyboard.length <= 4, 'short control lists');
-  assert.match(game.touch.join(' '), /blocks .*by himself/i);
-  assert.doesNotMatch(game.touch.join(' '), /block button|hold to block/i);
+  // Owner, 2026-12-30, after playing the first build: "we need separate buttons for heavy attack
+  // and quck attack. Block should be a button. Block and a direction makes you roll".
+  for (const ring of ['Quick', 'Heavy', 'Jump', 'Block', 'Star', 'Ninpo']) {
+    assert.ok(game.touch[0].includes(ring), `the page names the ${ring} ring`);
+  }
+  for (const lines of [game.touch, game.keyboard]) {
+    assert.match(lines.join(' '), /hold (block|e)\b.*roll/i, 'block is held, and rolls');
+    assert.doesNotMatch(lines.join(' '), /by himself/i, 'he no longer blocks by himself');
+  }
   const page = read('dist/games/night-heron/index.html');
   assert.ok(page.includes('data-src="/play/night-heron/"'), 'the game loads only when Play is pressed');
   assert.ok(page.includes('viewport-fit=cover'));

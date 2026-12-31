@@ -286,22 +286,22 @@ export const games: Game[] = [
     description:
       'One ninja. Sword, staff, heavy blade. Sparring dummies glow red, then strike. Fight endless waves on a lantern-lit deck.',
     goal: 'Beat wave after wave of sparring dummies, and watch for the red glow before each one strikes.',
-    // Four lines each: the owner asked for simple controls (2026-12-30). A phone has no
-    // Block button; the ninja blocks by himself.
+    // Four lines each; the full move list is in the game (pause on a phone, H on a keyboard).
+    // Block is a held button and the ninja rolls out of it (owner, 2026-12-30).
     touch: [
-      'Slide your left thumb to run; the camera follows by itself',
-      'Tap the big ring to attack, three taps for a combo; hold it for a heavy blow',
-      'The small rings dodge, jump and throw a star',
-      "Tap the weapon's name to change weapon; the ninja blocks strikes from the front by himself",
+      'Left thumb runs; the rings are Quick, Heavy, Jump, Block, Star and Ninpo',
+      'Hold Block to guard, and push the stick while you hold it to roll',
+      'Quick, Quick, Heavy launches a dummy; keep Heavy held to leap after it',
+      "Tap the weapon's or the ninpo's name to change it; pause shows every move",
     ],
     keyboard: [
-      'W A S D to move, mouse to look',
-      'Left click attacks, three in a row for a combo; right click is a heavy blow',
-      'Space jumps, Shift dodges, F throws a star',
-      '1, 2 and 3 change weapon; H shows every control',
+      'W A S D to move, mouse to look, Space to jump',
+      'Left click is quick, right click is heavy; mix them for combos',
+      'Hold E to block, add a direction to roll; F throws a star',
+      'Q casts a ninpo, C changes it; 1, 2 and 3 change weapon; H shows every move',
     ],
     image: '/assets/images/games/night-heron.jpg',
-    imageAlt: 'A ninja in black armour and a white headband facing two pale sparring dummies on a dark wooden deck lit by lanterns, with reeds and a lake at dusk behind',
+    imageAlt: 'A ninja in dark armour and a white headband on a glowing blue ring, sending a wave at a pale sparring dummy on a wooden deck at dusk',
     orientation: 'landscape',
     background: '#05070d',
     stack: ['Godot 4.7', 'Blender', 'GDScript', 'WebAssembly'],
