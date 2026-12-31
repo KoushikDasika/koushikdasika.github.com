@@ -284,7 +284,8 @@ export const games: Game[] = [
     name: 'Night Heron',
     tagline: 'Early build. Spar as a ninja on a marsh deck at dusk.',
     description:
-      'One ninja. Sword, staff, heavy blade. Sparring dummies glow red, then strike. Fight endless waves on a lantern-lit deck.',
+      // A cheesy 90s game hook, as the owner asked (2026-12-30).
+      "HIT THE DECK, DUMMY! HEAD FIRST! You're a NINJA with FIRE, WIND, EARTH, WATER and NO MANNERS!",
     goal: 'Beat wave after wave of sparring dummies, and watch for the red glow before each one strikes.',
     // Four lines each; the full move list is in the game (pause on a phone, H on a keyboard).
     // Block is a held button and the ninja rolls out of it (owner, 2026-12-30).
