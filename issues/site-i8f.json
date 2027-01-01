@@ -10,11 +10,15 @@
     {
       "text": "Pull request #167 is open (2027-01-01). Close this when it merges.",
       "timestamp": "2027-01-01T05:26:21Z"
+    },
+    {
+      "text": "Merged as PR #167 on 2027-01-01.",
+      "timestamp": "2027-01-01T11:53:20Z"
     }
   ],
   "priority": 2,
   "status": "open",
   "title": "Night Heron: the bo staff on the site",
   "type": "task",
-  "updated_at": "2027-01-01T05:26:21Z"
+  "updated_at": "2027-01-01T11:53:20Z"
 }
