@@ -553,7 +553,7 @@ test('Pocket Hole stages the verified pack on the unchanged shared engine', () =
 
 test('Night Heron stages the tested pack on the unchanged shared engine, with simple touch controls', () => {
   // Exported from games/nightheron/game at hooray_games commit
-  // f624dd2798aee1add749246c7856682645970678 (PR #227) with Godot 4.7.2; the receipt records how.
+  // 72790012943ec622c373ca947843198727f365cb (main) with Godot 4.7.2; the receipt records how.
   const directory = 'public/play/night-heron';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
@@ -564,20 +564,21 @@ test('Night Heron stages the tested pack on the unchanged shared engine, with si
   assert.ok(html.includes('const GODOT_THREADS_ENABLED = false;'), 'single-threaded export shell');
   assert.ok(html.includes('viewport-fit=cover'), 'the game page draws to the edges of a phone');
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), 'e8674269b2c6717ec586159da26651780c53827170490c76e52855eba61e66bc');
+  assert.equal(digest(pack), '1f9f22e1d1d5c569d8b52be044a1de37cbd2b874a578cebb3d1d83d330a0cf85');
   assert.equal(config.fileSizes['index.pck'], pack.length);
   assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
   for (const ext of ['.js', '.wasm', '.audio.worklet.js', '.audio.position.worklet.js']) {
     assert.equal(fs.existsSync(`${directory}/index${ext}`), false, 'no duplicate engine');
   }
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('f624dd2798aee1add749246c7856682645970678'), 'pinned source provenance');
+  assert.ok(receipt.includes('72790012943ec622c373ca947843198727f365cb'), 'pinned source provenance');
   assert.ok(receipt.includes(digest(pack)), 'receipt identifies this artifact');
   assert.match(receipt, /Not tested:\*\* a real phone, Safari/, 'the receipt says what nobody has tried');
+  for (const notice of ['Phantom Camera 0.12.1.1', 'Beehave 2.9.3']) assert.ok(receipt.includes(`### ${notice}`), `licence notice: ${notice}`);
   const entries = readPack(pack);
   assert.ok(entries.includes('project.binary'));
   assert.ok(entries.includes('scenes/main.tscn.remap'));
-  for (const script of ['core/touch/touch_layout', 'core/touch/floating_stick', 'core/moves/move_book', 'core/ninpo/ninpo_book', 'presentation/ui/touch_controls', 'presentation/web/web_look']) {
+  for (const script of ['core/touch/touch_layout', 'core/touch/floating_stick', 'core/moves/move_book', 'core/ninpo/ninpo_book', 'core/touch/pause_layout', 'core/pickups/drop_dice', 'presentation/ui/touch_controls', 'presentation/ui/pause_menu', 'presentation/web/web_look']) {
     assert.ok(entries.includes(`scripts/${script}.gdc`), `runtime script: ${script}`);
   }
   // The browser build ships the lighter models only.
@@ -585,7 +586,9 @@ test('Night Heron stages the tested pack on the unchanged shared engine, with si
     assert.ok(entries.includes(`assets/models/web/${model}.glb.import`), `web model: ${model}`);
   }
   for (const name of entries) {
-    assert.ok(!/(^|\/)(addons|tests|e2e|reports|build|tools)\//.test(name), `unexpected shipped resource: ${name}`);
+    // Two add-ons ship, with their licences in the receipt; the test add-on and any other do not.
+    if (name.startsWith('addons/')) assert.match(name, /^addons\/(beehave|phantom_camera)\//, `unexpected add-on: ${name}`);
+    assert.ok(!/(^|\/)(tests|e2e|reports|build|tools|reference)\//.test(name), `unexpected shipped resource: ${name}`);
     assert.ok(!/^assets\/models\/(heron|dummy|weapons)\//.test(name), `a full-size model is in the pack: ${name}`);
   }
   const game = games.find(entry => entry.slug === 'night-heron');
@@ -609,12 +612,14 @@ test('Night Heron stages the tested pack on the unchanged shared engine, with si
     assert.match(lines.join(' '), /hold (block|e)\b.*roll/i, 'block is held, and rolls');
     assert.doesNotMatch(lines.join(' '), /by himself/i, 'he no longer blocks by himself');
   }
+  // Owner, 2026-12-31: the weapon and the ninpo are chosen on the pause screen, the controls are a page of it.
+  assert.match(game.touch.join(' '), /pause to pick your weapon and ninpo/i);
   const page = read('dist/games/night-heron/index.html');
   assert.ok(page.includes('data-src="/play/night-heron/"'), 'the game loads only when Play is pressed');
   assert.ok(page.includes('viewport-fit=cover'));
   assert.ok(page.includes(`${game.icon}/apple-touch-icon.png`));
   assert.ok(read('dist/games/index.html').includes('href="/games/night-heron"'), 'listed on /games/');
-  // HoorayHarness did not build this one, so its page must not say it did.
+  // No post about this one yet, so its page has no "How HoorayHarness built it" link.
   assert.equal(game.post, null);
   assert.doesNotMatch(page, /HoorayHarness/);
   assert.match(read('dist/games/pocket-hole/index.html'), /How HoorayHarness built it/, 'the other games keep their link');
