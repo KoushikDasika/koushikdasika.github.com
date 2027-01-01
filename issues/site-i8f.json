@@ -2,6 +2,7 @@
   "assignee": "",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2027-01-01T11:53:20Z",
   "created": "2027-01-01T05:15:43Z",
   "description": "Put a build with the bo staff moves in play (hooray_games #234) under public/play/night-heron and bring the game's texts up to date. Tests, export and browser journeys first; the receipt carries the commit, size and hash.",
   "id": "site-i8f",
@@ -17,7 +18,7 @@
     }
   ],
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "title": "Night Heron: the bo staff on the site",
   "type": "task",
   "updated_at": "2027-01-01T11:53:20Z"
