@@ -304,7 +304,7 @@ export const games: Game[] = [
       'Q casts a ninpo, C changes it; 1, 2 and 3 change weapon; Esc pauses, H lists every move',
     ],
     image: '/assets/images/games/night-heron.jpg',
-    imageAlt: 'A ninja in dark armour and a white headband on a glowing blue ring, sending a wave at a pale sparring dummy on a wooden deck at dusk',
+    imageAlt: 'A ninja in dark armour and a white headband on a lantern-lit path through tall bamboo at night, under a full moon and a cherry tree in blossom',
     orientation: 'landscape',
     background: '#05070d',
     stack: ['Godot 4.7', 'Blender', 'GDScript', 'WebAssembly'],
