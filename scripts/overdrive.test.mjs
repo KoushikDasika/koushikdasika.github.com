@@ -553,7 +553,7 @@ test('Pocket Hole stages the verified pack on the unchanged shared engine', () =
 
 test('Night Heron stages the tested pack on the unchanged shared engine, with simple touch controls', () => {
   // Exported from games/nightheron/game at hooray_games commit
-  // b51d95de80c8c7f84eba007ac4e7cb08f0fd61dc (game pull request #240, on main) with Godot 4.7.2; the receipt records how.
+  // c7c3de3e02927cf71e8e37dcd033c13a44c1c4c5 (main) with Godot 4.7.2; the receipt records how.
   const directory = 'public/play/night-heron';
   const html = read(`${directory}/index.html`);
   const config = JSON.parse(html.match(/const GODOT_CONFIG = (\{[^\n]*\});/)[1]);
@@ -564,14 +564,14 @@ test('Night Heron stages the tested pack on the unchanged shared engine, with si
   assert.ok(html.includes('const GODOT_THREADS_ENABLED = false;'), 'single-threaded export shell');
   assert.ok(html.includes('viewport-fit=cover'), 'the game page draws to the edges of a phone');
   const pack = fs.readFileSync(`${directory}/index.pck`);
-  assert.equal(digest(pack), '6c3fd9c64e6104f7e2a79e6c8f100a84bcbd07085a1b36fb8a2b10d1906108ef');
+  assert.equal(digest(pack), 'cb12cdd76c7eaecb94db2c0dfcf1a373a8ec17331eb5bdd7a17416ed04ceda27');
   assert.equal(config.fileSizes['index.pck'], pack.length);
   assert.equal(config.fileSizes['/play/engine/godot.wasm'], fs.statSync('public/play/engine/godot.wasm').size);
   for (const ext of ['.js', '.wasm', '.audio.worklet.js', '.audio.position.worklet.js']) {
     assert.equal(fs.existsSync(`${directory}/index${ext}`), false, 'no duplicate engine');
   }
   const receipt = read(`${directory}/export-receipt.md`);
-  assert.ok(receipt.includes('b51d95de80c8c7f84eba007ac4e7cb08f0fd61dc'), 'pinned source provenance');
+  assert.ok(receipt.includes('c7c3de3e02927cf71e8e37dcd033c13a44c1c4c5'), 'pinned source provenance');
   assert.ok(receipt.includes(digest(pack)), 'receipt identifies this artifact');
   assert.match(receipt, /Not tested:\*\* a real phone, Safari/, 'the receipt says what nobody has tried');
   for (const notice of ['Phantom Camera 0.12.1.1', 'Beehave 2.9.3']) assert.ok(receipt.includes(`### ${notice}`), `licence notice: ${notice}`);

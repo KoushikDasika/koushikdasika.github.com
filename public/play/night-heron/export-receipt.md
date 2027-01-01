@@ -6,15 +6,16 @@ working name.
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_games
-- Source commit: `b51d95de80c8c7f84eba007ac4e7cb08f0fd61dc` on hooray_games branch `hooray-r-va6/lighter-web-pack` (game pull request #240, one commit on top of `main` at `61b669534`, where pull requests #235 to #239 are merged). The pack below was exported from that tree.
+- Source commit: `c7c3de3e02927cf71e8e37dcd033c13a44c1c4c5` on hooray_games branch `main` (game pull requests #241 and #242 merged). The pack below was exported from that tree.
 - Project: `games/nightheron/game`.
 - What this build holds: a third-person ninja game that opens in its first level, a road of 151 m through a bamboo grove, a garden with a bridge, a gate and court, and a forecourt before a great hall. Five fights stand on it, one after another. The sparring deck of the earlier builds, with its endless waves, is a choice on the pause screen.
-- Changed since the fourth build (`713c712b`, site pull request #167):
-  - **The level's road.** Five fights: 6 enemies, 8 enemies, a captain, 10 enemies in three waves, and the boss. Each fight closes a barrier until it is won; the run starts again at the last fight reached after a fall.
-  - **It is drawn in plain shapes.** The dressed scenery (bamboo, cherry trees, lanterns, roofs, a full moon) is made and is the next step. The enemies are the sparring dummies, and the captain and the boss are larger dummies standing in for models still to come.
-  - The animations of the three ultimates are in the pack but not in play yet.
-  - Silent, as before: the game has no audio.
-  - The browser build ships lighter models than the desktop game (hero 32,000 triangles, dummy 11,000), and leaves the level's and the soldiers' full-size models out.
+- Changed since the fifth build (`b51d95de`, site pull request #168), asked for by the owner:
+  - **The ultimates.** Heavy held for two seconds without a break, or an orb taken while charging, starts the weapon's own ultimate: 13 hits with the sword, 16 with the staff, 10 with the heavy blade. Nothing can hurt him during one, and every hit leaves a glowing after-image of him.
+  - Enemies on the level's road take as many hits as the dummies on the sparring deck. In the fifth build they took three times as many.
+  - A fight's barrier no longer pushes the camera into his back.
+  - The model of the level's boss and his eleven animations are in the pack but not in play yet.
+  - As before, the level is drawn in plain shapes, its enemies are the sparring dummies, and the captain and the boss are larger dummies standing in. The game has no audio.
+  - The browser build ships lighter models than the desktop game (hero 32,000 triangles, dummy 11,000), and leaves every full-size model out.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the project's `Web` preset, as a release export (GL Compatibility, no threads, no GDExtensions). Its `exclude_filter` keeps `addons/gdUnit4/`, `tests/`, `e2e/`, `build/`, `reports/`, `tools/` and the full-size models out of the pack.
 
@@ -36,8 +37,8 @@ node scripts/add-godot-game.mjs <export-directory> night-heron
 
 ## Artifact
 
-- Pack: `index.pck`, **7,292,276 bytes**.
-- SHA-256: `6c3fd9c64e6104f7e2a79e6c8f100a84bcbd07085a1b36fb8a2b10d1906108ef`.
+- Pack: `index.pck`, **8,530,032 bytes**.
+- SHA-256: `cb12cdd76c7eaecb94db2c0dfcf1a373a8ec17331eb5bdd7a17416ed04ceda27`.
 - Engine executable URL: `/play/engine/godot`; main pack `index.pck`, relative to `/play/night-heron/`.
 - The icons under `/assets/images/games/icons/night-heron/` are cut from a Blender render of the hero's helmet.
 - The catalogue cover, `/assets/images/games/night-heron.jpg`, is the one from the second build, cut from its phone journey's `ninpo_water` capture.
@@ -46,12 +47,12 @@ node scripts/add-godot-game.mjs <export-directory> night-heron
 
 All of it ran on the game files of the pinned commit, drawn on the NVIDIA GB10.
 
-- **Game suites** (`tools/test.sh`, GdUnit4 on Vulkan): **509 test cases, 0 errors, 0 failures**.
-- **Browser journeys** (`tools/web_test.sh`, Playwright in Chromium, WebGL through ANGLE on the NVIDIA card) against this pack: **19 of 19 passed**.
+- **Game suites** (`tools/test.sh`, GdUnit4 on Vulkan): **552 test cases, 0 errors, 0 failures**.
+- **Browser journeys** (`tools/web_test.sh`, Playwright in Chromium, WebGL through ANGLE on the NVIDIA card) against this pack: **20 of 20 passed**.
 - **The controls stay off the picture.** The journeys fail if a control or a HUD part is inside the middle of the screen: in landscape 22 % to 78 % of the width, from 18 % of the height down; upright the full width, 12 % to 70 % of the height.
-- **Speed in the browser here:** 16.66 to 16.81 ms a frame at the 60 Hz cap in each of the level's four places on the 956 x 440 page (3D drawn at 1600 x 736), and 16.67 ms in a fight on the sparring deck and through a ninpo cast. The longest single frame in the four places was 0.79 s.
+- **Speed in the browser here:** 16.66 to 16.67 ms a frame at the 60 Hz cap in each of the level's four places on the 956 x 440 page (3D drawn at 1600 x 736), and 16.65 to 16.67 ms in a fight on the sparring deck, through a ninpo cast and through an ultimate. The longest single frame in the four places was 0.61 s, the first one drawn.
 - **Not tested:** a real phone, Safari, the real safe-area insets of an iPhone, a gamepad in the browser. The phone in the journeys is Chromium with a phone's screen, touch and coarse pointer. Nobody has played this build by hand.
-- **Known rough edges:** with his back to a fight's barrier the camera is pushed up against him; the enemies on the road take three times as many hits as on the sparring deck, which is too many (both are being fixed in the next step); the staff's low end dips a little into the ground in some moves; ninpo charges come back only from drops; a star cannot hit a launched enemy; on touch the camera always steers itself.
+- **Known rough edges:** an ultimate's name is gone from the screen before its last hit; on the sparring deck a post can stand between the camera and an ultimate; the staff's low end dips a little into the ground in some moves; ninpo charges come back only from drops; a star cannot hit a launched enemy; on touch the camera always steers itself.
 
 ## Third-party notices
 
