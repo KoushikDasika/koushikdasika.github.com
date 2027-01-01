@@ -294,12 +294,12 @@ export const games: Game[] = [
     touch: [
       'The stick sits bottom-left; the rings are Quick, Heavy, Jump, Block, Star and Ninpo',
       'Hold Block to guard, and push the stick while you hold it to roll',
-      'Quick, Quick, Heavy launches a dummy; keep Heavy held to leap after it',
+      "Quick, Quick, Heavy launches an enemy; hold Heavy for 2 seconds to unleash your weapon's ultimate",
       'Pause to pick your weapon and ninpo, or to train on the sparring deck; CONTROLS lists every move',
     ],
     keyboard: [
       'W A S D to move, mouse to look, Space to jump',
-      'Left click is quick, right click is heavy; mix them for combos',
+      "Left click is quick, right click is heavy; hold right click for 2 seconds to unleash your weapon's ultimate",
       'Hold E to block, add a direction to roll; F throws a star',
       'Q casts a ninpo, C changes it; 1, 2 and 3 change weapon; Esc pauses, H lists every move',
     ],
