@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2027-01-01T13:33:41Z",
+  "description": "The sixth site build of Night Heron: the three ultimates in play, the enemies back to a deck dummy's health, the camera fix at the barriers. From hooray_games main c7c3de3e0 (pull requests #241 and #242 merged). The owner's rule, 2027-01-01: a site build pull request every 2 hours or every few pull requests, whichever comes first.",
+  "id": "site-04n",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Night Heron: the ultimates on the site",
+  "type": "task",
+  "updated_at": "2027-01-01T13:33:41Z"
+}
