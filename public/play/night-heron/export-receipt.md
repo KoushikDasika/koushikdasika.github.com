@@ -6,14 +6,15 @@ working name.
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_games
-- Source commit: `713c712b18c980a004d918fd22b4ef89dc0d56dc` on hooray_games branch `main` (game pull request #234 merged). The pack below was exported from that tree.
+- Source commit: `b51d95de80c8c7f84eba007ac4e7cb08f0fd61dc` on hooray_games branch `hooray-r-va6/lighter-web-pack` (game pull request #240, one commit on top of `main` at `61b669534`, where pull requests #235 to #239 are merged). The pack below was exported from that tree.
 - Project: `games/nightheron/game`.
-- What this build holds: a third-person sandbox on one deck, against sparring dummies that come in waves, five at a time, at most two attacking at once; each glows red before it strikes. Three weapons: a sword, a staff and a heavy blade.
-- Changed since the third build (`72790012`, site pull request #166), asked for by the owner:
-  - **The staff is a bo staff.** It is held by its middle and whirls through every move, with seventeen animations of its own. A move lands one to three hits, one at each contact, and most of them reach all round him. Both ends leave a streak of light. Blocking with it spins it in front of him as a shield.
-  - Two open-source add-ons for the coming steps are in the pack but not in play yet: Phantom Camera 0.12.1.1 and Beehave 2.9.3, licences below.
+- What this build holds: a third-person ninja game that opens in its first level, a road of 151 m through a bamboo grove, a garden with a bridge, a gate and court, and a forecourt before a great hall. Five fights stand on it, one after another. The sparring deck of the earlier builds, with its endless waves, is a choice on the pause screen.
+- Changed since the fourth build (`713c712b`, site pull request #167):
+  - **The level's road.** Five fights: 6 enemies, 8 enemies, a captain, 10 enemies in three waves, and the boss. Each fight closes a barrier until it is won; the run starts again at the last fight reached after a fall.
+  - **It is drawn in plain shapes.** The dressed scenery (bamboo, cherry trees, lanterns, roofs, a full moon) is made and is the next step. The enemies are the sparring dummies, and the captain and the boss are larger dummies standing in for models still to come.
+  - The animations of the three ultimates are in the pack but not in play yet.
   - Silent, as before: the game has no audio.
-  - The browser build ships lighter models than the desktop game (hero 32,000 triangles, dummy 11,000).
+  - The browser build ships lighter models than the desktop game (hero 32,000 triangles, dummy 11,000), and leaves the level's and the soldiers' full-size models out.
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
 - Preset: the project's `Web` preset, as a release export (GL Compatibility, no threads, no GDExtensions). Its `exclude_filter` keeps `addons/gdUnit4/`, `tests/`, `e2e/`, `build/`, `reports/`, `tools/` and the full-size models out of the pack.
 
@@ -35,8 +36,8 @@ node scripts/add-godot-game.mjs <export-directory> night-heron
 
 ## Artifact
 
-- Pack: `index.pck`, **3,797,096 bytes**.
-- SHA-256: `2147a7cda150a1010971c282286243c21ed95b734d2eca4cef4865040783c6dc`.
+- Pack: `index.pck`, **7,292,276 bytes**.
+- SHA-256: `6c3fd9c64e6104f7e2a79e6c8f100a84bcbd07085a1b36fb8a2b10d1906108ef`.
 - Engine executable URL: `/play/engine/godot`; main pack `index.pck`, relative to `/play/night-heron/`.
 - The icons under `/assets/images/games/icons/night-heron/` are cut from a Blender render of the hero's helmet.
 - The catalogue cover, `/assets/images/games/night-heron.jpg`, is the one from the second build, cut from its phone journey's `ninpo_water` capture.
@@ -45,12 +46,12 @@ node scripts/add-godot-game.mjs <export-directory> night-heron
 
 All of it ran on the game files of the pinned commit, drawn on the NVIDIA GB10.
 
-- **Game suites** (`tools/test.sh`, GdUnit4 on Vulkan): **448 test cases, 0 errors, 0 failures**.
-- **Browser journeys** (`tools/web_test.sh`, Playwright in Chromium, WebGL through ANGLE on the NVIDIA card) against this pack: **15 of 15 passed**.
+- **Game suites** (`tools/test.sh`, GdUnit4 on Vulkan): **509 test cases, 0 errors, 0 failures**.
+- **Browser journeys** (`tools/web_test.sh`, Playwright in Chromium, WebGL through ANGLE on the NVIDIA card) against this pack: **19 of 19 passed**.
 - **The controls stay off the picture.** The journeys fail if a control or a HUD part is inside the middle of the screen: in landscape 22 % to 78 % of the width, from 18 % of the height down; upright the full width, 12 % to 70 % of the height.
-- **Speed in the browser here:** 16.66 ms a frame at the 60 Hz cap in a fight on the 956 x 440 page (3D drawn at 1600 x 736), and the same through a ninpo cast. Its first frame took 1.3 s and its second 0.17 s, right after the page starts; one later frame took 0.08 s.
+- **Speed in the browser here:** 16.66 to 16.81 ms a frame at the 60 Hz cap in each of the level's four places on the 956 x 440 page (3D drawn at 1600 x 736), and 16.67 ms in a fight on the sparring deck and through a ninpo cast. The longest single frame in the four places was 0.79 s.
 - **Not tested:** a real phone, Safari, the real safe-area insets of an iPhone, a gamepad in the browser. The phone in the journeys is Chromium with a phone's screen, touch and coarse pointer. Nobody has played this build by hand.
-- **Known rough edges:** the staff's low end dips a little into the deck in some moves; ninpo charges come back only from drops; a star cannot hit a launched dummy; at the deck's edge the camera stands among the reeds; the deck far from a lantern is dark; on touch the camera always steers itself.
+- **Known rough edges:** with his back to a fight's barrier the camera is pushed up against him; the enemies on the road take three times as many hits as on the sparring deck, which is too many (both are being fixed in the next step); the staff's low end dips a little into the ground in some moves; ninpo charges come back only from drops; a star cannot hit a launched enemy; on touch the camera always steers itself.
 
 ## Third-party notices
 

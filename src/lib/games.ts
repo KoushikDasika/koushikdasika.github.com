@@ -282,11 +282,11 @@ export const games: Game[] = [
   {
     slug: 'night-heron',
     name: 'Night Heron',
-    tagline: 'Early build. Spar as a ninja on a marsh deck at dusk.',
+    tagline: 'Early build of a 3D ninja game. Fight down a night road, over a red bridge, to the boss.',
     description:
       // A cheesy 90s game hook, as the owner asked (2026-12-30).
       "HIT THE DECK, DUMMY! HEAD FIRST! You're a NINJA with FIRE, WIND, EARTH, WATER and NO MANNERS!",
-    goal: 'Beat wave after wave of sparring dummies, watch for the red glow before each one strikes, and grab the orbs they drop.',
+    goal: 'Follow the road and win all five fights; the boss waits in the great hall. Enemies glow red just before they strike, and beaten ones sometimes drop orbs of health or ninja magic.',
     // Four lines each; the full move list is in the game (pause, then CONTROLS; H on a keyboard).
     // Block is a held button and the ninja rolls out of it (owner, 2026-12-30).
     // The stick is always drawn, and the weapon and the ninpo are chosen on the pause screen
@@ -295,7 +295,7 @@ export const games: Game[] = [
       'The stick sits bottom-left; the rings are Quick, Heavy, Jump, Block, Star and Ninpo',
       'Hold Block to guard, and push the stick while you hold it to roll',
       'Quick, Quick, Heavy launches a dummy; keep Heavy held to leap after it',
-      'Pause to pick your weapon and ninpo; CONTROLS there lists every move',
+      'Pause to pick your weapon and ninpo, or to train on the sparring deck; CONTROLS lists every move',
     ],
     keyboard: [
       'W A S D to move, mouse to look, Space to jump',
