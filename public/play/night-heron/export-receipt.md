@@ -6,14 +6,12 @@ working name.
 ## Source and toolchain
 
 - Repository: https://github.com/KoushikDasika/hooray_games
-- Source commit: `72790012943ec622c373ca947843198727f365cb` on hooray_games branch `main` (game pull requests #229, #230, #231 and #232 merged). The pack below was exported from that tree.
+- Source commit: `713c712b18c980a004d918fd22b4ef89dc0d56dc` on hooray_games branch `main` (game pull request #234 merged). The pack below was exported from that tree.
 - Project: `games/nightheron/game`.
 - What this build holds: a third-person sandbox on one deck, against sparring dummies that come in waves, five at a time, at most two attacking at once; each glows red before it strikes. Three weapons: a sword, a staff and a heavy blade.
-- Changed since the second build (`f624dd27`, site pull request #164), all of it asked for by the owner after playing that one:
-  - **A direction pad you can see.** It is always drawn, bottom-left, with four arrows; it comes to a thumb put down anywhere on the left and glides home after.
-  - **The pause screen has choices.** Resume, Restart, Controls, the three weapons and the four ninpo with the charges left. The controls and the move list are on a second page.
-  - **Drops you can see.** 35 in 100 beaten dummies leave an orb, and never more than three in a row leave none. It bursts out onto the deck under a beam of light, cannot be taken for its first 0.9 s, stays 20 s, and a word shows what it gave.
-- In the pack but not in play yet: two open-source add-ons for the coming steps (Phantom Camera 0.12.1.1 and Beehave 2.9.3, licences below) and the bo staff's 17 new animations. The staff still swings as it did in the second build.
+- Changed since the third build (`72790012`, site pull request #166), asked for by the owner:
+  - **The staff is a bo staff.** It is held by its middle and whirls through every move, with seventeen animations of its own. A move lands one to three hits, one at each contact, and most of them reach all round him. Both ends leave a streak of light. Blocking with it spins it in front of him as a shield.
+  - Two open-source add-ons for the coming steps are in the pack but not in play yet: Phantom Camera 0.12.1.1 and Beehave 2.9.3, licences below.
   - Silent, as before: the game has no audio.
   - The browser build ships lighter models than the desktop game (hero 32,000 triangles, dummy 11,000).
 - Exporter and matching templates: Godot **4.7.2.stable**, standard build.
@@ -37,8 +35,8 @@ node scripts/add-godot-game.mjs <export-directory> night-heron
 
 ## Artifact
 
-- Pack: `index.pck`, **3,781,556 bytes**.
-- SHA-256: `1f9f22e1d1d5c569d8b52be044a1de37cbd2b874a578cebb3d1d83d330a0cf85`.
+- Pack: `index.pck`, **3,797,096 bytes**.
+- SHA-256: `2147a7cda150a1010971c282286243c21ed95b734d2eca4cef4865040783c6dc`.
 - Engine executable URL: `/play/engine/godot`; main pack `index.pck`, relative to `/play/night-heron/`.
 - The icons under `/assets/images/games/icons/night-heron/` are cut from a Blender render of the hero's helmet.
 - The catalogue cover, `/assets/images/games/night-heron.jpg`, is the one from the second build, cut from its phone journey's `ninpo_water` capture.
@@ -47,12 +45,12 @@ node scripts/add-godot-game.mjs <export-directory> night-heron
 
 All of it ran on the game files of the pinned commit, drawn on the NVIDIA GB10.
 
-- **Game suites** (`tools/test.sh`, GdUnit4 on Vulkan): **426 test cases, 0 errors, 0 failures**.
-- **Browser journeys** (`tools/web_test.sh`, Playwright in Chromium, WebGL through ANGLE on the NVIDIA card) against this pack: **13 of 14 passed in the full run**. The one that failed counts new graphics objects through a long fight and wants the middle window of six nearly flat (at most 0.01 a frame); it read 0.0143. Played twice more by itself it passed both times. All three runs made about the same number in all (58 to 65 buffers, 152 to 171 vertex arrays) and ended in windows with none, so these are things made once, late, and not a leak.
+- **Game suites** (`tools/test.sh`, GdUnit4 on Vulkan): **448 test cases, 0 errors, 0 failures**.
+- **Browser journeys** (`tools/web_test.sh`, Playwright in Chromium, WebGL through ANGLE on the NVIDIA card) against this pack: **15 of 15 passed**.
 - **The controls stay off the picture.** The journeys fail if a control or a HUD part is inside the middle of the screen: in landscape 22 % to 78 % of the width, from 18 % of the height down; upright the full width, 12 % to 70 % of the height.
-- **Speed in the browser here:** 16.66 ms a frame at the 60 Hz cap in a fight on the 956 x 440 page (3D drawn at 1600 x 736), and the same through a ninpo cast. Its first frame took 1.2 s and its second 0.13 s, right after the page starts; one later frame took 0.07 s.
+- **Speed in the browser here:** 16.66 ms a frame at the 60 Hz cap in a fight on the 956 x 440 page (3D drawn at 1600 x 736), and the same through a ninpo cast. Its first frame took 1.3 s and its second 0.17 s, right after the page starts; one later frame took 0.08 s.
 - **Not tested:** a real phone, Safari, the real safe-area insets of an iPhone, a gamepad in the browser. The phone in the journeys is Chromium with a phone's screen, touch and coarse pointer. Nobody has played this build by hand.
-- **Known rough edges:** the staff still swings like a long sword; ninpo charges come back only from drops; a star cannot hit a launched dummy; at the deck's edge the camera stands among the reeds; the deck far from a lantern is dark; on touch the camera always steers itself.
+- **Known rough edges:** the staff's low end dips a little into the deck in some moves; ninpo charges come back only from drops; a star cannot hit a launched dummy; at the deck's edge the camera stands among the reeds; the deck far from a lantern is dark; on touch the camera always steers itself.
 
 ## Third-party notices
 
