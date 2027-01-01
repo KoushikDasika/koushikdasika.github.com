@@ -286,27 +286,29 @@ export const games: Game[] = [
     description:
       // A cheesy 90s game hook, as the owner asked (2026-12-30).
       "HIT THE DECK, DUMMY! HEAD FIRST! You're a NINJA with FIRE, WIND, EARTH, WATER and NO MANNERS!",
-    goal: 'Beat wave after wave of sparring dummies, and watch for the red glow before each one strikes.',
-    // Four lines each; the full move list is in the game (pause on a phone, H on a keyboard).
+    goal: 'Beat wave after wave of sparring dummies, watch for the red glow before each one strikes, and grab the orbs they drop.',
+    // Four lines each; the full move list is in the game (pause, then CONTROLS; H on a keyboard).
     // Block is a held button and the ninja rolls out of it (owner, 2026-12-30).
+    // The stick is always drawn, and the weapon and the ninpo are chosen on the pause screen
+    // (owner, 2026-12-31).
     touch: [
-      'Left thumb runs; the rings are Quick, Heavy, Jump, Block, Star and Ninpo',
+      'The stick sits bottom-left; the rings are Quick, Heavy, Jump, Block, Star and Ninpo',
       'Hold Block to guard, and push the stick while you hold it to roll',
       'Quick, Quick, Heavy launches a dummy; keep Heavy held to leap after it',
-      "Tap the weapon's or the ninpo's name to change it; pause shows every move",
+      'Pause to pick your weapon and ninpo; CONTROLS there lists every move',
     ],
     keyboard: [
       'W A S D to move, mouse to look, Space to jump',
       'Left click is quick, right click is heavy; mix them for combos',
       'Hold E to block, add a direction to roll; F throws a star',
-      'Q casts a ninpo, C changes it; 1, 2 and 3 change weapon; H shows every move',
+      'Q casts a ninpo, C changes it; 1, 2 and 3 change weapon; Esc pauses, H lists every move',
     ],
     image: '/assets/images/games/night-heron.jpg',
     imageAlt: 'A ninja in dark armour and a white headband on a glowing blue ring, sending a wave at a pale sparring dummy on a wooden deck at dusk',
     orientation: 'landscape',
     background: '#05070d',
     stack: ['Godot 4.7', 'Blender', 'GDScript', 'WebAssembly'],
-    // Not built by HoorayHarness, and no post yet: no "how it was built" link.
+    // No post about this one yet: no "how it was built" link.
     post: null,
     icon: '/assets/images/games/icons/night-heron',
     iconAlt: 'A black samurai helmet with two swept horns, a white headband and a glowing red visor line',
