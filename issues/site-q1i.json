@@ -6,9 +6,15 @@
   "description": "Why: the owner, 2026-12-31, after playing update 2: the direction pad is not visible until touched; weapons and ninpo should be chosen on the pause screen, with the controls list one page deeper; the staff should twirl like a bo staff. Game ticket: hooray_games hooray-r-qg8.\n\nAction items: stage the new Web export; update the control lists in src/lib/games.ts, the pack hash in the site test and the export receipt.\n\nVerification: npm test; the game page and the play page load from a local build.",
   "id": "site-q1i",
   "labels": [],
+  "comments": [
+    {
+      "text": "Merged as PR #166 on 2027-01-01 and live: index.pck on the site is 1f9f22e1d1d5c569…, the build that was tested.",
+      "timestamp": "2027-01-01T05:15:43Z"
+    }
+  ],
   "priority": 2,
   "status": "in_progress",
   "title": "Games: Night Heron update 3 (a stick you can see, choices on the pause screen, a bo staff)",
   "type": "task",
-  "updated_at": "2026-12-31T15:25:14Z"
+  "updated_at": "2027-01-01T05:15:43Z"
 }
