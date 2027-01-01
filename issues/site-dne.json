@@ -2,6 +2,7 @@
   "assignee": "",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2027-01-01T12:59:23Z",
   "created": "2027-01-01T11:53:21Z",
   "description": "A build of hooray_games main with #235 to #239 in it: the game opens in a 151 m level in plain shapes, with five fights. Tests, export and browser journeys first; the receipt carries the commit, size and hash. Page texts brought up to date.",
   "id": "site-dne",
@@ -13,8 +14,8 @@
     }
   ],
   "priority": 2,
-  "status": "open",
+  "status": "closed",
   "title": "Night Heron: the level's road on the site",
   "type": "task",
-  "updated_at": "2027-01-01T12:22:24Z"
+  "updated_at": "2027-01-01T12:59:23Z"
 }
