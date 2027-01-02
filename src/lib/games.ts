@@ -311,7 +311,7 @@ export const games: Game[] = [
     // No post about this one yet: no "how it was built" link.
     post: null,
     icon: '/assets/images/games/icons/night-heron',
-    iconAlt: 'A black samurai helmet with two swept horns, a white headband and a glowing red visor line',
+    iconAlt: 'A ninja in a black horned samurai helmet, with a white headband and a glowing red visor, in front of a full moon',
     edgeToEdge: true,
   },
 ];
