@@ -1,0 +1,112 @@
+---
+title: "HoorayHarness: 87 Releases in 85 Days"
+date: 2027-01-02
+categories: ["AI", "Side Projects", "Software Engineering"]
+description: "My harness went from a read-a-line loop in September to a team of agents that votes in December. What got built, in what order, and what got deleted."
+image: "/assets/images/blog/hooray-harness/board.jpg"
+imageAlt: "The HoorayHarness board: tickets in Open, In progress and Blocked columns, under a box for describing new work."
+---
+
+import HarnessTimeline from '@/components/HarnessTimeline.astro';
+
+I built [HoorayHarness](/blog/hooray-harness) so that I can go live on the beach and work from my phone.
+
+On September 11 it was an Elixir app that read a line and printed one. The first tagged release, v1.1.0, was October 3. On December 27 it was at v3.13.1. That's 87 releases in 85 days, and about 3,700 commits on main.
+
+What it does today is in the feature tour: [here's the raw markdown](/assets/docs/hooray-harness-features.md). Its links point into the repo, which is private, so they go nowhere.
+
+This is the order it happened in. Prompts are verbatim, typos included.
+
+<HarnessTimeline />
+
+## September: a loop
+
+The agent loop landed on September 19. So did a commit called "Agent self improvement loop," which was optimistic for a project that was eight days old.
+
+By September 27 there was a web UI, a terminal UI, sessions stored in Postgres, MCP servers, a model picker across providers, MemPalace for memory and a Docker Compose stack to run it all. September had 68 commits. October had 1,104.
+
+## Early October: the fleet
+
+v1.3.0 added the fleet. Each background run became a durable step machine with its own git worktree. A fresh adversarial reviewer had to pass every change before its ticket closed. A dispatcher picked up ready tickets on a cron.
+
+The same release has the first deletion. Its commit says DeepLoop, a synchronous loop over ready tickets, "duplicated the fleet with weaker semantics." It was eleven days old.
+
+A lot landed in the next few days:
+
+- **v1.4.0:** Claude-format plugins, with their hooks run unmodified. Web fetch and a real browser, behind a gate. Personas replaced session modes, so plan mode became the `plan` persona.
+- **v1.5.0:** Dev Pulse, a weekly view of a team's activity.
+- **v1.6.0:** Any chat could have a fleet, with each member a child session and its own context window. One FleetCommander per chat watched the members with a judge model and steered, paused or stopped them. Remember him.
+- **v1.11.0:** Deferred tools. A turn offers nine core tools and a one-line index of the rest, and `load_tools` pulls in what it needs. Every MCP schema stopped riding along in every prompt.
+
+## October 10: nine releases in a day
+
+v1.11.2 through v2.1.5, all on one Saturday.
+
+v2.0.0 moved the tickets. beads kept them in a Dolt SQL server. [beadwork](https://github.com/jallum/beadwork) keeps them on a branch in the project's own repo, which every worktree already shares. The same release added signing in with a ChatGPT subscription.
+
+v2.1.0 moved flags and providers out of env files and into Postgres, with a settings page. v2.1.4 added an `auto` permission mode, where a classifier decides what's safe to run without asking.
+
+## October 10 to 13: the holes
+
+Real tools meant real holes. These are from the changelog:
+
+- **v2.1.5:** Opening a workspace ran the hooks and verify commands its files named, with no question. Now a folder has to be trusted first.
+- **v2.4.1:** An agent could put any binary on its own bash allowlist by writing `hooray.json`, then run it unasked with the app's API keys in its environment.
+- **v2.4.2:** A FleetCommander's steer read like a message from me, and one of them had an agent run `git restore` on uncommitted edits. Steers now arrive in `<commander>` tags, marked as advice. One that orders something destructive becomes a pause.
+- **v2.4.3:** Bash commands run as an argv with no shell, so a `;` inside a commit message does nothing.
+
+v2.3.0 is in there too. When one of the app's processes crashes, a crash agent files a bug ticket: once per bug, at most ten an hour. The harness files its own bugs in the tracker it works from.
+
+Then v3.0.0 took the app out of its container and put every agent command in a sandbox. The app runs on the host as a systemd user service. A command runs under bubblewrap with a scratch `$HOME`, can write only in its project, and reaches the network only through a CONNECT proxy on a unix socket with a short allowlist. Where no sandbox can start, no command runs.
+
+That was ten days after v1.1.0.
+
+## Late October: unattended
+
+- **v3.1.2:** A `git` tool that works by worktree, merge and pull request, and `BLOCKED:` as a way for an agent to stop a run and keep its work.
+- **v3.1.7:** The harness releases itself end to end.
+- **v3.3.0:** The app owns the chat. The browser and any number of terminals attach to the same live session. Iron laws went into every persona's prompt, and the third identical failing call in a turn gets answered by the harness, not the model.
+- **v3.4.0:** The outbound firewall. A fail-closed broker on per-class sockets, web tools that reach only the hosts I grant, and a retained connection audit. It also added two lints: a function size check with a baseline that can only shrink, and one that finds public functions nothing calls.
+
+Then v3.4.6 on November 2: one ticket, through verify, review and a published PR, with nobody watching.
+
+## November: the Mac, and a helicopter
+
+No release for 19 days, then v3.5.0. It brought a Seatbelt sandbox, launchd and a desktop build for the Mac. It also tightened the loop. A person gets pulled in after four review rounds. A `BLOCKED` reply gets challenged before a run ends. The `auto` classifier judges bash in sessions no one is watching.
+
+Two days later the themes went harness-wide, which is how a coding tool got a GTA VI theme with a police helicopter. The same day, each assistant turn started recording the harness version it ran on, so `mix hooray.retro.report` can compare releases.
+
+## December: it makes things
+
+- **v3.6.0:** Context curation. The server keeps the full history and sends the model a picked view, with a `recall` tool for what got left out.
+- **v3.7.0:** `hooray acp`, so Neovim can talk to the running app through Avante.
+- **v3.8.0:** The Claude Code backend. Chats and work runs can go through the `claude` CLI, with the harness's own plugins, skills and MCP servers loaded.
+- **v3.9.0:** [Godot](/blog/hooray-harness-godot). A tool, a persona and gates for building games on a box with no display.
+- **v3.10.0:** A merge queue that batches PRs onto a `next` branch and bisects a red batch. Also a retro critic, a model that reviews idle sessions.
+- **v3.11.0:** Work chains, which run an epic as stacked PRs. [Blender](/blog/hooray-harness-blender), with the script as the model. Tool results can show images to a vision model. Deploys drain busy chats and resume them after the restart.
+
+## Late December: firing the boss
+
+v3.11.1 deleted the foreground work loop. There had been two drivers for a run since October, and now every run is a fleet run.
+
+On December 22 the FleetCommander went too. The commit is blunt: "Nothing takes the commander's place: no watcher judges a running turn."
+
+What I wanted was a team. v3.13.0 shipped one four days later: roles as personas, lanes that say which files a teammate can write, read-only consults, and a devil's advocate whose objections go to a vote. Every run became a regular chat, and a work step got a third way to end, `CONTINUE`, so it can say it isn't done without claiming it's blocked.
+
+The same release has the roundtable. This was the ask:
+
+> What I want to do is be able to have either a rubber docking session with agents that have different personas, etc., or even multiple of the same persona, right? And what we would do is we would have a conversation about an idea where each one talks together, and then we're able to build consensus. And from this, I should be able to create new tickets, plans, etc., and kick off work.
+
+On December 28 the merge queue was deleted, twenty days after it shipped. Its integration branch kept falling behind main, and its PRs had to be caught up by hand. The same day I asked for this:
+
+> The way it currently works is prototype mode where there's massive cganges in a PR. In production mode, it should be more like how it works at a job.
+
+That's production mode: a feature branch per epic, PRs capped at 500 added lines of app code, light checks on each slice and every check on the feature branch.
+
+## What got deleted
+
+DeepLoop. Session modes. beads. The container. The foreground loop. The FleetCommander. The merge queue.
+
+DeepLoop, session modes and the foreground loop were each a second way to do something the harness already did. The commander was the only one that talked back.
+
+The changelog is 1,946 lines. This was the short version.
