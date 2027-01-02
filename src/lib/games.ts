@@ -286,7 +286,7 @@ export const games: Game[] = [
     description:
       // A cheesy 90s game hook, as the owner asked (2026-12-30).
       "HIT THE DECK, DUMMY! HEAD FIRST! You're a NINJA with FIRE, WIND, EARTH, WATER and NO MANNERS!",
-    goal: 'Follow the road and win all five fights; the boss waits in the great hall. Enemies glow red just before they strike, and beaten ones sometimes drop orbs of health or ninja magic.',
+    goal: 'Follow the road and win all five fights; a captain bars the gate, and the boss waits in his castle. Enemies glow red just before they strike, and beaten ones sometimes drop orbs of health or ninja magic.',
     // Four lines each; the full move list is in the game (pause, then CONTROLS; H on a keyboard).
     // Block is a held button and the ninja rolls out of it (owner, 2026-12-30).
     // The stick is always drawn, and the weapon and the ninpo are chosen on the pause screen
@@ -311,7 +311,7 @@ export const games: Game[] = [
     // No post about this one yet: no "how it was built" link.
     post: null,
     icon: '/assets/images/games/icons/night-heron',
-    iconAlt: 'A black samurai helmet with two swept horns, a white headband and a glowing red visor line',
+    iconAlt: 'A ninja in a black horned samurai helmet, with a white headband and a glowing red visor, in front of a full moon',
     edgeToEdge: true,
   },
 ];
