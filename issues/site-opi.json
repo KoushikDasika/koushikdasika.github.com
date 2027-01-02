@@ -2,13 +2,14 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2027-01-02T05:00:59Z",
   "created": "2027-01-02T05:00:22Z",
   "description": "New post based on hooray_harness docs/features.md. Push and open a PR.",
   "id": "site-opi",
   "labels": [],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: HoorayHarness feature tour post",
   "type": "task",
-  "updated_at": "2027-01-02T05:00:27Z"
+  "updated_at": "2027-01-02T05:00:59Z"
 }
