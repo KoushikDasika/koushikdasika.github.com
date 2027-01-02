@@ -1,8 +1,8 @@
 ---
-title: "HoorayHarness: A Sandbox, a Sandworm and Three Ways In"
+title: "HoorayHarness: My Harness, My Rules"
 date: 2027-01-02
 categories: ["AI", "Side Projects", "Software Engineering"]
-description: "My harness takes security seriously and has a sandworm. You get in from a browser, a terminal or your phone. How it got that way in 87 releases, and what I deleted along the way."
+description: "It's mine, so it does what I want: a context I can edit by hand, a sandbox, a sandworm, and a way in from my browser, terminal and phone. How it got that way in 87 releases."
 image: "/assets/images/blog/hooray-harness/dune3.jpg"
 imageAlt: "A new HoorayHarness chat in the Dune: Part Three theme. Two riders cross the dunes on the back of a sandworm."
 ---
@@ -12,9 +12,11 @@ import ThemeVideo from '@/components/ThemeVideo.astro';
 
 I built [HoorayHarness](/blog/hooray-harness) so that I can go live on the beach and work from my phone.
 
-It's a very serious harness. Every command an agent runs goes through a sandbox. There's an outbound firewall with an audit log. It guards its prompt cache.
+It's mine, so it does what I want. I can open a chat's context and rewrite or delete any message in it. I can have a curator pick what the model sees. Other harnesses don't let me do that.
 
-It also does this when I open a new chat:
+It's also a very serious harness. Every command an agent runs goes through a sandbox. There's an outbound firewall with an audit log. It guards its prompt cache.
+
+And it does this when I open a new chat:
 
 <ThemeVideo theme="dune3" />
 
@@ -37,6 +39,8 @@ By September 27 there was a web UI, a terminal UI, sessions stored in Postgres, 
 ## Early October: the fleet
 
 v1.3.0 added the fleet. Each background run became a durable step machine with its own git worktree. A fresh adversarial reviewer had to pass every change before its ticket closed. A dispatcher picked up ready tickets on a cron.
+
+It also let me edit the model's context by hand: rewrite a message, delete one, or append one.
 
 The same release has the first deletion. Its commit says DeepLoop, a synchronous loop over ready tickets, "duplicated the fleet with weaker semantics." It was eleven days old.
 
