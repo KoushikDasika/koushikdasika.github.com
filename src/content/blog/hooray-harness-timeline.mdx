@@ -1,15 +1,24 @@
 ---
-title: "HoorayHarness: Move Fast and Delete Things"
+title: "HoorayHarness: A Sandbox, a Sandworm and Three Ways In"
 date: 2027-01-02
 categories: ["AI", "Side Projects", "Software Engineering"]
-description: "87 releases in 85 days, from a read-a-line loop to a team of agents that votes. What got built, in what order, and what I deleted along the way."
-image: "/assets/images/blog/hooray-harness/board.jpg"
-imageAlt: "The HoorayHarness board: tickets in Open, In progress and Blocked columns, under a box for describing new work."
+description: "My harness takes security seriously and has a sandworm. You get in from a browser, a terminal or your phone. How it got that way in 87 releases, and what I deleted along the way."
+image: "/assets/images/blog/hooray-harness/dune3.jpg"
+imageAlt: "A new HoorayHarness chat in the Dune: Part Three theme. Two riders cross the dunes on the back of a sandworm."
 ---
 
 import HarnessTimeline from '@/components/HarnessTimeline.astro';
+import ThemeVideo from '@/components/ThemeVideo.astro';
 
 I built [HoorayHarness](/blog/hooray-harness) so that I can go live on the beach and work from my phone.
+
+It's a very serious harness. Every command an agent runs goes through a sandbox. There's an outbound firewall with an audit log. It guards its prompt cache.
+
+It also does this when I open a new chat:
+
+<ThemeVideo theme="dune3" />
+
+There are three ways in: a web app, a terminal UI, and a PWA on my phone's home screen. All three can sit in the same live chat.
 
 On September 11 it was an Elixir app that read a line and printed one. The first tagged release, v1.1.0, was October 3. On December 27 it was at v3.13.1. That's 87 releases in 85 days, and about 3,700 commits on main.
 
@@ -83,6 +92,7 @@ Two days later the themes went harness-wide, which is how a coding tool got a GT
 - **v3.8.0:** The Claude Code backend. Chats and work runs can go through the `claude` CLI, with the harness's own plugins, skills and MCP servers loaded.
 - **v3.9.0:** [Godot](/blog/hooray-harness-godot). A tool, a persona and gates for building games on a box with no display.
 - **v3.10.0:** A merge queue that batches PRs onto a `next` branch and bisects a red batch. Also a retro critic, a model that reviews idle sessions.
+- **v3.10.3:** It installs on a phone's home screen as a PWA, and every prompt carries a per-project scratchpad.
 - **v3.11.0:** Work chains, which run an epic as stacked PRs. [Blender](/blog/hooray-harness-blender), with the script as the model. Tool results can show images to a vision model. Deploys drain busy chats and resume them after the restart.
 
 ## Late December: firing the boss
