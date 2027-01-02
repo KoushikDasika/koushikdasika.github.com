@@ -1,0 +1,14 @@
+{
+  "assignee": "",
+  "blocked_by": [],
+  "blocks": [],
+  "created": "2027-01-02T05:00:22Z",
+  "description": "New post based on hooray_harness docs/features.md. Push and open a PR.",
+  "id": "site-opi",
+  "labels": [],
+  "priority": 2,
+  "status": "open",
+  "title": "Blog: HoorayHarness feature tour post",
+  "type": "task",
+  "updated_at": "2027-01-02T05:00:22Z"
+}
