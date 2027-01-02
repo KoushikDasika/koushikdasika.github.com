@@ -1,111 +1,97 @@
 ---
-title: "HoorayHarness: The Feature Tour"
+title: "HoorayHarness: Built for the Beach"
 date: 2027-01-02
 categories: ["AI", "Side Projects", "Software Engineering"]
-description: "What my AI coding harness does: chats in the browser and terminal, a roundtable of agents, ticket-to-PR chains, teammates, memory, 3D assets, and the limits of each."
+description: "I want to work from the beach. So my harness has agents that argue, stacked PRs, teammates with lanes, and Blender."
 image: "/assets/images/blog/hooray-harness/board.jpg"
 imageAlt: "The HoorayHarness board: tickets in Open, In progress and Blocked columns, under a box for describing new work."
 ---
 
-[HoorayHarness](/blog/hooray-harness) is my own AI coding harness, built with Elixir, Jido and Phoenix LiveView. My first post about it was mostly about what keeps the agents honest. This one is the tour: what's in the box, as of version 3.13.0.
+I built [HoorayHarness](/blog/hooray-harness) so that I can go live on the beach and work from my phone.
 
-The short version: I can go from a question, to a plan, to code, to a pull request, without switching tools. Some of what's below is opt-in, and a few things are experiments. I'll say which.
+It's my own AI coding harness, written in Elixir with Jido and Phoenix LiveView. [The first post](/blog/hooray-harness) is about how it keeps the agents honest. This is everything else it does. Prompts here are verbatim, typos included.
 
 ## Work from wherever
 
-- **Browser.** Answers, thinking and tool calls stream in as they happen. Tool calls expand to show results and file diffs. I can pause, stop, retry and queue messages, attach images and files, and dictate where the browser supports it.
-- **Terminal.** `hooray` in a project directory opens a TUI. When the app is running, the web UI and any number of terminals can share one conversation, and closing them doesn't stop it.
-- **Scripts.** `hooray -p` runs a one-shot task for a hook or CI, with text or JSON output.
+The web app streams answers, thinking and tool calls, and any call opens up to show its result or diff. It installs on my phone's home screen. There's a code page for reading a branch, leaving a comment for an agent, editing and committing.
+
+At a desk, `hooray` opens a terminal UI in whatever project I'm in. The browser and the terminals can share one conversation, and closing them doesn't stop it. Scripts and CI get a one-shot mode:
 
 ```sh
 hooray -p "Summarize the last commit"
 hooray -p "Review this project" --output-format json
 ```
 
-- **Phone and desktop.** The web UI installs to a phone's home screen. There's also a Tauri desktop shell for Linux and macOS, which you build from source.
-
-There's a code page too, for reading a branch's files, sending a comment to a session, editing and committing.
+There's also a Tauri desktop app, if you're willing to build it from source.
 
 ## Bring your own model
 
-A chat can run on a local llama.cpp server, any OpenAI-compatible endpoint, Anthropic's API, or a ChatGPT subscription. There's also a Claude Code backend, off by default, that runs the `claude` CLI on a Claude subscription. Local models are a first-class option, but what a model supports (images, reasoning levels) varies.
+Each chat picks its model: llama.cpp on my own box, any OpenAI-compatible endpoint, Anthropic's API or a ChatGPT login. There's also a Claude Code backend that runs the `claude` CLI on a Claude subscription. That one is off by default.
 
 ## Personas
 
-A persona bundles instructions, tools, skills and permissions. There are builders (`elixir`, `node`, `frontend`), planners and researchers (`plan`, `research`, `tickets`, `librarian`), game makers (`godot`, `blender`), team roles, and a `tutor` and `coach`.
-
-An agent can suggest a better persona for the request and switch the chat to it. The history stays and the tools change.
+A persona is a prompt, a set of tools, skills and permissions. There are builders, planners, researchers, game makers and a whole team's worth of roles. Also a tutor and a coach. An agent can suggest a better one for what you're asking and switch the chat over, history and all.
 
 ## Roundtable
 
-Sometimes I don't want one agent's opinion. A roundtable puts several at the table, each with its own persona, model and context. By default that's a principal architect, two backend developers, a devil's advocate and a librarian who answers questions with sources.
+This is how I asked for it:
 
-They talk the idea through and say whether they agree, object or are undecided. The talk ends when enough of them agree, when I end it, or in a vote after a round limit. The result turns into draft tickets or a plan. I can also sit back and let them argue, and anything they had to guess about what I wanted gets listed with the result.
+> What I want to do is be able to have either a rubber docking session with agents that have different personas, etc., or even multiple of the same persona, right? And what we would do is we would have a conversation about an idea where each one talks together, and then we're able to build consensus. And from this, I should be able to create new tickets, plans, etc., and kick off work.
 
-It isn't free. Every round costs a model turn per voter, and with no round limit, nothing caps the spending.
+So now there's a table. By default it seats a principal architect, two backend developers, a devil's advocate and a librarian who looks things up. Each seat can run a different model. They talk the idea through, and each one says whether it agrees, objects or can't decide. It ends when enough of them agree, when I call it, or with a vote at the round limit.
+
+I can also sit back and let them argue. Whatever they had to guess about what I wanted gets listed with the result.
+
+Every round costs a model turn for each voter. Pick no round limit and nothing caps the bill.
 
 ## From ticket to pull request
 
-Tickets live in [beadwork](https://github.com/jallum/beadwork), in the project's own git repo. The board shows them, drafts new ones from plain English, and can start work on one. A run then goes:
+Tickets live in [beadwork](https://github.com/jallum/beadwork), in the project's own git repo. Press play on one and the harness makes a worktree, checks its memory, writes the code, runs the checks, gets a fresh agent to review it and opens the PR. It doesn't merge. That's my job.
 
-1. Make a branch and worktree.
-2. Recall what memory knows about the task.
-3. Implement.
-4. Verify, feeding failures back within a budget.
-5. Commit, and get a fresh agent to review.
-6. Open or update the PR.
-
-[The first post](/blog/hooray-harness) covers the checks in detail. The one thing to remember: they're configuration, not magic. With no verification plan, the work still ships, but as a draft PR with the ticket left open. And nothing gets merged for me.
+The checks have to exist, though. With no verification plan, you get a draft PR and the ticket stays open.
 
 ### Work chains
 
-A chain runs an epic, or a list of tickets, one after another. Each branch starts from the one before it, so the PRs stack and each shows only its own changes. I merge them from the bottom.
+Point it at an epic and it works the tickets in order. Each branch starts from the one before it, so the PRs stack and each shows only its own changes.
 
-For projects I treat like a job, production mode gives each epic a feature branch and keeps each ticket's PR to at most 500 added lines of app code. It's off by default.
+That still left me with giant PRs:
 
-Deploying the harness doesn't kill the work. Busy chats and runs get asked to stop at a tool boundary, and they carry on after the restart.
+> The way it currently works is prototype mode where there's massive cganges in a PR. In production mode, it should be more like how it works at a job.
 
-A background dispatcher can also pick up ready tickets by label and priority. It starts off.
+Production mode gives each epic a feature branch and caps each ticket's PR at 500 added lines of app code. The slices get light checks, and the feature branch gets all of them. It's off until you flip it on for a project.
+
+There's also a dispatcher that picks up ready tickets by label and priority in the background. That's off by default too. And if I deploy the harness while it's busy, the runs stop at a tool boundary and carry on after the restart.
 
 ## Teammates
 
-A chat can hand work to up to five teammates, each with its own context. It can also ask one for a second opinion, or put a costly decision to a vote after a devil's advocate objects.
+A chat can hand work to up to five teammates, each with its own context. It can ask one for a second opinion, or put an expensive decision to a vote after a devil's advocate objects.
 
-Teammates share a working folder, so writers get **lanes**: lists of files they're allowed to touch. The file tools enforce lanes. Shell commands can't be confined that way, so stray changes get reported afterward.
+They share a working folder, so writers get **lanes**: the files they're allowed to touch. The file tools enforce that. The shell can't be fenced in the same way, so anything written outside a lane gets reported.
 
-## Memory and context
+## Memory
 
-- **Memory** is saved per project through MemPalace and recalled on later tasks.
-- **A scratchpad** of running notes goes into every prompt.
-- **Compaction** shrinks long chats, and a context panel shows what's in them.
-- **Curation** sends the model a selected view of a long chat while keeping the full history. It's off by default, because it still misses things.
+Each project gets its own memory in MemPalace, plus a scratchpad of running notes that goes into every prompt. Long chats get compacted. There's also curation, which keeps the whole history and sends the model only the parts that matter. It still misses things, so it's off by default.
 
-## Games and 3D assets
+## Games and 3D
 
-The `blender` persona writes each asset as a script, then builds, measures, renders and exports it. It can make whole scenes and movies. The `godot` persona builds a game around them, with tests, a smoke run and browser play. Both work on a machine with no display.
+The `blender` persona writes each model as a script, then builds, renders and exports it. It can do whole scenes and movies. The [`godot` persona](/blog/hooray-harness-godot) builds games and plays them in a browser to test them. Neither needs a display.
 
-A run's media page plays its movies, sound and render sheets, two movies side by side if I want. The checks can measure a model. They can't tell me if it looks good or if the game is fun. There's more in the [Godot post](/blog/hooray-harness-godot).
+Every run has a media page with its movies, sounds and render sheets. The checks can measure a sword. They can't tell you it looks cool.
 
-## Extending it
+## Plug stuff in
 
-- **MCP servers** over stdio, streamable HTTP or SSE, including OAuth.
-- **Claude-format plugins**, with their skills, agents and some hooks.
-- **Web tools** that fetch a page or drive a real browser. Web search is off by default.
+It speaks MCP over stdio, streamable HTTP and SSE, loads Claude-format plugins, and can fetch pages or drive a real browser. Web search is off until you turn it on.
 
 ## Guardrails
 
-Every tool call goes through one pipeline, checked against the persona, the tool's own rules, hooks and permissions. A refusal says which stage said no. Commands run in bubblewrap on Linux or Seatbelt on macOS, and project config that can execute code only runs in folders I've trusted.
+Every tool call goes through one pipeline, and a refusal tells you which stage said no. Commands run in bubblewrap on Linux or Seatbelt on macOS. If an agent really needs to run something on the host, I add that exact command to a list. Change the command and it has to ask again.
 
-If an agent needs to run something on the host, I write the exact command into a list. If the command or a script it uses changes, a chat I'm watching asks again.
-
-These are layers, not a perfect seal. How strong they are depends on the platform and the settings.
+None of this is airtight. How tight it is depends on your platform and settings.
 
 ## Dev Pulse
 
-This one isn't about writing code. Dev Pulse turns team activity into a weekly brief: themes, tickets and talking points, with an optional Slack DM that I edit and confirm before it sends. It's opt-in. GitHub collection works through `gh`; the Jira, Slack and Fellow adapters are written but not yet tested against live servers. Its summaries are inferences, so they're a reason to talk to someone, not a performance review.
+The odd one out. Dev Pulse turns a team's activity into a weekly brief with themes, tickets and talking points. It can draft a Slack DM, which only goes out after I edit and confirm it. It's opt-in. GitHub collection works. The Jira, Slack and Fellow adapters are written but haven't met a live server yet. What it says is a reason to go talk to someone. It's not a performance review.
 
-## Running it
+## It runs at home
 
-It runs on your own machine, with Docker Compose for the data services. Settings live in the database and in a settings page, can be exported in a passphrase-sealed file, and `hooray doctor` checks that the services are reachable.
-
-That's the tour. If you want the reasoning behind the guardrails, start with [Pure Vibes, Actual Guardrails](/blog/hooray-harness).
+My harness runs on my own machine, with Docker Compose for the data services and a settings page for the rest. `hooray doctor` tells you what's broken.
