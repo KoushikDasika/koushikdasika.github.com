@@ -1,0 +1,60 @@
+---
+// HoorayHarness's history, from its changelog and git log. `cut` marks a deletion.
+const beats = [
+  { when: 'Sep 11', tag: '', title: 'An IO loop', text: 'An Elixir app that reads a line and prints one.' },
+  { when: 'Sep 19 to 27', tag: '', title: 'Agent loop, web UI, TUI', text: 'Sessions in Postgres, MCP servers, a model picker, memory, a prod stack.' },
+  { when: 'Oct 4', tag: 'v1.3.0', title: 'The fleet', text: 'A durable step machine per ticket, in its own worktree, with a fresh reviewer on every close.' },
+  { when: 'Oct 5', tag: 'v1.4.0', title: 'Plugins, hooks, personas', text: 'Claude-format plugins run unmodified. Session modes are deleted.' },
+  { when: 'Oct 10', tag: 'v2.0.0', title: 'Tickets move into git', text: 'beads and its Dolt server out, beadwork in. Nine releases that day.' },
+  { when: 'Oct 13', tag: 'v3.0.0', title: 'Out of the container', text: 'The app runs on the host. Every agent command runs under bubblewrap.' },
+  { when: 'Oct 26', tag: 'v3.3.0', title: 'One chat, many clients', text: 'The app owns the chat. The browser and any number of terminals attach to it.' },
+  { when: 'Oct 29', tag: 'v3.4.0', title: 'Outbound firewall', text: 'A fail-closed broker, deny-by-default web tools, a connection audit.' },
+  { when: 'Nov 2', tag: 'v3.4.6', title: 'Unattended, ticket to PR', text: 'One ticket goes through verify, review and publish with nobody watching.' },
+  { when: 'Nov 22', tag: 'v3.5.0', title: 'The Mac', text: 'A Seatbelt sandbox, launchd, and four review rounds before a person.' },
+  { when: 'Dec 2', tag: 'v3.6.0', title: 'Context curation', text: 'Full history on the server, a picked view per model call.' },
+  { when: 'Dec 6 to 7', tag: 'v3.8, v3.9', title: 'Claude Code backend, Godot', text: 'Chats and runs on the claude CLI. Then it starts making games.' },
+  { when: 'Dec 17', tag: 'v3.11.0', title: 'Work chains, Blender', text: 'An epic as stacked PRs. Tool results can show images to the model.' },
+  { when: 'Dec 22', tag: '', title: 'The FleetCommander', text: 'The agent that supervised the other agents.', cut: true },
+  { when: 'Dec 26', tag: 'v3.13.0', title: 'The team, the roundtable', text: 'Roles, lanes, consults and votes. Every run becomes a regular chat.' },
+  { when: 'Dec 28', tag: '', title: 'The merge queue', text: 'Twenty days old.', cut: true },
+];
+---
+
+<ol class="timeline">
+  {beats.map(({ when, tag, title, text, cut }) => (
+    <li class:list={{ cut }}>
+      <div class="when"><time>{when}</time>{tag && <span>{tag}</span>}</div>
+      <span class="rail" aria-hidden="true"><span class="dot"></span></span>
+      <div class="card"><strong>{cut && <em>Deleted: </em>}{title}</strong><span>{text}</span></div>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .timeline { --cut: oklch(0.6 0.17 45); display: grid; grid-template-columns: max-content 1rem minmax(0, 1fr); column-gap: 0.75rem; margin: 2rem 0; padding: 0; list-style: none; }
+  :global(.dark) .timeline { --cut: oklch(0.78 0.15 65); }
+  li { position: relative; display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; margin: 0; padding: 0; }
+  /* The line runs through the dots, from the first one to the last. */
+  .rail { position: relative; display: grid; grid-column: 2; place-items: center; align-self: stretch; }
+  .rail::before { content: ''; position: absolute; top: 0; bottom: 0; left: calc(50% - 1px); width: 2px; background: var(--border); }
+  li:first-child .rail::before { top: 50%; }
+  li:last-child .rail::before { bottom: 50%; }
+  .when { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.3; text-align: right; }
+  time { font-size: 0.9375rem; font-weight: 600; white-space: nowrap; }
+  .when span { font-family: var(--font-mono, ui-monospace, monospace); font-size: 0.75rem; color: var(--muted-foreground); }
+  .dot { position: relative; z-index: 1; width: 0.75rem; height: 0.75rem; border: 2px solid var(--primary); border-radius: 9999px; background: var(--background); }
+  .card { display: flex; flex-direction: column; grid-column: 3; margin: 0.3125rem 0; padding: 0.5rem 0.875rem; border: 1px solid var(--border); border-radius: 0.75rem; line-height: 1.45; background: var(--card); }
+  .card strong { font-size: 1rem; }
+  .card span { font-size: 0.9375rem; color: var(--muted-foreground); }
+  .cut .dot { border-color: var(--cut); background: var(--cut); }
+  .cut .card { border: 1px dashed var(--cut); }
+  .cut em { font-style: normal; color: var(--cut); }
+
+  @media (max-width: 40rem) {
+    .timeline { column-gap: 0.5rem; }
+    time { font-size: 0.8125rem; white-space: normal; }
+    .when { max-width: 4.25rem; }
+    .card { padding: 0.5rem 0.625rem; }
+    .card span { font-size: 0.875rem; }
+  }
+</style>
