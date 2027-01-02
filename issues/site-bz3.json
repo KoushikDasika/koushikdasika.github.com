@@ -2,13 +2,14 @@
   "assignee": "Koushik Dasika",
   "blocked_by": [],
   "blocks": [],
+  "closed_at": "2027-01-02T05:10:28Z",
   "created": "2027-01-02T05:07:17Z",
   "description": "Rework PR 173: narrative of the changelog's major beats, a timeline diagram, and the raw features.md hosted on the site.",
   "id": "site-bz3",
   "labels": [],
   "priority": 2,
-  "status": "in_progress",
+  "status": "closed",
   "title": "Blog: HoorayHarness post as a changelog timeline, with the raw feature doc",
   "type": "task",
-  "updated_at": "2027-01-02T05:07:17Z"
+  "updated_at": "2027-01-02T05:10:28Z"
 }
